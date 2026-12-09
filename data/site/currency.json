@@ -1,0 +1,5641 @@
+{
+ "currency": [
+  {
+   "name": "Blacksmith's Whetstone",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/CurrencyWeaponQuality.webp",
+   "lines": [
+    "Improves the quality of a martial weapon"
+   ],
+   "bonded": [],
+   "stack": "1 / 20"
+  },
+  {
+   "name": "Arcanist's Etcher",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/CurrencyWeaponMagicQuality.webp",
+   "lines": [
+    "Improves the quality of a wand, staff or sceptre"
+   ],
+   "bonded": [],
+   "stack": "1 / 20"
+  },
+  {
+   "name": "Scroll of Wisdom",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/CurrencyIdentification.webp",
+   "lines": [
+    "Identifies an item"
+   ],
+   "bonded": [],
+   "stack": "1 / 40"
+  },
+  {
+   "name": "Chaos Orb",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/CurrencyRerollRare.webp",
+   "lines": [
+    "Removes a random modifier and augments a Rare item with a new random modifier"
+   ],
+   "bonded": [],
+   "stack": "1 / 20"
+  },
+  {
+   "name": "Greater Chaos Orb",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/CurrencyRerollRare.webp",
+   "lines": [
+    "Removes a random modifier and augments a Rare item with a new random modifier"
+   ],
+   "bonded": [],
+   "stack": "1 / 20"
+  },
+  {
+   "name": "Perfect Chaos Orb",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/CurrencyRerollRare.webp",
+   "lines": [
+    "Removes a random modifier and augments a Rare item with a new random modifier"
+   ],
+   "bonded": [],
+   "stack": "1 / 20"
+  },
+  {
+   "name": "Armourer's Scrap",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/CurrencyArmourQuality.webp",
+   "lines": [
+    "Improves the quality of an armour"
+   ],
+   "bonded": [],
+   "stack": "1 / 20"
+  },
+  {
+   "name": "Mirror of Kalandra",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/CurrencyDuplicate.webp",
+   "lines": [
+    "Creates a Mirrored copy of an item"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Hinekora's Lock",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/HinekorasLock.webp",
+   "lines": [
+    "Allows an item to foresee the result of the next Currency item used on it\n\nModifying the item in any way removes the ability to foresee"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Orb of Alchemy",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/CurrencyUpgradeToRare.webp",
+   "lines": [
+    "Upgrades a Normal or Magic item to a Rare item with 4 random modifiers"
+   ],
+   "bonded": [],
+   "stack": "1 / 20"
+  },
+  {
+   "name": "Orb of Chance",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/CurrencyUpgradeToUnique.webp",
+   "lines": [
+    "Unpredictably either upgrades a Normal item to Unique rarity or destroys it"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Orb of Transmutation",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/CurrencyUpgradeToMagic.webp",
+   "lines": [
+    "Upgrades a Normal item to a Magic item with 1 modifier"
+   ],
+   "bonded": [],
+   "stack": "1 / 40"
+  },
+  {
+   "name": "Greater Orb of Transmutation",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/CurrencyUpgradeToMagic.webp",
+   "lines": [
+    "Upgrades a Normal item to a Magic item with 1 modifier"
+   ],
+   "bonded": [],
+   "stack": "1 / 40"
+  },
+  {
+   "name": "Perfect Orb of Transmutation",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/CurrencyUpgradeToMagic.webp",
+   "lines": [
+    "Upgrades a Normal item to a Magic item with 1 modifier"
+   ],
+   "bonded": [],
+   "stack": "1 / 40"
+  },
+  {
+   "name": "Exalted Orb",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/CurrencyAddModToRare.webp",
+   "lines": [
+    "Augments a Rare item with a new random modifier"
+   ],
+   "bonded": [],
+   "stack": "1 / 20"
+  },
+  {
+   "name": "Greater Exalted Orb",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/CurrencyAddModToRare.webp",
+   "lines": [
+    "Augments a Rare item with a new random modifier"
+   ],
+   "bonded": [],
+   "stack": "1 / 20"
+  },
+  {
+   "name": "Perfect Exalted Orb",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/CurrencyAddModToRare.webp",
+   "lines": [
+    "Augments a Rare item with a new random modifier"
+   ],
+   "bonded": [],
+   "stack": "1 / 20"
+  },
+  {
+   "name": "Regal Orb",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/CurrencyUpgradeMagicToRare.webp",
+   "lines": [
+    "Upgrades a Magic item to a Rare item, adding 1 modifier"
+   ],
+   "bonded": [],
+   "stack": "1 / 20"
+  },
+  {
+   "name": "Greater Regal Orb",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/CurrencyUpgradeMagicToRare.webp",
+   "lines": [
+    "Upgrades a Magic item to a Rare item, adding 1 modifier"
+   ],
+   "bonded": [],
+   "stack": "1 / 20"
+  },
+  {
+   "name": "Perfect Regal Orb",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/CurrencyUpgradeMagicToRare.webp",
+   "lines": [
+    "Upgrades a Magic item to a Rare item, adding 1 modifier"
+   ],
+   "bonded": [],
+   "stack": "1 / 20"
+  },
+  {
+   "name": "Orb of Augmentation",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/CurrencyAddModToMagic.webp",
+   "lines": [
+    "Augments a Magic item with a new random modifier"
+   ],
+   "bonded": [],
+   "stack": "1 / 30"
+  },
+  {
+   "name": "Greater Orb of Augmentation",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/CurrencyAddModToMagic.webp",
+   "lines": [
+    "Augments a Magic item with a new random modifier"
+   ],
+   "bonded": [],
+   "stack": "1 / 30"
+  },
+  {
+   "name": "Perfect Orb of Augmentation",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/CurrencyAddModToMagic.webp",
+   "lines": [
+    "Augments a Magic item with a new random modifier"
+   ],
+   "bonded": [],
+   "stack": "1 / 30"
+  },
+  {
+   "name": "Glassblower's Bauble",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/CurrencyFlaskQuality.webp",
+   "lines": [
+    "Improves the quality of a flask"
+   ],
+   "bonded": [],
+   "stack": "1 / 20"
+  },
+  {
+   "name": "Gemcutter's Prism",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/CurrencyGemQuality.webp",
+   "lines": [
+    "Improves the quality of a Skill Gem"
+   ],
+   "bonded": [],
+   "stack": "1 / 20"
+  },
+  {
+   "name": "Lesser Jeweller's Orb",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/CurrencyRerollSocketNumbers01.webp",
+   "lines": [
+    "Sets a Skill Gem to have 3 Support Gem Sockets"
+   ],
+   "bonded": [],
+   "stack": "1 / 20"
+  },
+  {
+   "name": "Greater Jeweller's Orb",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/CurrencyRerollSocketNumbers02.webp",
+   "lines": [
+    "Sets a Skill Gem to have 4 Support Gem Sockets"
+   ],
+   "bonded": [],
+   "stack": "1 / 20"
+  },
+  {
+   "name": "Perfect Jeweller's Orb",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/CurrencyRerollSocketNumbers03.webp",
+   "lines": [
+    "Sets a Skill Gem to have 5 Support Gem Sockets"
+   ],
+   "bonded": [],
+   "stack": "1 / 20"
+  },
+  {
+   "name": "Artificer's Orb",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/CurrencyAddEquipmentSocket.webp",
+   "lines": [
+    "Adds an Augment Socket to a Martial Weapon, wand, staff or Armour"
+   ],
+   "bonded": [],
+   "stack": "1 / 20"
+  },
+  {
+   "name": "Divine Orb",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/CurrencyModValues.webp",
+   "lines": [
+    "Randomises the numeric values of modifiers on an item"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Transmutation Shard",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/CurrencyUpgradeToMagicShard.webp",
+   "lines": [],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Chance Shard",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/CurrencyUpgradeToUniqueShard.webp",
+   "lines": [],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Albino Rhoa Feather",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/CurrencyRhoaFeather.webp",
+   "lines": [],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Orb of Extraction",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/IncursionCraftingOrbs/IncursionSocketableExtractorCurrency.webp",
+   "lines": [
+    "Destroys an Equipment item, returning any non Socket-Bound Augments socketed in it"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Orb of Annulment",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/AnnullOrb.webp",
+   "lines": [
+    "Removes a random modifier from an item"
+   ],
+   "bonded": [],
+   "stack": "1 / 20"
+  },
+  {
+   "name": "Fracturing Orb",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/FracturingOrb.webp",
+   "lines": [
+    "Fracture a random modifier on a rare item with at least 4 modifiers, locking it in place."
+   ],
+   "bonded": [],
+   "stack": "1 / 20"
+  },
+  {
+   "name": "Regal Shard",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/CurrencyUpgradeMagicToRareShard.webp",
+   "lines": [],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Artificer's Shard",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/CurrencyAddEquipmentSocketShard.webp",
+   "lines": [],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Gold",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Ruthless/CoinPileTier2.webp",
+   "lines": [
+    "Can be spent at Vendors."
+   ],
+   "bonded": [],
+   "stack": "1 / 10000"
+  }
+ ],
+ "vaal": [
+  {
+   "name": "Vaal Orb",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/CurrencyVaal.webp",
+   "lines": [
+    "Modifies an item unpredictably and Corrupts it"
+   ],
+   "bonded": [],
+   "stack": "1 / 20"
+  },
+  {
+   "name": "Architect's Orb",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/IncursionCraftingOrbs/IncursionGreaterVaalOrb.webp",
+   "lines": [
+    "Modifies a Corrupted Equipment or Jewel item unpredictably or destroys it"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Crystallised Corruption",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/IncursionCraftingOrbs/IncursionCrystallisedCorruption.webp",
+   "lines": [
+    "Modifies a Corrupted Skill Gem unpredictably or destroys it"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Core Destabiliser",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/IncursionCraftingOrbs/IncursionCoreDestabliser.webp",
+   "lines": [
+    "Modifies a Soul Core unpredictably, with a chance to destroy it"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Ancient Infuser",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/IncursionCraftingOrbs/IncursionAncientInfusion.webp",
+   "lines": [
+    "Modifies a Tablet unpredictably and Corrupts it"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Vaal Cultivation Orb",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/IncursionCraftingOrbs/IncursionHistoricVaalOrb.webp",
+   "lines": [
+    "Replaces up to 2 modifiers on a Corrupted Vaal Unique\n\nReplaces other Uniques with a Corrupted Unique of the same Item Class"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Yaomac's Orb of Sacrifice",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/IncursionCraftingOrbs/IncursionCorruptionOrb1.webp",
+   "lines": [
+    "Upgrades a Corruption Enchantment on a Rare Weapon or Quiver\n\nand removes a random Modifier"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Kopec's Orb of Sacrifice",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/IncursionCraftingOrbs/IncursionCorruptionOrb2.webp",
+   "lines": [
+    "Upgrades a Corruption Enchantment on a Rare Armour\n\nand removes a random Modifier"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Kamasa's Orb of Sacrifice",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/IncursionCraftingOrbs/IncursionCorruptionOrb3.webp",
+   "lines": [
+    "Upgrades a Corruption Enchantment on a Rare Amulet, Ring or Belt\n\nand removes a random Modifier"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Yugul's Orb of Sacrifice",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/IncursionCraftingOrbs/IncursionCorruptionOrb4.webp",
+   "lines": [
+    "Upgrades a Corruption Enchantment on a Rare Jewel\n\nand removes a random Modifier"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Vaal Armourer's Infuser",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/IncursionCraftingOrbs/VaakArmourersScrap.webp",
+   "lines": [
+    "Improves the quality of an Armour,\n\nexceeding maximum quality by up to 10% with a chance of Corrupting it"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Vaal Blacksmith's Infuser",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/IncursionCraftingOrbs/VaalBlacksmithsWhetstone.webp",
+   "lines": [
+    "Improves the quality of a Martial Weapon,\n\nexceeding maximum quality by up to 10% with a chance of Corrupting it"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Vaal Arcanist's Infuser",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/IncursionCraftingOrbs/VaalArcanistsEtcher.webp",
+   "lines": [
+    "Improves the quality of a wand, staff or sceptre,\n\nexceeding maximum quality by up to 10% with a chance of Corrupting it"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Vaal Catalysing Infuser",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/IncursionCraftingOrbs/VaalCatalyst.webp",
+   "lines": [
+    "Improves the quality of a ring or amulet,\n\nexceeding maximum quality by up to 10% with a chance of Corrupting it"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  }
+ ],
+ "emotion": [
+  {
+   "name": "Diluted Liquid Ire",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/DistilledEmotions/DilutedDistilledIre.webp",
+   "lines": [
+    "Removes a random modifer and Augments a Rare Basic Jewel with a\n\nnew guaranteed Crafted modifier",
+    "Ruby Prefix: (10–20)% increased Armour",
+    "Sapphire Prefix: (10–20)% increased maximum Energy Shield",
+    "Emerald Prefix: (10–20)% increased Evasion Rating"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Diluted Liquid Guilt",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/DistilledEmotions/DilutedDistilledGuilt.webp",
+   "lines": [
+    "Removes a random modifer and Augments a Rare Basic Jewel with a\n\nnew guaranteed Crafted modifier",
+    "Ruby Prefix: (5–15)% increased Fire Damage",
+    "Sapphire Prefix: (5–15)% increased Cold Damage",
+    "Emerald Prefix: (5–15)% increased Lightning Damage"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Diluted Liquid Greed",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/DistilledEmotions/DilutedDistilledGreed.webp",
+   "lines": [
+    "Removes a random modifer and Augments a Rare Basic Jewel with a\n\nnew guaranteed Crafted modifier",
+    "Ruby Prefix: (5–15)% increased Global Physical Damage",
+    "Sapphire Prefix: (7–13)% increased Chaos Damage",
+    "Emerald Prefix: (5–15)% increased Elemental Damage"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Liquid Paranoia",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/DistilledEmotions/DistilledParanoia.webp",
+   "lines": [
+    "Removes a random modifer and Augments a Rare Basic Jewel with a\n\nnew guaranteed Crafted modifier",
+    "Ruby Prefix: (5–15)% increased Attack Damage",
+    "Sapphire Suffix: (2–4)% increased Cast Speed",
+    "Emerald Suffix: (2–4)% increased Attack Speed"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Liquid Envy",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/DistilledEmotions/DistilledEnvy.webp",
+   "lines": [
+    "Removes a random modifer and Augments a Rare Basic Jewel with a\n\nnew guaranteed Crafted modifier",
+    "Ruby Suffix: (4–6)% of Skill Mana Costs Converted to Life Costs",
+    "Sapphire Prefix: (5–15)% increased Spell Damage",
+    "Emerald Suffix: (3–5)% increased Cooldown Recovery Rate"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Liquid Disgust",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/DistilledEmotions/DistilledDisgust.webp",
+   "lines": [
+    "Removes a random modifer and Augments a Rare Basic Jewel with a\n\nnew guaranteed Crafted modifier",
+    "Ruby Suffix: (5–10)% increased Life Regeneration rate",
+    "Sapphire Suffix: Recover (1–2)% of maximum Mana on Kill",
+    "Emerald Suffix: Recover (1–2)% of maximum Life on Kill"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Liquid Despair",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/DistilledEmotions/DistilledDespair.webp",
+   "lines": [
+    "Removes a random modifer and Augments a Rare Basic Jewel with a\n\nnew guaranteed Crafted modifier",
+    "Ruby Suffix: Gain 1 Rage on Melee Hit",
+    "Sapphire Suffix: (5–15)% increased Critical Hit Chance for Spells",
+    "Emerald Suffix: (6–16)% increased Critical Hit Chance for Attacks"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Concentrated Liquid Fear",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/DistilledEmotions/ConcentratedDistilledFear.webp",
+   "lines": [
+    "Removes a random modifer and Augments a Rare Basic Jewel with a\n\nnew guaranteed Crafted modifier",
+    "Ruby Suffix: (10–20)% increased Warcry Speed",
+    "Sapphire Suffix: (10–20)% increased Critical Spell Damage Bonus",
+    "Emerald Suffix: (10–20)% increased Critical Damage Bonus for Attack Damage"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Concentrated Liquid Suffering",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/DistilledEmotions/ConcentratedDistilledSuffering.webp",
+   "lines": [
+    "Removes a random modifer and Augments a Rare Basic Jewel with a\n\nnew guaranteed Crafted modifier",
+    "Ruby Prefix: +(1–2) to Maximum Rage",
+    "Sapphire Prefix: (4–6)% increased Area of Effect",
+    "Emerald Suffix: (1–2)% increased Movement Speed"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Concentrated Liquid Isolation",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/DistilledEmotions/ConcentratedDistilledIsolation.webp",
+   "lines": [
+    "Removes a random modifer and Augments a Rare Basic Jewel with a\n\nnew guaranteed Crafted modifier",
+    "Ruby Suffix: +1% to Maximum Fire Resistance",
+    "Sapphire Suffix: +1% to Maximum Cold Resistance",
+    "Emerald Suffix: +1% to Maximum Lightning Resistance"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Ancient Diluted Liquid Ire",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/DistilledEmotions/TimelostDilutedDistilledIre.webp",
+   "lines": [
+    "Removes a random modifer and Augments a Rare Time-Lost Jewel with a\n\nnew guaranteed Crafted modifier",
+    "Ruby Prefix: Small Passive Skills in Radius also grant (2–3)% increased Armour",
+    "Sapphire Prefix: Small Passive Skills in Radius also grant (2–3)% increased maximum Energy Shield",
+    "Emerald Prefix: Small Passive Skills in Radius also grant (2–3)% increased Evasion Rating"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Ancient Diluted Liquid Guilt",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/DistilledEmotions/TimelostDilutedDistilledGuilt.webp",
+   "lines": [
+    "Removes a random modifer and Augments a Rare Time-Lost Jewel with a\n\nnew guaranteed Crafted modifier",
+    "Ruby Prefix: Small Passive Skills in Radius also grant (1–2)% increased Fire Damage",
+    "Sapphire Prefix: Small Passive Skills in Radius also grant (1–2)% increased Cold Damage",
+    "Emerald Prefix: Small Passive Skills in Radius also grant (1–2)% increased Lightning Damage"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Ancient Diluted Liquid Greed",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/DistilledEmotions/TimelostDilutedDistilledGreed.webp",
+   "lines": [
+    "Removes a random modifer and Augments a Rare Time-Lost Jewel with a\n\nnew guaranteed Crafted modifier",
+    "Ruby Prefix: Small Passive Skills in Radius also grant (1–2)% increased Global Physical Damage",
+    "Sapphire Prefix: Small Passive Skills in Radius also grant (1–2)% increased Chaos Damage",
+    "Emerald Prefix: Small Passive Skills in Radius also grant (1–2)% increased Elemental Damage"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Ancient Liquid Paranoia",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/DistilledEmotions/TimelostDistilledParanoia.webp",
+   "lines": [
+    "Removes a random modifer and Augments a Rare Time-Lost Jewel with a\n\nnew guaranteed Crafted modifier",
+    "Ruby Prefix: Small Passive Skills in Radius also grant (1–2)% increased Attack Damage",
+    "Sapphire Suffix: Notable Passive Skills in Radius also grant (1–2)% increased Cast Speed",
+    "Emerald Suffix: Notable Passive Skills in Radius also grant (1–2)% increased Attack Speed"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Ancient Liquid Envy",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/DistilledEmotions/TimelostDistilledEnvy.webp",
+   "lines": [
+    "Removes a random modifer and Augments a Rare Time-Lost Jewel with a\n\nnew guaranteed Crafted modifier",
+    "Ruby Suffix: Notable Passive Skills in Radius also grant (2–3)% of Skill Mana Costs Converted to Life Costs",
+    "Sapphire Prefix: Small Passive Skills in Radius also grant (1–2)% increased Spell Damage",
+    "Emerald Suffix: Notable Passive Skills in Radius also grant (1–3)% increased Cooldown Recovery Rate"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Ancient Liquid Disgust",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/DistilledEmotions/TimelostDistilledDisgust.webp",
+   "lines": [
+    "Removes a random modifer and Augments a Rare Time-Lost Jewel with a\n\nnew guaranteed Crafted modifier",
+    "Ruby Suffix: Notable Passive Skills in Radius also grant (3–5)% increased Life Regeneration rate",
+    "Sapphire Suffix: Notable Passive Skills in Radius also grant Recover 1% of maximum Mana on Kill",
+    "Emerald Suffix: Notable Passive Skills in Radius also grant Recover 1% of maximum Life on Kill"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Ancient Liquid Despair",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/DistilledEmotions/TimelostDistilledDespair.webp",
+   "lines": [
+    "Removes a random modifer and Augments a Rare Time-Lost Jewel with a\n\nnew guaranteed Crafted modifier",
+    "Ruby Suffix: Notable Passive Skills in Radius also grant Gain 1 Rage on Melee Hit",
+    "Sapphire Suffix: Notable Passive Skills in Radius also grant (3–7)% increased Critical Hit Chance for Spells",
+    "Emerald Suffix: Notable Passive Skills in Radius also grant (3–7)% increased Critical Hit Chance for Attacks"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Ancient Concentrated Liquid Fear",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/DistilledEmotions/TimelostConcentratedDistilledFear.webp",
+   "lines": [
+    "Removes a random modifer and Augments a Rare Time-Lost Jewel with a\n\nnew guaranteed Crafted modifier",
+    "Ruby Suffix: Small Passive Skills in Radius also grant (2–3)% increased Warcry Speed",
+    "Sapphire Suffix: Notable Passive Skills in Radius also grant (5–10)% increased Critical Spell Damage Bonus",
+    "Emerald Suffix: Notable Passive Skills in Radius also grant (5–10)% increased Critical Damage Bonus for Attack Damage"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Ancient Concentrated Liquid Suffering",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/DistilledEmotions/TimelostConcentratedDistilledSuffering.webp",
+   "lines": [
+    "Removes a random modifer and Augments a Rare Time-Lost Jewel with a\n\nnew guaranteed Crafted modifier",
+    "Ruby Prefix: Notable Passive Skills in Radius also grant +1 to Maximum Rage",
+    "Sapphire Prefix: Notable Passive Skills in Radius also grant (2–3)% increased Area of Effect",
+    "Emerald Suffix: Notable Passive Skills in Radius also grant 1% increased Movement Speed"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Ancient Concentrated Liquid Isolation",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/DistilledEmotions/TimelostConcentratedDistilledIsolation.webp",
+   "lines": [
+    "Removes a random modifer and Augments a Rare Time-Lost Jewel with a\n\nnew guaranteed Crafted modifier",
+    "Ruby Prefix: Increases and Reductions to\n Cold and Lightning Damage in Radius are transformed to apply to Fire Damage",
+    "Sapphire Prefix: Increases and Reductions to\n Fire and Lightning Damage in Radius are transformed to apply to Cold Damage",
+    "Emerald Prefix: Increases and Reductions to\n Cold and Fire Damage in Radius are transformed to apply to Lightning Damage"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Potent Liquid Melancholy",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/DistilledEmotions/UniqueHumansEmotion.webp",
+   "lines": [
+    "Removes a random modifer and Augments a Rare Basic Jewel with a\n\nnew guaranteed Crafted modifier",
+    "Ruby Suffix: Debilitate Enemies on Hit while you have an Emerald and a Sapphire socketed in your tree",
+    "Sapphire Suffix: Inflict Elemental Exposure on Hit while you have a Ruby and an Emerald socketed in your tree",
+    "Emerald Suffix: Blind Enemies on Hit while you have a Ruby and a Sapphire socketed in your tree"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Potent Liquid Ferocity",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/DistilledEmotions/UniqueConstructsEmotion.webp",
+   "lines": [
+    "Removes a random modifer and Augments a Rare Basic Jewel with a\n\nnew guaranteed Crafted modifier",
+    "Ruby Prefix: (40–60)% increased Effect of Suffixes",
+    "Ruby Suffix: (40–60)% increased Effect of Prefixes",
+    "Sapphire Prefix: (40–60)% increased Effect of Suffixes"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Potent Liquid Contempt",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/DistilledEmotions/UniqueBeastEmotion.webp",
+   "lines": [
+    "Removes a random modifer and Augments a Rare Basic Jewel with a\n\nnew guaranteed Crafted modifier",
+    "Ruby Prefix: +1 Suffix Modifier allowed",
+    "Ruby Suffix: +1 Prefix Modifier allowed",
+    "Sapphire Prefix: +1 Suffix Modifier allowed"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Ancient Potent Liquid Melancholy",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/DistilledEmotions/TimelessUniqueHumansEmotion.webp",
+   "lines": [
+    "Removes a random modifer and Augments a Rare Time-Lost Jewel with a\n\nnew guaranteed Crafted modifier",
+    "Ruby Prefix: Upgrades Radius to Very Large\nlocal jewel effect base radius [500]",
+    "Sapphire Prefix: Upgrades Radius to Very Large\nlocal jewel effect base radius [500]",
+    "Emerald Prefix: Upgrades Radius to Very Large\nlocal jewel effect base radius [500]"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Ancient Potent Liquid Ferocity",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/DistilledEmotions/TimlessUniqueConstructsEmotion.webp",
+   "lines": [
+    "Removes a random modifer and Augments a Rare Time-Lost Jewel with a\n\nnew guaranteed Crafted modifier",
+    "Ruby Suffix: Notable Passive Skills in Radius also grant +(5–7)% to Fire Resistance",
+    "Sapphire Suffix: Notable Passive Skills in Radius also grant +(5–7)% to Cold Resistance",
+    "Emerald Suffix: Notable Passive Skills in Radius also grant +(5–7)% to Lightning Resistance"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Ancient Potent Liquid Contempt",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/DistilledEmotions/TimelessUniqueBeastEmotion.webp",
+   "lines": [
+    "Removes a random modifer and Augments a Rare Time-Lost Jewel with a\n\nnew guaranteed Crafted modifier",
+    "Ruby Prefix: +1 Suffix Modifier allowed",
+    "Ruby Suffix: +1 Prefix Modifier allowed",
+    "Sapphire Prefix: +1 Suffix Modifier allowed"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Liquid Verisium",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/LiquidMetalVerisium.webp",
+   "lines": [
+    "Immediately start a Runic Remnant Encounter with a random Runic Inscription"
+   ],
+   "bonded": [],
+   "stack": "1 / 20"
+  }
+ ],
+ "expedition": [
+  {
+   "name": "Rogue's Marker",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Heist/HeistCoinCurrency.webp",
+   "lines": [
+    "Creates a portal to the Rogue Harbour from a Town or Hideout\n\nUsed as Currency for services in the Rogue Harbour"
+   ],
+   "bonded": [],
+   "stack": "1 / 50000"
+  },
+  {
+   "name": "Exotic Coinage",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition/BarterRefreshCurrency.webp",
+   "lines": [],
+   "bonded": [],
+   "stack": "1 / 20"
+  },
+  {
+   "name": "Broken Circle Artifact",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition/Rune16.webp",
+   "lines": [],
+   "bonded": [],
+   "stack": "1 / 20"
+  },
+  {
+   "name": "Black Scythe Artifact",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition/Rune6.webp",
+   "lines": [],
+   "bonded": [],
+   "stack": "1 / 20"
+  },
+  {
+   "name": "Order Artifact",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition/Rune13.webp",
+   "lines": [],
+   "bonded": [],
+   "stack": "1 / 20"
+  },
+  {
+   "name": "Sun Artifact",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition/Rune17.webp",
+   "lines": [],
+   "bonded": [],
+   "stack": "1 / 20"
+  }
+ ],
+ "abyss": [
+  {
+   "name": "Gnawed Jawbone",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Abyss/GnawedJawbone.webp",
+   "lines": [
+    "Desecrates a Rare Weapon or Quiver"
+   ],
+   "bonded": [],
+   "stack": "1 / 20"
+  },
+  {
+   "name": "Preserved Jawbone",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Abyss/PreservedJawbone.webp",
+   "lines": [
+    "Desecrates a Rare Weapon or Quiver"
+   ],
+   "bonded": [],
+   "stack": "1 / 20"
+  },
+  {
+   "name": "Ancient Jawbone",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Abyss/AncientJawbone.webp",
+   "lines": [
+    "Desecrates a Rare Weapon or Quiver"
+   ],
+   "bonded": [],
+   "stack": "1 / 20"
+  },
+  {
+   "name": "Gnawed Rib",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Abyss/GnawedRibs.webp",
+   "lines": [
+    "Desecrates a Rare Armour"
+   ],
+   "bonded": [],
+   "stack": "1 / 20"
+  },
+  {
+   "name": "Preserved Rib",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Abyss/PreservedRibs.webp",
+   "lines": [
+    "Desecrates a Rare Armour"
+   ],
+   "bonded": [],
+   "stack": "1 / 20"
+  },
+  {
+   "name": "Ancient Rib",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Abyss/AncientRibs.webp",
+   "lines": [
+    "Desecrates a Rare Armour"
+   ],
+   "bonded": [],
+   "stack": "1 / 20"
+  },
+  {
+   "name": "Gnawed Collarbone",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Abyss/GnawedClavicle.webp",
+   "lines": [
+    "Desecrates a Rare Amulet, Ring or Belt"
+   ],
+   "bonded": [],
+   "stack": "1 / 20"
+  },
+  {
+   "name": "Preserved Collarbone",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Abyss/PreservedCalvicle.webp",
+   "lines": [
+    "Desecrates a Rare Amulet, Ring or Belt"
+   ],
+   "bonded": [],
+   "stack": "1 / 20"
+  },
+  {
+   "name": "Ancient Collarbone",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Abyss/AncientClavicle.webp",
+   "lines": [
+    "Desecrates a Rare Amulet, Ring or Belt"
+   ],
+   "bonded": [],
+   "stack": "1 / 20"
+  },
+  {
+   "name": "Preserved Cranium",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Abyss/PreservedCranium.webp",
+   "lines": [
+    "Desecrates a Rare Jewel"
+   ],
+   "bonded": [],
+   "stack": "1 / 20"
+  },
+  {
+   "name": "Preserved Vertebrae",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Abyss/PreservedSpine.webp",
+   "lines": [
+    "Desecrates a Rare Waystone"
+   ],
+   "bonded": [],
+   "stack": "1 / 20"
+  },
+  {
+   "name": "Altered Collarbone",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Breach/BreachDesecration.webp",
+   "lines": [
+    "Desecrates a Rare Amulet, Ring or Belt with a\n\nchance for otherworldly modifiers"
+   ],
+   "bonded": [],
+   "stack": "1 / 20"
+  }
+ ],
+ "runesmith": [
+  {
+   "name": "Thaumaturgic Flux (Level 5)",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/ExpeditionGemCurrency.webp",
+   "lines": [
+    "Upgrades a Kalguuran Skill Gem to level 5"
+   ],
+   "bonded": [],
+   "stack": "1 / 20"
+  },
+  {
+   "name": "Thaumaturgic Flux (Level 6)",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/ExpeditionGemCurrency.webp",
+   "lines": [
+    "Upgrades a Kalguuran Skill Gem to level 6"
+   ],
+   "bonded": [],
+   "stack": "1 / 20"
+  },
+  {
+   "name": "Thaumaturgic Flux (Level 7)",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/ExpeditionGemCurrency.webp",
+   "lines": [
+    "Upgrades a Kalguuran Skill Gem to level 7"
+   ],
+   "bonded": [],
+   "stack": "1 / 20"
+  },
+  {
+   "name": "Thaumaturgic Flux (Level 8)",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/ExpeditionGemCurrency.webp",
+   "lines": [
+    "Upgrades a Kalguuran Skill Gem to level 8"
+   ],
+   "bonded": [],
+   "stack": "1 / 20"
+  },
+  {
+   "name": "Thaumaturgic Flux (Level 9)",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/ExpeditionGemCurrency.webp",
+   "lines": [
+    "Upgrades a Kalguuran Skill Gem to level 9"
+   ],
+   "bonded": [],
+   "stack": "1 / 20"
+  },
+  {
+   "name": "Thaumaturgic Flux (Level 10)",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/ExpeditionGemCurrency.webp",
+   "lines": [
+    "Upgrades a Kalguuran Skill Gem to level 10"
+   ],
+   "bonded": [],
+   "stack": "1 / 20"
+  },
+  {
+   "name": "Thaumaturgic Flux (Level 11)",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/ExpeditionGemCurrency.webp",
+   "lines": [
+    "Upgrades a Kalguuran Skill Gem to level 11"
+   ],
+   "bonded": [],
+   "stack": "1 / 20"
+  },
+  {
+   "name": "Thaumaturgic Flux (Level 12)",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/ExpeditionGemCurrency.webp",
+   "lines": [
+    "Upgrades a Kalguuran Skill Gem to level 12"
+   ],
+   "bonded": [],
+   "stack": "1 / 20"
+  },
+  {
+   "name": "Thaumaturgic Flux (Level 13)",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/ExpeditionGemCurrency.webp",
+   "lines": [
+    "Upgrades a Kalguuran Skill Gem to level 13"
+   ],
+   "bonded": [],
+   "stack": "1 / 20"
+  },
+  {
+   "name": "Thaumaturgic Flux (Level 14)",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/ExpeditionGemCurrency.webp",
+   "lines": [
+    "Upgrades a Kalguuran Skill Gem to level 14"
+   ],
+   "bonded": [],
+   "stack": "1 / 20"
+  },
+  {
+   "name": "Thaumaturgic Flux (Level 15)",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/ExpeditionGemCurrency.webp",
+   "lines": [
+    "Upgrades a Kalguuran Skill Gem to level 15"
+   ],
+   "bonded": [],
+   "stack": "1 / 20"
+  },
+  {
+   "name": "Thaumaturgic Flux (Level 16)",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/ExpeditionGemCurrency.webp",
+   "lines": [
+    "Upgrades a Kalguuran Skill Gem to level 16"
+   ],
+   "bonded": [],
+   "stack": "1 / 20"
+  },
+  {
+   "name": "Thaumaturgic Flux (Level 17)",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/ExpeditionGemCurrency.webp",
+   "lines": [
+    "Upgrades a Kalguuran Skill Gem to level 17"
+   ],
+   "bonded": [],
+   "stack": "1 / 20"
+  },
+  {
+   "name": "Thaumaturgic Flux (Level 18)",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/ExpeditionGemCurrency.webp",
+   "lines": [
+    "Upgrades a Kalguuran Skill Gem to level 18"
+   ],
+   "bonded": [],
+   "stack": "1 / 20"
+  },
+  {
+   "name": "Thaumaturgic Flux (Level 19)",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/ExpeditionGemCurrency.webp",
+   "lines": [
+    "Upgrades a Kalguuran Skill Gem to level 19"
+   ],
+   "bonded": [],
+   "stack": "1 / 20"
+  },
+  {
+   "name": "Thaumaturgic Flux (Level 20)",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/ExpeditionGemCurrency.webp",
+   "lines": [
+    "Upgrades a Kalguuran Skill Gem to level 20"
+   ],
+   "bonded": [],
+   "stack": "1 / 20"
+  },
+  {
+   "name": "Verisium",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/RefinedVerisium.webp",
+   "lines": [],
+   "bonded": [],
+   "stack": "1 / 1000"
+  },
+  {
+   "name": "Exceptional Verisium",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/PerfectVerisium.webp",
+   "lines": [],
+   "bonded": [],
+   "stack": "1 / 50"
+  },
+  {
+   "name": "Medved's Crest of the Circle",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/UhtredCrest.webp",
+   "lines": [],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Vorana's Crest of the Scythe",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/VoranaCrest.webp",
+   "lines": [],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Uhtred's Crest of the Chalice",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/MedvedCrest.webp",
+   "lines": [],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Olroth's Crest of the Sun",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/OlrothCrest.webp",
+   "lines": [],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Runic Alloy",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/ScrapVerisium.webp",
+   "lines": [
+    "Removes a random modifier and augments a Rare item with a new guaranteed modifier",
+    "Ring: +(37–49) to maximum Runic Ward",
+    "Amulet: (6–10)% increased maximum Runic Ward",
+    "Belt: (15–20)% increased Runic Ward Regeneration Rate"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Adaptive Alloy",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/ChippedVerisium.webp",
+   "lines": [
+    "Removes a random modifier and augments a Rare item with a new guaranteed modifier",
+    "Staff: Gain (42–52)% of Damage as Extra Fire Damage while you are missing Runic Ward",
+    "Wand: Gain (21–26)% of Damage as Extra Fire Damage while you are missing Runic Ward",
+    "Sceptre: (30–50)% Surpassing Chance to gain a Puppet Master stack whenever you use a Command Skill"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Protective Alloy",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/ImpureVerisium.webp",
+   "lines": [
+    "Removes a random modifier and augments a Rare item with a new guaranteed modifier",
+    "Belt: Recover (32–45) Runic Ward when a Charm is used",
+    "Weapons: +(51–74) to maximum Runic Ward",
+    "Shield: Recover (10–15) Runic Ward when you Block"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Expansive Alloy",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/StandardVerisium.webp",
+   "lines": [
+    "Removes a random modifier and augments a Rare item with a new guaranteed modifier",
+    "Gloves: Remnants can be collected from (35–50)% further away",
+    "Body Armour: (35–50)% increased Presence Area of Effect",
+    "Helmet: (18–29)% increased Mana Cost Efficiency"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Swift Alloy",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/PureVerisium.webp",
+   "lines": [
+    "Removes a random modifier and augments a Rare item with a new guaranteed modifier",
+    "Gloves: (9–12)% increased Cast Speed",
+    "Ring: (7–9)% increased Attack Speed",
+    "Belt: Flasks gain (0.75–1) charges per Second"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Cyclonic Alloy",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/ImbuedVerisium.webp",
+   "lines": [
+    "Removes a random modifier and augments a Rare item with a new guaranteed modifier",
+    "Body Armour: (15–30)% reduced Slowing Potency of Debuffs on You",
+    "Boots: (15–19)% increased Skill Effect Duration",
+    "Gloves: (20–25)% increased Duration of Damaging Ailments on Enemies"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Prismatic Alloy",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/SovereignVerisium.webp",
+   "lines": [
+    "Removes a random modifier and augments a Rare item with a new guaranteed modifier",
+    "Gloves: Damage Penetrates (9–15)% Elemental Resistances",
+    "Martial Weapon: (20–30)% increased Magnitude of Ailments you inflict",
+    "Focus, Staff or Wand: (40–50)% increased Exposure Effect"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Mystic Alloy",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/CelestialVerisium.webp",
+   "lines": [
+    "Removes a random modifier and augments a Rare item with a new guaranteed modifier",
+    "Helmet: Spell Skills have (10–15)% increased Area of Effect",
+    "Gloves: (10–15)% increased Area of Effect for Attacks",
+    "Boots: +(10–15) to Spirit"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Sovereign Alloy",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/Alloy1.webp",
+   "lines": [
+    "Removes a random modifier and augments a Rare item with a new guaranteed modifier",
+    "Weapons: (20–30)% increased effect of Socketed Augment Items",
+    "Armour: (24–30)% increased Runic Ward",
+    "Jewellery or Belt: (20–30)% increased Explicit Resistance Modifier magnitudes"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Celestial Alloy",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/Alloy4.webp",
+   "lines": [
+    "Removes a random modifier and augments a Rare item with a new guaranteed modifier",
+    "Staff or Wand: +(142–188) to maximum Mana\n+1 to Level of all Spell Skills",
+    "Martial Weapon: +(327–427) to Accuracy Rating\n(5–8)% increased Attack Speed"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Transcendent Alloy",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/Alloy5.webp",
+   "lines": [
+    "Removes a random modifier and augments a Rare item with a new guaranteed modifier",
+    "Staff: (39–47)% increased Cast Speed\nGain (11–16)% of Elemental Damage as Extra Cold Damage",
+    "Focus or Wand: (26–31)% increased Cast Speed\nGain (7–11)% of Elemental Damage as Extra Cold Damage",
+    "Martial Weapon: (15–20)% increased Physical Damage\n+(7–10) to all Attributes"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "The Runebinder's Alloy",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/Alloy2.webp",
+   "lines": [
+    "Removes a random modifier and augments a Rare item with a new guaranteed modifier",
+    "Staff: (25–50)% chance to gain Nature's Archon when your Plants Overgrow",
+    "Wand: +1 to Limit for Elemental Skills",
+    "Sceptre: +(4–5) maximum stacks of Puppet Master"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "The Runefather's Alloy",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/Alloy3.webp",
+   "lines": [
+    "Removes a random modifier and augments a Rare item with a new guaranteed modifier",
+    "Mace: (60–75)% chance for Skills to retain 40% of Glory on use",
+    "Quarterstaff: Tempest Bells are destroyed after an additional (4–5) Hits",
+    "Spear: +(8–10) to Weapon Range"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Blazing Flux",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/ArcaneFluxFire.webp",
+   "lines": [
+    "Transforms all Cold and Lightning Resistance modifiers on an item to equivalent Fire Resistance modifiers"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Chilling Flux",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/ArcaneFluxCold.webp",
+   "lines": [
+    "Transforms all Fire and Lightning Resistance modifiers on an item to equivalent Cold Resistance modifiers"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Crackling Flux",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/ArcaneFluxLightning.webp",
+   "lines": [
+    "Transforms all Fire and Cold Resistance modifiers on an item to equivalent Lightning Resistance modifiers"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Void Flux",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/ArcaneFlux.webp",
+   "lines": [
+    "Transforms all Fire, Cold and Lightning Resistance modifiers on an item to equivalent Chaos resistance modifiers"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Perfect Flux",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/ExpeditionGemCurrencyPowerful.webp",
+   "lines": [
+    "Upgrades the Skills on an item to Level 20"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  }
+ ],
+ "essence": [
+  {
+   "name": "Lesser Essence of the Body",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/LifeEssenceLesser.webp",
+   "lines": [
+    "Upgrades a Magic item to a Rare item, adding a guaranteed modifier",
+    "Armour or Belt: +(30–39) to maximum Life",
+    "Jewellery: +(20–29) to maximum Life"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Lesser Essence of the Mind",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/ManaEssenceLesser.webp",
+   "lines": [
+    "Upgrades a Magic item to a Rare item, adding a guaranteed modifier",
+    "Belt, Boots, Gloves, Helmet or Jewellery: +(25–34) to maximum Mana"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Lesser Essence of Enhancement",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/DefencesEssenceLesser.webp",
+   "lines": [
+    "Upgrades a Magic item to a Rare item, adding a guaranteed modifier",
+    "Armour: (27–42)% increased Armour, Evasion and Energy Shield"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Lesser Essence of Abrasion",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/PhysicalEssenceLesser.webp",
+   "lines": [
+    "Upgrades a Magic item to a Rare item, adding a guaranteed modifier",
+    "One Handed Melee Weapon or Bow: Adds (4–6) to (7–11) Physical Damage",
+    "Two Handed Melee Weapon or Crossbow: Adds (5–8) to (10–15) Physical Damage"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Lesser Essence of Flames",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/FireEssenceLesser.webp",
+   "lines": [
+    "Upgrades a Magic item to a Rare item, adding a guaranteed modifier",
+    "One Handed Melee Weapon or Bow: Adds (4–6) to (7–10) Fire Damage",
+    "Two Handed Melee Weapon or Crossbow: Adds (6–9) to (10–16) Fire Damage"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Lesser Essence of Ice",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/ColdEssenceLesser.webp",
+   "lines": [
+    "Upgrades a Magic item to a Rare item, adding a guaranteed modifier",
+    "One Handed Melee Weapon or Bow: Adds (3–5) to (6–9) Cold Damage",
+    "Two Handed Melee Weapon or Crossbow: Adds (5–8) to (9–14) Cold Damage"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Lesser Essence of Electricity",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/LightningEssenceLesser.webp",
+   "lines": [
+    "Upgrades a Magic item to a Rare item, adding a guaranteed modifier",
+    "One Handed Melee Weapon or Bow: Adds 1 to (13–19) Lightning Damage",
+    "Two Handed Melee Weapon or Crossbow: Adds (1–2) to (19–27) Lightning Damage"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Lesser Essence of Ruin",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/ChaosEssenceLesser.webp",
+   "lines": [
+    "Upgrades a Magic item to a Rare item, adding a guaranteed modifier",
+    "Armour, Belt or Jewellery: +(4–7)% to Chaos Resistance"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Lesser Essence of Battle",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/AttackEssenceLesser.webp",
+   "lines": [
+    "Upgrades a Magic item to a Rare item, adding a guaranteed modifier",
+    "Martial Weapon: +(61–84) to Accuracy Rating"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Lesser Essence of Sorcery",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/CasterEssenceLesser.webp",
+   "lines": [
+    "Upgrades a Magic item to a Rare item, adding a guaranteed modifier",
+    "Focus or Wand: (35–44)% increased Spell Damage",
+    "Staff: (69–88)% increased Spell Damage"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Lesser Essence of Haste",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/SpeedEssenceLesser.webp",
+   "lines": [
+    "Upgrades a Magic item to a Rare item, adding a guaranteed modifier",
+    "Melee Weapon: (11–13)% increased Attack Speed",
+    "Bow or Crossbow: (8–10)% increased Attack Speed"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Lesser Essence of the Infinite",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/AttributeEssenceLesser.webp",
+   "lines": [
+    "Upgrades a Magic item to a Rare item, adding a guaranteed modifier",
+    "Equipment: +(9–12) to Strength, Dexterity or Intelligence"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Essence of the Body",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/LifeEssence.webp",
+   "lines": [
+    "Upgrades a Magic item to a Rare item, adding a guaranteed modifier",
+    "Belt, Body Armour, Helmet or Shield: +(85–99) to maximum Life",
+    "Amulet, Boots, Gloves or Ring: +(70–84) to maximum Life"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Essence of the Mind",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/ManaEssence.webp",
+   "lines": [
+    "Upgrades a Magic item to a Rare item, adding a guaranteed modifier",
+    "Belt, Boots, Gloves or Helmet: +(65–79) to maximum Mana",
+    "Jewellery: +(80–89) to maximum Mana"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Essence of Enhancement",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/DefencesEssence.webp",
+   "lines": [
+    "Upgrades a Magic item to a Rare item, adding a guaranteed modifier",
+    "Armour: (56–67)% increased Armour, Evasion and Energy Shield"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Essence of Abrasion",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/PhysicalEssence.webp",
+   "lines": [
+    "Upgrades a Magic item to a Rare item, adding a guaranteed modifier",
+    "One Handed Melee Weapon or Bow: Adds (10–15) to (18–26) Physical Damage",
+    "Two Handed Melee Weapon or Crossbow: Adds (14–21) to (25–37) Physical Damage"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Essence of Flames",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/FireEssence.webp",
+   "lines": [
+    "Upgrades a Magic item to a Rare item, adding a guaranteed modifier",
+    "One Handed Melee Weapon or Bow: Adds (20–24) to (32–37) Fire Damage",
+    "Two Handed Melee Weapon or Crossbow: Adds (30–37) to (45–56) Fire Damage"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Essence of Ice",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/ColdEssence.webp",
+   "lines": [
+    "Upgrades a Magic item to a Rare item, adding a guaranteed modifier",
+    "One Handed Melee Weapon or Bow: Adds (17–20) to (26–32) Cold Damage",
+    "Two Handed Melee Weapon or Crossbow: Adds (25–30) to (38–46) Cold Damage"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Essence of Electricity",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/LightningEssence.webp",
+   "lines": [
+    "Upgrades a Magic item to a Rare item, adding a guaranteed modifier",
+    "One Handed Melee Weapon or Bow: Adds (1–3) to (55–60) Lightning Damage",
+    "Two Handed Melee Weapon or Crossbow: Adds (1–4) to (80–88) Lightning Damage"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Essence of Ruin",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/ChaosEssence.webp",
+   "lines": [
+    "Upgrades a Magic item to a Rare item, adding a guaranteed modifier",
+    "Armour, Belt or Jewellery: +(8–11)% to Chaos Resistance"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Essence of Battle",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/AttackEssence.webp",
+   "lines": [
+    "Upgrades a Magic item to a Rare item, adding a guaranteed modifier",
+    "Martial Weapon: +(124–167) to Accuracy Rating"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Essence of Sorcery",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/CasterEssence.webp",
+   "lines": [
+    "Upgrades a Magic item to a Rare item, adding a guaranteed modifier",
+    "Focus or Wand: (55–64)% increased Spell Damage",
+    "Staff: (109–128)% increased Spell Damage"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Essence of Haste",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/SpeedEssence.webp",
+   "lines": [
+    "Upgrades a Magic item to a Rare item, adding a guaranteed modifier",
+    "Melee Weapon: (17–19)% increased Attack Speed",
+    "Bow or Crossbow: (11–13)% increased Attack Speed"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Essence of the Infinite",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/AttributeEssence.webp",
+   "lines": [
+    "Upgrades a Magic item to a Rare item, adding a guaranteed modifier",
+    "Equipment: +(17–20) to Strength, Dexterity or Intelligence"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Greater Essence of the Body",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/GreaterLifeEssence.webp",
+   "lines": [
+    "Upgrades a Magic item to a Rare item, adding a guaranteed modifier",
+    "Belt, Body Armour, Helmet or Shield: +(100–119) to maximum Life",
+    "Amulet, Boots or Gloves: +(85–99) to maximum Life"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Greater Essence of the Mind",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/GreaterManaEssence.webp",
+   "lines": [
+    "Upgrades a Magic item to a Rare item, adding a guaranteed modifier",
+    "Belt, Boots, Gloves or Helmet: +(80–89) to maximum Mana",
+    "Jewellery: +(90–104) to maximum Mana"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Greater Essence of Enhancement",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/GreaterDefencesEssence.webp",
+   "lines": [
+    "Upgrades a Magic item to a Rare item, adding a guaranteed modifier",
+    "Armour: (68–79)% increased Armour, Evasion and Energy Shield"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Greater Essence of Abrasion",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/GreaterPhysicalEssence.webp",
+   "lines": [
+    "Upgrades a Magic item to a Rare item, adding a guaranteed modifier",
+    "One Handed Melee Weapon or Bow: Adds (16–24) to (28–42) Physical Damage",
+    "Two Handed Melee Weapon or Crossbow: Adds (23–35) to (39–59) Physical Damage"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Greater Essence of Flames",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/GreaterFireEssence.webp",
+   "lines": [
+    "Upgrades a Magic item to a Rare item, adding a guaranteed modifier",
+    "One Handed Melee Weapon or Bow: Adds (35–44) to (56–71) Fire Damage",
+    "Two Handed Melee Weapon or Crossbow: Adds (56–70) to (84–107) Fire Damage"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Greater Essence of Ice",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/GreaterColdEssence.webp",
+   "lines": [
+    "Upgrades a Magic item to a Rare item, adding a guaranteed modifier",
+    "One Handed Melee Weapon or Bow: Adds (31–38) to (47–59) Cold Damage",
+    "Two Handed Melee Weapon or Crossbow: Adds (46–57) to (70–88) Cold Damage"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Greater Essence of Electricity",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/GreaterLightningEssence.webp",
+   "lines": [
+    "Upgrades a Magic item to a Rare item, adding a guaranteed modifier",
+    "One Handed Melee Weapon or Bow: Adds (1–6) to (85–107) Lightning Damage",
+    "Two Handed Melee Weapon or Crossbow: Adds (1–8) to (128–162) Lightning Damage"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Greater Essence of Ruin",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/GreaterChaosEssence.webp",
+   "lines": [
+    "Upgrades a Magic item to a Rare item, adding a guaranteed modifier",
+    "Armour, Belt or Jewellery: +(16–19)% to Chaos Resistance"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Greater Essence of Battle",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/GreaterAttackEssence.webp",
+   "lines": [
+    "Upgrades a Magic item to a Rare item, adding a guaranteed modifier",
+    "Martial Weapon, Gloves or Quiver: +(237–346) to Accuracy Rating"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Greater Essence of Sorcery",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/GreaterCasterEssence.webp",
+   "lines": [
+    "Upgrades a Magic item to a Rare item, adding a guaranteed modifier",
+    "Focus or Wand: (75–89)% increased Spell Damage",
+    "Staff: (149–188)% increased Spell Damage"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Greater Essence of Haste",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/GreaterSpeedEssence.webp",
+   "lines": [
+    "Upgrades a Magic item to a Rare item, adding a guaranteed modifier",
+    "Melee Weapon: (23–25)% increased Attack Speed",
+    "Bow or Crossbow: (14–16)% increased Attack Speed"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Greater Essence of the Infinite",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/GreaterAttributeEssence.webp",
+   "lines": [
+    "Upgrades a Magic item to a Rare item, adding a guaranteed modifier",
+    "Equipment: +(25–27) to Strength, Dexterity or Intelligence"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Perfect Essence of the Body",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/LifeEssencePerfect.webp",
+   "lines": [
+    "Removes a random modifier and augments a Rare item with a new guaranteed modifier",
+    "Body Armour: (8–10)% increased maximum Life"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Perfect Essence of the Mind",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/ManaEssencePerfect.webp",
+   "lines": [
+    "Removes a random modifier and augments a Rare item with a new guaranteed modifier",
+    "Ring: (4–6)% increased maximum Mana"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Perfect Essence of Enhancement",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/DefencesEssencePerfect.webp",
+   "lines": [
+    "Removes a random modifier and augments a Rare item with a new guaranteed modifier",
+    "Amulet: (20–30)% increased Global Armour, Evasion and Energy Shield"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Perfect Essence of Abrasion",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/PhysicalEssencePerfect.webp",
+   "lines": [
+    "Removes a random modifier and augments a Rare item with a new guaranteed modifier",
+    "One Handed Melee Weapon or Bow: Gain (15–20)% of Damage as Extra Physical Damage",
+    "Two Handed Melee Weapon or Crossbow: Gain (25–33)% of Damage as Extra Physical Damage"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Perfect Essence of Flames",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/FireEssencePerfect.webp",
+   "lines": [
+    "Removes a random modifier and augments a Rare item with a new guaranteed modifier",
+    "One Handed Melee Weapon or Bow: Gain (15–20)% of Damage as Extra Fire Damage",
+    "Two Handed Melee Weapon or Crossbow: Gain (25–33)% of Damage as Extra Fire Damage"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Perfect Essence of Ice",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/ColdEssencePerfect.webp",
+   "lines": [
+    "Removes a random modifier and augments a Rare item with a new guaranteed modifier",
+    "One Handed Melee Weapon or Bow: Gain (15–20)% of Damage as Extra Cold Damage",
+    "Two Handed Melee Weapon or Crossbow: Gain (25–33)% of Damage as Extra Cold Damage"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Perfect Essence of Electricity",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/LightningEssencePerfect.webp",
+   "lines": [
+    "Removes a random modifier and augments a Rare item with a new guaranteed modifier",
+    "One Handed Melee Weapon or Bow: Gain (15–20)% of Damage as Extra Lightning Damage",
+    "Two Handed Melee Weapon or Crossbow: Gain (25–33)% of Damage as Extra Lightning Damage"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Perfect Essence of Ruin",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/ChaosEssencePerfect.webp",
+   "lines": [
+    "Removes a random modifier and augments a Rare item with a new guaranteed modifier",
+    "Body Armour: (10–15)% of Physical Damage from Hits taken as Chaos Damage"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Perfect Essence of Battle",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/AttackEssencePerfect.webp",
+   "lines": [
+    "Removes a random modifier and augments a Rare item with a new guaranteed modifier",
+    "One Handed Melee Weapon or Bow: +2 to Level of all Attack Skills",
+    "Two Handed Melee Weapon or Crossbow: +3 to Level of all Attack Skills"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Perfect Essence of Sorcery",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/CasterEssencePerfect.webp",
+   "lines": [
+    "Removes a random modifier and augments a Rare item with a new guaranteed modifier",
+    "Wand: +3 to Level of all Spell Skills",
+    "Staff: +5 to Level of all Spell Skills"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Perfect Essence of Haste",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/SpeedEssencePerfect.webp",
+   "lines": [
+    "Removes a random modifier and augments a Rare item with a new guaranteed modifier",
+    "Martial Weapon: (20–25)% chance to gain Onslaught on Killing Hits with this Weapon"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Perfect Essence of the Infinite",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/AttributeEssencePerfect.webp",
+   "lines": [
+    "Removes a random modifier and augments a Rare item with a new guaranteed modifier",
+    "Amulet: (7–10)% increased Strength, Dexterity or Intelligence"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Lesser Essence of Seeking",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/CriticalEssenceLesser.webp",
+   "lines": [
+    "Upgrades a Magic item to a Rare item, adding a guaranteed modifier",
+    "Martial Weapon: +(1.51–2.1)% to Critical Hit Chance",
+    "Focus or Wand: (34–39)% increased Critical Hit Chance for Spells",
+    "Staff: (50–59)% increased Critical Hit Chance for Spells"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Essence of Seeking",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/CriticalEssence.webp",
+   "lines": [
+    "Upgrades a Magic item to a Rare item, adding a guaranteed modifier",
+    "Martial Weapon: +(2.11–2.7)% to Critical Hit Chance",
+    "Focus or Wand: (40–46)% increased Critical Hit Chance for Spells",
+    "Staff: (60–69)% increased Critical Hit Chance for Spells"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Greater Essence of Seeking",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/GreaterCriticalEssence.webp",
+   "lines": [
+    "Upgrades a Magic item to a Rare item, adding a guaranteed modifier",
+    "Martial Weapon: +(3.11–3.8)% to Critical Hit Chance",
+    "Focus or Wand: (47–53)% increased Critical Hit Chance for Spells",
+    "Staff: (70–79)% increased Critical Hit Chance for Spells"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Perfect Essence of Seeking",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/CriticalEssencePerfect.webp",
+   "lines": [
+    "Removes a random modifier and augments a Rare item with a new guaranteed modifier",
+    "Body Armour: Hits against you have (40–50)% reduced Critical Damage Bonus"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Essence of Hysteria",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/CorruptedEssenceHysteria.webp",
+   "lines": [
+    "Removes a random modifier and augments a Rare item with a new guaranteed modifier",
+    "Helmet: +1 to Level of all Minion Skills",
+    "Body Armour: (64–97) to (98–145) Physical Thorns damage",
+    "Gloves: (25–29)% increased Critical Damage Bonus"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Essence of Delirium",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/CorruptedEssenceDelirium.webp",
+   "lines": [
+    "Removes a random modifier and augments a Rare item with a new guaranteed modifier",
+    "Body Armour: Allocates a random Notable Passive Skill"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Essence of Horror",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/CorruptedEssenceHorror.webp",
+   "lines": [
+    "Removes a random modifier and augments a Rare item with a new guaranteed modifier",
+    "Gloves or Boots: 60% increased effect of Socketed Augment Items"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Essence of Insanity",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/CorruptedEssenceInsanity.webp",
+   "lines": [
+    "Removes a random modifier and augments a Rare item with a new guaranteed modifier",
+    "Belt: On Corruption, Item gains two Enchantments"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Essence of the Abyss",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/AbyssalEssence.webp",
+   "lines": [
+    "Removes a random modifier and augments a Rare item with a new guaranteed modifier",
+    "Equipment: Mark of the Abyssal Lord"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Essence of the Breach",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/BreachEssence.webp",
+   "lines": [
+    "Removes a random modifier and augments a Rare item with a new guaranteed modifier",
+    "Jewellery: +20% to Maximum Quality"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Lesser Essence of Insulation",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/FireResistanceEssenceLesser.webp",
+   "lines": [
+    "Upgrades a Magic item to a Rare item, adding a guaranteed modifier",
+    "Armour, Belt or Jewellery: +(11–15)% to Fire Resistance"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Essence of Insulation",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/FireResistanceEssence.webp",
+   "lines": [
+    "Upgrades a Magic item to a Rare item, adding a guaranteed modifier",
+    "Armour, Belt or Jewellery: +(21–25)% to Fire Resistance"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Greater Essence of Insulation",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/GreaterFireResistanceEssence.webp",
+   "lines": [
+    "Upgrades a Magic item to a Rare item, adding a guaranteed modifier",
+    "Armour, Belt or Jewellery: +(31–35)% to Fire Resistance"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Perfect Essence of Insulation",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/FireResistanceEssencePerfect.webp",
+   "lines": [
+    "Removes a random modifier and augments a Rare item with a new guaranteed modifier",
+    "Belt: (26–30)% of Fire Damage taken Recouped as Life"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Lesser Essence of Thawing",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/ColdResistanceEssenceLesser.webp",
+   "lines": [
+    "Upgrades a Magic item to a Rare item, adding a guaranteed modifier",
+    "Armour, Belt or Jewellery: +(11–15)% to Cold Resistance"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Essence of Thawing",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/ColdResistanceEssence.webp",
+   "lines": [
+    "Upgrades a Magic item to a Rare item, adding a guaranteed modifier",
+    "Armour, Belt or Jewellery: +(21–25)% to Cold Resistance"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Greater Essence of Thawing",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/GreaterColdResistanceEssence.webp",
+   "lines": [
+    "Upgrades a Magic item to a Rare item, adding a guaranteed modifier",
+    "Armour, Belt or Jewellery: +(31–35)% to Cold Resistance"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Perfect Essence of Thawing",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/ColdResistanceEssencePerfect.webp",
+   "lines": [
+    "Removes a random modifier and augments a Rare item with a new guaranteed modifier",
+    "Helmet: (26–30)% of Cold Damage taken Recouped as Life"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Lesser Essence of Grounding",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/LightningResistanceEssenceLesser.webp",
+   "lines": [
+    "Upgrades a Magic item to a Rare item, adding a guaranteed modifier",
+    "Armour, Belt or Jewellery: +(11–15)% to Lightning Resistance"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Essence of Grounding",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/LightningResistanceEssence.webp",
+   "lines": [
+    "Upgrades a Magic item to a Rare item, adding a guaranteed modifier",
+    "Armour, Belt or Jewellery: +(21–25)% to Lightning Resistance"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Greater Essence of Grounding",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/GreaterLightningResistanceEssence.webp",
+   "lines": [
+    "Upgrades a Magic item to a Rare item, adding a guaranteed modifier",
+    "Armour, Belt or Jewellery: +(31–35)% to Lightning Resistance"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Perfect Essence of Grounding",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/LightningResistanceEssencePerfect.webp",
+   "lines": [
+    "Removes a random modifier and augments a Rare item with a new guaranteed modifier",
+    "Gloves: (26–30)% of Lightning Damage taken Recouped as Life"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Lesser Essence of Alacrity",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/SpeedCasterEssenceLesser.webp",
+   "lines": [
+    "Upgrades a Magic item to a Rare item, adding a guaranteed modifier",
+    "Focus or Wand: (13–16)% increased Cast Speed",
+    "Staff: (20–25)% increased Cast Speed"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Essence of Alacrity",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/SpeedCasterEssence.webp",
+   "lines": [
+    "Upgrades a Magic item to a Rare item, adding a guaranteed modifier",
+    "Focus or Wand: (17–20)% increased Cast Speed",
+    "Staff: (26–31)% increased Cast Speed"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Greater Essence of Alacrity",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/GreaterSpeedCasterEssence.webp",
+   "lines": [
+    "Upgrades a Magic item to a Rare item, adding a guaranteed modifier",
+    "Focus or Wand: (25–28)% increased Cast Speed",
+    "Staff: (38–43)% increased Cast Speed"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Perfect Essence of Alacrity",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/SpeedCasterEssencePerfect.webp",
+   "lines": [
+    "Removes a random modifier and augments a Rare item with a new guaranteed modifier",
+    "Focus or Wand: (18–20)% increased Mana Cost Efficiency",
+    "Staff: (28–32)% increased Mana Cost Efficiency"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Lesser Essence of Opulence",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/RarityResistanceEssenceLesser.webp",
+   "lines": [
+    "Upgrades a Magic item to a Rare item, adding a guaranteed modifier",
+    "Boots, Gloves, Helmet or Jewellery: (6–10)% increased Rarity of Items found"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Essence of Opulence",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/RarityResistanceEssence.webp",
+   "lines": [
+    "Upgrades a Magic item to a Rare item, adding a guaranteed modifier",
+    "Boots, Gloves, Helmet or Jewellery: (11–14)% increased Rarity of Items found"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Greater Essence of Opulence",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/GreaterRarityResistanceEssence.webp",
+   "lines": [
+    "Upgrades a Magic item to a Rare item, adding a guaranteed modifier",
+    "Boots, Gloves, Helmet or Jewellery: (15–18)% increased Rarity of Items found"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Perfect Essence of Opulence",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/RarityResistanceEssencePerfect.webp",
+   "lines": [
+    "Removes a random modifier and augments a Rare item with a new guaranteed modifier",
+    "Gloves: (10–15)% increased Quantity of Gold Dropped by Slain Enemies"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Lesser Essence of Command",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/AllyEssenceLesser.webp",
+   "lines": [
+    "Upgrades a Magic item to a Rare item, adding a guaranteed modifier",
+    "Sceptre: Allies in your Presence deal (35–44)% increased Damage"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Essence of Command",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/AllyEssence.webp",
+   "lines": [
+    "Upgrades a Magic item to a Rare item, adding a guaranteed modifier",
+    "Sceptre: Allies in your Presence deal (55–64)% increased Damage"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Greater Essence of Command",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/GreaterAllyEssence.webp",
+   "lines": [
+    "Upgrades a Magic item to a Rare item, adding a guaranteed modifier",
+    "Sceptre: Allies in your Presence deal (75–89)% increased Damage"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Perfect Essence of Command",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/AllyEssencePerfect.webp",
+   "lines": [
+    "Removes a random modifier and augments a Rare item with a new guaranteed modifier",
+    "Sceptre: Aura Skills have (15–20)% increased Magnitudes"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Omen of Dextral Crystallisation",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Omens/OmenOnPerfectEssenceSuffix.webp",
+   "lines": [
+    "While this item is active in your inventory your next\n\nPerfect or Corrupted Essence will remove only Suffix modifiers"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Omen of Sinistral Crystallisation",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Omens/OmenOnPerfectEssencePrefix.webp",
+   "lines": [
+    "While this item is active in your inventory your next\n\nPerfect or Corrupted Essence will remove only Prefix modifiers"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  }
+ ],
+ "splinter": [
+  {
+   "name": "Breach Splinter",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Breach/BreachstoneSplinter.webp",
+   "lines": [],
+   "bonded": [],
+   "stack": "1 / 300"
+  },
+  {
+   "name": "Simulacrum Splinter",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Maps/DeliriumSplinter.webp",
+   "lines": [],
+   "bonded": [],
+   "stack": "1 / 300"
+  },
+  {
+   "name": "Petition Splinter",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Ritual/NewRitualSplinter.webp",
+   "lines": [],
+   "bonded": [],
+   "stack": "1 / 300"
+  },
+  {
+   "name": "Runic Splinter",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition/ExpeditionSplinter.webp",
+   "lines": [],
+   "bonded": [],
+   "stack": "1 / 300"
+  }
+ ],
+ "catalyst": [
+  {
+   "name": "Flesh Catalyst",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Breach/BreachCatalystLife.webp",
+   "lines": [
+    "Adds quality that enhances Life modifiers on a ring or amulet\n\nReplaces other quality types"
+   ],
+   "bonded": [],
+   "stack": "1 / 20"
+  },
+  {
+   "name": "Neural Catalyst",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Breach/BreachCatalystMana.webp",
+   "lines": [
+    "Adds quality that enhances Mana modifiers on a ring or amulet\n\nReplaces other quality types"
+   ],
+   "bonded": [],
+   "stack": "1 / 20"
+  },
+  {
+   "name": "Carapace Catalyst",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Breach/BreachCatalystDefences.webp",
+   "lines": [
+    "Adds quality that enhances Armour, Evasion and Energy Shield modifiers on a ring or amulet\n\nReplaces other quality types"
+   ],
+   "bonded": [],
+   "stack": "1 / 20"
+  },
+  {
+   "name": "Uul-Netol's Catalyst",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Breach/BreachCatalystPhysical.webp",
+   "lines": [
+    "Adds quality that enhances Physical modifiers on a ring or amulet\n\nReplaces other quality types"
+   ],
+   "bonded": [],
+   "stack": "1 / 20"
+  },
+  {
+   "name": "Xoph's Catalyst",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Breach/BreachCatalystFire.webp",
+   "lines": [
+    "Adds quality that enhances Fire modifiers on a ring or amulet\n\nReplaces other quality types"
+   ],
+   "bonded": [],
+   "stack": "1 / 20"
+  },
+  {
+   "name": "Tul's Catalyst",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Breach/BreachCatalystCold.webp",
+   "lines": [
+    "Adds quality that enhances Cold modifiers on a ring or amulet\n\nReplaces other quality types"
+   ],
+   "bonded": [],
+   "stack": "1 / 20"
+  },
+  {
+   "name": "Esh's Catalyst",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Breach/BreachCatalystLightning.webp",
+   "lines": [
+    "Adds quality that enhances Lightning modifiers on a ring or amulet\n\nReplaces other quality types"
+   ],
+   "bonded": [],
+   "stack": "1 / 20"
+  },
+  {
+   "name": "Chayula's Catalyst",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Breach/BreachCatalystChaos.webp",
+   "lines": [
+    "Adds quality that enhances Chaos modifiers on a ring or amulet\n\nReplaces other quality types"
+   ],
+   "bonded": [],
+   "stack": "1 / 20"
+  },
+  {
+   "name": "Reaver Catalyst",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Breach/BreachCatalystAttack.webp",
+   "lines": [
+    "Adds quality that enhances Attack modifiers on a ring or amulet\n\nReplaces other quality types"
+   ],
+   "bonded": [],
+   "stack": "1 / 20"
+  },
+  {
+   "name": "Sibilant Catalyst",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Breach/BreachCatalystCaster.webp",
+   "lines": [
+    "Adds quality that enhances Caster modifiers on a ring or amulet\n\nReplaces other quality types"
+   ],
+   "bonded": [],
+   "stack": "1 / 20"
+  },
+  {
+   "name": "Skittering Catalyst",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Breach/BreachCatalystSpeed.webp",
+   "lines": [
+    "Adds quality that enhances Speed modifiers on a ring or amulet\n\nReplaces other quality types"
+   ],
+   "bonded": [],
+   "stack": "1 / 20"
+  },
+  {
+   "name": "Adaptive Catalyst",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Breach/BreachCatalystAttribute.webp",
+   "lines": [
+    "Adds quality that enhances Attribute modifiers on a ring or amulet\n\nReplaces other quality types"
+   ],
+   "bonded": [],
+   "stack": "1 / 20"
+  },
+  {
+   "name": "Necrotic Catalyst",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Breach/BreachCatalystNecrotic.webp",
+   "lines": [
+    "Adds quality that enhances Minion modifiers on a ring or amulet\n\nReplaces other quality types"
+   ],
+   "bonded": [],
+   "stack": "1 / 20"
+  },
+  {
+   "name": "Refined Flesh Catalyst",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Breach/JewelCatalystLife.webp",
+   "lines": [
+    "Adds quality that enhances Life modifiers on a jewel\n\nReplaces other quality types"
+   ],
+   "bonded": [],
+   "stack": "1 / 20"
+  },
+  {
+   "name": "Refined Neural Catalyst",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Breach/JewelCatalystMana.webp",
+   "lines": [
+    "Adds quality that enhances Mana modifiers on a jewel\n\nReplaces other quality types"
+   ],
+   "bonded": [],
+   "stack": "1 / 20"
+  },
+  {
+   "name": "Refined Carapace Catalyst",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Breach/JewelCatalystDefences.webp",
+   "lines": [
+    "Adds quality that enhances Armour, Evasion and Energy Shield modifiers on a jewel\n\nReplaces other quality types"
+   ],
+   "bonded": [],
+   "stack": "1 / 20"
+  },
+  {
+   "name": "Refined Uul-Netol's Catalyst",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Breach/JewelCatalystPhysical.webp",
+   "lines": [
+    "Adds quality that enhances Physical modifiers on a jewel\n\nReplaces other quality types"
+   ],
+   "bonded": [],
+   "stack": "1 / 20"
+  },
+  {
+   "name": "Refined Xoph's Catalyst",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Breach/JewelCatalystFire.webp",
+   "lines": [
+    "Adds quality that enhances Fire modifiers on a jewel\n\nReplaces other quality types"
+   ],
+   "bonded": [],
+   "stack": "1 / 20"
+  },
+  {
+   "name": "Refined Tul's Catalyst",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Breach/JewelCatalystCold.webp",
+   "lines": [
+    "Adds quality that enhances Cold modifiers on a jewel\n\nReplaces other quality types"
+   ],
+   "bonded": [],
+   "stack": "1 / 20"
+  },
+  {
+   "name": "Refined Esh's Catalyst",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Breach/JewelCatalystLightning.webp",
+   "lines": [
+    "Adds quality that enhances Lightning modifiers on a jewel\n\nReplaces other quality types"
+   ],
+   "bonded": [],
+   "stack": "1 / 20"
+  },
+  {
+   "name": "Refined Chayula's Catalyst",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Breach/JewelCatalystChaos.webp",
+   "lines": [
+    "Adds quality that enhances Chaos modifiers on a jewel\n\nReplaces other quality types"
+   ],
+   "bonded": [],
+   "stack": "1 / 20"
+  },
+  {
+   "name": "Refined Reaver Catalyst",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Breach/JewelCatalystAttack.webp",
+   "lines": [
+    "Adds quality that enhances Attack modifiers on a jewel\n\nReplaces other quality types"
+   ],
+   "bonded": [],
+   "stack": "1 / 20"
+  },
+  {
+   "name": "Refined Sibilant Catalyst",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Breach/JewelCatalystCaster.webp",
+   "lines": [
+    "Adds quality that enhances Caster modifiers on a jewel\n\nReplaces other quality types"
+   ],
+   "bonded": [],
+   "stack": "1 / 20"
+  },
+  {
+   "name": "Refined Skittering Catalyst",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Breach/JewelCatalystSpeed.webp",
+   "lines": [
+    "Adds quality that enhances Speed modifiers on a jewel\n\nReplaces other quality types"
+   ],
+   "bonded": [],
+   "stack": "1 / 20"
+  },
+  {
+   "name": "Refined Adaptive Catalyst",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Breach/JewelCatalystAttribute.webp",
+   "lines": [
+    "Adds quality that enhances Attribute modifiers on a jewel\n\nReplaces other quality types"
+   ],
+   "bonded": [],
+   "stack": "1 / 20"
+  },
+  {
+   "name": "Refined Necrotic Catalyst",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Breach/JewelCatalystNecrotic.webp",
+   "lines": [
+    "Adds quality that enhances Minion modifiers on a jewel\n\nReplaces other quality types"
+   ],
+   "bonded": [],
+   "stack": "1 / 20"
+  }
+ ],
+ "omen": [
+  {
+   "name": "Aldur's Saga",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/SpecialExpeditionPage5.webp",
+   "lines": [
+    "While this item is active in your inventory your next Logbook\n\nadds special modifiers to revealed Grand Expedition areas"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Medved's Saga",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/SpecialExpeditionPage3.webp",
+   "lines": [
+    "While this item is active in your inventory your next Logbook\n\nguarantees a Medved encounter in the revealed Biome"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Vorana's Saga",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/SpecialExpeditionPage2.webp",
+   "lines": [
+    "While this item is active in your inventory your next Logbook\n\nguarantees a Vorana encounter in the revealed Biome"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Uhtred's Saga",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/SpecialExpeditionPage4.webp",
+   "lines": [
+    "While this item is active in your inventory your next Logbook\n\nguarantees an Uhtred encounter in the revealed Biome"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Olroth's Saga",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/SpecialExpeditionPage1.webp",
+   "lines": [
+    "While this item is active in your inventory your next Logbook\n\nguarantees an Olroth encounter in the revealed Biome"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Omen of Refreshment",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Omens/VoodooOmens1Blue.webp",
+   "lines": [
+    "While this item is active in your inventory will\n\nfully recover your flask and charm charges when you reach Low Life"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Omen of Resurgence",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Omens/VoodooOmens2Blue.webp",
+   "lines": [
+    "While this item is active in your inventory\n\nfully recover your Life, Mana and Energy Shield when you reach Low Life"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Omen of Amelioration",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Omens/VoodooOmens3Blue.webp",
+   "lines": [
+    "While this item is active in your inventory will\n\nprevent 75% of Experience loss when you die"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Omen of Whittling",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Omens/VoodooOmens1Dark.webp",
+   "lines": [
+    "While this item is active in your inventory your next\n\nChaos Orb will remove the lowest level modifier"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Omen of Sinistral Erasure",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Omens/VoodooOmens2Dark.webp",
+   "lines": [
+    "While this item is active in your inventory your next\n\nChaos Orb will remove only prefix modifiers"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Omen of Dextral Erasure",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Omens/VoodooOmens3Dark.webp",
+   "lines": [
+    "While this item is active in your inventory your next\n\nChaos Orb will remove only suffix modifiers"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Omen of Sinistral Alchemy",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Omens/VoodooOmens1Green.webp",
+   "lines": [
+    "While this item is active in your inventory your next\n\nOrb of Alchemy will result in the maximum number of prefix modifiers"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Omen of Dextral Alchemy",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Omens/VoodooOmens2Green.webp",
+   "lines": [
+    "While this item is active in your inventory your next\n\nOrb of Alchemy will result in the maximum number of suffix modifiers"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Omen of Sinistral Coronation",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Omens/VoodooOmens1Red.webp",
+   "lines": [
+    "While this item is active in your inventory your next\n\nRegal Orb will add only prefix modifiers"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Omen of Dextral Coronation",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Omens/VoodooOmens2Red.webp",
+   "lines": [
+    "While this item is active in your inventory your next\n\nRegal Orb will add only suffix modifiers"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Omen of Corruption",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Omens/VoodooOmens3Red.webp",
+   "lines": [
+    "While this item is active in your inventory your next\n\nVaal Orb will always result in change"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Omen of Greater Exaltation",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Omens/VoodooOmens1Yellow.webp",
+   "lines": [
+    "While this item is active in your inventory your next\n\nExalted Orb will add two random modifiers"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Omen of Sinistral Exaltation",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Omens/VoodooOmens2Yellow.webp",
+   "lines": [
+    "While this item is active in your inventory your next\n\nExalted Orb will add only prefix modifiers"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Omen of Dextral Exaltation",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Omens/VoodooOmens3Yellow.webp",
+   "lines": [
+    "While this item is active in your inventory your next\n\nExalted Orb will add only suffix modifiers"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Omen of Greater Annulment",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Omens/VoodooOmens1Purple.webp",
+   "lines": [
+    "While this item is active in your inventory your next\n\nOrb of Annulment will remove two modifiers"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Omen of Sinistral Annulment",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Omens/VoodooOmens2Purple.webp",
+   "lines": [
+    "While this item is active in your inventory your next\n\nOrb of Annulment will remove only prefix modifiers"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Omen of Dextral Annulment",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Omens/VoodooOmens3Purple.webp",
+   "lines": [
+    "While this item is active in your inventory your next\n\nOrb of Annulment will remove only suffix modifiers"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Omen of Answered Prayers",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Omens/VoodooOmens4Blue.webp",
+   "lines": [
+    "While this item is active in your inventory the next\n\nShrine you click on will grant an additional Effect"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Omen of Secret Compartments",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Omens/VoodooOmens4Dark.webp",
+   "lines": [
+    "While this item is active in your inventory the next\n\nStrongbox you click on will be reopenable"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Omen of the Hunt",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Omens/VoodooOmens4Green.webp",
+   "lines": [
+    "While this item is active in your inventory the next\n\nPossessed monster you kill will Release and manifest all Azmeri Spirits"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Omen of Reinforcements",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Omens/VoodooOmens4Purple.webp",
+   "lines": [
+    "While this item is active in your inventory the next\n\nRogue Exile you encounter will summon an ally"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Omen of Homogenising Exaltation",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Omens/OmenOnExaltAddExistingModType.webp",
+   "lines": [
+    "While this item is active in your inventory your next\n\nExalted Orb will add a Modifier of the same\n\ntype as an existing Modifier on the Item"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Omen of Homogenising Coronation",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Omens/OmenOnRegalAddExistingModType.webp",
+   "lines": [
+    "While this item is active in your inventory your next\n\nRegal Orb will add a Modifier of the same\n\ntype as an existing Modifier on the Item"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Omen of Gambling",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Omens/OmenGambleNoGoldCost.webp",
+   "lines": [
+    "While this item is active in your inventory your next\n\nGamble purchase will have a 50% chance of costing no Gold\n\nand not consuming this Omen"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Omen of Bartering",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Omens/OmenSellVendorRandomise.webp",
+   "lines": [
+    "While this item is active in your inventory your next\n\nsold item's Gold value will be incorrectly assessed by the Vendor"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Omen of the Blessed",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Omens/OmenOnDivineRerollImplicits.webp",
+   "lines": [
+    "While this item is active in your inventory your next\n\nDivine Orb will only reroll Implicit Modifiers"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Omen of Chaotic Rarity",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Omens/OmenOnChaosMapItemRarity.webp",
+   "lines": [
+    "While this item is active in your inventory your next\n\nChaos Orb will replace all Modifiers on a Waystone\n\nwith Modifiers that do not grant Item Rarity"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Omen of Chaotic Quantity",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Omens/OmenOnChaosMapPackSize.webp",
+   "lines": [
+    "While this item is active in your inventory your next\n\nChaos Orb will replace all Modifiers on a Waystone\n\nwith Modifiers that do not grant Pack Size"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Omen of Chaotic Monsters",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Omens/OmenOnChaosMapItemQuantity.webp",
+   "lines": [
+    "While this item is active in your inventory your next\n\nChaos Orb will replace all Modifiers on a Waystone\n\nwith Modifiers that do not grant Monster Rarity"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Omen of Chaotic Effectiveness",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Omens/OmenOnChaosMapMonsterEffectiveness.webp",
+   "lines": [
+    "While this item is active in your inventory your next\n\nChaos Orb will replace all Modifiers on a Waystone\n\nwith Modifiers that do not grant Monster Effectiveness"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Omen of Chance",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Omens/OmenOnChanceNotDestroy.webp",
+   "lines": [
+    "While this item is active in your inventory your next\n\nOrb of Chance will not destroy the Item"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Omen of the Ancients",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Omens/OmenOnChanceAncientOrb.webp",
+   "lines": [
+    "While this item is active in your inventory your next\n\nOrb of Chance will upgrade the Item to a random\n\nUnique of the same Item Class"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Omen of Sanctification",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Omens/OmenOnDivineSanctify.webp",
+   "lines": [
+    "While this item is active in your inventory your next\n\nDivine Orb used on a Rare item will Sanctify it"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Omen of Catalysing Exaltation",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Omens/OmenOnExaltConsumeQuality.webp",
+   "lines": [
+    "While this item is active in your inventory your next\n\nExalted Orb will consume all Catalyst Quality to increase\n\nthe chance of the corresponding type of Modifier"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Omen of Abyssal Echoes",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Omens/OmenOnAbyssRerollOptions.webp",
+   "lines": [
+    "While this item is active in your inventory the next time you\n\nreveal Desecrated modifiers you can reroll the options once"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Omen of the Sovereign",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Omens/OmenOnAbyssGuarenteedLichTypeMod1.webp",
+   "lines": [
+    "While this item is active in your inventory your next\n\nWeapon or Jewellery Desecration attempt will guarantee a random Ulaman modifier"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Omen of the Liege",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Omens/OmenOnAbyssGuarenteedLichTypeMod2.webp",
+   "lines": [
+    "While this item is active in your inventory your next\n\nWeapon or Jewellery Desecration attempt will guarantee a random Amanamu modifier"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Omen of the Blackblooded",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Omens/OmenOnAbyssGuarenteedLichTypeMod3.webp",
+   "lines": [
+    "While this item is active in your inventory your next\n\nWeapon or Jewellery Desecration attempt will guarantee a random Kurgal modifier"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Omen of Putrefaction",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Omens/OmenOnAbyssVeilAllAndCorrupt.webp",
+   "lines": [
+    "While this item is active in your inventory your next\n\nDesecration attempt will replace all modifiers on the item\n\ncreating an item with up to 6 Unrevealed modifiers and Corrupting the item"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Omen of Light",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Omens/OmenOnAnnulRemoveAbyssMod.webp",
+   "lines": [
+    "While this item is active in your inventory your next\n\nOrb of Annulment will remove only Desecrated modifiers"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Omen of Sinistral Necromancy",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Omens/OmenOnAbyssAddPrefixes.webp",
+   "lines": [
+    "While this item is active in your inventory your next\n\nDesecration attempt will add only prefix modifiers"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Omen of Dextral Necromancy",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Omens/OmenOnAbyssAddSuffixes.webp",
+   "lines": [
+    "While this item is active in your inventory your next\n\nDesecration attempt will add only suffix modifiers"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  }
+ ],
+ "rune": [
+  {
+   "name": "Desert Rune",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Runes/FireRune.webp",
+   "lines": [
+    "Martial Weapon: Adds 7 to 11 Fire Damage",
+    "Wand or Staff: Gain 8% of Damage as Extra Fire Damage",
+    "Armour: +14% to Fire Resistance"
+   ],
+   "bonded": [
+    "Martial Weapon: 30% increased Ignite Magnitude",
+    "Wand or Staff: 30% increased Ignite Magnitude",
+    "Armour: +20 to maximum Life, +20 to maximum Mana"
+   ],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Glacial Rune",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Runes/ColdRune.webp",
+   "lines": [
+    "Martial Weapon: Adds 6 to 10 Cold Damage",
+    "Wand or Staff: Gain 8% of Damage as Extra Cold Damage",
+    "Armour: +14% to Cold Resistance"
+   ],
+   "bonded": [
+    "Martial Weapon: 30% increased Freeze Buildup",
+    "Wand or Staff: 30% increased Freeze Buildup",
+    "Armour: +20 to maximum Life, +20 to maximum Mana"
+   ],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Storm Rune",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Runes/LightningRune.webp",
+   "lines": [
+    "Martial Weapon: Adds 1 to 20 Lightning Damage",
+    "Wand or Staff: Gain 8% of Damage as Extra Lightning Damage",
+    "Armour: +14% to Lightning Resistance"
+   ],
+   "bonded": [
+    "Martial Weapon: 30% increased Magnitude of Shock you inflict",
+    "Wand or Staff: 30% increased Magnitude of Shock you inflict",
+    "Armour: +20 to maximum Life, +20 to maximum Mana"
+   ],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Iron Rune",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Runes/EnhanceRune.webp",
+   "lines": [
+    "Martial Weapon: 16% increased Physical Damage",
+    "Wand or Staff: 25% increased Spell Damage",
+    "Armour: 16% increased Armour, Evasion and Energy Shield"
+   ],
+   "bonded": [
+    "Martial Weapon: 20% increased effect of Fully Broken Armour",
+    "Wand or Staff: Break Armour on Critical Hit with Spells equal to 12% of Physical Damage dealt",
+    "Armour: +20 to maximum Life, +20 to maximum Mana"
+   ],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Body Rune",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Runes/LifeRune.webp",
+   "lines": [
+    "Martial Weapon: Leeches 4% of Physical Damage as Life",
+    "Wand or Staff: +40 to maximum Energy Shield",
+    "Armour: +45 to maximum Life"
+   ],
+   "bonded": [
+    "Martial Weapon: 5% increased maximum Life",
+    "Wand or Staff: 5% increased maximum Life",
+    "Armour: +20 to maximum Life, +20 to maximum Mana"
+   ],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Mind Rune",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Runes/ManaRune.webp",
+   "lines": [
+    "Martial Weapon: Leeches 3% of Physical Damage as Mana",
+    "Wand or Staff: +60 to maximum Mana",
+    "Armour: +30 to maximum Mana"
+   ],
+   "bonded": [
+    "Martial Weapon: 5% increased maximum Mana",
+    "Wand or Staff: 5% increased maximum Mana",
+    "Armour: +20 to maximum Life, +20 to maximum Mana"
+   ],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Rebirth Rune",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Runes/LifeRecoveryRune.webp",
+   "lines": [
+    "Martial Weapon: Gain 25 Life per enemy killed",
+    "Wand or Staff: 8% increased Energy Shield Recharge Rate",
+    "Armour: Regenerate 0.4% of maximum Life per second"
+   ],
+   "bonded": [
+    "Martial Weapon: Regenerate 0.4% of maximum Life per second",
+    "Wand or Staff: 8% of Damage taken Recouped as Life",
+    "Armour: +20 to maximum Life, +20 to maximum Mana"
+   ],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Inspiration Rune",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Runes/ManaRecoveryRune.webp",
+   "lines": [
+    "Martial Weapon: Gain 20 Mana per enemy killed",
+    "Wand or Staff: 25% increased Mana Regeneration Rate",
+    "Armour: 15% increased Mana Regeneration Rate"
+   ],
+   "bonded": [
+    "Martial Weapon: 12% of Skill Mana Costs Converted to Life Costs",
+    "Wand or Staff: 16% increased Mana Cost Efficiency",
+    "Armour: +20 to maximum Life, +20 to maximum Mana"
+   ],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Stone Rune",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Runes/StunRune.webp",
+   "lines": [
+    "Martial Weapon: Causes 30% increased Stun Buildup",
+    "Wand or Staff: Gain additional Stun Threshold equal to 12% of maximum Energy Shield",
+    "Armour: +75 to Stun Threshold"
+   ],
+   "bonded": [
+    "Martial Weapon: 40% increased Damage against Immobilised Enemies",
+    "Wand or Staff: 30% increased Immobilisation buildup",
+    "Armour: +20 to maximum Life, +20 to maximum Mana"
+   ],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Vision Rune",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Runes/AccuracyRune.webp",
+   "lines": [
+    "Martial Weapon: +90 to Accuracy Rating",
+    "Wand or Staff: 20% increased Critical Hit Chance for Spells",
+    "Armour: 12% increased Life and Mana Recovery from Flasks"
+   ],
+   "bonded": [
+    "Martial Weapon: Attacks have +1% to Critical Hit Chance",
+    "Wand or Staff: 25% increased Critical Damage Bonus",
+    "Armour: +20 to maximum Life, +20 to maximum Mana"
+   ],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Lesser Desert Rune",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Runes/FireRuneTier1.webp",
+   "lines": [
+    "Martial Weapon: Adds 4 to 6 Fire Damage",
+    "Wand or Staff: Gain 6% of Damage as Extra Fire Damage",
+    "Armour: +10% to Fire Resistance"
+   ],
+   "bonded": [
+    "Martial Weapon: 30% increased Ignite Magnitude",
+    "Wand or Staff: 30% increased Ignite Magnitude",
+    "Armour: +20 to maximum Life, +20 to maximum Mana"
+   ],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Lesser Glacial Rune",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Runes/ColdRuneTier1.webp",
+   "lines": [
+    "Martial Weapon: Adds 3 to 5 Cold Damage",
+    "Wand or Staff: Gain 6% of Damage as Extra Cold Damage",
+    "Armour: +10% to Cold Resistance"
+   ],
+   "bonded": [
+    "Martial Weapon: 30% increased Freeze Buildup",
+    "Wand or Staff: 30% increased Freeze Buildup",
+    "Armour: +20 to maximum Life, +20 to maximum Mana"
+   ],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Lesser Storm Rune",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Runes/LightningRuneTier1.webp",
+   "lines": [
+    "Martial Weapon: Adds 1 to 10 Lightning Damage",
+    "Wand or Staff: Gain 6% of Damage as Extra Lightning Damage",
+    "Armour: +10% to Lightning Resistance"
+   ],
+   "bonded": [
+    "Martial Weapon: 30% increased Magnitude of Shock you inflict",
+    "Wand or Staff: 30% increased Magnitude of Shock you inflict",
+    "Armour: +20 to maximum Life, +20 to maximum Mana"
+   ],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Lesser Iron Rune",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Runes/EnhanceRuneTier1.webp",
+   "lines": [
+    "Martial Weapon: 14% increased Physical Damage",
+    "Wand or Staff: 20% increased Spell Damage",
+    "Armour: 14% increased Armour, Evasion and Energy Shield"
+   ],
+   "bonded": [
+    "Martial Weapon: 20% increased effect of Fully Broken Armour",
+    "Wand or Staff: Break Armour on Critical Hit with Spells equal to 12% of Physical Damage dealt",
+    "Armour: +20 to maximum Life, +20 to maximum Mana"
+   ],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Lesser Body Rune",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Runes/LifeRuneTier1.webp",
+   "lines": [
+    "Martial Weapon: Leeches 3% of Physical Damage as Life",
+    "Wand or Staff: +30 to maximum Energy Shield",
+    "Armour: +30 to maximum Life"
+   ],
+   "bonded": [
+    "Martial Weapon: 5% increased maximum Life",
+    "Wand or Staff: 5% increased maximum Life",
+    "Armour: +20 to maximum Life, +20 to maximum Mana"
+   ],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Lesser Mind Rune",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Runes/ManaRuneTier1.webp",
+   "lines": [
+    "Martial Weapon: Leeches 2% of Physical Damage as Mana",
+    "Wand or Staff: +45 to maximum Mana",
+    "Armour: +20 to maximum Mana"
+   ],
+   "bonded": [
+    "Martial Weapon: 5% increased maximum Mana",
+    "Wand or Staff: 5% increased maximum Mana",
+    "Armour: +20 to maximum Life, +20 to maximum Mana"
+   ],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Lesser Rebirth Rune",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Runes/LifeRecoveryRuneTier1.webp",
+   "lines": [
+    "Martial Weapon: Gain 15 Life per enemy killed",
+    "Wand or Staff: 6% increased Energy Shield Recharge Rate",
+    "Armour: Regenerate 0.35% of maximum Life per second"
+   ],
+   "bonded": [
+    "Martial Weapon: Regenerate 0.4% of maximum Life per second",
+    "Wand or Staff: 8% of Damage taken Recouped as Life",
+    "Armour: +20 to maximum Life, +20 to maximum Mana"
+   ],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Lesser Inspiration Rune",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Runes/ManaRecoveryRuneTier1.webp",
+   "lines": [
+    "Martial Weapon: Gain 10 Mana per enemy killed",
+    "Wand or Staff: 20% increased Mana Regeneration Rate",
+    "Armour: 12% increased Mana Regeneration Rate"
+   ],
+   "bonded": [
+    "Martial Weapon: 12% of Skill Mana Costs Converted to Life Costs",
+    "Wand or Staff: 16% increased Mana Cost Efficiency",
+    "Armour: +20 to maximum Life, +20 to maximum Mana"
+   ],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Lesser Stone Rune",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Runes/StunRuneTier1.webp",
+   "lines": [
+    "Martial Weapon: Causes 20% increased Stun Buildup",
+    "Wand or Staff: Gain additional Stun Threshold equal to 10% of maximum Energy Shield",
+    "Armour: +50 to Stun Threshold"
+   ],
+   "bonded": [
+    "Martial Weapon: 40% increased Damage against Immobilised Enemies",
+    "Wand or Staff: 30% increased Immobilisation buildup",
+    "Armour: +20 to maximum Life, +20 to maximum Mana"
+   ],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Lesser Vision Rune",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Runes/AccuracyRuneTier1.webp",
+   "lines": [
+    "Martial Weapon: +60 to Accuracy Rating",
+    "Wand or Staff: 16% increased Critical Hit Chance for Spells",
+    "Armour: 8% increased Life and Mana Recovery from Flasks"
+   ],
+   "bonded": [
+    "Martial Weapon: Attacks have +1% to Critical Hit Chance",
+    "Wand or Staff: 25% increased Critical Damage Bonus",
+    "Armour: +20 to maximum Life, +20 to maximum Mana"
+   ],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Greater Desert Rune",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Runes/FireRuneTier2.webp",
+   "lines": [
+    "Martial Weapon: Adds 13 to 16 Fire Damage",
+    "Wand or Staff: Gain 10% of Damage as Extra Fire Damage",
+    "Armour: +18% to Fire Resistance"
+   ],
+   "bonded": [
+    "Martial Weapon: 30% increased Ignite Magnitude",
+    "Wand or Staff: 30% increased Ignite Magnitude",
+    "Armour: +20 to maximum Life, +20 to maximum Mana"
+   ],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Greater Glacial Rune",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Runes/ColdRuneTier2.webp",
+   "lines": [
+    "Martial Weapon: Adds 9 to 15 Cold Damage",
+    "Wand or Staff: Gain 10% of Damage as Extra Cold Damage",
+    "Armour: +18% to Cold Resistance"
+   ],
+   "bonded": [
+    "Martial Weapon: 30% increased Freeze Buildup",
+    "Wand or Staff: 30% increased Freeze Buildup",
+    "Armour: +20 to maximum Life, +20 to maximum Mana"
+   ],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Greater Storm Rune",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Runes/LightningRuneTier2.webp",
+   "lines": [
+    "Martial Weapon: Adds 1 to 30 Lightning Damage",
+    "Wand or Staff: Gain 10% of Damage as Extra Lightning Damage",
+    "Armour: +18% to Lightning Resistance"
+   ],
+   "bonded": [
+    "Martial Weapon: 30% increased Magnitude of Shock you inflict",
+    "Wand or Staff: 30% increased Magnitude of Shock you inflict",
+    "Armour: +20 to maximum Life, +20 to maximum Mana"
+   ],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Greater Iron Rune",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Runes/EnhanceRuneTier2.webp",
+   "lines": [
+    "Martial Weapon: 18% increased Physical Damage",
+    "Wand or Staff: 30% increased Spell Damage",
+    "Armour: 18% increased Armour, Evasion and Energy Shield"
+   ],
+   "bonded": [
+    "Martial Weapon: 20% increased effect of Fully Broken Armour",
+    "Wand or Staff: Break Armour on Critical Hit with Spells equal to 12% of Physical Damage dealt",
+    "Armour: +20 to maximum Life, +20 to maximum Mana"
+   ],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Greater Body Rune",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Runes/LifeRuneTier2.webp",
+   "lines": [
+    "Martial Weapon: Leeches 5% of Physical Damage as Life",
+    "Wand or Staff: +50 to maximum Energy Shield",
+    "Armour: +60 to maximum Life"
+   ],
+   "bonded": [
+    "Martial Weapon: 5% increased maximum Life",
+    "Wand or Staff: 5% increased maximum Life",
+    "Armour: +20 to maximum Life, +20 to maximum Mana"
+   ],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Greater Mind Rune",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Runes/ManaRuneTier2.webp",
+   "lines": [
+    "Martial Weapon: Leeches 4% of Physical Damage as Mana",
+    "Wand or Staff: +75 to maximum Mana",
+    "Armour: +40 to maximum Mana"
+   ],
+   "bonded": [
+    "Martial Weapon: 5% increased maximum Mana",
+    "Wand or Staff: 5% increased maximum Mana",
+    "Armour: +20 to maximum Life, +20 to maximum Mana"
+   ],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Greater Rebirth Rune",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Runes/LifeRecoveryRuneTier2.webp",
+   "lines": [
+    "Martial Weapon: Gain 35 Life per enemy killed",
+    "Wand or Staff: 10% increased Energy Shield Recharge Rate",
+    "Armour: Regenerate 0.45% of maximum Life per second"
+   ],
+   "bonded": [
+    "Martial Weapon: Regenerate 0.4% of maximum Life per second",
+    "Wand or Staff: 8% of Damage taken Recouped as Life",
+    "Armour: +20 to maximum Life, +20 to maximum Mana"
+   ],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Greater Inspiration Rune",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Runes/ManaRecoveryRuneTier2.webp",
+   "lines": [
+    "Martial Weapon: Gain 30 Mana per enemy killed",
+    "Wand or Staff: 30% increased Mana Regeneration Rate",
+    "Armour: 18% increased Mana Regeneration Rate"
+   ],
+   "bonded": [
+    "Martial Weapon: 12% of Skill Mana Costs Converted to Life Costs",
+    "Wand or Staff: 16% increased Mana Cost Efficiency",
+    "Armour: +20 to maximum Life, +20 to maximum Mana"
+   ],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Greater Stone Rune",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Runes/StunRuneTier2.webp",
+   "lines": [
+    "Martial Weapon: Causes 40% increased Stun Buildup",
+    "Wand or Staff: Gain additional Stun Threshold equal to 14% of maximum Energy Shield",
+    "Armour: +100 to Stun Threshold"
+   ],
+   "bonded": [
+    "Martial Weapon: 40% increased Damage against Immobilised Enemies",
+    "Wand or Staff: 30% increased Immobilisation buildup",
+    "Armour: +20 to maximum Life, +20 to maximum Mana"
+   ],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Greater Vision Rune",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Runes/AccuracyRuneTier2.webp",
+   "lines": [
+    "Martial Weapon: +120 to Accuracy Rating",
+    "Wand or Staff: 24% increased Critical Hit Chance for Spells",
+    "Armour: 16% increased Life and Mana Recovery from Flasks"
+   ],
+   "bonded": [
+    "Martial Weapon: Attacks have +1% to Critical Hit Chance",
+    "Wand or Staff: 25% increased Critical Damage Bonus",
+    "Armour: +20 to maximum Life, +20 to maximum Mana"
+   ],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Perfect Desert Rune",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Runes/PerfectRuneFire.webp",
+   "lines": [
+    "Martial Weapon: Adds 17 to 20 Fire Damage",
+    "Wand or Staff: Gain 12% of Damage as Extra Fire Damage",
+    "Armour: +22% to Fire Resistance"
+   ],
+   "bonded": [
+    "Martial Weapon: 30% increased Ignite Magnitude",
+    "Wand or Staff: 30% increased Ignite Magnitude",
+    "Armour: +20 to maximum Life, +20 to maximum Mana"
+   ],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Perfect Glacial Rune",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Runes/PerfectRuneCold.webp",
+   "lines": [
+    "Martial Weapon: Adds 16 to 20 Cold Damage",
+    "Wand or Staff: Gain 12% of Damage as Extra Cold Damage",
+    "Armour: +22% to Cold Resistance"
+   ],
+   "bonded": [
+    "Martial Weapon: 30% increased Freeze Buildup",
+    "Wand or Staff: 30% increased Freeze Buildup",
+    "Armour: +20 to maximum Life, +20 to maximum Mana"
+   ],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Perfect Storm Rune",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Runes/PerfectRuneLightning.webp",
+   "lines": [
+    "Martial Weapon: Adds 1 to 40 Lightning Damage",
+    "Wand or Staff: Gain 12% of Damage as Extra Lightning Damage",
+    "Armour: +22% to Lightning Resistance"
+   ],
+   "bonded": [
+    "Martial Weapon: 30% increased Magnitude of Shock you inflict",
+    "Wand or Staff: 30% increased Magnitude of Shock you inflict",
+    "Armour: +20 to maximum Life, +20 to maximum Mana"
+   ],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Perfect Iron Rune",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Runes/PerfectRuneEnhance.webp",
+   "lines": [
+    "Martial Weapon: 20% increased Physical Damage",
+    "Wand or Staff: 35% increased Spell Damage",
+    "Armour: 20% increased Armour, Evasion and Energy Shield"
+   ],
+   "bonded": [
+    "Martial Weapon: 20% increased effect of Fully Broken Armour",
+    "Wand or Staff: Break Armour on Critical Hit with Spells equal to 12% of Physical Damage dealt",
+    "Armour: +20 to maximum Life, +20 to maximum Mana"
+   ],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Perfect Body Rune",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Runes/PerfectRuneLife.webp",
+   "lines": [
+    "Martial Weapon: Leeches 6% of Physical Damage as Life",
+    "Wand or Staff: +60 to maximum Energy Shield",
+    "Armour: +75 to maximum Life"
+   ],
+   "bonded": [
+    "Martial Weapon: 5% increased maximum Life",
+    "Wand or Staff: 5% increased maximum Life",
+    "Armour: +20 to maximum Life, +20 to maximum Mana"
+   ],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Perfect Mind Rune",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Runes/PerfectRuneMana.webp",
+   "lines": [
+    "Martial Weapon: Leeches 5% of Physical Damage as Mana",
+    "Wand or Staff: +90 to maximum Mana",
+    "Armour: +50 to maximum Mana"
+   ],
+   "bonded": [
+    "Martial Weapon: 5% increased maximum Mana",
+    "Wand or Staff: 5% increased maximum Mana",
+    "Armour: +20 to maximum Life, +20 to maximum Mana"
+   ],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Perfect Rebirth Rune",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Runes/PerfectRuneLifeRecovery.webp",
+   "lines": [
+    "Martial Weapon: Gain 45 Life per enemy killed",
+    "Wand or Staff: 12% increased Energy Shield Recharge Rate",
+    "Armour: Regenerate 0.5% of maximum Life per second"
+   ],
+   "bonded": [
+    "Martial Weapon: Regenerate 0.4% of maximum Life per second",
+    "Wand or Staff: 8% of Damage taken Recouped as Life",
+    "Armour: +20 to maximum Life, +20 to maximum Mana"
+   ],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Perfect Inspiration Rune",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Runes/PerfectRuneManaRecovery.webp",
+   "lines": [
+    "Martial Weapon: Gain 40 Mana per enemy killed",
+    "Wand or Staff: 35% increased Mana Regeneration Rate",
+    "Armour: 21% increased Mana Regeneration Rate"
+   ],
+   "bonded": [
+    "Martial Weapon: 12% of Skill Mana Costs Converted to Life Costs",
+    "Wand or Staff: 16% increased Mana Cost Efficiency",
+    "Armour: +20 to maximum Life, +20 to maximum Mana"
+   ],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Perfect Stone Rune",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Runes/PerfectRuneStun.webp",
+   "lines": [
+    "Martial Weapon: Causes 50% increased Stun Buildup",
+    "Wand or Staff: Gain additional Stun Threshold equal to 16% of maximum Energy Shield",
+    "Armour: +125 to Stun Threshold"
+   ],
+   "bonded": [
+    "Martial Weapon: 40% increased Damage against Immobilised Enemies",
+    "Wand or Staff: 30% increased Immobilisation buildup",
+    "Armour: +20 to maximum Life, +20 to maximum Mana"
+   ],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Perfect Vision Rune",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Runes/PerfectRuneAccuracy.webp",
+   "lines": [
+    "Martial Weapon: +150 to Accuracy Rating",
+    "Wand or Staff: 28% increased Critical Hit Chance for Spells",
+    "Armour: 20% increased Life and Mana Recovery from Flasks"
+   ],
+   "bonded": [
+    "Martial Weapon: Attacks have +1% to Critical Hit Chance",
+    "Wand or Staff: 25% increased Critical Damage Bonus",
+    "Armour: +20 to maximum Life, +20 to maximum Mana"
+   ],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Lesser Robust Rune",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Runes/StrengthRuneTier1.webp",
+   "lines": [
+    "All Equipment: +6 to Strength"
+   ],
+   "bonded": [
+    "Martial Weapon: Adds 6 to 10 Physical Damage to Attacks, Adds 6 to 10 Fire damage to Attacks",
+    "Wand or Staff: +100 to Armour",
+    "Armour: +20 to maximum Life, +20 to maximum Mana"
+   ],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Robust Rune",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Runes/StrengthRune.webp",
+   "lines": [
+    "All Equipment: +9 to Strength"
+   ],
+   "bonded": [
+    "Martial Weapon: Adds 6 to 10 Physical Damage to Attacks, Adds 6 to 10 Fire damage to Attacks",
+    "Wand or Staff: +100 to Armour",
+    "Armour: +20 to maximum Life, +20 to maximum Mana"
+   ],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Greater Robust Rune",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Runes/StrengthRuneTier3.webp",
+   "lines": [
+    "All Equipment: +12 to Strength"
+   ],
+   "bonded": [
+    "Martial Weapon: Adds 6 to 10 Physical Damage to Attacks, Adds 6 to 10 Fire damage to Attacks",
+    "Wand or Staff: +100 to Armour",
+    "Armour: +20 to maximum Life, +20 to maximum Mana"
+   ],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Perfect Robust Rune",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Runes/PerfectRuneStrength.webp",
+   "lines": [
+    "All Equipment: +15 to Strength"
+   ],
+   "bonded": [
+    "Martial Weapon: Adds 6 to 10 Physical Damage to Attacks, Adds 6 to 10 Fire damage to Attacks",
+    "Wand or Staff: +100 to Armour",
+    "Armour: +20 to maximum Life, +20 to maximum Mana"
+   ],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Lesser Adept Rune",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Runes/DexRuneTier1.webp",
+   "lines": [
+    "All Equipment: +6 to Dexterity"
+   ],
+   "bonded": [
+    "Martial Weapon: Adds 6 to 10 Physical Damage to Attacks, Adds 1 to 16 Lightning damage to Attacks",
+    "Wand or Staff: +80 to Evasion Rating",
+    "Armour: +20 to maximum Life, +20 to maximum Mana"
+   ],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Adept Rune",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Runes/DexRune.webp",
+   "lines": [
+    "All Equipment: +9 to Dexterity"
+   ],
+   "bonded": [
+    "Martial Weapon: Adds 6 to 10 Physical Damage to Attacks, Adds 1 to 16 Lightning damage to Attacks",
+    "Wand or Staff: +80 to Evasion Rating",
+    "Armour: +20 to maximum Life, +20 to maximum Mana"
+   ],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Greater Adept Rune",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Runes/DexRuneTier3.webp",
+   "lines": [
+    "All Equipment: +12 to Dexterity"
+   ],
+   "bonded": [
+    "Martial Weapon: Adds 6 to 10 Physical Damage to Attacks, Adds 1 to 16 Lightning damage to Attacks",
+    "Wand or Staff: +80 to Evasion Rating",
+    "Armour: +20 to maximum Life, +20 to maximum Mana"
+   ],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Perfect Adept Rune",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Runes/PerfectRuneDexterity.webp",
+   "lines": [
+    "All Equipment: +15 to Dexterity"
+   ],
+   "bonded": [
+    "Martial Weapon: Adds 6 to 10 Physical Damage to Attacks, Adds 1 to 16 Lightning damage to Attacks",
+    "Wand or Staff: +80 to Evasion Rating",
+    "Armour: +20 to maximum Life, +20 to maximum Mana"
+   ],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Lesser Resolve Rune",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Runes/IntRuneTier1.webp",
+   "lines": [
+    "All Equipment: +6 to Intelligence"
+   ],
+   "bonded": [
+    "Martial Weapon: Adds 6 to 10 Physical Damage to Attacks, Adds 5 to 8 Cold damage to Attacks",
+    "Wand or Staff: +50 to maximum Energy Shield",
+    "Armour: +20 to maximum Life, +20 to maximum Mana"
+   ],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Resolve Rune",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Runes/IntRune.webp",
+   "lines": [
+    "All Equipment: +9 to Intelligence"
+   ],
+   "bonded": [
+    "Martial Weapon: Adds 6 to 10 Physical Damage to Attacks, Adds 5 to 8 Cold damage to Attacks",
+    "Wand or Staff: +50 to maximum Energy Shield",
+    "Armour: +20 to maximum Life, +20 to maximum Mana"
+   ],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Greater Resolve Rune",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Runes/IntRuneTier3.webp",
+   "lines": [
+    "All Equipment: +12 to Intelligence"
+   ],
+   "bonded": [
+    "Martial Weapon: Adds 6 to 10 Physical Damage to Attacks, Adds 5 to 8 Cold damage to Attacks",
+    "Wand or Staff: +50 to maximum Energy Shield",
+    "Armour: +20 to maximum Life, +20 to maximum Mana"
+   ],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Perfect Resolve Rune",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Runes/PerfectRuneIntelligence.webp",
+   "lines": [
+    "All Equipment: +15 to Intelligence"
+   ],
+   "bonded": [
+    "Martial Weapon: Adds 6 to 10 Physical Damage to Attacks, Adds 5 to 8 Cold damage to Attacks",
+    "Wand or Staff: +50 to maximum Energy Shield",
+    "Armour: +20 to maximum Life, +20 to maximum Mana"
+   ],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Lesser Tempered Rune",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Runes/PhyDmgRuneTier1.webp",
+   "lines": [
+    "Martial Weapon: Adds 3 to 4 Physical Damage",
+    "Armour: 6 to 9 Physical Thorns damage"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Tempered Rune",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Runes/PhyDmgRune.webp",
+   "lines": [
+    "Martial Weapon: Adds 6 to 9 Physical Damage",
+    "Armour: 14 to 21 Physical Thorns damage"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Greater Tempered Rune",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Runes/PhyDmgRuneTier3.webp",
+   "lines": [
+    "Martial Weapon: Adds 9 to 12 Physical Damage",
+    "Armour: 31 to 52 Physical Thorns damage"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Masterwork Rune",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/UpgradeRune.webp",
+   "lines": [
+    "All Equipment: Upgrades a socketed Rune"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Lesser Ward Rune",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/AddedWardLesser.webp",
+   "lines": [
+    "Armour: +15 to maximum Runic Ward"
+   ],
+   "bonded": [
+    "Armour: 15% increased Global Armour, Evasion and Energy Shield"
+   ],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Ward Rune",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/AddedWardNormal.webp",
+   "lines": [
+    "Armour: +20 to maximum Runic Ward"
+   ],
+   "bonded": [
+    "Armour: 15% increased Global Armour, Evasion and Energy Shield"
+   ],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Greater Ward Rune",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/AddedWardGreater.webp",
+   "lines": [
+    "Armour: +25 to maximum Runic Ward"
+   ],
+   "bonded": [
+    "Armour: 15% increased Global Armour, Evasion and Energy Shield"
+   ],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Perfect Ward Rune",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/AddedWardPerfect.webp",
+   "lines": [
+    "Armour: +30 to maximum Runic Ward"
+   ],
+   "bonded": [
+    "Armour: 15% increased Global Armour, Evasion and Energy Shield"
+   ],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Lesser Charging Rune",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/WardRegenerationLesser.webp",
+   "lines": [
+    "Armour: 8% increased Runic Ward Regeneration Rate"
+   ],
+   "bonded": [
+    "Armour: Regenerate 10 Runic Ward per second"
+   ],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Charging Rune",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/WardRegenerationNormal.webp",
+   "lines": [
+    "Armour: 12% increased Runic Ward Regeneration Rate"
+   ],
+   "bonded": [
+    "Armour: Regenerate 15 Runic Ward per second"
+   ],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Greater Charging Rune",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/WardRegenerationGreater.webp",
+   "lines": [
+    "Armour: 16% increased Runic Ward Regeneration Rate"
+   ],
+   "bonded": [
+    "Armour: Regenerate 20 Runic Ward per second"
+   ],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Perfect Charging Rune",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/WardRegenerationPerfect.webp",
+   "lines": [
+    "Armour: 20% increased Runic Ward Regeneration Rate"
+   ],
+   "bonded": [
+    "Armour: Regenerate 25 Runic Ward per second"
+   ],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Greater Rune of Leadership",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Runes/LightningRuneSpecial1.webp",
+   "lines": [
+    "Martial Weapon: Minions gain 10% of their Physical Damage as Extra Lightning Damage",
+    "Armour: Minions take 10% of Physical Damage as Lightning Damage"
+   ],
+   "bonded": [
+    "Martial Weapon: Minions deal 20% increased Damage",
+    "Armour: Minions have +10% to all Elemental Resistances"
+   ],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Greater Rune of Tithing",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Runes/LightningRuneSpecial2.webp",
+   "lines": [
+    "Martial Weapon: Meta Skills gain 10% increased Energy",
+    "Armour: 1 to 100 Lightning Thorns damage"
+   ],
+   "bonded": [
+    "Martial Weapon: Invocated Spells have 25% chance to consume half as much Energy",
+    "Armour: 15% increased Thorns damage"
+   ],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Greater Rune of Alacrity",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Runes/LightningRuneSpecial3.webp",
+   "lines": [
+    "Martial Weapon: 8% increased Skill Speed",
+    "Armour: Debuffs on you expire 8% faster"
+   ],
+   "bonded": [
+    "Martial Weapon: 15% increased Reservation Efficiency of Herald Skills",
+    "Armour: 15% increased Elemental Ailment Threshold"
+   ],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Greater Rune of Nobility",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Runes/LightningRuneSpecial4.webp",
+   "lines": [
+    "Martial Weapon: Attacks with this Weapon have 10% chance to inflict Exposure",
+    "Armour: 10% reduced effect of Shock on you"
+   ],
+   "bonded": [
+    "Martial Weapon: 20% increased Exposure Effect",
+    "Armour: 10% reduced Shock duration on you"
+   ],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Hedgewitch Assandra's Rune of Wisdom",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Runes/NewRune1.webp",
+   "lines": [
+    "Wand or Staff: +1 to Level of all Spell Skills"
+   ],
+   "bonded": [
+    "Wand or Staff: Archon recovery period expires 30% faster"
+   ],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Saqawal's Rune of the Sky",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Runes/NewRune2.webp",
+   "lines": [
+    "Martial Weapon: Gain 5% of Damage as Extra Damage of all Elements",
+    "Wand or Staff: Gain 5% of Damage as Extra Damage of all Elements"
+   ],
+   "bonded": [
+    "Martial Weapon: 8% chance to gain an additional random Charge when you gain a Charge",
+    "Wand or Staff: 12% chance when collecting an Elemental Infusion to gain an\nadditional Elemental Infusion of the same type"
+   ],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Fenumus' Rune of Agony",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Runes/NewRune3.webp",
+   "lines": [
+    "Martial Weapon: Gain 13% of Damage as Extra Chaos Damage",
+    "Wand or Staff: Gain 13% of Damage as Extra Chaos Damage"
+   ],
+   "bonded": [
+    "Martial Weapon: Gain 8% of Damage as Extra Physical Damage",
+    "Wand or Staff: Gain 8% of Damage as Extra Physical Damage"
+   ],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Farrul's Rune of Grace",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Runes/NewRune4.webp",
+   "lines": [
+    "Boots: 8% increased Deflection Rating while moving"
+   ],
+   "bonded": [
+    "Boots: Prevent +3% of Damage from Deflected Hits"
+   ],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Farrul's Rune of the Chase",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Runes/NewRune5.webp",
+   "lines": [
+    "Boots: 5% increased Movement Speed"
+   ],
+   "bonded": [
+    "Boots: 10% increased Cooldown Recovery Rate"
+   ],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Craiceann's Rune of Warding",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Runes/NewRune6.webp",
+   "lines": [
+    "Body Armours: 50% reduced effect of Curses on you"
+   ],
+   "bonded": [
+    "Body Armours: 8% increased Curse Magnitudes"
+   ],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Saqawal's Rune of Memory",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Runes/NewRune7.webp",
+   "lines": [
+    "Helmets: 2% increased Experience gain"
+   ],
+   "bonded": [
+    "Helmets: +10% to all Elemental Resistances"
+   ],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Saqawal's Rune of Erosion",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Runes/NewRune8.webp",
+   "lines": [
+    "Helmets: 25% increased Exposure Effect"
+   ],
+   "bonded": [
+    "Helmets: 15% increased Magnitude of Non-Damaging Ailments you inflict"
+   ],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Farrul's Rune of the Hunt",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Runes/NewRune9.webp",
+   "lines": [
+    "Martial Weapon: 50% increased Attack Damage against Rare or Unique Enemies"
+   ],
+   "bonded": [
+    "Martial Weapon: +1 to Level of all Attack Skills"
+   ],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Craiceann's Rune of Recovery",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Runes/NewRune10.webp",
+   "lines": [
+    "Body Armours: 30% increased Energy Shield Recharge Rate"
+   ],
+   "bonded": [
+    "Body Armours: Gain additional Ailment Threshold equal to 50% of maximum Energy Shield, Gain additional Stun Threshold equal to 50% of maximum Energy Shield"
+   ],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Courtesan Mannan's Rune of Cruelty",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Runes/NewRune11.webp",
+   "lines": [
+    "Gloves: 20% increased Magnitude of Damaging Ailments you inflict"
+   ],
+   "bonded": [
+    "Gloves: 15% increased Duration of Damaging Ailments on Enemies"
+   ],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Thane Grannell's Rune of Mastery",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Runes/NewRune12.webp",
+   "lines": [
+    "Gloves: 30% increased Magnitude of Non-Damaging Ailments you inflict"
+   ],
+   "bonded": [
+    "Gloves: 15% increased Duration of Elemental Ailments on Enemies"
+   ],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Fenumus' Rune of Spinning",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Runes/NewRune13.webp",
+   "lines": [
+    "Gloves: 8% increased Cast Speed"
+   ],
+   "bonded": [
+    "Gloves: 20% increased Mana Cost Efficiency while on Low Mana"
+   ],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Countess Seske's Rune of Archery",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Runes/NewRune14.webp",
+   "lines": [
+    "Bows: Bow Attacks fire 1 additional Arrows"
+   ],
+   "bonded": [
+    "Bows: 20% increased Projectile Speed"
+   ],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Thane Girt's Rune of Wildness",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Runes/NewRune15.webp",
+   "lines": [
+    "Wand or Staff: 25% chance for Spell Skills to fire 2 additional Projectiles"
+   ],
+   "bonded": [
+    "Wand or Staff: Every Rage also grants 1% increased Spell Damage"
+   ],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Fenumus' Rune of Draining",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Runes/NewRune16.webp",
+   "lines": [
+    "Gloves: 20% increased Withered Magnitude"
+   ],
+   "bonded": [
+    "Gloves: +7% to Chaos Resistance"
+   ],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Thane Myrk's Rune of Summer",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Runes/NewRune17.webp",
+   "lines": [
+    "Martial Weapon: Adds 23 to 34 Fire Damage to Attacks against Ignited Enemies"
+   ],
+   "bonded": [
+    "Martial Weapon: +2% to Maximum Fire Resistance"
+   ],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Lady Hestra's Rune of Winter",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Runes/NewRune18.webp",
+   "lines": [
+    "Martial Weapon: Adds 19 to 28 Cold Damage against Chilled Enemies"
+   ],
+   "bonded": [
+    "Martial Weapon: +2% to Maximum Cold Resistance"
+   ],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Thane Leld's Rune of Spring",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Runes/NewRune19.webp",
+   "lines": [
+    "Martial Weapon: Adds 1 to 60 Lightning Damage against Shocked Enemies"
+   ],
+   "bonded": [
+    "Martial Weapon: +2% to Maximum Lightning Resistance"
+   ],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "The Greatwolf's Rune of Claws",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Runes/NewRune20.webp",
+   "lines": [
+    "Gloves: Adds 5 to 12 Physical Damage to Attacks"
+   ],
+   "bonded": [
+    "Gloves: Fissure Skills have +2 to Limit"
+   ],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "The Greatwolf's Rune of Willpower",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Runes/NewRune21.webp",
+   "lines": [
+    "Body Armours: 15% of Damage is taken from Mana before Life"
+   ],
+   "bonded": [
+    "Body Armours: 8% of Maximum Life Converted to Energy Shield"
+   ],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Warding Rune of Reinforcement",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/RunicWard1.webp",
+   "lines": [
+    "Armour: 20% increased Runic Ward"
+   ],
+   "bonded": [
+    "Armour: Gain 2% of maximum Life as Extra maximum Runic Ward"
+   ],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Warding Rune of Protection",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/RunicWard2.webp",
+   "lines": [
+    "Armour: Every 4 seconds, gain Guard equal to 20% of maximum Runic Ward for 2 seconds"
+   ],
+   "bonded": [
+    "Armour: 8% increased Guard gained"
+   ],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Warding Rune of Disintegration",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/RunicWard3.webp",
+   "lines": [
+    "Martial Weapon: Attacks Break Armour equal to 15% of maximum Runic Ward"
+   ],
+   "bonded": [
+    "Martial Weapon: Break 10% increased Armour"
+   ],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Warding Rune of Desperation",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/RunicWard4.webp",
+   "lines": [
+    "Wand or Staff: Spell damage Penetrates 25% of enemy Elemental Resistances while on Low Runic Ward"
+   ],
+   "bonded": [
+    "Wand or Staff: 12% increased Elemental Damage"
+   ],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Warding Rune of Symbiosis",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/RunicWard8.webp",
+   "lines": [
+    "Boots: 1% increased Energy Shield Recharge Rate per 30 maximum Runic Ward"
+   ],
+   "bonded": [
+    "Boots: Regenerate 1% of maximum Energy Shield per second"
+   ],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Warding Rune of Courage",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/RunicWard9.webp",
+   "lines": [
+    "Helmets: 25% increased Armour and Evasion Rating while on Low Runic Ward"
+   ],
+   "bonded": [
+    "Helmets: 20% increased Armour and Evasion Rating when on Low Life"
+   ],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Warding Rune of Stability",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/RunicWard10.webp",
+   "lines": [
+    "Shields and Bucklers: +4 to Stun Threshold per 10 maximum Runic Ward"
+   ],
+   "bonded": [
+    "Shields and Bucklers: 15% increased Stun buildup while Shapeshifted"
+   ],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Warding Rune of Glancing",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/RunicWard13.webp",
+   "lines": [
+    "Body Armours: +3 to Deflection Rating per 10 maximum Runic Ward"
+   ],
+   "bonded": [
+    "Body Armours: Prevent +1% of Damage from Deflected Hits"
+   ],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Warding Rune of Heart",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/RunicWard14.webp",
+   "lines": [
+    "Body Armours: Gain 5% of maximum Life as Extra maximum Runic Ward"
+   ],
+   "bonded": [
+    "Body Armours: 1% more Runic Ward Regeneration rate per 2% of maximum Runic Ward lost from Hits Recently, up to 100% more"
+   ],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Warding Rune of Nourishment",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/RunicWard15.webp",
+   "lines": [
+    "Armour: 15% Life Recovery from Flasks also applies to Runic Ward"
+   ],
+   "bonded": [
+    "Armour: 15% increased Life Recovery from Flasks"
+   ],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Warding Rune of Annihilation",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/RunicWard16.webp",
+   "lines": [
+    "Martial Weapon: Attacks spend 5% of your maximum Runic Ward if possible to gain that much added Physical damage"
+   ],
+   "bonded": [
+    "Martial Weapon: 10% reduced Runic Ward Cost Efficiency"
+   ],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Warding Rune of Armature",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/RunicWard18.webp",
+   "lines": [
+    "Martial Weapon: Gain maximum Runic Ward equal to 15% of this Weapon's maximum damage"
+   ],
+   "bonded": [
+    "Martial Weapon: 5% increased Attack Speed while missing Runic Ward"
+   ],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Warding Rune of Obsession",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/RunicWard19.webp",
+   "lines": [
+    "Wands: All damage taken bypasses Runic Ward, Runic Ward Regeneration Rate is doubled"
+   ],
+   "bonded": [
+    "Wands: 12% increased maximum Runic Ward"
+   ],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Warding Rune of Equinox",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/RunicWard20.webp",
+   "lines": [
+    "Caster Weapon: 40% less Mana Regeneration Rate, Mana Recovery from Regeneration is also applied to Runic Ward"
+   ],
+   "bonded": [
+    "Caster Weapon: 20% increased Runic Ward Regeneration Rate if you've dealt a Critical Hit Recently"
+   ],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Warding Rune of Salvaging",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/RunicWard21.webp",
+   "lines": [
+    "Sceptres: Recover 3% of maximum Runic Ward when one of your Reviving Minions is Killed"
+   ],
+   "bonded": [
+    "Sceptres: Recover 3% of maximum Life when one of your Minions is Revived"
+   ],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Warding Rune of Bodyguards",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/RunicWard23.webp",
+   "lines": [
+    "Sceptres: Minions in your Presence have Onslaught while you are on Low Runic Ward"
+   ],
+   "bonded": [
+    "Sceptres: Damage of Enemies Hitting you is Unlucky if\nyour Runic Ward has been damaged Recently"
+   ],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Warding Rune of Hollowing",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/RunicWard24.webp",
+   "lines": [
+    "Caster Weapon: Gain 15% of maximum Life as Extra maximum Runic Ward, 15% less maximum Life"
+   ],
+   "bonded": [
+    "Caster Weapon: +1% to all Maximum Elemental Resistances while on full Runic Ward"
+   ],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Passion of Aldur",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/ElementalConversionRuneFire.webp",
+   "lines": [
+    "Weapon: Transforms all Cold and Lightning modifiers on the item into equivalent Fire modifiers"
+   ],
+   "bonded": [
+    "Weapon: 25% increased Fire Damage"
+   ],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Breath of Aldur",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/ElementalConversionRuneCold.webp",
+   "lines": [
+    "Weapon: When socketed, transforms all Fire and Lightning modifiers to equivalent Cold modifiers"
+   ],
+   "bonded": [
+    "Weapon: 25% increased Cold Damage"
+   ],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Ire of Aldur",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/ElementalConversionRuneLightning.webp",
+   "lines": [
+    "Weapon: Transforms all Fire and Cold modifiers on the item into equivalent Lightning modifiers"
+   ],
+   "bonded": [
+    "Weapon: 25% increased Lightning Damage"
+   ],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Betrayal of Aldur",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/ElementalConversionRuneChaos.webp",
+   "lines": [
+    "Weapon: Transforms all Fire, Cold and Lightning modifiers on the item into equivalent Chaos modifiers"
+   ],
+   "bonded": [
+    "Weapon: 25% increased Chaos Damage"
+   ],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Ancient Rune of Splinters",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/EndgameRune1.webp",
+   "lines": [
+    "Bows: +50% Surpassing chance to fire an additional Arrow"
+   ],
+   "bonded": [
+    "Bows: 30% increased Projectile Speed"
+   ],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Ancient Rune of Dueling",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/EndgameRune2.webp",
+   "lines": [
+    "Bucklers: 30% increased Parried Debuff Magnitude"
+   ],
+   "bonded": [
+    "Bucklers: 15% increased Block chance"
+   ],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Ancient Rune of the Titan",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/EndgameRune3.webp",
+   "lines": [
+    "Two Hand Maces: 10% chance for Slam Skills you use yourself to cause an additional Aftershock"
+   ],
+   "bonded": [
+    "Two Hand Maces: 15% increased Area of Effect for Attacks"
+   ],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Ancient Rune of Shattering",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/EndgameRune4.webp",
+   "lines": [
+    "One Hand Maces: 40% increased effect of Fully Broken Armour"
+   ],
+   "bonded": [
+    "One Hand Maces: Break 50% increased Armour"
+   ],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Ancient Rune of Prowess",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/EndgameRune5.webp",
+   "lines": [
+    "Spears: 30% chance when you gain a Charge to gain an additional Charge"
+   ],
+   "bonded": [
+    "Spears: 30% increased Endurance, Frenzy and Power Charge Duration"
+   ],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Ancient Rune of Control",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/EndgameRune6.webp",
+   "lines": [
+    "Quarterstaves: 50% increased Immobilisation buildup"
+   ],
+   "bonded": [
+    "Quarterstaves: 30% increased Damage against Immobilised Enemies"
+   ],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Ancient Rune of Discovery",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/EndgameRune7.webp",
+   "lines": [
+    "Staves: 30% chance to create an additional Remnant"
+   ],
+   "bonded": [
+    "Staves: +1 to maximum number of Elemental Infusions"
+   ],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Ancient Rune of Decay",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/EndgameRune8.webp",
+   "lines": [
+    "Wands: 25% increased Withered Magnitude"
+   ],
+   "bonded": [
+    "Wands: 15% chance that when Volatility on you explodes, you regain an equivalent amount of Volatility"
+   ],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Ancient Rune of Witchcraft",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/EndgameRune9.webp",
+   "lines": [
+    "Foci: 40% increased Area of Effect of Curses"
+   ],
+   "bonded": [
+    "Foci: 15% faster Curse Activation"
+   ],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Ancient Rune of the Horde",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/EndgameRune10.webp",
+   "lines": [
+    "Sceptres: Minions have 8% increased Attack and Cast Speed"
+   ],
+   "bonded": [
+    "Sceptres: Minions have 10% increased Movement Speed"
+   ],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Ancient Rune of Animosity",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/EndgameRune11.webp",
+   "lines": [
+    "Talismans: Gain 2 Druidic Prowess when you Heavy Stun a Rare or Unique Enemy"
+   ],
+   "bonded": [
+    "Talismans: 40% increased Stun Buildup"
+   ],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Ancient Rune of Detonation",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/EndgameRune12.webp",
+   "lines": [
+    "Crossbows: Grenades have 10% chance to activate a second time"
+   ],
+   "bonded": [
+    "Crossbows: 40% increased Crossbow Reload Speed"
+   ],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Ancient Rune of Retaliation",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/EndgameRune13.webp",
+   "lines": [
+    "Shields: 8% increased Attack Speed if you have Blocked Recently"
+   ],
+   "bonded": [
+    "Shields: +3% to maximum Block chance"
+   ],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Rune of Vitality",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/EarlyMythicRune1.webp",
+   "lines": [
+    "Weapon: +80 to maximum Life",
+    "Shields and Bucklers: Recover 15 Life when you Block"
+   ],
+   "bonded": [
+    "Weapon: 15% increased amount of Life Leeched",
+    "Shields and Bucklers: 5% increased maximum Life"
+   ],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Rune of the Hunt",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/EarlyMythicRune2.webp",
+   "lines": [
+    "Boots: 8% increased Movement Speed while Sprinting",
+    "Sceptres: Companions deal 30% increased Damage"
+   ],
+   "bonded": [
+    "Boots: 50% increased Stun Recovery",
+    "Sceptres: 8% increased Mana Recovery rate while your Companion is in your Presence"
+   ],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Rune of Acrobatics",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/EarlyMythicRune3.webp",
+   "lines": [
+    "Weapon: Flasks gain 0.2 charges per Second",
+    "Boots: +0.3 metres to Dodge Roll distance"
+   ],
+   "bonded": [
+    "Weapon: Charms gain 0.25 charges per Second",
+    "Boots: 30% increased Armour if you haven't Dodge Rolled Recently"
+   ],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Rune of Culmination",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/EarlyMythicRune4.webp",
+   "lines": [
+    "Gloves: 50% chance to build an additional Combo on Hit",
+    "One Hand Mace or Quarterstaff: Rolls only the minimum or maximum Damage value for Physical Damage"
+   ],
+   "bonded": [
+    "Gloves: 5% increased Attack Speed",
+    "One Hand Mace or Quarterstaff: 20% increased Bleeding Duration"
+   ],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Rune of Renown",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/EarlyMythicRune5.webp",
+   "lines": [
+    "Gloves: 50% increased Glory generation",
+    "Caster Weapon: Archon recovery period expires 30% faster"
+   ],
+   "bonded": [
+    "Gloves: Banner Skills have 20% increased Aura Magnitudes",
+    "Caster Weapon: 30% increased Archon Buff duration"
+   ],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Rune of Accumulation",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/EarlyMythicRune6.webp",
+   "lines": [
+    "Gloves: Gain 3 Life per Enemy Hit with Attacks, Gain 1 Mana per Enemy Hit with Attacks",
+    "Crossbow, Bow or Spear: On Hitting an enemy, gains maximum added Cold damage equal to the enemy's Power for 20 seconds, up to a total of 32"
+   ],
+   "bonded": [
+    "Gloves: +30 to maximum Life, +30 to maximum Mana",
+    "Crossbow, Bow or Spear: 30% increased Freeze Buildup"
+   ],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Rune of Foundations",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/EarlyMythicRune7.webp",
+   "lines": [
+    "Body Armours: +30 to Armour, +30 to Evasion Rating, +10 to maximum Energy Shield"
+   ],
+   "bonded": [
+    "Body Armours: +20 to maximum Life, +20 to maximum Mana"
+   ],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Rune of the Prism",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/EarlyMythicRune8.webp",
+   "lines": [
+    "Body Armours: -10% to all Maximum Elemental Resistances, +20% to all Elemental Resistances"
+   ],
+   "bonded": [
+    "Body Armours: 20% of Damage is taken from Mana before Life"
+   ],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Rune of the Blossom",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/EarlyMythicRune9.webp",
+   "lines": [
+    "Body Armours: +50 to Spirit, -1 to Spirit per 2 Levels"
+   ],
+   "bonded": [
+    "Body Armours: 5% increased Spirit Reservation Efficiency of Skills"
+   ],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Rune of Consistency",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/EarlyMythicRune10.webp",
+   "lines": [
+    "Helmets: 200% increased Critical Hit Chance, You have no Critical Damage Bonus",
+    "Caster Weapon: 50% increased Spell Damage while your Companion is in your Presence"
+   ],
+   "bonded": [
+    "Helmets: Hits against you have 25% reduced Critical Damage Bonus",
+    "Caster Weapon: 8% increased Mana Recovery rate while your Companion is in your Presence"
+   ],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Rune of Reach",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/EarlyMythicRune11.webp",
+   "lines": [
+    "Helmets: Remnants you create have 15% increased effect",
+    "Wand or Staff: Remnants you create have 25% reduced effect, Remnants can be collected from 50% further away"
+   ],
+   "bonded": [
+    "Helmets: Recover 3% of Maximum Mana when you collect a Remnant",
+    "Wand or Staff: 20% increased Exposure Effect"
+   ],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Rune of Vital Flame",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/EarlyMythicRune12.webp",
+   "lines": [
+    "One Hand Mace, Two Hand Mace or Talisman: Adds 13 to 16 Fire Damage, 15% of Skill Mana Costs Converted to Life Costs"
+   ],
+   "bonded": [
+    "One Hand Mace, Two Hand Mace or Talisman: 30% increased Ignite Magnitude"
+   ],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Rune of Confrontation",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/EarlyMythicRune13.webp",
+   "lines": [
+    "Quarterstaff or Spear: Gain 4 Rage on Melee Hit, -10 to Maximum Rage"
+   ],
+   "bonded": [
+    "Quarterstaff or Spear: rage effect +% [10]"
+   ],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "[DNT-Unused] Rune of Wild Ferocity",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/EarlyMythicRune14.webp",
+   "lines": [],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "[DNT-Unused] Rune of Partnership",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/EarlyMythicRune15.webp",
+   "lines": [],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "[DNT-Unused] Rune of Reverberation",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/EarlyMythicRune16.webp",
+   "lines": [],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "[DNT-Unused] Rune of Vital Flame",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/EarlyMythicRune17.webp",
+   "lines": [],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "[DNT-Unused] Rune of Confrontation",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/EarlyMythicRune18.webp",
+   "lines": [],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "[DNT-Unused] Rune of Chance",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/EarlyMythicRune19.webp",
+   "lines": [],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "[DNT-Unused] Rune of Confidence",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/EarlyMythicRune12.webp",
+   "lines": [],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "[DNT-Unused] Rune of Duplication",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/EarlyMythicRune16.webp",
+   "lines": [],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Serle's Triumph",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/GameWarpRune2.webp",
+   "lines": [
+    "All Equipment: +1 Suffix Modifier allowed, local maximum mods allowed + [1]"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Cadigan's Epiphany",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/GameWarpRune3.webp",
+   "lines": [
+    "Gloves: Destroys all Augment Sockets on the item to create a Jewel Socket"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Astrid's Creativity",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/GameWarpRune1.webp",
+   "lines": [
+    "All Equipment: Can have 1 additional Crafted Modifiers"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Uhtred's Sidereus",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/GameWarpRuneTime.webp",
+   "lines": [
+    "Boots: Can roll Chronomancy modifiers"
+   ],
+   "bonded": [
+    "Boots: 10% increased Cooldown Recovery Rate"
+   ],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Kolr's Hunt",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/GameWarpRuneDex.webp",
+   "lines": [
+    "Gloves: Can roll Marksman modifiers"
+   ],
+   "bonded": [
+    "Gloves: 20% increased Projectile Damage"
+   ],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Vorana's Carnage",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/GameWarpRunePhysical.webp",
+   "lines": [
+    "Helmets: Can roll Berserking modifiers"
+   ],
+   "bonded": [
+    "Helmets: Gain 2 Rage on Melee Hit"
+   ],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Thrud's Might",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/GameWarpRuneFire.webp",
+   "lines": [
+    "Weapon: Can roll Destruction modifiers"
+   ],
+   "bonded": [
+    "Weapon: +5% to all Elemental Resistances"
+   ],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Medved's Tending",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/GameWarpRuneCold.webp",
+   "lines": [
+    "Body Armours: Can roll Soul modifiers"
+   ],
+   "bonded": [
+    "Body Armours: 3% increased maximum Life, 3% increased maximum Mana"
+   ],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Katla's Gloom",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/GameWarpRuneChaos.webp",
+   "lines": [
+    "Gloves: Can roll Decay modifiers"
+   ],
+   "bonded": [
+    "Gloves: 25% reduced Effect of Non-Damaging Ailments on you"
+   ],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Aldur's Legacy",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/GameWarpRuneUnique.webp",
+   "lines": [
+    "All Equipment: When socketed into a Unique Kalguuran or Ezomyte item, destroys the item to create a Rune imbued with that item's power"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  }
+ ],
+ "soulcore": [
+  {
+   "name": "Hayoxi's Soul Core of Heatproofing",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/SoulCores/NewSoulCoreIce.webp",
+   "lines": [
+    "Helmets: +40% of Armour also applies to Cold Damage"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Zalatl's Soul Core of Insulation",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/SoulCores/NewSoulCoreLightning.webp",
+   "lines": [
+    "Boots: +40% of Armour also applies to Lightning Damage"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Topotante's Soul Core of Dampening",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/SoulCores/NewSoulCoreFire.webp",
+   "lines": [
+    "Gloves: +40% of Armour also applies to Fire Damage"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Atmohua's Soul Core of Retreat",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/SoulCores/NewSoulCoreEnergyShield.webp",
+   "lines": [
+    "Body Armours: 40% increased Energy Shield from Equipped Focus",
+    "Foci: 30% increased Energy Shield from Equipped Body Armour"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Quipolatl's Soul Core of Flow",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/SoulCores/NewSoulCoreTimeCooldown.webp",
+   "lines": [
+    "Helmets: 8% increased Skill Effect Duration, 8% increased Cooldown Recovery Rate"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Tzamoto's Soul Core of Ferocity",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/SoulCores/NewSoulCoreRage.webp",
+   "lines": [
+    "Helmets: +4 to Maximum Rage"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Uromoti's Soul Core of Attenuation",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/SoulCores/NewSoulCoreCurses2.webp",
+   "lines": [
+    "Boots: 20% increased Curse Duration, 20% increased Poison Duration"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Opiloti's Soul Core of Assault",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/SoulCores/NewSoulCoreFrenzyCharge.webp",
+   "lines": [
+    "Martial Weapon: 50% chance when you gain a Frenzy Charge to gain an additional Frenzy Charge",
+    "Wand or Staff: 50% chance when you gain a Frenzy Charge to gain an additional Frenzy Charge"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Guatelitzi's Soul Core of Endurance",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/SoulCores/NewSoulCoreEnduranceCharge.webp",
+   "lines": [
+    "Martial Weapon: 50% chance when you gain an Endurance Charge to gain an additional Endurance Charge",
+    "Wand or Staff: 50% chance when you gain an Endurance Charge to gain an additional Endurance Charge"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Xopec's Soul Core of Power",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/SoulCores/NewSoulCorePowerCharge.webp",
+   "lines": [
+    "Martial Weapon: 50% chance when you gain a Power Charge to gain an additional Power Charge",
+    "Wand or Staff: 50% chance when you gain a Power Charge to gain an additional Power Charge"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Estazunti's Soul Core of Convalescence",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/SoulCores/NewSoulCoreTimeSlow.webp",
+   "lines": [
+    "Boots: 15% increased speed of Recoup Effects",
+    "Helmets: 10% of Damage taken Recouped as Life"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Tacati's Soul Core of Affliction",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/SoulCores/NewSoulCoreChaos1.webp",
+   "lines": [
+    "Helmets: Enemies you Curse have -5% to Chaos Resistance"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Cholotl's Soul Core of War",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/SoulCores/NewSoulCoreProjectile.webp",
+   "lines": [
+    "Bows: Projectiles have 20% chance to Chain an additional time from terrain"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Citaqualotl's Soul Core of Foulness",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/SoulCores/NewSoulCoreChaos2.webp",
+   "lines": [
+    "Martial Weapon: Adds 19 to 29 Chaos damage"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Xipocado's Soul Core of Dominion",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/SoulCores/NewSoulCoreMinion.webp",
+   "lines": [
+    "Wand or Staff: Minions deal 40% increased Damage with Command Skills",
+    "Sceptres: Minions deal 40% increased Damage with Command Skills"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Jiquani's Soul Core of Automation",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/SoulCores/RareSoulCoreTotems.webp",
+   "lines": [
+    "Weapon: +1 to Level of all Totem Skill Gems"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Jiquani's Soul Core of Malediction",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/SoulCores/RareSoulCoreCurses.webp",
+   "lines": [
+    "Weapon: +1 to Level of all Curse Skills"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Jiquani's Soul Core of Targeting",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/SoulCores/RareSoulCoreMarks.webp",
+   "lines": [
+    "Weapon: +1 to Level of all Mark Skills"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Jiquani's Soul Core of Rallying",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/SoulCores/RareSoulCoreWarcries.webp",
+   "lines": [
+    "Weapon: +1 to Level of all Warcry Skill Gems"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Jiquani's Soul Core of Radiance",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/SoulCores/RareSoulCoreHeralds.webp",
+   "lines": [
+    "Weapon: +1 to Level of all Herald Skill Gems"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Jiquani's Soul Core of Severing",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/SoulCores/RareSoulCoreStrikes.webp",
+   "lines": [
+    "Weapon: +1 to Level of all Strike Skill Gems"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Jiquani's Soul Core of Rippling",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/SoulCores/RareSoulCoreNovas.webp",
+   "lines": [
+    "Weapon: +1 to Level of all Nova Skill Gems"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Jiquani's Soul Core of Quaking",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/SoulCores/RareSoulCoreSlams.webp",
+   "lines": [
+    "Weapon: +1 to Level of all Slam Skill Gems"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Jiquani's Soul Core of Munitions",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/SoulCores/RareSoulCoreGrenades.webp",
+   "lines": [
+    "Weapon: +1 to Level of all Grenade Skill Gems"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Jiquani's Soul Core of Snares",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/SoulCores/RareSoulCoreHazards.webp",
+   "lines": [
+    "Weapon: +1 to Level of all Hazard Skill Gems"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Jiquani's Soul Core of Abundance",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/SoulCores/RareSoulCorePlants.webp",
+   "lines": [
+    "Weapon: +1 to Level of all Plant Skill Gems"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Jiquani's Soul Core of Squalls",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/SoulCores/RareSoulCoreWind.webp",
+   "lines": [
+    "Weapon: +1 to Level of all Wind Skill Gems"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Jiquani's Soul Core of Thundering",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/SoulCores/RareSoulCoreStorms.webp",
+   "lines": [
+    "Weapon: +1 to Level of all Storm Skill Gems"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Atziri's Soul Core of Devotion",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/SoulCores/SoulCoreSpecialHelmet.webp",
+   "lines": [
+    "Helmets: 1% increased Spirit for each Corrupted Item Equipped, Corrupting will always result in change"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Atziri's Soul Core of Vitality",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/SoulCores/SoulCoreSpecialBodyArmour.webp",
+   "lines": [
+    "Body Armours: 1% increased Maximum Life for each Corrupted Item Equipped, Corrupting will always result in change"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Atziri's Soul Core of Alacrity",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/SoulCores/SoulCoreSpecialGloves.webp",
+   "lines": [
+    "Gloves: 1% increased Skill Speed for each Corrupted Item Equipped, Corrupting will always result in change"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Atziri's Soul Core of Inoculation",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/SoulCores/SoulCoreSpecialBoots.webp",
+   "lines": [
+    "Boots: +2% to Chaos Resistance for each Corrupted Item Equipped, Corrupting will always result in change"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Soul Core of Vizoma",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/SoulCores/GreaterSoulCoreVision.webp",
+   "lines": [
+    "Martial Weapon: +150 to Accuracy Rating",
+    "Wand or Staff: 30% increased Critical Hit Chance for Spells"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Soul Core of Tacati",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/SoulCores/GreaterSoulCoreChaos.webp",
+   "lines": [
+    "Martial Weapon: 25% increased Magnitude of Poison you inflict",
+    "Armour: +13% to Chaos Resistance"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Soul Core of Opiloti",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/SoulCores/GreaterSoulCorePhysical.webp",
+   "lines": [
+    "Martial Weapon: 40% increased Magnitude of Bleeding you inflict",
+    "Helmets: 25% increased Pin duration"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Soul Core of Jiquani",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/SoulCores/GreaterSoulCoreLife.webp",
+   "lines": [
+    "Martial Weapon: Recover 5% of maximum Life on Kill",
+    "Body Armours: 5% increased maximum Life"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Soul Core of Zalatl",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/SoulCores/GreaterSoulCoreMana.webp",
+   "lines": [
+    "Martial Weapon: Recover 4% of maximum Mana on Kill",
+    "Helmets: 5% increased maximum Mana"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Soul Core of Citaqualotl",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/SoulCores/GreaterSoulCoreElementalResist.webp",
+   "lines": [
+    "Martial Weapon: 40% increased Elemental Damage with Attacks",
+    "Armour: +6% to all Elemental Resistances"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Soul Core of Puhuarte",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/SoulCores/GreaterSoulCoreFire.webp",
+   "lines": [
+    "Martial Weapon: 40% increased Ignite Magnitude",
+    "Gloves: +2% to Maximum Fire Resistance"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Soul Core of Tzamoto",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/SoulCores/GreaterSoulCoreCold.webp",
+   "lines": [
+    "Martial Weapon: 60% increased Freeze Buildup",
+    "Helmets: +2% to Maximum Cold Resistance"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Soul Core of Xopec",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/SoulCores/GreaterSoulCoreLightning.webp",
+   "lines": [
+    "Martial Weapon: 25% increased Magnitude of Shock you inflict",
+    "Boots: +2% to Maximum Lightning Resistance"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Soul Core of Azcapa",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/SoulCores/GreaterSoulCoreWealthRarity.webp",
+   "lines": [
+    "Martial Weapon: +15 to Spirit",
+    "Gloves: 10% increased Quantity of Gold Dropped by Slain Enemies"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Soul Core of Topotante",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/SoulCores/GreaterSoulCoreTriElement.webp",
+   "lines": [
+    "Martial Weapon: Attacks with this Weapon Penetrate 25% Elemental Resistances",
+    "Boots: 25% reduced Effect of Non-Damaging Ailments on you"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Soul Core of Quipolatl",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/SoulCores/GreaterSoulCoreSpeed.webp",
+   "lines": [
+    "Martial Weapon: 5% increased Attack Speed",
+    "Boots: 15% reduced Slowing Potency of Debuffs on You"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Soul Core of Ticaba",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/SoulCores/GreaterSoulCoreCrit.webp",
+   "lines": [
+    "Martial Weapon: +5% to Critical Damage Bonus",
+    "Body Armours: Hits against you have 50% reduced Critical Damage Bonus",
+    "Shields and Bucklers: Hits against you have 50% reduced Critical Damage Bonus"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Soul Core of Atmohua",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/SoulCores/GreaterSoulCoreStrength.webp",
+   "lines": [
+    "Martial Weapon: Convert 40% of Requirements to Strength",
+    "Armour: Convert 40% of Requirements to Strength"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Soul Core of Cholotl",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/SoulCores/GreaterSoulCoreDex.webp",
+   "lines": [
+    "Martial Weapon: Convert 40% of Requirements to Dexterity",
+    "Armour: Convert 40% of Requirements to Dexterity"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Soul Core of Zantipi",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/SoulCores/GreaterSoulCoreint.webp",
+   "lines": [
+    "Martial Weapon: Convert 40% of Requirements to Intelligence",
+    "Armour: Convert 40% of Requirements to Intelligence"
+   ],
+   "bonded": [],
+   "stack": "1 / 10"
+  }
+ ],
+ "idol": [
+  {
+   "name": "Idol of Sirrius",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/TormentedSpiritSocketables/AzmeriSocketableWolfSpecial.webp",
+   "lines": [
+    "Gloves: 8% increased Attack Speed",
+    "Sceptres: Allies in your Presence have 8% increased Movement Speed"
+   ],
+   "bonded": [
+    "Gloves: 20% reduced Slowing Potency of Debuffs on You",
+    "Sceptres: 4% increased Movement Speed"
+   ],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Idol of Thruldana",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/TormentedSpiritSocketables/AzmeriSocketableSnakeSpecial.webp",
+   "lines": [
+    "Martial Weapon: 25% reduced Poison Duration, Targets can be affected by +1 of your Poisons at the same time",
+    "Sceptres: Allies in your Presence deal 13 to 27 added Attack Chaos Damage"
+   ],
+   "bonded": [
+    "Martial Weapon: Gain 13% of Physical Damage as extra Chaos Damage",
+    "Sceptres: 15% increased Withered Magnitude"
+   ],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Idol of Grold",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/TormentedSpiritSocketables/AzmeriSocketableBearSpecial.webp",
+   "lines": [
+    "Boots: 50% increased total Power counted by Warcries",
+    "Sceptres: 15% increased Damage per each different Companion in your Presence"
+   ],
+   "bonded": [
+    "Boots: 30% increased Glory generation",
+    "Sceptres: 15% increased Reservation Efficiency of Companion Skills"
+   ],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Idol of Eeshta",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/TormentedSpiritSocketables/AzmeriSocketableOwlSpecial.webp",
+   "lines": [
+    "Helmets: 15% increased Cost Efficiency",
+    "Sceptres: 15% increased Mana Recovery rate while your Companion is in your Presence"
+   ],
+   "bonded": [
+    "Helmets: Meta Skills have 15% increased Reservation Efficiency",
+    "Sceptres: 8% increased Life Recovery Rate while your Companion is in your Presence"
+   ],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Idol of Egrin",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/TormentedSpiritSocketables/AzmeriSocketableCatSpecial.webp",
+   "lines": [
+    "Helmets: Enemies you Curse take 6% increased Damage",
+    "Sceptres: 20% increased Curse Duration"
+   ],
+   "bonded": [
+    "Helmets: 20% increased Area of Effect of Curses",
+    "Sceptres: Curse zones erupt after 20% reduced delay"
+   ],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Idol of Maxarius",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/TormentedSpiritSocketables/AzmeriSocketableStagSpecial.webp",
+   "lines": [
+    "Body Armours: +1 Charm Slots",
+    "Sceptres: Flasks gain 0.2 charges per Second"
+   ],
+   "bonded": [
+    "Body Armours: Storm Skills have +1 to Limit",
+    "Sceptres: 20% increased Life and Mana Recovery from Flasks"
+   ],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Idol of Ralakesh",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/TormentedSpiritSocketables/AzmeriSocketableMonkeySpecial.webp",
+   "lines": [
+    "Helmets: 8% increased Reservation Efficiency of Minion Skills",
+    "Sceptres: 40% increased Armour, Evasion and Energy Shield while your Companion is in your Presence"
+   ],
+   "bonded": [
+    "Helmets: Minions Revive 8% faster",
+    "Sceptres: Companions have 25% increased maximum Life"
+   ],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Idol of Greust",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/TormentedSpiritSocketables/IdolofGreust.webp",
+   "lines": [
+    "Shields: +25% of Armour also applies to Elemental Damage",
+    "Bucklers: Gain Deflection Rating equal to 20% of Evasion Rating",
+    "Sceptres: Companions deal 10% more Damage for each different type of dead Companion you have"
+   ],
+   "bonded": [
+    "Shields: 12% increased Damage for each type of Elemental Ailment on Enemy",
+    "Bucklers: 12% increased Damage for each type of Elemental Ailment on Enemy",
+    "Sceptres: Recover 3% of maximum Life when one of your Minions is Revived"
+   ],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Idol of Yeena",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/TormentedSpiritSocketables/IdolofYeena.webp",
+   "lines": [
+    "Boots: 30% increased Skill Effect Duration with Plant Skills",
+    "Sceptres: Plants have a 25% chance to immediately Overgrow when they enter your Presence for the first time"
+   ],
+   "bonded": [
+    "Boots: Plants have a 25% chance to immediately Overgrow when they enter your Presence for the first time",
+    "Sceptres: 30% increased Skill Effect Duration with Plant Skills"
+   ],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Idol of Eramir",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/TormentedSpiritSocketables/IdolofEramir.webp",
+   "lines": [
+    "Body Armours: Skills have 10% chance to not remove Charges but still count as consuming them",
+    "Sceptres: Allies in your Presence share Charges with you"
+   ],
+   "bonded": [
+    "Body Armours: 15% chance for Charms you use to not consume Charges",
+    "Sceptres: 25% increased Endurance, Frenzy and Power Charge Duration"
+   ],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Idol of Oak",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/TormentedSpiritSocketables/IdolofOak.webp",
+   "lines": [
+    "Boots: 15% chance when you gain an Endurance Charge to gain an additional Endurance Charge",
+    "Sceptres: If you would gain an Endurance Charge, Allies in your Presence gain that Charge instead"
+   ],
+   "bonded": [
+    "Boots: +1 to Maximum Endurance Charges",
+    "Sceptres: 40% increased Armour if you've consumed an Endurance Charge Recently"
+   ],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Idol of Alira",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/TormentedSpiritSocketables/IdoloAlira.webp",
+   "lines": [
+    "Helmets: 15% chance when you gain a Power Charge to gain an additional Power Charge",
+    "Sceptres: If you would gain a Power Charge, Allies in your Presence gain that Charge instead"
+   ],
+   "bonded": [
+    "Helmets: +1 to Maximum Power Charges",
+    "Sceptres: 40% increased maximum Energy Shield if you've consumed a Power Charge Recently"
+   ],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Idol of Kraityn",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/TormentedSpiritSocketables/IdoloKraityn.webp",
+   "lines": [
+    "Gloves: 15% chance when you gain a Frenzy Charge to gain an additional Frenzy Charge",
+    "Sceptres: If you would gain a Frenzy Charge, Allies in your Presence gain that Charge instead"
+   ],
+   "bonded": [
+    "Gloves: +1 to Maximum Frenzy Charges",
+    "Sceptres: 40% increased Evasion Rating if you've consumed a Frenzy Charge Recently"
+   ],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Idol of Silk",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/TormentedSpiritSocketables/IdolofSilk.webp",
+   "lines": [
+    "Shields: 15% increased Block chance while your Companion is in your Presence",
+    "Bucklers: companions gain onslaught when you parry [1]",
+    "Sceptres: Companions in your Presence gain 1 Rage on hit"
+   ],
+   "bonded": [
+    "Shields: +3% to maximum Block chance",
+    "Bucklers: 30% increased Parry Range",
+    "Sceptres: Companions have 30% increased Area of Effect"
+   ],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Idol of the Sycophant",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/TormentedSpiritSocketables/RitualCorruptedIdol1.webp",
+   "lines": [
+    "Martial Weapon, Wand or Staff: -20% to all Elemental Resistances, Gain 20% of Damage as Extra Damage of a random Element",
+    "Sceptres: Companions in your Presence have -20% to all Elemental Resistances, Companions in your Presence Gain 20% of Damage as Extra Damage of a random Element"
+   ],
+   "bonded": [
+    "Martial Weapon, Wand or Staff: -20% to Chaos Resistance, Gain 20% of Damage as Extra Chaos Damage",
+    "Sceptres: Allies in your Presence Gain 20% of Damage as Extra Chaos Damage, Companions in your Presence have -20% to Chaos Resistance"
+   ],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Idol of the Martyr",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/TormentedSpiritSocketables/RitualCorruptedIdol2.webp",
+   "lines": [
+    "Martial Weapon, Wand or Staff: 25% reduced Spirit, Meta Skills gain 40% increased Energy",
+    "Sceptres: 40% reduced Presence Area of Effect, Aura Skills have 25% increased Magnitudes"
+   ],
+   "bonded": [
+    "Martial Weapon, Wand or Staff: Invocated skills have 25% increased Maximum Energy, Meta Skills have 25% reduced Reservation Efficiency",
+    "Sceptres: Allies in your Presence Regenerate 3% of your Maximum Life per second, 25% reduced Life Regeneration rate"
+   ],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Idol of the Pharisee",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/TormentedSpiritSocketables/RitualCorruptedIdol3.webp",
+   "lines": [
+    "Martial Weapon, Wand or Staff: 30% reduced maximum Mana, Gain 2% of Damage as Extra Physical Damage per ten percent missing Mana",
+    "Sceptres: 30% reduced Mana Cost Efficiency of Command Skills, Minions deal 60% increased Damage with Command Skills"
+   ],
+   "bonded": [
+    "Martial Weapon, Wand or Staff: 30% reduced Mana Cost Efficiency, 12% increased Skill Speed while on Low Mana",
+    "Sceptres: 25% reduced Reservation Efficiency of Minion Skills, Temporary Minion Skills have +2 to Limit of Minions summoned"
+   ],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Panther Idol",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/TormentedSpiritSocketables/AzmeriSocketablePanther.webp",
+   "lines": [
+    "Body Armours: +10% of Armour also applies to Chaos Damage",
+    "Sceptres: Minions have +20% to Chaos Resistance"
+   ],
+   "bonded": [
+    "Body Armours: +8% to Chaos Resistance",
+    "Sceptres: Minions have 20% additional Physical Damage Reduction"
+   ],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Hawk Idol",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/TormentedSpiritSocketables/AzmeriSocketableHawk.webp",
+   "lines": [
+    "Body Armours: 10% increased Deflection Rating",
+    "Sceptres: Companions have 12% increased Attack Speed"
+   ],
+   "bonded": [
+    "Body Armours: +12% to Cold Resistance",
+    "Sceptres: 8% increased Attack Speed while your Companion is in your Presence"
+   ],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Stoat Idol",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/TormentedSpiritSocketables/AzmeriSocketableStoat.webp",
+   "lines": [
+    "Body Armours: 5% of Damage taken bypasses Energy Shield",
+    "Sceptres: Companions have 25% increased maximum Life"
+   ],
+   "bonded": [
+    "Body Armours: +12% to Lightning Resistance",
+    "Sceptres: 25% increased Damage while your Companion is in your Presence"
+   ],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Snake Idol",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/TormentedSpiritSocketables/AzmeriSocketableSnake.webp",
+   "lines": [
+    "Gloves: 8% increased Curse Magnitudes",
+    "Sceptres: Allies in your Presence have 10% increased Attack Speed"
+   ],
+   "bonded": [
+    "Gloves: Remnants you create have 15% increased effect",
+    "Sceptres: 10% increased Skill Speed while Shapeshifted"
+   ],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Primate Idol",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/TormentedSpiritSocketables/AzmeriSocketableMonkey.webp",
+   "lines": [
+    "Helmets: Minions have 15% increased maximum Life",
+    "Sceptres: Allies in your Presence deal 40% increased Damage"
+   ],
+   "bonded": [
+    "Helmets: Remnants can be collected from 30% further away",
+    "Sceptres: 40% increased Damage while Shapeshifted"
+   ],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Owl Idol",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/TormentedSpiritSocketables/AzmeriSocketableOwl.webp",
+   "lines": [
+    "Foci: 12% increased Cooldown Recovery Rate",
+    "Sceptres: Allies in your Presence have 10% increased Cast Speed"
+   ],
+   "bonded": [
+    "Foci: 20% increased effect of Archon Buffs on you",
+    "Sceptres: 10% increased Skill Speed while Shapeshifted"
+   ],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Cat Idol",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/TormentedSpiritSocketables/AzmeriSocketableCat.webp",
+   "lines": [
+    "Gloves: 25% increased Accuracy Rating",
+    "Sceptres: Allies in your Presence have 14% increased Critical Hit Chance"
+   ],
+   "bonded": [
+    "Gloves: 30% increased Charm Charges gained",
+    "Sceptres: 25% increased Critical Hit Chance while Shapeshifted"
+   ],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Wolf Idol",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/TormentedSpiritSocketables/AzmeriSocketableWolf.webp",
+   "lines": [
+    "Gloves: 15% increased Magnitude of Bleeding you inflict",
+    "Sceptres: Allies in your Presence have 20% increased Critical Damage Bonus"
+   ],
+   "bonded": [
+    "Gloves: 25% reduced Magnitude of Bleeding on You",
+    "Sceptres: 25% increased Critical Hit Chance while Shapeshifted"
+   ],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Stag Idol",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/TormentedSpiritSocketables/AzmeriSocketableStag.webp",
+   "lines": [
+    "Helmets: Projectiles have 15% chance to Fork",
+    "Sceptres: Allies in your Presence deal 1 to 40 added Attack Lightning Damage"
+   ],
+   "bonded": [
+    "Helmets: Projectiles have 25% chance for an additional Projectile when Forking",
+    "Sceptres: 40% increased Attack Damage while Shapeshifted"
+   ],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Boar Idol",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/TormentedSpiritSocketables/AzmeriSocketableBoar.webp",
+   "lines": [
+    "Gloves: Gain 1 Rage on Melee Hit",
+    "Sceptres: Allies in your Presence Regenerate 0.5% of your Maximum Life per second"
+   ],
+   "bonded": [
+    "Gloves: 25% increased Warcry Cooldown Recovery Rate",
+    "Sceptres: 25% increased Life Regeneration rate while Shapeshifted"
+   ],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Bear Idol",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/TormentedSpiritSocketables/AzmeriSocketableBear.webp",
+   "lines": [
+    "Helmets: 10% increased Area of Effect",
+    "Sceptres: Allies in your Presence deal 12 to 18 added Attack Physical Damage"
+   ],
+   "bonded": [
+    "Helmets: 12% increased Reservation Efficiency of Companion Skills",
+    "Sceptres: 40% increased Attack Damage while Shapeshifted"
+   ],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Ox Idol",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/TormentedSpiritSocketables/AzmeriSocketableOx.webp",
+   "lines": [
+    "Shields and Bucklers: 15% increased Block chance",
+    "Sceptres: Allies in your Presence have +12% to all Elemental Resistances"
+   ],
+   "bonded": [
+    "Shields and Bucklers: 15% chance for Damage of Enemies Hitting you to be Unlucky",
+    "Sceptres: +20% of Armour also applies to Elemental Damage while Shapeshifted"
+   ],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Rabbit Idol",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/TormentedSpiritSocketables/AzmeriSocketableRabbit.webp",
+   "lines": [
+    "Body Armours: 12% increased Rarity of Items found",
+    "Sceptres: 15% increased Spirit"
+   ],
+   "bonded": [
+    "Body Armours: 10% increased Quantity of Gold Dropped by Slain Enemies",
+    "Sceptres: Minions have 30% increased Cooldown Recovery Rate for Command Skills"
+   ],
+   "stack": "1 / 10"
+  },
+  {
+   "name": "Fox Idol",
+   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/TormentedSpiritSocketables/AzmeriSocketableFox.webp",
+   "lines": [
+    "Body Armours: Idols socketed in this item gain the benefits of their Bonded modifiers, display additional socketable mods for idols [1]",
+    "Sceptres: 50% increased Presence Area of Effect"
+   ],
+   "bonded": [
+    "Body Armours: +5% to Quality of all Skills",
+    "Sceptres: Minions have 30% increased Area of Effect"
+   ],
+   "stack": "1 / 10"
+  }
+ ]
+}

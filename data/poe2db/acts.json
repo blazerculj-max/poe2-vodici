@@ -1,0 +1,1960 @@
+[
+ {
+  "act": 1,
+  "areas": [
+   {
+    "name": "The Riverbank",
+    "level": 1,
+    "info": [
+     "The Bloated Miller",
+     "The Bloated Miller"
+    ],
+    "rewards": [],
+    "bosses": [
+     "The Bloated Miller",
+     "The Bloated Miller"
+    ],
+    "monsters": ""
+   },
+   {
+    "name": "Clearfell Encampment",
+    "level": 15,
+    "info": [],
+    "rewards": [],
+    "bosses": [],
+    "monsters": ""
+   },
+   {
+    "name": "Clearfell",
+    "level": 2,
+    "info": [
+     "Beira of the Rotten Pack · Vile Hag",
+     "Beira of the Rotten Pack (+10% to Cold Resistance",
+     "1 Broken Boss Faces",
+     ")",
+     "Mysterious Campsite"
+    ],
+    "rewards": [
+     "+10% to Cold Resistance | 1 Broken Boss Faces"
+    ],
+    "bosses": [
+     "1 Broken Boss Faces",
+     "Mysterious Campsite"
+    ],
+    "monsters": "Beira of the Rotten Pack · Vile Hag"
+   },
+   {
+    "name": "Mud Burrow",
+    "level": 3,
+    "info": [
+     "The Devourer",
+     "The Devourer"
+    ],
+    "rewards": [],
+    "bosses": [
+     "The Devourer",
+     "The Devourer"
+    ],
+    "monsters": ""
+   },
+   {
+    "name": "The Grelwood",
+    "level": 4,
+    "info": [
+     "The Brambleghast · Werewolf Prowler",
+     "The Brambleghast",
+     "The Tree of Souls",
+     "Witch Hut",
+     "Areagne, Forgotten Witch"
+    ],
+    "rewards": [],
+    "bosses": [
+     "The Brambleghast",
+     "The Tree of Souls",
+     "Witch Hut"
+    ],
+    "monsters": "The Brambleghast · Werewolf Prowler"
+   },
+   {
+    "name": "Lost Catacombs",
+    "level": 12,
+    "info": [
+     "Priest of the Chalice · Runed Knight · Unearthed Runecaster · Fungal Proliferator · Fungal Artillery",
+     "The Starlit Rite"
+    ],
+    "rewards": [],
+    "bosses": [
+     "The Starlit Rite"
+    ],
+    "monsters": "Priest of the Chalice · Runed Knight · Unearthed Runecaster · Fungal Proliferator · Fungal Artillery"
+   },
+   {
+    "name": "The Red Vale",
+    "level": 5,
+    "info": [
+     "The Rust King",
+     "The Rust King"
+    ],
+    "rewards": [],
+    "bosses": [
+     "The Rust King",
+     "The Rust King"
+    ],
+    "monsters": ""
+   },
+   {
+    "name": "The Grim Tangle",
+    "level": 6,
+    "info": [
+     "The Rotten Druid · Fungal Proliferator · Fungal Artillery",
+     "Ervig, the Rotten Druid",
+     "Decrepit Runestones"
+    ],
+    "rewards": [],
+    "bosses": [
+     "Ervig, the Rotten Druid",
+     "Decrepit Runestones"
+    ],
+    "monsters": "The Rotten Druid · Fungal Proliferator · Fungal Artillery"
+   },
+   {
+    "name": "Cemetery of the Eternals",
+    "level": 7,
+    "info": [
+     "Lachlann of Endless Lament · Burdened Wretch · Undertaker",
+     "Lachlann of Endless Lament",
+     "Ancient Ruin"
+    ],
+    "rewards": [],
+    "bosses": [
+     "Lachlann of Endless Lament",
+     "Ancient Ruin"
+    ],
+    "monsters": "Lachlann of Endless Lament · Burdened Wretch · Undertaker"
+   },
+   {
+    "name": "Mausoleum of the Praetor",
+    "level": 8,
+    "info": [
+     "Draven, the Eternal Praetor · Lightning Wraith · Eternal Knight · Courtesan · Ghoul Commander",
+     "Draven, the Eternal Praetor",
+     "Forgotten Riches"
+    ],
+    "rewards": [],
+    "bosses": [
+     "Draven, the Eternal Praetor",
+     "Forgotten Riches"
+    ],
+    "monsters": "Draven, the Eternal Praetor · Lightning Wraith · Eternal Knight · Courtesan · Ghoul Commander"
+   },
+   {
+    "name": "Tomb of the Consort",
+    "level": 8,
+    "info": [
+     "Asinia, the Praetor's Consort · Eternal Knight · Dread Servant",
+     "Asinia, the Praetor's Consort",
+     "Embattled Trove"
+    ],
+    "rewards": [],
+    "bosses": [
+     "Asinia, the Praetor's Consort",
+     "Embattled Trove"
+    ],
+    "monsters": "Asinia, the Praetor's Consort · Eternal Knight · Dread Servant"
+   },
+   {
+    "name": "Root Hollow",
+    "level": 15,
+    "info": [
+     "The Rotten Druid",
+     "The Hooded One's Request"
+    ],
+    "rewards": [],
+    "bosses": [
+     "The Rotten Druid",
+     "The Hooded One's Request"
+    ],
+    "monsters": ""
+   },
+   {
+    "name": "Hunting Grounds",
+    "level": 10,
+    "info": [
+     "The Crowbell · Venomous Crab Matriarch · Bramble Hulk",
+     "The Crowbell (2 Weapon Set Passive Skill Points",
+     ")",
+     "Ritual Altar",
+     "Dryadic Ritual",
+     "Wild Runestones"
+    ],
+    "rewards": [
+     "2 Weapon Set Passive Skill Points"
+    ],
+    "bosses": [
+     "Ritual Altar",
+     "Dryadic Ritual",
+     "Wild Runestones"
+    ],
+    "monsters": "The Crowbell · Venomous Crab Matriarch · Bramble Hulk"
+   },
+   {
+    "name": "Freythorn",
+    "level": 11,
+    "info": [
+     "Skeleton Spriggan · Cultist Witch · Cultist Archer · Ribrattle",
+     "The King in the Mists (+30 to Spirit",
+     "1 Broken Boss Faces",
+     ")"
+    ],
+    "rewards": [
+     "+30 to Spirit | 1 Broken Boss Faces"
+    ],
+    "bosses": [
+     "1 Broken Boss Faces"
+    ],
+    "monsters": "Skeleton Spriggan · Cultist Witch · Cultist Archer · Ribrattle"
+   },
+   {
+    "name": "Ogham Farmlands",
+    "level": 12,
+    "info": [
+     "Scarecrow Beast",
+     "Una's Hut (2 Weapon Set Passive Skill Points",
+     ")",
+     "Crop Circle",
+     "Bared Runestones"
+    ],
+    "rewards": [
+     "2 Weapon Set Passive Skill Points"
+    ],
+    "bosses": [
+     "Scarecrow Beast",
+     "Crop Circle",
+     "Bared Runestones"
+    ],
+    "monsters": ""
+   },
+   {
+    "name": "Ogham Village",
+    "level": 13,
+    "info": [
+     "The Executioner · Blood Collector · Decrepit Mercenary",
+     "Renly's Workshop",
+     "Blacksmith Chest",
+     "The Executioner"
+    ],
+    "rewards": [],
+    "bosses": [
+     "Renly's Workshop",
+     "Blacksmith Chest",
+     "The Executioner"
+    ],
+    "monsters": "The Executioner · Blood Collector · Decrepit Mercenary"
+   },
+   {
+    "name": "The Manor Ramparts",
+    "level": 14,
+    "info": [
+     "Decrepit Mercenary · Courtesan · Iron Thaumaturgist · Iron Spearman · Iron Guard",
+     "The Gallows"
+    ],
+    "rewards": [],
+    "bosses": [
+     "The Gallows"
+    ],
+    "monsters": "Decrepit Mercenary · Courtesan · Iron Thaumaturgist · Iron Spearman · Iron Guard"
+   },
+   {
+    "name": "Ogham Manor",
+    "level": 15,
+    "info": [
+     "Candlemass, the Living Rite · Count Geonor · Courtesan · Iron Thaumaturgist",
+     "Candlemass, the Living Rite (+20 to maximum Life",
+     "1 Broken Boss Faces",
+     ")",
+     "Count Geonor"
+    ],
+    "rewards": [
+     "+20 to maximum Life | 1 Broken Boss Faces"
+    ],
+    "bosses": [
+     "1 Broken Boss Faces",
+     "Count Geonor"
+    ],
+    "monsters": "Candlemass, the Living Rite · Count Geonor · Courtesan · Iron Thaumaturgist"
+   }
+  ],
+  "quests": [
+   {
+    "name": "Reaching Clearfell",
+    "type": "Normal",
+    "reward": "Uncut Skill Gem (Level 1)"
+   },
+   {
+    "name": "Treacherous Ground",
+    "type": "Optional",
+    "reward": "100 Gold, Uncut Support Gem"
+   },
+   {
+    "name": "Secrets in the Dark",
+    "type": "Normal",
+    "reward": "Runed Spikes"
+   },
+   {
+    "name": "Secrets in the Dark",
+    "type": "Normal"
+   },
+   {
+    "name": "The Mysterious Shade",
+    "type": "Normal"
+   },
+   {
+    "name": "Finding the Forge",
+    "type": "Optional"
+   },
+   {
+    "name": "The Lost Lute",
+    "type": "Optional",
+    "reward": "Book of Specialisation, 2 Passive Skill Points, 2 Passive Respec Points"
+   },
+   {
+    "name": "Sorrow Among Stones",
+    "type": "Normal",
+    "reward": "Uncut Support Gem"
+   },
+   {
+    "name": "Ominous Altars",
+    "type": "Optional",
+    "reward": "Ruby Charm"
+   },
+   {
+    "name": "The Trail of Corruption",
+    "type": "Normal",
+    "reward": "Uncut Skill Gem Level 5"
+   },
+   {
+    "name": "The Mad Wolf of Ogham",
+    "type": "Normal",
+    "reward": "Uncut Support Gem"
+   },
+   {
+    "name": "The Hunt Begins",
+    "type": "Optional"
+   },
+   {
+    "name": "Blank Runes",
+    "type": "Optional",
+    "reward": "Lesser Desert Rune"
+   },
+   {
+    "name": "Cracks in the Earth",
+    "type": "Normal",
+    "reward": "100 Gold, Uncut Support Gem"
+   },
+   {
+    "name": "Ancient Beacons",
+    "type": "Normal"
+   },
+   {
+    "name": "The Runeseeker",
+    "type": "Normal",
+    "reward": "Verisium x30"
+   },
+   {
+    "name": "Grim Portents",
+    "type": "Optional"
+   },
+   {
+    "name": "Grave Tidings",
+    "type": "Optional"
+   }
+  ]
+ },
+ {
+  "act": 2,
+  "areas": [
+   {
+    "name": "Vastiri Outskirts",
+    "level": 16,
+    "info": [
+     "Rathbreaker · Rotting Hulk",
+     "Rathbreaker"
+    ],
+    "rewards": [],
+    "bosses": [
+     "Rathbreaker"
+    ],
+    "monsters": "Rathbreaker · Rotting Hulk"
+   },
+   {
+    "name": "The Ardura Caravan",
+    "level": 32,
+    "info": [],
+    "rewards": [],
+    "bosses": [],
+    "monsters": ""
+   },
+   {
+    "name": "Traitor's Passage",
+    "level": 19,
+    "info": [
+     "Balbala, the Traitor · Quake Golem",
+     "Balbala, the Traitor",
+     "Bell Chest"
+    ],
+    "rewards": [],
+    "bosses": [
+     "Balbala, the Traitor",
+     "Bell Chest"
+    ],
+    "monsters": "Balbala, the Traitor · Quake Golem"
+   },
+   {
+    "name": "The Halani Gates",
+    "level": 20,
+    "info": [
+     "Jamanra, the Risen King",
+     "Forward Command Tents",
+     "Jamanra, the Risen King"
+    ],
+    "rewards": [],
+    "bosses": [
+     "Jamanra, the Risen King",
+     "Forward Command Tents",
+     "Jamanra, the Risen King"
+    ],
+    "monsters": ""
+   },
+   {
+    "name": "The Halani Gates",
+    "level": 20,
+    "info": [],
+    "rewards": [],
+    "bosses": [],
+    "monsters": ""
+   },
+   {
+    "name": "Keth",
+    "level": 21,
+    "info": [
+     "Kabala, Constrictor Queen · Serpent Shaman · Desiccated Lich",
+     "Kabala, Constrictor Queen (2 Weapon Set Passive Skill Points",
+     ")",
+     "Abandoned Shrine",
+     "Emerging Arm"
+    ],
+    "rewards": [
+     "2 Weapon Set Passive Skill Points"
+    ],
+    "bosses": [
+     "Abandoned Shrine",
+     "Emerging Arm"
+    ],
+    "monsters": "Kabala, Constrictor Queen · Serpent Shaman · Desiccated Lich"
+   },
+   {
+    "name": "The Lost City",
+    "level": 22,
+    "info": [
+     "Risen Arbalest · Risen Magi · Adorned Scarab",
+     "The Galleria",
+     "Golden Tomb"
+    ],
+    "rewards": [],
+    "bosses": [
+     "The Galleria",
+     "Golden Tomb"
+    ],
+    "monsters": "Risen Arbalest · Risen Magi · Adorned Scarab"
+   },
+   {
+    "name": "Buried Shrines",
+    "level": 23,
+    "info": [
+     "Azarian, the Forsaken Son · Mar Acolyte · Risen Arbalest",
+     "Azarian, the Forsaken Son",
+     "Guarded Sarcophagus",
+     "Elemental Offering"
+    ],
+    "rewards": [],
+    "bosses": [
+     "Azarian, the Forsaken Son",
+     "Guarded Sarcophagus",
+     "Elemental Offering"
+    ],
+    "monsters": "Azarian, the Forsaken Son · Mar Acolyte · Risen Arbalest"
+   },
+   {
+    "name": "Mastodon Badlands",
+    "level": 21,
+    "info": [
+     "Lost-men Zealot · Lost-men Zealot · Lost-men Necromancer",
+     "Shrine of Bones",
+     "Abyss"
+    ],
+    "rewards": [],
+    "bosses": [
+     "Shrine of Bones",
+     "Abyss"
+    ],
+    "monsters": "Lost-men Zealot · Lost-men Zealot · Lost-men Necromancer"
+   },
+   {
+    "name": "The Bone Pits",
+    "level": 22,
+    "info": [
+     "Ekbab, Ancient Steed · Lost-men Zealot · Lost-men Zealot · Lost-men Necromancer · Sun Clan Scavenger · Drudge Osseodon",
+     "Ekbab, Ancient Steed",
+     "Preserved Witness"
+    ],
+    "rewards": [],
+    "bosses": [
+     "Ekbab, Ancient Steed",
+     "Preserved Witness"
+    ],
+    "monsters": "Ekbab, Ancient Steed · Lost-men Zealot · Lost-men Zealot · Lost-men Necromancer · Sun Clan Scavenger · Drudge Osseodon"
+   },
+   {
+    "name": "Lightless Passage",
+    "level": 22,
+    "info": [
+     "Lost-men Brute"
+    ],
+    "rewards": [],
+    "bosses": [
+     "Lost-men Brute"
+    ],
+    "monsters": ""
+   },
+   {
+    "name": "The Well of Souls",
+    "level": 22,
+    "info": [],
+    "rewards": [],
+    "bosses": [],
+    "monsters": ""
+   },
+   {
+    "name": "Valley of the Titans",
+    "level": 21,
+    "info": [
+     "Desiccated Lich · Quake Golem",
+     "Medallion (30% increased Charm Charges gained",
+     "+1 Charm Slots",
+     "30% increased Charm Effect Duration",
+     "+1 Charm Slots",
+     ")",
+     "Abyss",
+     "Essence"
+    ],
+    "rewards": [
+     "30% increased Charm Charges gained | +1 Charm Slots | 30% increased Charm Effect Duration | +1 Charm Slots"
+    ],
+    "bosses": [
+     "+1 Charm Slots",
+     "30% increased Charm Effect Duration",
+     "+1 Charm Slots"
+    ],
+    "monsters": "Desiccated Lich · Quake Golem"
+   },
+   {
+    "name": "The Titan Grotto",
+    "level": 22,
+    "info": [
+     "Zalmarath, the Colossus",
+     "Titans' Treasure",
+     "The Titan's Fall",
+     "Zalmarath, the Colossus"
+    ],
+    "rewards": [],
+    "bosses": [
+     "Zalmarath, the Colossus",
+     "Titans' Treasure",
+     "The Titan's Fall"
+    ],
+    "monsters": ""
+   },
+   {
+    "name": "Deshar",
+    "level": 28,
+    "info": [
+     "Rasp Scavenger",
+     "Final Letter (2 Weapon Set Passive Skill Points",
+     ")",
+     "Watchful Twins",
+     "The Forgotten Hollow",
+     "Warding Hand"
+    ],
+    "rewards": [
+     "2 Weapon Set Passive Skill Points"
+    ],
+    "bosses": [
+     "Rasp Scavenger",
+     "Watchful Twins",
+     "The Forgotten Hollow"
+    ],
+    "monsters": ""
+   },
+   {
+    "name": "Path of Mourning",
+    "level": 29,
+    "info": [
+     "Risen Tale-woman",
+     "Shifting Vases"
+    ],
+    "rewards": [],
+    "bosses": [
+     "Risen Tale-woman",
+     "Shifting Vases"
+    ],
+    "monsters": ""
+   },
+   {
+    "name": "The Spires of Deshar",
+    "level": 30,
+    "info": [
+     "Tor Gul, the Defiler · Faridun Impaler",
+     "Sisters of Garukhan (+10% to Lightning Resistance",
+     ")",
+     "Tor Gul, the Defiler"
+    ],
+    "rewards": [
+     "+10% to Lightning Resistance"
+    ],
+    "bosses": [
+     "Tor Gul, the Defiler"
+    ],
+    "monsters": "Tor Gul, the Defiler · Faridun Impaler"
+   },
+   {
+    "name": "Mawdun Quarry",
+    "level": 17,
+    "info": [
+     "Plague Harvester",
+     "Tinker's Tools",
+     "Faridun War Cache"
+    ],
+    "rewards": [],
+    "bosses": [
+     "Plague Harvester",
+     "Tinker's Tools",
+     "Faridun War Cache"
+    ],
+    "monsters": ""
+   },
+   {
+    "name": "Mawdun Mine",
+    "level": 18,
+    "info": [
+     "Rudja, the Dread Engineer",
+     "Rudja, Dread Engineer",
+     "Essence"
+    ],
+    "rewards": [],
+    "bosses": [
+     "Rudja, the Dread Engineer",
+     "Rudja, Dread Engineer",
+     "Essence"
+    ],
+    "monsters": ""
+   },
+   {
+    "name": "Dreadnought",
+    "level": 31,
+    "info": [
+     "Jamanra, the Abomination · Faridun Plaguebringer",
+     "Jamanra, the Abomination"
+    ],
+    "rewards": [],
+    "bosses": [
+     "Jamanra, the Abomination"
+    ],
+    "monsters": "Jamanra, the Abomination · Faridun Plaguebringer"
+   },
+   {
+    "name": "Trial of the Sekhemas",
+    "level": 22,
+    "info": [
+     "Trial of Ascendancy"
+    ],
+    "rewards": [],
+    "bosses": [
+     "Trial of Ascendancy"
+    ],
+    "monsters": ""
+   },
+   {
+    "name": "Skull of the Titan",
+    "level": 28,
+    "info": [
+     "Black Scythe Arbalest · Black Scythe Mercenary · Quake Golem",
+     "Ancient Arsenal"
+    ],
+    "rewards": [],
+    "bosses": [
+     "Ancient Arsenal"
+    ],
+    "monsters": "Black Scythe Arbalest · Black Scythe Mercenary · Quake Golem"
+   },
+   {
+    "name": "The Halani Gates",
+    "level": 20,
+    "info": [],
+    "rewards": [],
+    "bosses": [],
+    "monsters": ""
+   }
+  ],
+  "quests": [
+   {
+    "name": "Earning Passage",
+    "type": "Normal",
+    "reward": "200 Gold, Uncut Skill Gem Level 5"
+   },
+   {
+    "name": "The Trail of Corruption",
+    "type": "Normal",
+    "reward": "Uncut Skill Gem Level 7, The Horn of the Vastiri"
+   },
+   {
+    "name": "The City of Seven Waters",
+    "type": "Normal",
+    "reward": "400 Gold, Uncut Support Gem"
+   },
+   {
+    "name": "A Theft of Ivory",
+    "type": "Normal",
+    "reward": "400 Gold, Uncut Support Gem"
+   },
+   {
+    "name": "A Crown of Stone",
+    "type": "Normal",
+    "reward": "400 Gold, Uncut Support Gem"
+   },
+   {
+    "name": "The Forgotten Prisoner",
+    "type": "Normal"
+   },
+   {
+    "name": "Back in the Bottle",
+    "type": "Normal"
+   },
+   {
+    "name": "Tradition's Toll",
+    "type": "Optional",
+    "reward": "Book of Specialisation, 2 Passive Skill Points, 2 Passive Respec Points"
+   },
+   {
+    "name": "Ancient Vows",
+    "type": "Optional"
+   },
+   {
+    "name": "The Well of Souls",
+    "type": "Optional"
+   },
+   {
+    "name": "Ancient Beacons",
+    "type": "Normal"
+   },
+   {
+    "name": "The Runeseeker",
+    "type": "Normal"
+   },
+   {
+    "name": "Desert Omens",
+    "type": "Optional"
+   },
+   {
+    "name": "Ash and Bone",
+    "type": "Optional"
+   }
+  ]
+ },
+ {
+  "act": 3,
+  "areas": [
+   {
+    "name": "Sandswept Marsh",
+    "level": 33,
+    "info": [
+     "Rootdredge · Dredge Fiend · Bloodthief Queen · Orok Shaman",
+     "Rootdredge",
+     "Hanging Tree",
+     "Orok Campfire"
+    ],
+    "rewards": [],
+    "bosses": [
+     "Rootdredge",
+     "Hanging Tree",
+     "Orok Campfire"
+    ],
+    "monsters": "Rootdredge · Dredge Fiend · Bloodthief Queen · Orok Shaman"
+   },
+   {
+    "name": "Ziggurat Encampment",
+    "level": 44,
+    "info": [],
+    "rewards": [],
+    "bosses": [],
+    "monsters": ""
+   },
+   {
+    "name": "Infested Barrens",
+    "level": 35,
+    "info": [
+     "Troubled Camp",
+     "Vaal Beacon"
+    ],
+    "rewards": [],
+    "bosses": [
+     "Troubled Camp",
+     "Vaal Beacon"
+    ],
+    "monsters": ""
+   },
+   {
+    "name": "Mystic Refuge",
+    "level": 35,
+    "info": [
+     "Druid of the Broken Circle · Unearthed Soldier",
+     "Scrying Pool"
+    ],
+    "rewards": [],
+    "bosses": [
+     "Scrying Pool"
+    ],
+    "monsters": "Druid of the Broken Circle · Unearthed Soldier"
+   },
+   {
+    "name": "The Matlan Waterways",
+    "level": 39,
+    "info": [
+     "Azak Shaman · Azak Brute",
+     "Canal Lever",
+     "Narag's Hut",
+     "Vaal Beacon",
+     "Grave Findings"
+    ],
+    "rewards": [],
+    "bosses": [
+     "Canal Lever",
+     "Narag's Hut",
+     "Vaal Beacon"
+    ],
+    "monsters": "Azak Shaman · Azak Brute"
+   },
+   {
+    "name": "Jungle Ruins",
+    "level": 34,
+    "info": [
+     "Mighty Silverfist · Alpha Primate",
+     "Mighty Silverfist (2 Weapon Set Passive Skill Points",
+     ")",
+     "Troubled Camp",
+     "Vaal Beacon",
+     "A Warning"
+    ],
+    "rewards": [
+     "2 Weapon Set Passive Skill Points"
+    ],
+    "bosses": [
+     "Troubled Camp",
+     "Vaal Beacon",
+     "A Warning"
+    ],
+    "monsters": "Mighty Silverfist · Alpha Primate"
+   },
+   {
+    "name": "The Venom Crypts",
+    "level": 35,
+    "info": [
+     "Orok Shaman",
+     "Orok Poison",
+     "Venom Draught (25% increased Stun Threshold",
+     "30% increased Elemental Ailment Threshold",
+     "25% increased Mana Regeneration Rate",
+     ")",
+     "Abyss",
+     "Vaal Beacon",
+     "A Reprieve"
+    ],
+    "rewards": [
+     "25% increased Stun Threshold | 30% increased Elemental Ailment Threshold | 25% increased Mana Regeneration Rate"
+    ],
+    "bosses": [
+     "Orok Shaman",
+     "Orok Poison",
+     "30% increased Elemental Ailment Threshold"
+    ],
+    "monsters": ""
+   },
+   {
+    "name": "Chimeral Wetlands",
+    "level": 36,
+    "info": [
+     "Xyclucian, the Chimera",
+     "Xyclucian, the Chimera",
+     "Ravaged Camp",
+     "Toxic Bloom",
+     "Vaal Beacon"
+    ],
+    "rewards": [],
+    "bosses": [
+     "Xyclucian, the Chimera",
+     "Xyclucian, the Chimera",
+     "Ravaged Camp"
+    ],
+    "monsters": ""
+   },
+   {
+    "name": "Jiquani's Machinarium",
+    "level": 37,
+    "info": [
+     "Blackjaw, the Remnant · Vaal Skeletal Priest · Vaal Skeletal Archer",
+     "Blackjaw, the Remnant (+10% to Fire Resistance",
+     "1 Broken Boss Faces",
+     ")"
+    ],
+    "rewards": [
+     "+10% to Fire Resistance | 1 Broken Boss Faces"
+    ],
+    "bosses": [
+     "1 Broken Boss Faces"
+    ],
+    "monsters": "Blackjaw, the Remnant · Vaal Skeletal Priest · Vaal Skeletal Archer"
+   },
+   {
+    "name": "Jiquani's Sanctum",
+    "level": 38,
+    "info": [
+     "Zicoatl, Warden of the Core · Vaal Skeletal Archer · Vaal Skeletal Priest · Undead Vaal Guard · Undead Vaal Guard",
+     "Zicoatl, Warden of the Core",
+     "Paquate's Mechanism",
+     "Vaal Beacon"
+    ],
+    "rewards": [],
+    "bosses": [
+     "Zicoatl, Warden of the Core",
+     "Paquate's Mechanism",
+     "Vaal Beacon"
+    ],
+    "monsters": "Zicoatl, Warden of the Core · Vaal Skeletal Archer · Vaal Skeletal Priest · Undead Vaal Guard · Undead Vaal Guard"
+   },
+   {
+    "name": "The Azak Bog",
+    "level": 40,
+    "info": [
+     "Ignagduk, the Bog Witch · Azak Brute · Azak Shaman · Azak Mauler · Azak Torchbearer · Azak Stalker",
+     "Ignagduk, the Bog Witch (+30 to Spirit",
+     "1 Broken Boss Faces",
+     ")",
+     "A Travesty"
+    ],
+    "rewards": [
+     "+30 to Spirit | 1 Broken Boss Faces"
+    ],
+    "bosses": [
+     "1 Broken Boss Faces",
+     "A Travesty"
+    ],
+    "monsters": "Ignagduk, the Bog Witch · Azak Brute · Azak Shaman · Azak Mauler · Azak Torchbearer · Azak Stalker"
+   },
+   {
+    "name": "The Drowned City",
+    "level": 40,
+    "info": [
+     "Filthy First-born · River Hag"
+    ],
+    "rewards": [],
+    "bosses": [],
+    "monsters": "Filthy First-born · River Hag"
+   },
+   {
+    "name": "The Molten Vault",
+    "level": 41,
+    "info": [
+     "Mektul, the Forgemaster · Gold-melted Blacksmith · Vaal Embalmed Archer · Vaal Embalmed Bearer · Gold-Melted Sentinel",
+     "Mektul, the Forgemaster",
+     "Molten Flow",
+     "Cooled Bridge",
+     "The Trial of Chaos"
+    ],
+    "rewards": [],
+    "bosses": [
+     "Mektul, the Forgemaster",
+     "Molten Flow",
+     "Cooled Bridge"
+    ],
+    "monsters": "Mektul, the Forgemaster · Gold-melted Blacksmith · Vaal Embalmed Archer · Vaal Embalmed Bearer · Gold-Melted Sentinel"
+   },
+   {
+    "name": "The Temple of Chaos",
+    "level": 38,
+    "info": [
+     "38",
+     "Uxmal, the Beastlord · Chetza, the Feathered Plague · Bahlak, the Sky Seer · The Trialmaster",
+     "Ultimatum"
+    ],
+    "rewards": [],
+    "bosses": [
+     "38",
+     "Ultimatum"
+    ],
+    "monsters": "Uxmal, the Beastlord · Chetza, the Feathered Plague · Bahlak, the Sky Seer · The Trialmaster"
+   },
+   {
+    "name": "Apex of Filth",
+    "level": 41,
+    "info": [
+     "The Queen of Filth · Foul Sage · Pyromushroom Cultivator · Foul Blacksmith · Foul Mauler",
+     "The Queen of Filth",
+     "Bubbling Respite"
+    ],
+    "rewards": [],
+    "bosses": [
+     "The Queen of Filth",
+     "Bubbling Respite"
+    ],
+    "monsters": "The Queen of Filth · Foul Sage · Pyromushroom Cultivator · Foul Blacksmith · Foul Mauler"
+   },
+   {
+    "name": "Temple of Kopec",
+    "level": 42,
+    "info": [
+     "Ketzuli, High Priest of the Sun · Bloodrite Priest",
+     "Ketzuli, High Priest of the Sun"
+    ],
+    "rewards": [],
+    "bosses": [
+     "Ketzuli, High Priest of the Sun"
+    ],
+    "monsters": "Ketzuli, High Priest of the Sun · Bloodrite Priest"
+   },
+   {
+    "name": "Utzaal",
+    "level": 43,
+    "info": [
+     "Viper Napuatzi · Loyal Jaguar · Vaal Overseer · Vaal Goliath",
+     "Viper Napuatzi",
+     "Chaos Statue",
+     "Peculiar Fortunes"
+    ],
+    "rewards": [],
+    "bosses": [
+     "Viper Napuatzi",
+     "Chaos Statue",
+     "Peculiar Fortunes"
+    ],
+    "monsters": "Viper Napuatzi · Loyal Jaguar · Vaal Overseer · Vaal Goliath"
+   },
+   {
+    "name": "Aggorat",
+    "level": 44,
+    "info": [
+     "Vaal Goliath · Bannerbearing Zealot · Vaal Goliath · Vaal Formshifter · Vaal Goliath · Vaal Formshifter · Blood Priest · Blood Priestess",
+     "Blood Sacrifice (2 Weapon Set Passive Skill Points",
+     ")",
+     "Undamaged Core",
+     "Peculiar Fortunes"
+    ],
+    "rewards": [
+     "2 Weapon Set Passive Skill Points"
+    ],
+    "bosses": [
+     "Undamaged Core",
+     "Peculiar Fortunes"
+    ],
+    "monsters": "Vaal Goliath · Bannerbearing Zealot · Vaal Goliath · Vaal Formshifter · Vaal Goliath · Vaal Formshifter · Blood Priest · Blood Priestess"
+   },
+   {
+    "name": "The Black Chambers",
+    "level": 45,
+    "info": [
+     "Doryani, Royal Thaumaturge · Doryani's Triumph · Brutal Transcendent · Surgical Experimentalist · Goliath Transcendent · Shielded Transcendent",
+     "Doryani, Royal Thaumaturge"
+    ],
+    "rewards": [],
+    "bosses": [
+     "Doryani, Royal Thaumaturge"
+    ],
+    "monsters": "Doryani, Royal Thaumaturge · Doryani's Triumph · Brutal Transcendent · Surgical Experimentalist · Goliath Transcendent · Shielded Transcendent"
+   }
+  ],
+  "quests": [
+   {
+    "name": "Legacy of the Vaal",
+    "type": "Normal",
+    "reward": "Waystone (Tier 1)"
+   },
+   {
+    "name": "The Slithering Dead",
+    "type": "Optional",
+    "reward": "Venom Draught of Stone, Artificer's Orb"
+   },
+   {
+    "name": "Treasures of Utzaal",
+    "type": "Optional",
+    "reward": "1000 Gold, Uncut Skill Gem Level 11, Artificer's Orb"
+   },
+   {
+    "name": "Tribal Vengeance",
+    "type": "Optional",
+    "reward": "Thawing Charm"
+   },
+   {
+    "name": "Ancient Beacons",
+    "type": "Normal"
+   },
+   {
+    "name": "The Runeseeker",
+    "type": "Normal"
+   },
+   {
+    "name": "Savage Wilds",
+    "type": "Optional"
+   },
+   {
+    "name": "Blood Offerings",
+    "type": "Optional"
+   }
+  ]
+ },
+ {
+  "act": 4,
+  "areas": [
+   {
+    "name": "Kingsmarch",
+    "level": 53,
+    "info": [],
+    "rewards": [],
+    "bosses": [],
+    "monsters": ""
+   },
+   {
+    "name": "Isle of Kin",
+    "level": 46,
+    "info": [
+     "The Blind Beast · Wardrum Kin · Shaman Kin",
+     "The Blind Beast",
+     "Torn Map Piece",
+     "Doomed Mine",
+     "Beast Pen"
+    ],
+    "rewards": [],
+    "bosses": [
+     "The Blind Beast",
+     "Torn Map Piece",
+     "Doomed Mine"
+    ],
+    "monsters": "The Blind Beast · Wardrum Kin · Shaman Kin"
+   },
+   {
+    "name": "Volcanic Warrens",
+    "level": 47,
+    "info": [
+     "Krutog, Lord of Kin · Wardrum Kin · Shaman Kin",
+     "Krutog, Lord of Kin",
+     "Magma Twins"
+    ],
+    "rewards": [],
+    "bosses": [
+     "Krutog, Lord of Kin",
+     "Magma Twins"
+    ],
+    "monsters": "Krutog, Lord of Kin · Wardrum Kin · Shaman Kin"
+   },
+   {
+    "name": "Kedge Bay",
+    "level": 46,
+    "info": [
+     "Searot Sniper · Bloated Anchorman · Searot Harpooner · Drowned Bearer",
+     "Torn Map Piece"
+    ],
+    "rewards": [],
+    "bosses": [
+     "Torn Map Piece"
+    ],
+    "monsters": "Searot Sniper · Bloated Anchorman · Searot Harpooner · Drowned Bearer"
+   },
+   {
+    "name": "Journey's End",
+    "level": 47,
+    "info": [
+     "Captain Hartlin · Rotting Soulcatcher",
+     "Captain Hartlin"
+    ],
+    "rewards": [],
+    "bosses": [
+     "Captain Hartlin"
+    ],
+    "monsters": "Captain Hartlin · Rotting Soulcatcher"
+   },
+   {
+    "name": "Whakapanu Island",
+    "level": 46,
+    "info": [
+     "Great White One · Quill Crab · Spiked Scuttler",
+     "Great White One",
+     "Dread Crab",
+     "Torn Map Piece"
+    ],
+    "rewards": [],
+    "bosses": [
+     "Great White One",
+     "Dread Crab",
+     "Torn Map Piece"
+    ],
+    "monsters": "Great White One · Quill Crab · Spiked Scuttler"
+   },
+   {
+    "name": "Singing Caverns",
+    "level": 47,
+    "info": [
+     "Diamora, Song of Death · Skittering Jellycrab · Brine Maiden",
+     "Diamora, Song of Death",
+     "Beckoning Clam",
+     "Shoreline Hideout"
+    ],
+    "rewards": [],
+    "bosses": [
+     "Diamora, Song of Death",
+     "Beckoning Clam",
+     "Shoreline Hideout"
+    ],
+    "monsters": "Diamora, Song of Death · Skittering Jellycrab · Brine Maiden"
+   },
+   {
+    "name": "Eye of Hinekora",
+    "level": 46,
+    "info": [
+     "Navali's Rest (5% increased maximum Mana",
+     ")"
+    ],
+    "rewards": [
+     "5% increased maximum Mana"
+    ],
+    "bosses": [],
+    "monsters": ""
+   },
+   {
+    "name": "Halls of the Dead",
+    "level": 47,
+    "info": [
+     "Yama The White · Ancestral Channeler · Ancestral Hornbearer · Ancestral Archer",
+     "Yama The White (2 Weapon Set Passive Skill Points",
+     ")",
+     "Ancestral Tattoos (+5 to Dexterity",
+     "+5% to Lightning Resistance",
+     "+5 to Intelligence",
+     "+5% to Cold Resistance",
+     "+5 to Strength",
+     "+5% to Fire Resistance",
+     ")"
+    ],
+    "rewards": [
+     "2 Weapon Set Passive Skill Points",
+     "+5 to Dexterity | +5% to Lightning Resistance | +5 to Intelligence | +5% to Cold Resistance | +5 to Strength | +5% to Fire Resistance"
+    ],
+    "bosses": [
+     "+5% to Lightning Resistance",
+     "+5 to Intelligence",
+     "+5% to Cold Resistance"
+    ],
+    "monsters": "Yama The White · Ancestral Channeler · Ancestral Hornbearer · Ancestral Archer"
+   },
+   {
+    "name": "Trial of the Ancestors",
+    "level": 51,
+    "info": [],
+    "rewards": [],
+    "bosses": [],
+    "monsters": ""
+   },
+   {
+    "name": "Abandoned Prison",
+    "level": 46,
+    "info": [
+     "Spined Necromancer · Forael, the Soulkeeper · Eaten Rat",
+     "The Armoury",
+     "Forgotten Cells",
+     "Goddess of Justice (30% increased Life Recovery from Flasks",
+     "30% increased Mana Recovery from Flasks",
+     ")"
+    ],
+    "rewards": [
+     "30% increased Life Recovery from Flasks | 30% increased Mana Recovery from Flasks"
+    ],
+    "bosses": [
+     "The Armoury",
+     "Forgotten Cells",
+     "30% increased Mana Recovery from Flasks"
+    ],
+    "monsters": "Spined Necromancer · Forael, the Soulkeeper · Eaten Rat"
+   },
+   {
+    "name": "Solitary Confinement",
+    "level": 47,
+    "info": [
+     "The Prisoner · Pale Abductor",
+     "The Prisoner"
+    ],
+    "rewards": [],
+    "bosses": [
+     "The Prisoner"
+    ],
+    "monsters": "The Prisoner · Pale Abductor"
+   },
+   {
+    "name": "Shrike Island",
+    "level": 46,
+    "info": [
+     "Scourge of the Skies · Goliath Shrike · Vile Vulture",
+     "Scourge of the Skies",
+     "Torn Map Piece"
+    ],
+    "rewards": [],
+    "bosses": [
+     "Scourge of the Skies",
+     "Torn Map Piece"
+    ],
+    "monsters": "Scourge of the Skies · Goliath Shrike · Vile Vulture"
+   },
+   {
+    "name": "Arastas",
+    "level": 52,
+    "info": [],
+    "rewards": [],
+    "bosses": [],
+    "monsters": ""
+   },
+   {
+    "name": "Arastas",
+    "level": 52,
+    "info": [
+     "Torvian, Hand of the Saviour · Twilight Order Priest · Twilight Order Oathsworn · Faithful Warrior · Twilight Order Officer",
+     "Torvian, Hand of the Saviour",
+     "Golden Bells"
+    ],
+    "rewards": [],
+    "bosses": [
+     "Torvian, Hand of the Saviour",
+     "Golden Bells"
+    ],
+    "monsters": "Torvian, Hand of the Saviour · Twilight Order Priest · Twilight Order Oathsworn · Faithful Warrior · Twilight Order Officer"
+   },
+   {
+    "name": "The Excavation",
+    "level": 52,
+    "info": [
+     "Benedictus, First Herald of Utopia · Twilight Order Officer · Twilight Order Oathsworn · Zealous Shockwarden · Zealous Pillarcrusher · Zealous Courser · Zealous Excavator",
+     "Benedictus, First Herald"
+    ],
+    "rewards": [],
+    "bosses": [
+     "Benedictus, First Herald"
+    ],
+    "monsters": "Benedictus, First Herald of Utopia · Twilight Order Officer · Twilight Order Oathsworn · Zealous Shockwarden · Zealous Pillarcrusher · Zealous Courser · Zealous Excavator"
+   },
+   {
+    "name": "Ngakanu",
+    "level": 53,
+    "info": [],
+    "rewards": [],
+    "bosses": [],
+    "monsters": ""
+   },
+   {
+    "name": "Ngakanu",
+    "level": 53,
+    "info": [
+     "Blood-fevered Brew-breather · Blood-fevered Arsonist · Blood-fevered Wisewoman",
+     "Mad Butcher",
+     "Abyss"
+    ],
+    "rewards": [],
+    "bosses": [
+     "Mad Butcher",
+     "Abyss"
+    ],
+    "monsters": "Blood-fevered Brew-breather · Blood-fevered Arsonist · Blood-fevered Wisewoman"
+   },
+   {
+    "name": "Heart of the Tribe",
+    "level": 53,
+    "info": [
+     "Tavakai, the Chieftain · Blood-fevered Brew-breather · Blood-fevered Arsonist · Blood-fevered Plaguespreader · Blood-fevered Wisewoman",
+     "Tavakai, Tukohama Chieftain",
+     "Meeting House"
+    ],
+    "rewards": [],
+    "bosses": [
+     "Tavakai, Tukohama Chieftain",
+     "Meeting House"
+    ],
+    "monsters": "Tavakai, the Chieftain · Blood-fevered Brew-breather · Blood-fevered Arsonist · Blood-fevered Plaguespreader · Blood-fevered Wisewoman"
+   },
+   {
+    "name": "Plunder's Point",
+    "level": 53,
+    "info": [
+     "Remote Station"
+    ],
+    "rewards": [],
+    "bosses": [
+     "Remote Station"
+    ],
+    "monsters": ""
+   }
+  ],
+  "quests": [
+   {
+    "name": "The Search",
+    "type": "Normal",
+    "reward": "Boat Charter"
+   },
+   {
+    "name": "The Blind Beast",
+    "type": "Optional",
+    "reward": "Sulphite Potion, Uncut Skill Gem Level 12"
+   },
+   {
+    "name": "Shrike Island",
+    "type": "Normal",
+    "reward": "Ruby Ring, Uncut Skill Gem Level 12"
+   },
+   {
+    "name": "Land of the Kin",
+    "type": "Normal"
+   },
+   {
+    "name": "Utopia",
+    "type": "Normal"
+   },
+   {
+    "name": "Whakapanu Island",
+    "type": "Optional",
+    "reward": "Uncut Skill Gem Level 12"
+   },
+   {
+    "name": "Abandoned Prison",
+    "type": "Optional",
+    "reward": "Amber Amulet, Uncut Skill Gem Level 12"
+   },
+   {
+    "name": "Tribal Medicine",
+    "type": "Optional",
+    "reward": "Kaom's Lesson"
+   },
+   {
+    "name": "Dark Mists",
+    "type": "Normal",
+    "reward": "Verisium Spikes"
+   },
+   {
+    "name": "Dark Mists",
+    "type": "Normal",
+    "reward": "Mist-shrouded Tome, 7500 Gold, Uncut Skill Gem Level 13"
+   },
+   {
+    "name": "The Runeseeker",
+    "type": "Optional",
+    "reward": "Verisium x300"
+   },
+   {
+    "name": "Trial of the Ancestors",
+    "type": "Optional",
+    "reward": "Tattoo of Hinekora"
+   },
+   {
+    "name": "Greater Blank Runes",
+    "type": "Optional",
+    "reward": "Greater Desert Rune"
+   },
+   {
+    "name": "Tawhoa's Test",
+    "type": "Optional",
+    "reward": "Dexterity Tattoo of Tawhoa"
+   },
+   {
+    "name": "Tasalio's Test",
+    "type": "Optional",
+    "reward": "Intelligence Tattoo of Tasalio"
+   },
+   {
+    "name": "Ngamahu's Test",
+    "type": "Optional",
+    "reward": "Strength Tattoo of Ngamahu"
+   },
+   {
+    "name": "Siren Pearl",
+    "type": "Optional",
+    "reward": "Pearlescent Amulet"
+   },
+   {
+    "name": "Siege of Oriath",
+    "type": "Normal",
+    "reward": "Book of Specialisation"
+   },
+   {
+    "name": "Hostile Takeover",
+    "type": "Optional"
+   },
+   {
+    "name": "Fate of the Vaal",
+    "type": "Normal"
+   },
+   {
+    "name": "Blood in the Water",
+    "type": "Optional"
+   },
+   {
+    "name": "Tidal Omens",
+    "type": "Optional"
+   }
+  ]
+ },
+ {
+  "act": 5,
+  "areas": [],
+  "quests": [
+   {
+    "name": "The Siege of Oriath",
+    "type": "Normal"
+   },
+   {
+    "name": "Infiltrating Oriath",
+    "type": "Normal"
+   },
+   {
+    "name": "Plumbing the Depths",
+    "type": "Optional",
+    "reward": "Scroll of Wisdom"
+   },
+   {
+    "name": "Trarthan Gladiator",
+    "type": "Optional",
+    "reward": "Detailed Mitts"
+   },
+   {
+    "name": "Pinned Down",
+    "type": "Normal",
+    "reward": "Reefsteel Greaves"
+   },
+   {
+    "name": "Pleasure and Pain",
+    "type": "Normal",
+    "reward": "Rogue's Marker x5"
+   },
+   {
+    "name": "No Rest for the Blighted",
+    "type": "Normal",
+    "reward": "[DNT-UNUSED] Blighted Core Bomb"
+   }
+  ]
+ },
+ {
+  "act": 6,
+  "areas": [
+   {
+    "name": "The Refuge",
+    "level": 64,
+    "info": [],
+    "rewards": [],
+    "bosses": [],
+    "monsters": ""
+   },
+   {
+    "name": "Scorched Farmlands",
+    "level": 54,
+    "info": [
+     "Heldra of the Black Pyre · Isolde of the White Shroud · Azak Shaman · Azak Mauler · Azak Torchbearer · Azak Stalker · Scarecrow Beast",
+     "Isolde and Heldra",
+     "Ritual"
+    ],
+    "rewards": [],
+    "bosses": [
+     "Isolde and Heldra",
+     "Ritual"
+    ],
+    "monsters": "Heldra of the Black Pyre · Isolde of the White Shroud · Azak Shaman · Azak Mauler · Azak Torchbearer · Azak Stalker · Scarecrow Beast"
+   },
+   {
+    "name": "Stones of Serle",
+    "level": 54,
+    "info": [
+     "Siora, Blade of the Mists · Werewolf Prowler · Skeleton Spriggan",
+     "Expedition",
+     "Siora, Blade of the Mists",
+     "Abyss"
+    ],
+    "rewards": [],
+    "bosses": [
+     "Expedition",
+     "Siora, Blade of the Mists",
+     "Abyss"
+    ],
+    "monsters": "Siora, Blade of the Mists · Werewolf Prowler · Skeleton Spriggan"
+   },
+   {
+    "name": "The Blackwood",
+    "level": 55,
+    "info": [
+     "Treant Fungalreaver · Forgotten Stag · Treant Foulspawn · Nameless Burrower · Nameless Hulk",
+     "Dark Omens"
+    ],
+    "rewards": [],
+    "bosses": [
+     "Dark Omens"
+    ],
+    "monsters": "Treant Fungalreaver · Forgotten Stag · Treant Foulspawn · Nameless Burrower · Nameless Hulk"
+   },
+   {
+    "name": "Holten",
+    "level": 55,
+    "info": [
+     "Sigbert of the Sullied Oath · Godwin of the Shattered Creed · Burdened Wretch · Eternal Knight · Ghoul Commander",
+     "Sigbert and Godwin",
+     "The Ferryman",
+     "Ritual"
+    ],
+    "rewards": [],
+    "bosses": [
+     "Sigbert and Godwin",
+     "The Ferryman",
+     "Ritual"
+    ],
+    "monsters": "Sigbert of the Sullied Oath · Godwin of the Shattered Creed · Burdened Wretch · Eternal Knight · Ghoul Commander"
+   },
+   {
+    "name": "Wolvenhold",
+    "level": 56,
+    "info": [
+     "Oswin, the Dread Warden · Spined Necromancer · Eaten Rat",
+     "Oswin, the Dread Warden (2 Weapon Set Passive Skill Points",
+     ")",
+     "Ritual"
+    ],
+    "rewards": [
+     "2 Weapon Set Passive Skill Points"
+    ],
+    "bosses": [
+     "Ritual"
+    ],
+    "monsters": "Oswin, the Dread Warden · Spined Necromancer · Eaten Rat"
+   },
+   {
+    "name": "Holten Estate",
+    "level": 56,
+    "info": [
+     "Thane Wulfric · Lady Elswyth · Courtesan · Blood Collector · Iron Thaumaturgist",
+     "Thane Wulfric and Lady Elswyth"
+    ],
+    "rewards": [],
+    "bosses": [
+     "Thane Wulfric and Lady Elswyth"
+    ],
+    "monsters": "Thane Wulfric · Lady Elswyth · Courtesan · Blood Collector · Iron Thaumaturgist"
+   },
+   {
+    "name": "The Khari Bazaar",
+    "level": 64,
+    "info": [],
+    "rewards": [],
+    "bosses": [],
+    "monsters": ""
+   },
+   {
+    "name": "The Khari Crossing",
+    "level": 54,
+    "info": [
+     "Akthi, the Final Sting · Anundr, the Sandworm · Desiccated Lich · Desiccated Lich · Rasp Scavenger",
+     "Akthi and Anundr (2 Weapon Set Passive Skill Points",
+     ")",
+     "Molten Shrine (5% increased maximum Life",
+     ")",
+     "Travelling Merchant",
+     "Ritual"
+    ],
+    "rewards": [
+     "2 Weapon Set Passive Skill Points",
+     "5% increased maximum Life"
+    ],
+    "bosses": [
+     "Travelling Merchant",
+     "Ritual"
+    ],
+    "monsters": "Akthi, the Final Sting · Anundr, the Sandworm · Desiccated Lich · Desiccated Lich · Rasp Scavenger"
+   },
+   {
+    "name": "Pools of Khatal",
+    "level": 55,
+    "info": [
+     "Rotting Hulk · Plague Harvester",
+     "Expedition"
+    ],
+    "rewards": [],
+    "bosses": [
+     "Expedition"
+    ],
+    "monsters": "Rotting Hulk · Plague Harvester"
+   },
+   {
+    "name": "Sel Khari Sanctuary",
+    "level": 55,
+    "info": [
+     "Elzarah, the Cobra Lord · Serpent Shaman · Bewitching Serpent",
+     "Elzarah, the Cobra Lord",
+     "Two Wishes",
+     "Ritual"
+    ],
+    "rewards": [],
+    "bosses": [
+     "Elzarah, the Cobra Lord",
+     "Two Wishes",
+     "Ritual"
+    ],
+    "monsters": "Elzarah, the Cobra Lord · Serpent Shaman · Bewitching Serpent"
+   },
+   {
+    "name": "The Galai Gates",
+    "level": 56,
+    "info": [
+     "Vornas, the Fell Flame · Adorned Scarab · Risen Tale-woman",
+     "Vornas, the Fell Flame",
+     "Abyss",
+     "Ritual"
+    ],
+    "rewards": [],
+    "bosses": [
+     "Vornas, the Fell Flame",
+     "Abyss",
+     "Ritual"
+    ],
+    "monsters": "Vornas, the Fell Flame · Adorned Scarab · Risen Tale-woman"
+   },
+   {
+    "name": "Qimah",
+    "level": 56,
+    "info": [
+     "Mar Acolyte · Risen Arbalest · Lost-men Zealot · Lost-men Zealot · Lost-men Necromancer · Sun Clan Scavenger · Drudge Osseodon · Bloodthief Queen",
+     "The Seven Pillars",
+     "Tabana's Pillar (+5% to all Elemental Resistances",
+     ")",
+     "Orbala's Pillar (3% increased Movement Speed",
+     ")",
+     "Ahkeli's Pillar (15% increased Global Armour, Evasion and Energy Shield",
+     ")",
+     "Galai's Pillar (20% increased Presence Area of Effect",
+     ")",
+     "Halani's Pillar (12% increased Cooldown Recovery Rate",
+     ")",
+     "Kochai's Pillar (+5 to all Attributes",
+     ")",
+     "Alima's Pillar (3% reduced Movement Speed",
+     "5% reduced Attributes",
+     "-5% to all Elemental Resistances",
+     "20% reduced Presence Area of Effect",
+     "5% increased Experience gain",
+     "15% reduced Global Armour, Evasion and Energy Shield",
+     "12% reduced Cooldown Recovery Rate",
+     ")"
+    ],
+    "rewards": [
+     "+5% to all Elemental Resistances",
+     "3% increased Movement Speed",
+     "15% increased Global Armour, Evasion and Energy Shield",
+     "20% increased Presence Area of Effect",
+     "12% increased Cooldown Recovery Rate",
+     "+5 to all Attributes",
+     "3% reduced Movement Speed | 5% reduced Attributes | -5% to all Elemental Resistances | 20% reduced Presence Area of Effect | 5% increased Experience gain | 15% reduced Global Armour, Evasion and Energy Shield | 12% reduced Cooldown Recovery Rate"
+    ],
+    "bosses": [
+     "The Seven Pillars",
+     "5% reduced Attributes",
+     "-5% to all Elemental Resistances"
+    ],
+    "monsters": "Mar Acolyte · Risen Arbalest · Lost-men Zealot · Lost-men Zealot · Lost-men Necromancer · Sun Clan Scavenger · Drudge Osseodon · Bloodthief Queen"
+   },
+   {
+    "name": "Qimah Reservoir",
+    "level": 56,
+    "info": [
+     "Azmadi, the Faridun Prince · Faridun Impaler",
+     "Sacred Well",
+     "Bloodbilge",
+     "Azmadi, the Faridun Prince"
+    ],
+    "rewards": [],
+    "bosses": [
+     "Sacred Well",
+     "Bloodbilge",
+     "Azmadi, the Faridun Prince"
+    ],
+    "monsters": "Azmadi, the Faridun Prince · Faridun Impaler"
+   },
+   {
+    "name": "The Glade",
+    "level": 64,
+    "info": [],
+    "rewards": [],
+    "bosses": [],
+    "monsters": ""
+   },
+   {
+    "name": "Ashen Forest",
+    "level": 54,
+    "info": [
+     "Fungal Proliferator · Fungal Artillery",
+     "Ancient Monument",
+     "Vaal Beacon"
+    ],
+    "rewards": [],
+    "bosses": [
+     "Ancient Monument",
+     "Vaal Beacon"
+    ],
+    "monsters": "Fungal Proliferator · Fungal Artillery"
+   },
+   {
+    "name": "Kriar Village",
+    "level": 54,
+    "info": [
+     "Lythara, the Wayward Spear · Bramble Hulk",
+     "Lythara, the Wayward Spear (",
+     ")",
+     "Roving Wisps",
+     "Abyss",
+     "Vaal Beacon",
+     "Ritual"
+    ],
+    "rewards": [
+     ""
+    ],
+    "bosses": [
+     "Roving Wisps",
+     "Abyss",
+     "Vaal Beacon"
+    ],
+    "monsters": "Lythara, the Wayward Spear · Bramble Hulk"
+   },
+   {
+    "name": "Glacial Tarn",
+    "level": 55,
+    "info": [
+     "Rakkar, the Frozen Talon · Dredge Fiend · River Hag · Pale Abductor · Quill Crab",
+     "Expedition",
+     "Rakkar, the Frozen Talon",
+     "Vaal Beacon",
+     "Ritual"
+    ],
+    "rewards": [],
+    "bosses": [
+     "Expedition",
+     "Rakkar, the Frozen Talon",
+     "Vaal Beacon"
+    ],
+    "monsters": "Rakkar, the Frozen Talon · Dredge Fiend · River Hag · Pale Abductor · Quill Crab"
+   },
+   {
+    "name": "Howling Caves",
+    "level": 55,
+    "info": [
+     "The Abominable Yeti · Brine Maiden",
+     "The Abominable Yeti (2 Weapon Set Passive Skill Points",
+     ")",
+     "Vaal Beacon",
+     "Ritual"
+    ],
+    "rewards": [
+     "2 Weapon Set Passive Skill Points"
+    ],
+    "bosses": [
+     "Vaal Beacon",
+     "Ritual"
+    ],
+    "monsters": "The Abominable Yeti · Brine Maiden"
+   },
+   {
+    "name": "Kriar Peaks",
+    "level": 56,
+    "info": [
+     "Stoneclad Gorilla · Vaal Skeletal Priest · Vaal Skeletal Archer · Undead Vaal Guard · Undead Vaal Guard",
+     "Elder Madox",
+     "Vaal Beacon"
+    ],
+    "rewards": [],
+    "bosses": [
+     "Elder Madox",
+     "Vaal Beacon"
+    ],
+    "monsters": "Stoneclad Gorilla · Vaal Skeletal Priest · Vaal Skeletal Archer · Undead Vaal Guard · Undead Vaal Guard"
+   },
+   {
+    "name": "Etched Ravine",
+    "level": 56,
+    "info": [
+     "Stormgore, the Guardian · Vaal Goliath · Vaal Formshifter · Surgical Experimentalist",
+     "Stormgore, the Guardian",
+     "Vaal Beacon"
+    ],
+    "rewards": [],
+    "bosses": [
+     "Stormgore, the Guardian",
+     "Vaal Beacon"
+    ],
+    "monsters": "Stormgore, the Guardian · Vaal Goliath · Vaal Formshifter · Surgical Experimentalist"
+   },
+   {
+    "name": "The Cuachic Vault",
+    "level": 56,
+    "info": [
+     "Zelina, Blood Priestess · Zolin, Blood Priest · Loyal Jaguar · Vaal Overseer · Vaal Goliath · Vaal Goliath · Vaal Formshifter · Blood Priest · Blood Priestess",
+     "Ancient Treasures",
+     "Zolin and Zelina"
+    ],
+    "rewards": [],
+    "bosses": [
+     "Ancient Treasures",
+     "Zolin and Zelina"
+    ],
+    "monsters": "Zelina, Blood Priestess · Zolin, Blood Priest · Loyal Jaguar · Vaal Overseer · Vaal Goliath · Vaal Goliath · Vaal Formshifter · Blood Priest · Blood Priestess"
+   }
+  ],
+  "quests": [
+   {
+    "name": "Recruit the Ezomytes",
+    "type": "Normal"
+   },
+   {
+    "name": "Recruit the Maraketh",
+    "type": "Normal"
+   },
+   {
+    "name": "Recruit the Vaal",
+    "type": "Normal"
+   },
+   {
+    "name": "Clearing the Way",
+    "type": "Optional",
+    "reward": "Book of Specialisation"
+   },
+   {
+    "name": "Howling Winds",
+    "type": "Optional",
+    "reward": "Book of Specialisation"
+   },
+   {
+    "name": "Shadow Over Ogham",
+    "type": "Optional"
+   },
+   {
+    "name": "Sands of Ruin",
+    "type": "Optional"
+   },
+   {
+    "name": "Death in the Ranges",
+    "type": "Optional"
+   }
+  ]
+ }
+]
