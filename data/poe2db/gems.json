@@ -1,26 +1,5 @@
 [
  {
-  "name": "",
-  "type": "skill",
-  "tier": null,
-  "color": "white",
-  "tags": [],
-  "icon": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/spellcastingminionsupport.webp",
-  "href": "",
-  "hover": "?s=LZ4ujEwczHwfJNxCqLuvvOSwAGxi%2B2qJfEfA4s%3D",
-  "desc": "",
-  "new10": "changed",
-  "v10": {
-   "desc": "",
-   "stats": [],
-   "quality": [],
-   "req": "",
-   "props": [],
-   "icon10": "https://cdn.poe2db.tw/image/art/2dart/skillicons/support/4k/fantheflames.webp"
-  },
-  "sub": ""
- },
- {
   "name": "Abundant Remnants I",
   "type": "skill",
   "tier": null,

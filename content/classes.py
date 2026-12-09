@@ -171,7 +171,7 @@ CLASSES = [
         "desc": "**Nov razred v 1.0.** Duelist se bojuje z meči, preklaplja med stancami (Ready, Blood, Sand), uporablja Parry in Frenzy Charge. "
                 "Skilli: {{g:Cyclone}}, {{g:Perforate}}, {{g:Haemorrhage}}, {{g:Charged Slash}}, {{g:Worldcutter}}, {{g:Rain of Steel}}, {{g:Blade Plunge}}, {{g:Earthrend}}, {{g:Engage}} in drugi. "
                 "Nov keystone **Dance with Death** (Parry) je prestavljen v njegov del drevesa, **Emergency Aid** pa da spremljevalcem tvoje life flaske.",
-        "leveling": "{{g:Slicing Winds}} od levela 1, {{g:Engage}} za Frenzy Charge po Parryju, {{g:Charged Slash}} in {{g:Earthrend}} od levela ~15, {{g:Rending Dash}} za gibanje.",
+        "leveling": "Prvi Uncut gem (lvl 1): {{g:Charged Slash}}, {{g:Sand Scour}} ali {{g:Engage}} (Frenzy Charge po Parryju). Uncut gem lvl 3: {{g:Slicing Winds}} in {{g:Earthrend}}; lvl 5: {{g:Rending Dash}} za gibanje in {{g:Perforate}}; lvl 7: {{g:Cyclone}}.",
         "ascendancies": [
             {"name": "Knight", "new": True, "focus": "Oproda (Squire), bojne zastave, Liberator's Chariot",
              "summary": "Vodja na bojišču: prikliče **Squire** spremljevalca, ki ga opremiš z orožjem in oklepom in uporablja tvoje melee skille. "
@@ -187,8 +187,8 @@ CLASSES = [
                  ("Righteous Bastion", "Dobiš Guard za 4 s v višini 25 % blokirane škode."),
              ]},
             {"name": "Master at Arms", "new": True, "focus": "Mojster vseh orožij (podrobnosti še niso objavljene)",
-             "summary": "Drugi Duelistov ascendancy je naveden v 1.0 patch notes, uradne slike drevesa pa še ni. Po opisu GGG je to mojster tisočerih oblik boja s pravim orožjem za vsak boj. "
-                        "Ko bo drevo znano (najpozneje ob izidu), stran osvežimo.",
+             "summary": "Drugi Duelistov ascendancy. Uradne 1.0 patch notes ga navajajo kot nov ascendancy, a brez podrobnosti, in drevo še ni pokazano; nekateri viri pišejo, da bo prišel šele po izidu. Po opisu GGG je to mojster tisočerih oblik boja s pravim orožjem za vsak boj. "
+                        "Neuraden datamine na poe2db (lahko je napačen) omenja **tretji weapon slot** in **dodaten učinek kvalitete orožja**. Ko bo drevo potrjeno, stran osvežimo.",
              "nodes": []},
         ],
     },
@@ -199,7 +199,7 @@ CLASSES = [
         "tagline": "Nov razred: bodala, pasti, Stealth in sence (Shades).",
         "desc": "**Nov razred v 1.0.** Shadow se skriva v Stealthu, napada iz zasede (Ambush), postavlja pasti in ustvarja sence (Shades), ki ponavljajo njegove napade. "
                 "Darkness je nov vir: Ambush napadi porabijo vso Darkness za več škode. Nov keystone **Embrace the Night** (brez Spirita, Nightguard 100 + 10 na level absorbira škodo).",
-        "leveling": "{{g:Whirling Blades}} in {{g:Viper Strike}} za bodala, {{g:Fire Trap}} in {{g:Detonate}} za pasti, {{g:Shroud}} za Stealth, {{g:Pestilent Volley}} za strup.",
+        "leveling": "Prvi Uncut gem (lvl 1): {{g:Viper Strike}}, {{g:Ethereal Knives}}, {{g:Freezing Trap}} ali {{g:Shroud}} (Stealth). Uncut gem lvl 3: {{g:Pestilent Volley}}; lvl 5: {{g:Fire Trap}}; lvl 7: {{g:Whirling Blades}}; lvl 9: {{g:Detonate}}.",
         "ascendancies": [
             {"name": "Assassin", "new": True, "focus": "Ubijanje elite, nekrotični strup, Killstreak, Stealth",
              "summary": "Morilec, ki se krepi z ubijanjem: **Killstreak** v vsakem območju odklepa bonuse (od 25 do 1000 ubojev), Reaper's Touch omogoča Culling Strike na navadnih pošasteh, "

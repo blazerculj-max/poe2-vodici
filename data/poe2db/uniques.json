@@ -19,6 +19,7 @@
    "[Packleader]"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://web.poecdn.com/protected/image/poe2/announcements/conquerors/items/AlphasHowl.png?key=BZdz8uSuv2cSLcx9Aljo6A&scale=1",
   "hover": "?t=deferred&n=Alpha%27s+Howl&_=841cd095",
   "cls": ""
@@ -45,6 +46,7 @@
    "Bleeding you inflict is Aggravated"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Uniques/ApronOfEmiran.webp",
   "hover": "?t=deferred&n=Apron+of+Emiran&_=9dd6a39f",
   "cls": ""
@@ -70,6 +72,7 @@
    "50% chance to Knock Back Bleeding Enemies with Hits"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://web.poecdn.com/protected/image/poe2/announcements/conquerors/items/Beetlebite.png?key=jOeY_nJmct0gG_iWdblydg&scale=1",
   "hover": "?t=deferred&n=Beetlebite&_=192a71b1",
   "cls": ""
@@ -95,6 +98,7 @@
    "Cold Damage from Hits also Contributes to Flammability and Ignite Magnitudes"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://web.poecdn.com/protected/image/poe2/announcements/conquerors/items/BlueflameBracers.png?key=QbbRWkFbLlrPCgDZh74Q7Q&scale=1",
   "hover": "?t=deferred&n=Blueflame+Bracers&_=ab996b4e",
   "cls": ""
@@ -119,6 +123,7 @@
    "Culling Strike"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Uniques/Deathblow.webp",
   "hover": "?t=deferred&n=Deathblow&_=cd81678d",
   "cls": ""
@@ -142,6 +147,7 @@
    "(15–20) to (25–30) Physical Thorns damage"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Uniques/EdyrnsTusks.webp",
   "hover": "?t=deferred&n=Edyrn%27s+Tusks&_=30b20fd6",
   "cls": ""
@@ -165,6 +171,7 @@
    "Unwavering Stance"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Uniques/EzomytePeak.webp",
   "hover": "?t=deferred&n=Ezomyte+Peak&_=64042014",
   "cls": ""
@@ -190,6 +197,7 @@
    "Trigger Geyser Skill when you use a Flask"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Belts/Uniques/Keelhaul.webp",
   "hover": "?t=deferred&n=Keelhaul&_=d5776012",
   "cls": ""
@@ -215,6 +223,7 @@
    "Increases and Reductions to Light Radius also apply to Ignite Magnitude"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Uniques/RadiantGrief.webp",
   "hover": "?t=deferred&n=Radiant+Grief&_=65ad48e8",
   "cls": ""
@@ -241,6 +250,7 @@
    "Gain [RedbladeFerocity|Redblade Ferocity] for 8 seconds when your Warcry counts at least 20 Power"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://web.poecdn.com/protected/image/poe2/announcements/conquerors/items/RedbladeBanner.png?key=-3h9PrnLefNY7X1IZLVc8w&scale=1",
   "hover": "?t=deferred&n=Redblade+Banner&_=21603188",
   "cls": ""
@@ -265,6 +275,7 @@
    "Zealot's Oath"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://web.poecdn.com/protected/image/poe2/announcements/conquerors/items/TheEverlastingGaze.png?key=2yUJV6Zb4vu6HocWLW_liQ&scale=1",
   "hover": "?t=deferred&n=The+Everlasting+Gaze&_=abaafeac",
   "cls": ""
@@ -290,6 +301,7 @@
    "Allies in your Presence gain 22% of the total Armour on your equipped Armour Items\n\nAllies in your Presence gain 22% of the total Evasion on your equipped Armour Items"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://web.poecdn.com/protected/image/poe2/announcements/conquerors/items/TheFallenFormation.png?key=uTBfVumpJjPKuU0CIPzL_w&scale=1",
   "hover": "?t=deferred&n=The+Fallen+Formation&_=a70233e3",
   "cls": ""
@@ -314,6 +326,7 @@
    "Avatar of Fire"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Amulets/Uniques/XophsBlood.webp",
   "hover": "?t=deferred&n=Xoph%27s+Blood&_=b8d4ecb1",
   "cls": ""
@@ -332,6 +345,7 @@
    "-4 Physical Damage taken from Attack Hits"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Amulets/Uniques/Astramentis.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqVlfa2Cf0dGIwcKA%3D%3D",
   "cls": "Amulets"
@@ -352,6 +366,7 @@
    "Critical Hits ignore Enemy Monster Elemental Resistances"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Amulets/Uniques/BeaconOfAzis.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqWg%2BOnB%2F4XELkPMrQ%3D",
   "cls": "Amulets"
@@ -373,6 +388,7 @@
    "(25–50)% increased Damage while Leeching"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Amulets/Uniques/CarnageHeart.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqXh%2FCqCfcdPp0UKbM%3D",
   "cls": "Amulets"
@@ -393,6 +409,7 @@
    "Trigger Lightning Bolt Skill on Critical Hit"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Amulets/Uniques/ChoirOfTheStorm.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqXju2tGv8eApAQCLOHHpE%3D",
   "cls": "Amulets"
@@ -413,6 +430,7 @@
    "Recover (20–30)% of Missing Life before being Hit by an Enemy"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Amulets/Uniques/DefianceOfDestiny.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqQg%2BStCf4bE5cTH6KbGJWSog%3D%3D",
   "cls": "Amulets"
@@ -434,6 +452,7 @@
    "Ice Crystals have (-3–3)% reduced maximum Life per 5% Cold Resistance you have"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Amulets/Uniques/Nattblom.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqRkOeqHPkcE6gQL6aEHw%3D%3D",
   "cls": "Amulets"
@@ -453,6 +472,7 @@
    "Cannot be Light Stunned"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Amulets/Uniques/EyeOfChayula.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqRn%2BerDtMQF4EAN6Y%3D",
   "cls": "Amulets"
@@ -473,6 +493,7 @@
    "Take 100 Fire Damage when you Ignite an Enemy"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Amulets/Uniques/Fireflower.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqSj%2FChDvwXAZ0H",
   "cls": "Amulets"
@@ -495,6 +516,7 @@
    "50% reduced Presence Area of Effect"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Amulets/Uniques/FixationOfYix.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqSj%2FqlHPkXGJcTAq6Q",
   "cls": "Amulets"
@@ -515,6 +537,7 @@
    "Cannot be Blinded"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Amulets/Uniques/HinekorasSight.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqcj%2ByhA%2F8KF4smMqCAGA%3D%3D",
   "cls": "Amulets"
@@ -536,6 +559,7 @@
    "Skills have +1 to Limit"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Amulets/Uniques/IdolOfUldurn.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqdgu2oB%2FYtGpwAKak%3D",
   "cls": "Amulets"
@@ -557,6 +581,7 @@
    "Every 4 seconds, Recover 1 Life for every 0.2 Life Recovery per second from Regeneration"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Amulets/Uniques/Igniferis.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqdgeytDvUKH4s%3D",
   "cls": "Amulets"
@@ -579,6 +604,7 @@
    "Skills Cost Divinity instead of Mana or Life"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Amulets/Uniques/ChainsOfAdherence.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqdi%2B%2BlC%2BUUF4wQGqOACY6ZtZ2S",
   "cls": "Amulets"
@@ -599,6 +625,7 @@
    "Life Regeneration is applied to Energy Shield instead"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Amulets/Uniques/LiguriumTalisman.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqYj%2BWxGvkNG6wUN66bAZ2S",
   "cls": "Amulets"
@@ -618,6 +645,7 @@
    "Life Flasks gain (0.17–0.25) charges per Second"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Amulets/Uniques/ReveredResin.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqGg%2FShGvUcJJ0GMqk%3D",
   "cls": "Amulets"
@@ -638,6 +666,7 @@
    "(30–50)% increased Damage"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Amulets/Uniques/RondelOfFragility.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqGieygDfwXEL4HOqCBAJWIog%3D%3D",
   "cls": "Amulets"
@@ -658,6 +687,7 @@
    "Gain an additional Charge when you gain a Charge"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Amulets/Uniques/TheSerpentsEgg.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqHg%2FC0Df4MBb0SPA%3D%3D",
   "cls": "Amulets"
@@ -677,6 +707,7 @@
    "+(15–25)% to Block Chance while holding a Focus"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Amulets/Uniques/StoneOfLazhwar.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqHku2qDf8eOpkPM7CJHg%3D%3D",
   "cls": "Amulets"
@@ -694,6 +725,7 @@
    "Can have 3 additional Instilled Modifiers"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Amulets/Uniques/DeliriumAmulet.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqHkvCxD%2FcUE4sWKaKJAQ%3D%3D",
   "cls": "Amulets"
@@ -714,6 +746,7 @@
    "50% increased Evasion Rating if you've Dodge Rolled Recently"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Amulets/Uniques/SurefootedSigil.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqHk%2FChDv8XAp0RCK6PBZA%3D",
   "cls": "Amulets"
@@ -735,6 +768,7 @@
    "+(5–10)% to maximum Block chance"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Amulets/Uniques/TheAnvil.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqAjueFBuYRGg%3D%3D",
   "cls": "Amulets"
@@ -754,6 +788,7 @@
    "Blind Chilled enemies on Hit"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Amulets/Uniques/ThePandemonius.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqAjueUCf4cE5UaNa6dHw%3D%3D",
   "cls": "Amulets"
@@ -775,6 +810,7 @@
    "You have no Critical Damage Bonus"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Amulets/Uniques/UngilsHarmony.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqBiOWtBOMwF4oYNKmR",
   "cls": "Amulets"
@@ -795,6 +831,7 @@
    "(30–40)% reduced Duration of Ignite, Shock and Chill on Enemies"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Amulets/Uniques/YokeOfSuffering.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqNiemhB%2FYrA54TPrWBAps%3D",
   "cls": "Amulets"
@@ -820,6 +857,7 @@
    "-1.5 seconds to Minion Revival timer when you cast Bunkerbuster"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/art/2ditems/belts/uniques/siegebreaker.webp",
   "hover": "?t=deferred&n=Siegebreaker&_=b38bdfbb",
   "cls": "Belt",
@@ -844,6 +882,7 @@
    "(20–30)% increased Charm Charges gained"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Belts/Uniques/Twinclasp.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqWj%2BirHfIXBJYQ",
   "cls": "Belts"
@@ -866,6 +905,7 @@
    "Mana Flasks used while on Low Mana apply Recovery Instantly"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Belts/Uniques/BirthrightBuckle.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqWj%2FCwAOIREZABGbKLB5CZ",
   "cls": "Belts"
@@ -887,6 +927,7 @@
    "Cannot be Shocked"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Belts/Uniques/Byrnabas.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqWn%2FCqCfIZBQ%3D%3D",
   "cls": "Belts"
@@ -909,6 +950,7 @@
    "Gain Physical Thorns damage equal to 8% - 12% of maximum Life"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Belts/Uniques/CatONineTails.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqXh%2FaLJvkWE6wUMqub",
   "cls": "Belts"
@@ -930,6 +972,7 @@
    "You are considered on Low Life while at 75% of maximum Life or below instead"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Belts/Uniques/CowardsLegacy.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqXifWlGvQLOp0SOqSR",
   "cls": "Belts"
@@ -950,6 +993,7 @@
    "Has 2 Augment Sockets (Hidden)"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Belts/Uniques/DarknessEnthroned.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqQh%2FCvBvULBb0bL6%2BaA5KZv8rO5Q%3D%3D",
   "cls": "Belts"
@@ -971,6 +1015,7 @@
    "Maximum Physical Damage Reduction is 50%"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Belts/Uniques/Goregirdle.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqTifChD%2FkKEpQQ",
   "cls": "Belts"
@@ -992,6 +1037,7 @@
    "When you kill a Rare monster, you gain its Modifiers for 60 seconds"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Belts/Uniques/Headhunter.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqcg%2BOgAOUWAp0H",
   "cls": "Belts"
@@ -1013,6 +1059,7 @@
    "(20–30)% increased bonuses gained from right Equipped Ring"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Belts/Uniques/Widowmaker.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqdiOWhBuURAoE%3D",
   "cls": "Belts"
@@ -1035,6 +1082,7 @@
    "All Mage's Legacies have (25–50)% increased effect per duplicate Mage's Legacy you have"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Belts/Uniques/Mageblood.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqZh%2BWhCvwXGZw%3D",
   "cls": "Belts"
@@ -1056,6 +1104,7 @@
    "100% increased Flask Charges gained"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Belts/Uniques/MeginordsGirdle.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqZg%2BWtBv8KEosyMrWMAJk%3D",
   "cls": "Belts"
@@ -1076,6 +1125,7 @@
    "50% of Damage taken Recouped as Mana"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Belts/Uniques/MidnightBraid.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqZj%2BaqAfcQAroHOq6M",
   "cls": "Belts"
@@ -1099,6 +1149,7 @@
    "10% of Fire Damage prevented Recouped as Life"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/1.0.0/Molten_Tenet.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqZie6wDf4sE5YQLw%3D%3D",
   "cls": "Belts",
@@ -1121,6 +1172,7 @@
    "(30–40)% less minimum Physical Attack Damage"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Belts/Uniques/RyslathasCoil.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqGn%2FGoCeQQF4s2NK6E",
   "cls": "Belts"
@@ -1142,6 +1194,7 @@
    "Life Recovery from Flasks also applies to Energy Shield"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Belts/Uniques/ShavronnesSatchel.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqHjuOyGv8WGJ0GCKacD5SZtw%3D%3D",
   "cls": "Belts"
@@ -1163,6 +1216,7 @@
    "Excess Life Recovery from Leech is applied to Energy Shield"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Belts/Uniques/SoulTether.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqHifeoPPUMHp0H",
   "cls": "Belts"
@@ -1184,6 +1238,7 @@
    "Life Recovery from Flasks can Overflow Maximum Life"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Belts/Uniques/GnashingSash.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqAjueDBvELHpEbPJSJH5Q%3D",
   "cls": "Belts"
@@ -1207,6 +1262,7 @@
    "(20–30)% increased Flask Charges gained"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Belts/Uniques/UmbilicusImmortalis.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqBi%2BCtBPkbA4s8NqqHHoidt5eE",
   "cls": "Belts"
@@ -1229,6 +1285,7 @@
    "Life and Mana Flasks can be equipped in either slot"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Belts/Uniques/Waistgate.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqDh%2Bu3HPcZAp0%3D",
   "cls": "Belts"
@@ -1252,6 +1309,7 @@
    "Corrupted Blood cannot be inflicted on you"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Belts/Uniques/ZerphisGenesis.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqOg%2FC0APkLMZ0bPrSBHw%3D%3D",
   "cls": "Belts"
@@ -1275,6 +1333,7 @@
    "You have no Lightning Resistance"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://web.poecdn.com/protected/image/poe2/announcements/conquerors/items/TheLeviathan.png?key=IooE_3tPT8xroL-czFf03Q&scale=1",
   "hover": "?t=deferred&n=The+Leviathan&_=32d2929e",
   "cls": "Body Armour",
@@ -1299,6 +1358,7 @@
    "[Wayfarer]"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://web.poecdn.com/protected/image/poe2/announcements/conquerors/items/TheWanderer.png?key=XwCEr3CCQSAtFJ8utVJBYg&scale=1",
   "hover": "?t=deferred&n=The+Wanderer&_=d0a99188",
   "cls": "Body Armour",
@@ -1319,6 +1379,7 @@
    "-10 Physical Damage taken from Attack Hits"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Uniques/Ashrend.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqVleq2Df4c",
   "cls": "Body Armours"
@@ -1342,6 +1403,7 @@
    "Has 6 Augment Sockets (Hidden)"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Uniques/AtzirisSplendour.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqVkvitGvkLJYgZPqmMA4mO",
   "cls": "Body Armours"
@@ -1361,6 +1423,7 @@
    "(25–30) to (35–40) Physical Thorns damage"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Uniques/BellyOfTheBeast.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqWg%2B6oEf8eApAQGaKJH4g%3D",
   "cls": "Body Armours"
@@ -1379,6 +1442,7 @@
    "Energy Shield Recharge starts when you use a Mana Flask"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Uniques/DarkwoodPerianth.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqWj%2FawDeIaGpcaNg%3D%3D",
   "cls": "Body Armours"
@@ -1399,6 +1463,7 @@
    "+(40–60) to Stun Threshold"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Uniques/Blackbraid.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqWiuOnA%2FIKF5ER",
   "cls": "Body Armours"
@@ -1418,6 +1483,7 @@
    "Regenerate 5% of maximum Life per second while Surrounded"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Uniques/Bramblejack.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqWlOOpCvwdHJkWMA%3D%3D",
   "cls": "Body Armours"
@@ -1438,6 +1504,7 @@
    "Gain Deflection Rating equal to (20–30)% of Evasion Rating"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Uniques/Briskwrap.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqWlOu3A%2BcKF4g%3D",
   "cls": "Body Armours"
@@ -1457,6 +1524,7 @@
    "Gain 10 Rage when Critically Hit by an Enemy"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Uniques/Bristleboar.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqWlOu3HPwdFJcUKQ%3D%3D",
   "cls": "Body Armours"
@@ -1475,6 +1543,7 @@
    "50% of Damage is taken from Mana before Life"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Uniques/CloakOfDefiance.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqXiu2lA%2F8eMp0TMqaGD5k%3D",
   "cls": "Body Armours"
@@ -1494,6 +1563,7 @@
    "25 to 35 Fire Thorns damage"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Uniques/CloakOfFlame.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqXiu2lA%2F8eMJQUNqI%3D",
   "cls": "Body Armours"
@@ -1512,6 +1582,7 @@
    "25% chance to be inflicted with Bleeding when Hit"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Uniques/CoatOfRed.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqXieOwB%2FYqE5w%3D",
   "cls": "Body Armours"
@@ -1534,6 +1605,7 @@
    "Withered you inflict has infinite Duration"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Uniques/CosprisWill.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqXifG0GvkLIZEZNw%3D%3D",
   "cls": "Body Armours"
@@ -1552,6 +1624,7 @@
    "(40–60)% reduced Duration of Bleeding on You"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Uniques/CoutureOfCrimson.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqXifewHeIdGZ42Ka6FH5OS",
   "cls": "Body Armours"
@@ -1572,6 +1645,7 @@
    "Damage over Time cannot bypass your Energy Shield"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Uniques/UnfalteringFaith.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqQg%2BG2DfUXELQaIqaEGIU%3D",
   "cls": "Body Armours"
@@ -1591,6 +1665,7 @@
    "Lightning Resistance does not affect Lightning damage taken"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Uniques/DoryanisPrototype.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqQifC9Cf4RBagHNLOHGIWMvg%3D%3D",
   "cls": "Body Armours"
@@ -1612,6 +1687,7 @@
    "Gain 1 Fragile Regrowth each second"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Uniques/Dustbloom.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqQk%2FGwCvwXGZU%3D",
   "cls": "Body Armours"
@@ -1630,6 +1706,7 @@
    "Gain no inherent bonus from Intelligence"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Uniques/EnfoldingDawn.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqRiOSrBPQRGJ8xOrCG",
   "cls": "Body Armours"
@@ -1652,6 +1729,7 @@
    "enable ancient order task [1]"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Uniques/TheAncientOrder.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqSifCjB%2BQME5YiOrWMCZI%3D",
   "cls": "Body Armours"
@@ -1670,6 +1748,7 @@
    "100% increased Evasion Rating when on Full Life"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Uniques/Foxform.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqSifq3APEcEw%3D%3D",
   "cls": "Body Armours"
@@ -1692,6 +1771,7 @@
    "Zealot's Oath"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Uniques/GeofrisSanctuary.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqTg%2B2iGvkLJZkbOLOdDY6F",
   "cls": "Body Armours"
@@ -1709,6 +1789,7 @@
    "35% of Maximum Life Converted to Energy Shield"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Uniques/Ghostwrithe.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqTju23HOcKH4wdPg%3D%3D",
   "cls": "Body Armours"
@@ -1728,6 +1809,7 @@
    "Your base Energy Shield Recharge Delay is 10 seconds"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Uniques/Gloamgown.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqTiu2lBfcXAZY%3D",
   "cls": "Body Armours"
@@ -1747,6 +1829,7 @@
    "You have a Smoke Cloud around you while stationary"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Uniques/GatheringGloom.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqTiu2rBfYXBJU%3D",
   "cls": "Body Armours"
@@ -1766,6 +1849,7 @@
    "+(20–30)% to Fire Resistance"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Uniques/GreedsEmbrace.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqTlOehDOM9G5oHOqSN",
   "cls": "Body Armours"
@@ -1787,6 +1871,7 @@
    "Evasion Rating is doubled if you have not been Hit Recently"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Uniques/HyrrisIre.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqcn%2FC2AeMxBJ0%3D",
   "cls": "Body Armours"
@@ -1805,6 +1890,7 @@
    "Gain Cold Thorns Damage equal to (10–18)% of your maximum Mana"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Uniques/Icetomb.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqdheewB%2F0a",
   "cls": "Body Armours"
@@ -1824,6 +1910,7 @@
    "Iron Will"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Uniques/Irongrasp.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqdlO2qD%2BIZBYg%3D",
   "cls": "Body Armours"
@@ -1842,6 +1929,7 @@
    "You have no Spirit"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Uniques/KaomsHeart.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqfh%2B2pG9gdF4oB",
   "cls": "Body Armours"
@@ -1861,6 +1949,7 @@
    "Recover 5% of maximum Life for each Endurance Charge consumed"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Uniques/Kingsguard.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqfj%2ByjG%2FcNF4oR",
   "cls": "Body Armours"
@@ -1883,6 +1972,7 @@
    "lightning coil replace damage hit effect index [110]"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Uniques/LightningCoil.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqYj%2BWsHP4RGJ82NK6E",
   "cls": "Body Armours"
@@ -1905,6 +1995,7 @@
    "Random 3 Unique Ring Modifiers"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Uniques/Loreweave.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqYifChH%2FUZAJ0%3D",
   "cls": "Body Armours"
@@ -1922,6 +2013,7 @@
    "Has 4 Augment Sockets (Hidden)"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Uniques/MoriorInvictus_M.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqZifCtB%2BIxGI4cOLOdHw%3D%3D",
   "cls": "Body Armours"
@@ -1941,6 +2033,7 @@
    "Minions Revive 50% faster"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Uniques/Necromantle.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqag%2BG2B%2F0ZGIwZPg%3D%3D",
   "cls": "Body Armours"
@@ -1960,6 +2053,7 @@
    "(20–40)% increased Mana Cost Efficiency"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Uniques/PariahsEmbrace.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqEh%2FCtCfgLM5UXKaaLCQ%3D%3D",
   "cls": "Body Armours"
@@ -1981,6 +2075,7 @@
    "Enemies in your Presence are Intimidated"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Uniques/Perfidy.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqEg%2FCiAfQB",
   "cls": "Body Armours"
@@ -1999,6 +2094,7 @@
    "Charms use no Charges"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Uniques/Pragmatism.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqElOOjBfEMH4sY",
   "cls": "Body Armours"
@@ -2018,6 +2114,7 @@
    "Energy Shield Recharge is not interrupted by Damage if Recharge began Recently"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Uniques/PrayersForRain.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqElOO9DeILEJcHCaaBAg%3D%3D",
   "cls": "Body Armours"
@@ -2038,6 +2135,7 @@
    "Cannot be Poisoned"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Uniques/QuatlsMolt.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqFk%2BOwBOM1GZQB",
   "cls": "Body Armours"
@@ -2057,6 +2155,7 @@
    "Increases Movement Speed by 25%, plus 1% per 600 Evasion Rating, up to a maximum of 75%\nOther Modifiers to Movement Speed except for Sprinting do not apply"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Uniques/QueenOfTheForest.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqFk%2BehBv8eApAQHaiaCY%2BI",
   "cls": "Body Armours"
@@ -2076,6 +2175,7 @@
    "Shocks you when you reach maximum Power Charges"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Uniques/RedflareConduit.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqGg%2BaiBPEKE7saNaOdBYg%3D",
   "cls": "Body Armours"
@@ -2097,6 +2197,7 @@
    "(40–60)% less Life Flask Recovery"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Uniques/HuskOfDreams.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqGg%2FShGvkd",
   "cls": "Body Armours"
@@ -2119,6 +2220,7 @@
    "Damage taken Recouped as Life is also Recouped as Energy Shield"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Uniques/Sacrosanctum.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqHh%2BG2B%2BMZGJsBLqo%3D",
   "cls": "Body Armours"
@@ -2142,6 +2244,7 @@
    "unique blink sand [1]"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Uniques/SandsOfSilk.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqHh%2BygG%2F8eJZEZMA%3D%3D",
   "cls": "Body Armours"
@@ -2162,6 +2265,7 @@
    "The Effect of Chill on you is reversed"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Uniques/MutewindSail.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqHj%2Be2GvEWP5YdPrWBGJ2SuJs%3D",
   "cls": "Body Armours"
@@ -2183,6 +2287,7 @@
    "Current Energy Shield also grants Elemental Damage reduction"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Uniques/SilksOfVeneration.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqHj%2B6vG%2F8eIJ0bPrWJGJWTtQ%3D%3D",
   "cls": "Body Armours"
@@ -2202,6 +2307,7 @@
    "Evasion Rating is increased by Uncapped Lightning Resistance"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Uniques/SkinOfTheLoyal.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqHjeuqB%2FYMHp05NL6JAA%3D%3D",
   "cls": "Body Armours"
@@ -2222,6 +2328,7 @@
    "Inflicts a random Curse on you when your Totems die, ignoring Curse limit"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Uniques/SoulMantle.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqHifeoJfEWApQQ",
   "cls": "Body Armours"
@@ -2237,6 +2344,7 @@
    "Has 6 Jewel Sockets (Hidden)"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Uniques/TabulaRasa.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqAh%2BCxBPEqF4sU",
   "cls": "Body Armours"
@@ -2256,6 +2364,7 @@
    "Skills have (-2–-1) seconds to Cooldown"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Uniques/PilgrimsImage.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqAg%2B%2B0B%2BIZGpEG",
   "cls": "Body Armours"
@@ -2275,6 +2384,7 @@
    "Life Recharges"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Uniques/TetzlapokalsDesire.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqAg%2Fa%2BBPEIGZMUN7SsCY%2BVqZs%3D",
   "cls": "Body Armours"
@@ -2296,6 +2406,7 @@
    "Enemies in your Presence gain 1 Gruelling Madness each second"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Uniques/The%20Auspex.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqAjueFHeMIE4BAb%2F8%3D",
   "cls": "Body Armours"
@@ -2315,6 +2426,7 @@
    "50% chance to Avoid Death from Hits"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Uniques/TheBarrowDweller.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqAjueGCeIKGY8xLKKEAJmO",
   "cls": "Body Armours"
@@ -2333,6 +2445,7 @@
    "Damage over Time bypasses your Energy Shield\nWhile not on Full Life, Sacrifice 10% of maximum Mana per Second to Recover that much Life"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Uniques/TheBlackDoubt.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqAjueGBPEbHbwaLqWc",
   "cls": "Body Armours"
@@ -2351,6 +2464,7 @@
    "Take no Extra Damage from Critical Hits"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Uniques/BrassDome.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqAjueGGvELBbwaNqI%3D",
   "cls": "Body Armours"
@@ -2373,6 +2487,7 @@
    "Enemies in your Presence have no Elemental Resistances"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Uniques/TheComingCalamity.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqAjueHB%2F0RGJ82OquJAZWIog%3D%3D",
   "cls": "Body Armours"
@@ -2393,6 +2508,7 @@
    "Skills Gain 100% of Mana Cost as Extra Life Cost"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Uniques/TheCovenant.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqAjueHB%2BYdGJkbLw%3D%3D",
   "cls": "Body Armours"
@@ -2411,6 +2527,7 @@
    "100% increased Evasion Rating if you have been Hit Recently"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Uniques/TheDancingMirage.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqAjueACf4bH5YSFq6aDZuZ",
   "cls": "Body Armours"
@@ -2431,6 +2548,7 @@
    "(30–50)% reduced Duration of Bleeding on You"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Uniques/MutableStar.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqAjueJHeQZFJQQCLOJHg%3D%3D",
   "cls": "Body Armours"
@@ -2449,6 +2567,7 @@
    "100% of Fire Damage from Hits taken as Physical Damage"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Uniques/TheRatCage.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqAjueWCeQ7F58Q",
   "cls": "Body Armours"
@@ -2469,6 +2588,7 @@
    "Convert All Armour to Evasion Rating"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Uniques/TheSunkenVessel.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqAjueXHf4TE5YjPrSbCZA%3D",
   "cls": "Body Armours"
@@ -2489,6 +2609,7 @@
    "Gain 1 Runic Binding on Hit with Spells, no more than once every 0.5 seconds\nLose all Runic Bindings when you Shapeshift to gain that much Unbound Potential"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Uniques/Endurfaedyr.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqAjueRBvwdF4sdPqM%3D",
   "cls": "Body Armours"
@@ -2508,6 +2629,7 @@
    "You have no Life Regeneration"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Uniques/TitanrotCataphract.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqAj%2FalBuIXArsUL6aYBI6duIo%3D",
   "cls": "Body Armours"
@@ -2526,6 +2648,7 @@
    "Minions have Unholy Might"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Uniques/VisMortis.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqCj%2FGJB%2BIMH4s%3D",
   "cls": "Body Armours"
@@ -2544,6 +2667,7 @@
    "25% chance to gain a Power Charge on Critical Hit"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Uniques/VollsProtector.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqCie6oG8AKGYwQOLOHHg%3D%3D",
   "cls": "Body Armours"
@@ -2563,6 +2687,7 @@
    "50% of Physical Damage prevented Recouped as Life"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Uniques/WanderingReliquary.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqDh%2BygDeIRGJ8nPquBHYmdqYc%3D",
   "cls": "Body Armours"
@@ -2583,6 +2708,7 @@
    "Gain (30–50)% of Maximum Mana as Armour"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Uniques/Waveshaper.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqDh%2FShG%2FgZBp0H",
   "cls": "Body Armours"
@@ -2602,6 +2728,7 @@
    "Life that would be lost by taking Damage is instead Reserved\nuntil you take no Damage to Life for 3 seconds"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Uniques/WidowsReign.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqDj%2BarH%2BMqE5ESNQ%3D%3D",
   "cls": "Body Armours"
@@ -2622,6 +2749,7 @@
    "You can have two Companions of different types"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Uniques/YrielsFostering.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqNlOuhBOM%2BGYsBPrWBAps%3D",
   "cls": "Body Armours"
@@ -2642,6 +2770,7 @@
    "Soul Eater"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Uniques/ZerphisSerape.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqOg%2FC0APkLJZ0HOreN",
   "cls": "Body Armours"
@@ -2661,6 +2790,7 @@
    "Your speed is Unaffected by Slows while Sprinting"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Uniques/AbAeterno.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqVhMOhHPUKGJc%3D",
   "cls": "Boots"
@@ -2681,6 +2811,7 @@
    "Cannot be Light Stunned by Deflected Hits"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Uniques/AtzirisStep.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqVkvitGvkLJYwQKw%3D%3D",
   "cls": "Boots"
@@ -2699,6 +2830,7 @@
    "Drop Ignited Ground while moving, which lasts 8 seconds and Ignites as though dealing Fire Damage equal to 10% of your maximum Life"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Uniques/BirthOfFury.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqWj%2FCwAP8eMI0HIg%3D%3D",
   "cls": "Boots"
@@ -2718,6 +2850,7 @@
    "(20–30)% increased Reservation Efficiency of Skills which create Undead Minions"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Uniques/BonesOfUllr.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqWieyhG%2F8eI5QZKQ%3D%3D",
   "cls": "Boots"
@@ -2737,6 +2870,7 @@
    "(10–15) to (20–25) Physical Thorns damage"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Uniques/Briarpatch.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqWlOulGuAZApsd",
   "cls": "Boots"
@@ -2755,6 +2889,7 @@
    "Physical Damage is Pinning"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Uniques/Bushwack.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqWk%2FGsH%2FgZFZM%3D",
   "cls": "Boots"
@@ -2775,6 +2910,7 @@
    "Trigger Decompose every 1.2 metres travelled"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Uniques/Corpsewade.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqXifC0G%2FUPF5wQ",
   "cls": "Boots"
@@ -2794,6 +2930,7 @@
    "+1 to Maximum Frenzy Charges"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Uniques/DarkrayVectors.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqQh%2FCvGvEBIJ0WL6iaHw%3D%3D",
   "cls": "Boots"
@@ -2815,6 +2952,7 @@
    "base is floating [1]"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Uniques/BoundlessAuthority.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqQg%2BG2DfUXEL4ZMqCAGA%3D%3D",
   "cls": "Boots"
@@ -2834,6 +2972,7 @@
    "Gain 0% to 40% increased Movement Speed at random when Hit, until Hit again"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Uniques/Gamblesprint.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqTh%2B%2BmBPULBoocNbM%3D",
   "cls": "Boots"
@@ -2853,6 +2992,7 @@
    "Dodge Roll passes through Enemies"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Uniques/Ghostmarch.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqTju23HP0ZBJsd",
   "cls": "Boots"
@@ -2878,6 +3018,7 @@
    "Consume 1 Crushing Pressure to Trigger Mountain's Wake every 0.20 seconds while moving"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://web.poecdn.com/protected/image/poe2/announcements/conquerors/items/KaomsRoots.png?key=gPb8rdF0t0SZLtfMzx5lvw&scale=1",
   "hover": "?t=deferred&n=Kaom%27s+Roots&_=b3303fad",
   "cls": "Boots",
@@ -2897,6 +3038,7 @@
    "-10 Physical damage taken from Projectile Attacks"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Uniques/Legionstride.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqYg%2BWtB%2F4LAoocP6I%3D",
   "cls": "Boots"
@@ -2916,6 +3058,7 @@
    "100% faster start of Energy Shield Recharge"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Uniques/BatedPace.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqYk%2B%2BtBv8NBagUOKI%3D",
   "cls": "Boots"
@@ -2936,6 +3079,7 @@
    "(30–50)% reduced Shock duration on you"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Uniques/ObernsBastion.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqbhOe2BuM6F4sBMqiG",
   "cls": "Boots"
@@ -2955,6 +3099,7 @@
    "12% increased Critical Damage Bonus per Power Charge"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Uniques/Powertread.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqEifWhGuQKE5kR",
   "cls": "Boots"
@@ -2979,6 +3124,7 @@
    "footstep effect variation [119]"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Uniques/Shankgonne.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqHjuOqA%2FcXGJYQ",
   "cls": "Boots"
@@ -2998,6 +3144,7 @@
    "25% increased Movement Speed while affected by an Ailment"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Uniques/TheInfinitePursuit.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqAjueNBvYRGJEBPpedHo%2BJsoo%3D",
   "cls": "Boots"
@@ -3017,6 +3164,7 @@
    "Iron Reflexes"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Uniques/KnightErrant.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqAjuePBvkfHoxYPrWaDZKI",
   "cls": "Boots"
@@ -3035,6 +3183,7 @@
    "Deal 30% of Overkill damage to enemies within 2 metres of the enemy killed"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Uniques/Trampletoe.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqAlOOpGPwdApcQ",
   "cls": "Boots"
@@ -3053,6 +3202,7 @@
    "Drop Shocked Ground while moving, lasting 8 seconds"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Uniques/WakeOfDestruction.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqDh%2BmhB%2FY8E4sBKbKLGJWTtQ%3D%3D",
   "cls": "Boots"
@@ -3071,6 +3221,7 @@
    "Your speed is unaffected by Slows"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Uniques/Wanderlust.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqDh%2BygDeIUA4sB",
   "cls": "Boots"
@@ -3090,6 +3241,7 @@
    "Curses have no Activation Delay"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Uniques/Windscream.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqDj%2BygG%2FMKE5kY",
   "cls": "Boots"
@@ -3110,6 +3262,7 @@
    "50% increased Rarity of Items found when on Low Life"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Uniques/Wondertrap.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqDieygDeIMBJkF",
   "cls": "Boots"
@@ -3138,6 +3291,7 @@
    "43% increased Magnitude of Non-Damaging Ailments you inflict"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://web.poecdn.com/protected/image/poe2/announcements/conquerors/items/Windripper.png?key=sZB2aiVLNjD4X_guM7o3rA&scale=1",
   "hover": "?t=deferred&n=Windripper&_=dda19a1f",
   "cls": "Bow",
@@ -3159,6 +3313,7 @@
    "+(250–330)% Surpassing chance to fire an additional Arrow"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/Bows/Uniques/DeathsHarp.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqQg%2BOwAOMwF4oF",
   "cls": "Bows"
@@ -3177,6 +3332,7 @@
    "Attacks with this Weapon gain 100% of Physical damage as Extra damage of each Element"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/Bows/Uniques/Doomfletch.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqQie2pDvwdApsd",
   "cls": "Bows"
@@ -3200,6 +3356,7 @@
    "Attack Hits inflict Spectral Fire for 8 seconds"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/Bows/Uniques/DealersHand.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqSh%2Bu2D%2BIZAJ0GGLKaH5k%3D",
   "cls": "Bows"
@@ -3222,6 +3379,7 @@
    "Arrows Return if they have Pierced a target which had Fully Broken Armour"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/Bows/Uniques/Ironbound.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqdlO2qCv8NGJw%3D",
   "cls": "Bows"
@@ -3244,6 +3402,7 @@
    "enable lioneyes glow task [1]"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/Bows/Uniques/LioneyesGlare.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqYj%2B2qDekdBb8ZOrWN",
   "cls": "Bows"
@@ -3265,6 +3424,7 @@
    "Elemental Damage from Hits Contributes to Flammability, Ignite, and Chill Magnitudes, Freeze Buildup, and Shock Chance"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/Bows/Uniques/Fluttermoth.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqEg%2FCtGPgdBIE%3D",
   "cls": "Bows"
@@ -3283,6 +3443,7 @@
    "40% less Attack Damage"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/Bows/Uniques/QuillRain.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqFk%2BuoBMIZH5Y%3D",
   "cls": "Bows"
@@ -3303,6 +3464,7 @@
    "Arrows Pierce all targets after Forking"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/Bows/Uniques/Slivertongue.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqHiuuyDeIMGZYSLqI%3D",
   "cls": "Bows"
@@ -3321,6 +3483,7 @@
    "Projectiles Split towards +2 targets"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/Bows/Uniques/Splinterheart.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqHlu6tBuQdBJAQOrWc",
   "cls": "Bows"
@@ -3341,6 +3504,7 @@
    "Chaos Damage from Hits also Contributes to Shock Chance"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/Bows/Uniques/VoltaxicRift.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqCie6wCegRFaocPbM%3D",
   "cls": "Bows"
@@ -3356,6 +3520,7 @@
    "(150–250)% increased bonuses gained from Equipped Quiver"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/Bows/Uniques/Widowhail.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqDj%2BarH%2FgZH5Q%3D",
   "cls": "Bows"
@@ -3376,6 +3541,7 @@
    "Inflict Corrupted Blood for 5 seconds on Block, dealing 50% of\nyour maximum Life as Physical damage per second"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Uniques/BloodBarrier.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqWiu2rDPIZBIocPrU%3D",
   "cls": "Bucklers"
@@ -3398,6 +3564,7 @@
    "parry skill art variation from item [1]"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Uniques/CalgyrasArc.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqXh%2B6jEeIZBbkHOA%3D%3D",
   "cls": "Bucklers"
@@ -3418,6 +3585,7 @@
    "50% increased Parried Debuff Magnitude"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Uniques/Dunkelhalt.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqQk%2ByvDfwQF5QB",
   "cls": "Bucklers"
@@ -3440,6 +3608,7 @@
    "25 to 35 Cold Thorns damage"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Uniques/Kaltenhalt.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqfh%2B6wDf4QF5QB",
   "cls": "Bucklers"
@@ -3462,6 +3631,7 @@
    "parry skill art variation from item [2]"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Uniques/Nocturne.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqaieGwHeIWEw%3D%3D",
   "cls": "Bucklers"
@@ -3483,6 +3653,7 @@
    "Curse Enemies with Enfeeble on Block"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Uniques/RondelDeEzo.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqGieygDfwcE70PNA%3D%3D",
   "cls": "Bucklers"
@@ -3503,6 +3674,7 @@
    "100% increased Parry Damage"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Uniques/Silverthorne.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqHj%2B6yDeIMHpcHNaI%3D",
   "cls": "Bucklers"
@@ -3526,6 +3698,7 @@
    "+3% to Maximum Lightning Resistance"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Uniques/Sunsplinter.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqHk%2By3GPwRGIwQKQ%3D%3D",
   "cls": "Bucklers"
@@ -3544,6 +3717,7 @@
    "Recover Mana equal to (15–20)% of Life Flask's Recovery Amount when used"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Charms/Uniques/AntidoteUniqueCharm.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqVlOOvCfEUH4syMqGc",
   "cls": "Charms"
@@ -3562,6 +3736,7 @@
    "Creates Ignited Ground for 4 seconds when used, Igniting enemies as though dealing Fire damage equal to 500% of your maximum Life"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Charms/Uniques/DousingUniqueCharm.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqWg%2Bu2CeM5GJ8AMrSA",
   "cls": "Charms"
@@ -3580,6 +3755,7 @@
    "Grants a Power Charge on use"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Charms/Uniques/SapphireUniqueCharm.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqWlOelHPgXEIwdPoqHGZKIupeZog%3D%3D",
   "cls": "Charms"
@@ -3597,6 +3773,7 @@
    "Defend with 200% of Armour during effect"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Charms/Uniques/StoneUniqueCharm.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqSifCRHP8IH5k%3D",
   "cls": "Charms"
@@ -3615,6 +3792,7 @@
    "50% of Chaos damage you prevent when Hit Recouped as Life and Mana during effect"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Charms/Uniques/ChaosUniqueCharm.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqSifC3CfsdGLoUNaCECQ%3D%3D",
   "cls": "Charms"
@@ -3633,6 +3811,7 @@
    "Energy Shield Recharge starts on use"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Charms/Uniques/ThawingUniqueCharm.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqah%2FGnDf4MPpcFPg%3D%3D",
   "cls": "Charms"
@@ -3651,6 +3830,7 @@
    "Grants up to your maximum Rage on use"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Charms/Uniques/RubyUniqueCharm.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqageOpCfgNBbsdNLSNAg%3D%3D",
   "cls": "Charms"
@@ -3668,6 +3848,7 @@
    "Possessed by Spirit Of The [Azmeri Spirit] for (10–20) seconds on use"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Charms/Uniques/GoldenUniqueCharm.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqGj%2FahB%2FYoF4sGOqCN",
   "cls": "Charms"
@@ -3688,6 +3869,7 @@
    "charm create consecrated ground when used radius [14]"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Charms/Uniques/StaunchingUniqueCharm.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqHh%2ByjHfkLPp0HNLKF",
   "cls": "Charms"
@@ -3706,6 +3888,7 @@
    "Lightning Damage of Enemies Hitting you is Unlucky during effect"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Charms/Uniques/GroundingUniqueCharm.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqAjueGBPEbHbsULw%3D%3D",
   "cls": "Charms"
@@ -3723,6 +3906,7 @@
    "Grants Onslaught during effect"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Charms/Uniques/SilverUniqueCharm.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqAjueCCfwUGZ4BM6KpFJk%3D",
   "cls": "Charms"
@@ -3741,6 +3925,7 @@
    "Grants a Frenzy Charge on use"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Charms/Uniques/TopazUniqueCharm.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqCh%2B6lA%2F8LJJcUKQ%3D%3D",
   "cls": "Charms"
@@ -3763,6 +3948,7 @@
    "trigger reload infusion on reload [1]"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/Crossbows/Uniques/DoubleVision.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqQifemBPUuH4scNKk%3D",
   "cls": "Crossbows"
@@ -3782,6 +3968,7 @@
    "Attacks Chain 2 additional times"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/Crossbows/Uniques/MistWhisper.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqZj%2FGwP%2FgRBYgQKQ%3D%3D",
   "cls": "Crossbows"
@@ -3802,6 +3989,7 @@
    "Bolts fired by Crossbow Attacks have 100% chance to not\nexpend Ammunition if you've Reloaded Recently"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/Crossbows/Uniques/RampartRaptor.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqGh%2B%2B0CeIMJJkFL6ia",
   "cls": "Crossbows"
@@ -3822,6 +4010,7 @@
    "Gain 1 Explosive Rhythm every (2–3) times you use a Grenade Skill\n Remove all Explosive Rhythm on reaching 10 to gain Explosive Fervour for 10 Seconds"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/Crossbows/Uniques/TheRedemption.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqGg%2BahBeAMH5cb",
   "cls": "Crossbows"
@@ -3845,6 +4034,7 @@
    "enable grand design clip handling [1]"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/Crossbows/Uniques/TheGrandDesign.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqAjueICeMMOpkYPqmc",
   "cls": "Crossbows"
@@ -3864,6 +4054,7 @@
    "100% chance to Poison on Hit with Spell Damage"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Foci/Uniques/ApepsSupremacy.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqVlue0G8MNBooQNqaLFQ%3D%3D",
   "cls": "Foci"
@@ -3883,6 +4074,7 @@
    "Minions' Resistances are equal to yours"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Foci/Uniques/CarrionCall.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqXh%2FC2Af8WNZkZNw%3D%3D",
   "cls": "Foci"
@@ -3901,6 +4093,7 @@
    "20% chance for Energy Shield Recharge to start when you Kill an Enemy"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Foci/Uniques/DeathRattle.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqQg%2BOwAOIZAowZPg%3D%3D",
   "cls": "Foci"
@@ -3920,6 +4113,7 @@
    "Critical Hits with Spells apply (1–3) Stacks of Critical Weakness"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Foci/Uniques/EffigyOfCruelty.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqRgOStD%2BkXELsHLqKEGIU%3D",
   "cls": "Foci"
@@ -3940,6 +4134,7 @@
    "rathpith surge [3]"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Foci/Uniques/RathpithGlobe.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqGh%2FasGPkMHr8ZNKWN",
   "cls": "Foci"
@@ -3958,6 +4153,7 @@
    "You count as on Low Mana while at 35% of maximum Life or below"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Foci/Uniques/TonesOfFate.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqHg%2FC0Df4MBbQQKLSHAg%3D%3D",
   "cls": "Foci"
@@ -3977,6 +4173,7 @@
    "40% increased Mana Regeneration Rate while stationary"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Foci/Uniques/EternalSpark.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqAjueBHPUKGJkZCLeJHpc%3D",
   "cls": "Foci"
@@ -3995,6 +4192,7 @@
    "(8–12)% increased Spell Damage per 10 Spirit"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Foci/Uniques/ThreadedLight.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqAjvChCfQdErQcPK%2Bc",
   "cls": "Foci"
@@ -4013,6 +4211,7 @@
    "Decimating Strike"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Uniques/AerisvanesWings.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqVg%2FCtG%2BYZGJ0GDK6GC48%3D",
   "cls": "Gloves"
@@ -4034,6 +4233,7 @@
    "Vaal Pact"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Uniques/AtzirisAcuity.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqVkvitGvkLN5sAMrOR",
   "cls": "Gloves"
@@ -4051,6 +4251,7 @@
    "Lose 2% of maximum Life on Kill"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Uniques/Aurseize.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqVk%2FC3DfkCEw%3D%3D",
   "cls": "Gloves"
@@ -4071,6 +4272,7 @@
    "Flammability Magnitude is doubled"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Uniques/Candlemaker.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqXh%2BygBPUVF5MQKQ%3D%3D",
   "cls": "Gloves"
@@ -4091,6 +4293,7 @@
    "No Inherent loss of Rage"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Uniques/DeathArticulated.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqQg%2BOwANEKApEWLquJGJmY",
   "cls": "Gloves"
@@ -4109,6 +4312,7 @@
    "Sacrifice (5–15)% of maximum Life to gain that much Energy Shield when you Cast a Spell"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Uniques/DemonStitcher.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqQg%2B%2BrBsMMH4wWM6Ka",
   "cls": "Gloves"
@@ -4127,6 +4331,7 @@
    "+(10–15) to Intelligence"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Uniques/EnraptHands.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqQieegGvULIp0bLrWN",
   "cls": "Gloves"
@@ -4146,6 +4351,7 @@
    "(20–31) to (32–49) Physical Thorns damage"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Uniques/Dreadfist.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqQlOelDPYRBYw%3D",
   "cls": "Gloves"
@@ -4165,6 +4371,7 @@
    "Knockback direction is reversed"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Uniques/EmpiresGrasp.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqRi%2FKtGvULMYoUKLc%3D",
   "cls": "Gloves"
@@ -4184,6 +4391,7 @@
    "Life Leech is Converted to Energy Shield Leech"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Uniques/EssentiaSanguis.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqRlfGhBuQRF6sUNaCdBY8%3D",
   "cls": "Gloves"
@@ -4205,6 +4413,7 @@
    "local display facebreaker damage imitation weapon [1]"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Uniques/Facebreaker.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqSh%2BGhCuIdF5MQKQ%3D%3D",
   "cls": "Gloves"
@@ -4225,6 +4434,7 @@
    "Enemies in your Presence killed by anyone count as being killed by you instead"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Uniques/Gravebind.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqTlOOyDfIRGJw%3D",
   "cls": "Gloves"
@@ -4244,6 +4454,7 @@
    "(20–30)% increased Magnitude of Chill you inflict"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Uniques/GripOfWinter.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqTlOu0B%2FYvH5YBPrU%3D",
   "cls": "Gloves"
@@ -4262,6 +4473,7 @@
    "Adds 1 to 10 Lightning Damage to Attacks per 20 Intelligence"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Uniques/HandOfWisdomAndAction.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqch%2BygB%2FYvH4sRNKqJApi9uIqevuo%3D",
   "cls": "Gloves"
@@ -4281,6 +4493,7 @@
    "(-10–10) to Maximum Rage"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Uniques/Hateforge.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqch%2FahDv8KEZ0%3D",
   "cls": "Gloves"
@@ -4302,6 +4515,7 @@
    "Gain 1 Fear Incarnate when you Cull a target"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Uniques/ChokingMists.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqcifC2B%2BILMJQcPK%2BcWc%2FP",
   "cls": "Gloves"
@@ -4321,6 +4535,7 @@
    "You count as on Full Mana while at 90% of maximum Mana or above"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Uniques/IdleHands.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqdgu6hIPEWEos%3D",
   "cls": "Gloves"
@@ -4340,6 +4555,7 @@
    "Strength can satisfy other Attribute Requirements of Melee Weapons and Melee Skills"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Uniques/Jarngreipr.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqeh%2FCqD%2BIdH4gH",
   "cls": "Gloves"
@@ -4359,6 +4575,7 @@
    "On-Kill Effects happen twice"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Uniques/Killjoy.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqfj%2B6oAv8B",
   "cls": "Gloves"
@@ -4377,6 +4594,7 @@
    "Lightning damage from Hits Contributes to Electrocution Buildup"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Uniques/GaruksCurrent.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqfj%2FarA%2F8LNY0HKaKGGA%3D%3D",
   "cls": "Gloves"
@@ -4396,6 +4614,7 @@
    "Your Hits can Penetrate Elemental Resistances down to a minimum of -50%"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Uniques/LeopoldsApplause.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqYg%2B20B%2FwcBbkFK6uJGY%2BZ",
   "cls": "Gloves"
@@ -4415,6 +4634,7 @@
    "Share Charges with Allies in your Presence"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Uniques/LochtonialCaress.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqYieGsHP8WH5kZGKaaCY%2BP",
   "cls": "Gloves"
@@ -4435,6 +4655,7 @@
    "Your Critical Damage Bonus is 250%"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Uniques/MaligarosVirtuosity.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqZh%2B6tD%2FEKGYsjMrWcGZOPsoqO",
   "cls": "Gloves"
@@ -4455,6 +4676,7 @@
    "Cannot Regenerate Mana if you haven't dealt a Critical Hit Recently"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Uniques/Nightscale.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqaj%2BWsHOMbF5QQ",
   "cls": "Gloves"
@@ -4473,6 +4695,7 @@
    "Base Critical Hit Chance for Attacks with Weapons is 7%"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Uniques/Northpaw.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqaifCwAOAZAQ%3D%3D",
   "cls": "Gloves"
@@ -4493,6 +4716,7 @@
    "33% of Elemental Damage Converted to Lightning Damage"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Uniques/PaintersServant.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqEh%2BuqHPUKBasQKbGJAog%3D",
   "cls": "Gloves"
@@ -4512,6 +4736,7 @@
    "All Damage from Hits Contributes to Poison Magnitude"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Uniques/Plaguefinger.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqEiuOjHfUeH5YSPrU%3D",
   "cls": "Gloves"
@@ -4532,6 +4757,7 @@
    "Curses you inflict are reflected back to you"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Uniques/ShacklesOfTheWretched.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqHjuOnA%2FwdBZcTL6%2BNO46Zr52ftOA%3D",
   "cls": "Gloves"
@@ -4550,6 +4776,7 @@
    "(30–50)% increased Damage against Immobilised Enemies"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Uniques/SineAequo.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqHj%2ByhKfUJA5c%3D",
   "cls": "Gloves"
@@ -4569,6 +4796,7 @@
    "Targets can be affected by +1 of your Poisons at the same time"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Uniques/Snakebite.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqHiOOvDfIRAp0%3D",
   "cls": "Gloves"
@@ -4592,6 +4820,7 @@
    "unique reveal weakness art variation [1]"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Uniques/Darkreach.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqAjueJCeMME4oGCaKJD5Q%3D",
   "cls": "Gloves"
@@ -4613,6 +4842,7 @@
    "Cannot Immobilise enemies"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Uniques/PrisonersManacles.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqAjueUGvkLGZYQKbSlDZKduJKSog%3D%3D",
   "cls": "Gloves"
@@ -4635,6 +4865,7 @@
    "use thunderfist art variation [1]"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Uniques/Thunderfist.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqAjveqDPUKEJEGLw%3D%3D",
   "cls": "Gloves"
@@ -4655,6 +4886,7 @@
    "Giant's Blood"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Uniques/Treefingers.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqAlOehDvkWEZ0HKA%3D%3D",
   "cls": "Gloves"
@@ -4675,6 +4907,7 @@
    "100% of Fire damage Converted to Lightning damage"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Uniques/ValakosVice.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqCh%2B6lA%2F8LIJEWPg%3D%3D",
   "cls": "Gloves"
@@ -4699,6 +4932,7 @@
    "Extra gore"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://web.poecdn.com/protected/image/poe2/announcements/conquerors/items/Abyssus.png?key=LJxWdwgizvwpJix9XFPjug&scale=1",
   "hover": "?t=deferred&n=Abyssus&_=99c2c7aa",
   "cls": "Helmet",
@@ -4718,6 +4952,7 @@
    "Skills have a (100–150)% longer Perfect Timing window"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Uniques/Assailum.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqVlfGlAfwNGw%3D%3D",
   "cls": "Helmets"
@@ -4737,6 +4972,7 @@
    "Critical Hits Poison the enemy"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Uniques/BalefulTemperance.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqVkvGlA%2BMrH58dLw%3D%3D",
   "cls": "Helmets"
@@ -4755,6 +4991,7 @@
    "10% of Damage taken bypasses Energy Shield"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Uniques/AtzirisDisdain.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqVkvitGvkLMpEGP6aBAg%3D%3D",
   "cls": "Helmets"
@@ -4774,6 +5011,7 @@
    "20% reduced Light Radius"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Uniques/BlackSunCrest.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqWiuOnA8MNGLsHPrSc",
   "cls": "Helmets"
@@ -4793,6 +5031,7 @@
    "Enemies in your Presence have at least 10% of Life Reserved"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Uniques/BloodPrice.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqWiu2rDMAKH5sQ",
   "cls": "Helmets"
@@ -4813,6 +5052,7 @@
    "(35–50)% reduced effect of Shock on you"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Uniques/Bronzebeard.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqWlO2qEvUaE5kHPw%3D%3D",
   "cls": "Helmets"
@@ -4831,6 +5071,7 @@
    "Require (2–4) fewer enemies to be Surrounded"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Uniques/ConstrictingCommand.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqXiey3HOIRFYwcNaCrA5GRupCT",
   "cls": "Helmets"
@@ -4849,6 +5090,7 @@
    "5% increased Experience gain"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Uniques/Cornathaum.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqXifCqCeQQF40Y",
   "cls": "Helmets"
@@ -4868,6 +5110,7 @@
    "Leeching Life from your Hits causes Allies in your Presence to also Leech the same amount of Life"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Uniques/CoronaOfTheRedSun.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqXifCrBvEXEIwdPpWNCK%2BJtQ%3D%3D",
   "cls": "Helmets"
@@ -4887,6 +5130,7 @@
    "Increases and Reductions to Spell damage also apply to Attacks"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Uniques/CrownOfEyes.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqXlO2zBv8eM4EQKA%3D%3D",
   "cls": "Helmets"
@@ -4905,6 +5149,7 @@
    "Pain Attunement"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Uniques/CrownOfThorns.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqXlO2zBv8eIpAaKamb",
   "cls": "Helmets"
@@ -4924,6 +5169,7 @@
    "Thorns can Retaliate against all Hits"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Uniques/CrownOfThePaleKing.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqXlO2zBv8eApAQC6aECbeVtZk%3D",
   "cls": "Helmets"
@@ -4942,6 +5188,7 @@
    "Gain 10 Mana per enemy killed"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Uniques/CrownOfTheVictor.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqXlO2zBv8eApAQDa6LGJOO",
   "cls": "Helmets"
@@ -4961,6 +5208,7 @@
    "The Effect of Blind on you is reversed"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Uniques/SightlessConviction.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqQg%2BG2DfUXELkWLq6cFQ%3D%3D",
   "cls": "Helmets"
@@ -4980,6 +5228,7 @@
    "Warcry Skills have (20–30)% increased Area of Effect"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Uniques/Deidbell.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqQg%2BugCvUUGg%3D%3D",
   "cls": "Helmets"
@@ -4998,6 +5247,7 @@
    "+(1–2) Charm Slots"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Uniques/Elevore.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqRiueyB%2BId",
   "cls": "Helmets"
@@ -5027,6 +5277,7 @@
    "(0–6) Life Regeneration per second"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Uniques/GrimrotCoif.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqRlOulBuM7GZoXN6I%3D",
   "cls": "Helmets"
@@ -5048,6 +5299,7 @@
    "Chaos Resistance is zero"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Uniques/GlimpseOfChaos.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqTiuupGOMdGZ42M6aHHw%3D%3D",
   "cls": "Helmets"
@@ -5065,6 +5317,7 @@
    "+(25–35)% to all Elemental Resistances"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Uniques/Goldrim.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqTie6gGvkV",
   "cls": "Helmets"
@@ -5084,6 +5337,7 @@
    "Has 4 Augment Sockets (Hidden)"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Uniques/Greymake.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqTlOe9BfETEw%3D%3D",
   "cls": "Helmets"
@@ -5103,6 +5357,7 @@
    "Gain 1% of Cold damage as Extra Fire damage per 1% Chill Magnitude on enemy"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Uniques/Heatshiver.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqcg%2BOwG%2FgRAJ0H",
   "cls": "Helmets"
@@ -5122,6 +5377,7 @@
    "Gain 1 Rage on Melee Hit"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Uniques/HornsOfBrynden.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqcifCqG%2F8eNIEbP6KG",
   "cls": "Helmets"
@@ -5141,6 +5397,7 @@
    "Mana Recovery other than Regeneration cannot Recover Mana"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Uniques/Indigon.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqdiOatD%2F8W",
   "cls": "Helmets"
@@ -5160,6 +5417,7 @@
    "100% increased Mana Regeneration Rate"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Uniques/Innsmouth.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqdiOy3Bf8NApA%3D",
   "cls": "Helmets"
@@ -5179,6 +5437,7 @@
    "You have no Accuracy Penalty at Distance"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Uniques/Ironride.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqdlO2qGvkcEw%3D%3D",
   "cls": "Helmets"
@@ -5197,6 +5456,7 @@
    "Alternating every 5 seconds:\nTake 40% less Damage from Hits\nTake 40% less Damage over time"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Uniques/KeeperOfTheArc.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqfg%2Be0DeIXEIwdPoaaDw%3D%3D",
   "cls": "Helmets"
@@ -5216,6 +5476,7 @@
    "25% reduced Damage"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Uniques/Leercast.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqYg%2Be2K%2FELAg%3D%3D",
   "cls": "Helmets"
@@ -5236,6 +5497,7 @@
    "Blood Magic"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Uniques/PhantomBlood.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqZh%2FGvB%2FYMHp0mOqmPGZWRupCUtPY%3D",
   "cls": "Helmets"
@@ -5254,6 +5516,7 @@
    "Regenerate 0.05 Life per second per Maximum Energy Shield"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Uniques/MaskOfTheStitchedDemon.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqZh%2FGvB%2FYMHp0mL66cD5SZv7qSvOug",
   "cls": "Helmets"
@@ -5273,6 +5536,7 @@
    "Attacks have Added maximum Lightning Damage equal to (6–9)% of maximum Mana"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Uniques/MindOfTheCouncil.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqZj%2BygB%2FYMHp02NLKGD5WQ",
   "cls": "Helmets"
@@ -5291,6 +5555,7 @@
    "100% increased Culling Strike Threshold"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Uniques/MyrisUxor.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqZn%2FCtG8UAGYo%3D",
   "cls": "Helmets"
@@ -5309,6 +5574,7 @@
    "Every second, inflicts Critical Weakness on enemies in your Presence for (15–20) seconds"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Uniques/SandstormVisage.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqHh%2BygG%2BQXBJUjMrSJC5k%3D",
   "cls": "Helmets"
@@ -5328,6 +5594,7 @@
    "Take (25–100)% of Mana Costs you pay for Skills as Physical Damage"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Uniques/ScoldsBridle.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqHhe2oDOM6BJERN6I%3D",
   "cls": "Helmets"
@@ -5347,6 +5614,7 @@
    "You can Socket 2 additional copies of each Lineage Support Gem, in different Skills"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Uniques/SolusIpse.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqHie6xG9kIBZ0%3D",
   "cls": "Helmets"
@@ -5366,6 +5634,7 @@
    "15% of Damage from Hits is taken from your Damageable Companion's Life before you"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Uniques/StarkonjasHead.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqHkuO2A%2F8WHJkGE6KJCA%3D%3D",
   "cls": "Helmets"
@@ -5385,6 +5654,7 @@
    "Lose all Tailwind when Hit"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Uniques/TheBlackCrest.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqAjueGBPEbHbEbKK6PApWd",
   "cls": "Helmets"
@@ -5407,6 +5677,7 @@
    "Has 4 Augment Sockets (Hidden)"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Uniques/BringerOfRain.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqAjueGGvkWEZ0HNKG6DZWS",
   "cls": "Helmets"
@@ -5426,6 +5697,7 @@
    "Every 3 seconds, Consume a nearby Corpse to Recover 20% of maximum Life"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Uniques/DevouringDiadem.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqAjueADeYXA4ocNaCsBZ2YvpM%3D",
   "cls": "Helmets"
@@ -5448,6 +5720,7 @@
    "(80–100)% increased Reservation Efficiency of Remnant Skills"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Uniques/MaskOfTheHollow.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqAjueMB%2FwUGY84OrSD",
   "cls": "Helmets"
@@ -5466,6 +5739,7 @@
    "Aggravate Bleeding on targets you Critically Hit with Attacks"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Uniques/TheSmilingKnight.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqAjueXBfkUH5YSEKmBC5SI",
   "cls": "Helmets"
@@ -5485,6 +5759,7 @@
    "Lightning Damage from Hits Contributes to Freeze Buildup instead of Shock Chance"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Uniques/TheThreeDragons.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqAjueQAOIdE7wHOqCHAo8%3D",
   "cls": "Helmets"
@@ -5504,6 +5779,7 @@
    "Skill Gems have no Attribute Requirements"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Uniques/TheVertex.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqAjueSDeIME4BEYvY%3D",
   "cls": "Helmets"
@@ -5522,6 +5798,7 @@
    "Deal 4% increased Damage with Hits to Rare or Unique Enemies for each second they've ever been in your Presence, up to a maximum of 200%"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Uniques/TheVileKnight.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqAjueSAfwdPZYcPK%2Bc",
   "cls": "Helmets"
@@ -5537,6 +5814,7 @@
    "Onslaught"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Uniques/Thrillsteel.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqAjvCtBPwLAp0QNw%3D%3D",
   "cls": "Helmets"
@@ -5555,6 +5833,7 @@
    "You have no Elemental Resistances"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Uniques/VeilOfTheNight.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqCg%2BuoB%2FYMHp07MqCAGA%3D%3D",
   "cls": "Helmets"
@@ -5576,6 +5855,7 @@
    "the wendigo manifests +% faster per enemy power in your presence [5]"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Uniques/CrownOfTheWendigo.webp",
   "hover": "https://cdn.poe2db.tw/cache2/us/Poe_Data_UniqueItems_hover/72f95c1db8cc754c863b25699e4fcbc4eea7225254bf753b9f9988ea60ae5ddb",
   "cls": "Helmets"
@@ -5595,6 +5875,7 @@
    "Eldritch Battery"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Uniques/VisageOfAyah.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqCj%2FGlD%2FUXELkMOq8%3D",
   "cls": "Helmets"
@@ -5614,6 +5895,7 @@
    "Every Rage also grants 1% increased Stun Threshold"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Uniques/WingsOfCaelyn.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqDj%2ByjG%2F8eNZkQN76G",
   "cls": "Helmets"
@@ -5631,6 +5913,7 @@
    "[2 Random Jewel Modifiers]"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Jewels/SanctumJewel.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqVgeOtBuMMApAQH6aaB5KZqI0%3D",
   "cls": "Jewels"
@@ -5648,6 +5931,7 @@
    "(-20–-5)% to all Elemental Resistances"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Jewels/BreachJewel.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqXieywGv8UGp0RFqKcDZGTqY6fvvenMA%3D%3D",
   "cls": "Jewels"
@@ -5664,6 +5948,7 @@
    "(20-10)% less [random stat]"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Jewels/Uniques/Vivisection.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqSiue3ANMKA5scOauN",
   "cls": "Jewels"
@@ -5679,6 +5964,7 @@
    "Passives in Radius of Passive Skill can be Allocated\nwithout being connected to your tree"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Jewels/RitualJewel.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqSlO2pJv8MHpEbPA%3D%3D",
   "cls": "Jewels"
@@ -5695,6 +5981,7 @@
    "number of stackable unique jewels [1]"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Jewels/Uniques/GrandSpectrum_Ruby.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqTlOOqDMMIE5sBKbKFX8nO",
   "cls": "Jewels"
@@ -5713,6 +6000,7 @@
    "[Custom Desecrated suffix]"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Jewels/Uniques/ApostatesHeart.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqcg%2BO2HP8eApAQDKKEAA%3D%3D",
   "cls": "Jewels"
@@ -5729,6 +6017,7 @@
    "Historic"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Jewels/ExpeditionJewel.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqcg%2FCrAfMsBJkSPqOR",
   "cls": "Jewels"
@@ -5744,6 +6033,7 @@
    "+(1–3) to Level of all Skills"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Jewels/SacredFlameJewel.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqElOu3Bf8eNJ0ZMqKO",
   "cls": "Jewels"
@@ -5759,6 +6049,7 @@
    "Can Allocate Passive Skills from the Sorceress's starting point"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Jewels/Uniques/SplitPersonality.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqHlu6tHMAdBIsaNaaEBYiF",
   "cls": "Jewels"
@@ -5774,6 +6065,7 @@
    "(0–150)% increased Effect of Jewel Socket Passive Skills\ncontaining Corrupted Magic Jewels"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Jewels/TrialmasterJewel.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqAjueFDP8KGJ0R",
   "cls": "Jewels"
@@ -5790,6 +6082,7 @@
    "Historic"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Jewels/Uniques/UndyingHatred.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqBiOa9Af4fPpkBPg%3D%3D",
   "cls": "Jewels"
@@ -5805,6 +6098,7 @@
    "Allocates 2 Sinister Jewel sockets"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Jewels/Uniques/Voices.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqCieunDeNNQsk%3D",
   "cls": "Jewels"
@@ -5825,6 +6119,7 @@
    "(25–50)% increased Duration"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Flasks/Uniques/BloodOfTheKarui.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqWiu2rDP8eApAQDKaaHpWTqQ%3D%3D",
   "cls": "Life Flasks"
@@ -5842,6 +6137,7 @@
    "Gain Guard equal to Current Runic Ward for 10 seconds when Effect ends"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Flasks/Uniques/OlrothsResolve.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqbivCrHPgLJJ0GNKueCQ%3D%3D",
   "cls": "Life Flasks"
@@ -5863,6 +6159,7 @@
    "(50–75)% reduced Charges per use"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Flasks/Uniques/TranscendantThirst.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqblvKrGuQNGJEBIg%3D%3D",
   "cls": "Life Flasks"
@@ -5879,6 +6176,7 @@
    "(70–80)% reduced Amount Recovered"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Flasks/Uniques/LaviangasSpirit.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqYh%2FStCf4fF4smK66aBYiP",
   "cls": "Mana Flasks"
@@ -5897,6 +6195,7 @@
    "Deals 25% of current Mana as Chaos Damage to you when Effect ends"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Flasks/Uniques/MeltingMaelstrom.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqZg%2B6wAf4fO5kQN7ScHpOR",
   "cls": "Mana Flasks"
@@ -5916,6 +6215,7 @@
    "Mana Recovery from Flasks can Overflow maximum Mana during Effect"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Flasks/Uniques/UhtredsLegacy.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqBjva2DfQLNZAUN66LCQ%3D%3D",
   "cls": "Mana Flasks"
@@ -5938,6 +6238,7 @@
    "local display grants level X molten shower [1]"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/OneHandWeapons/OneHandMaces/Uniques/BrutusLeadSprinkler.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqWlPewHeM0E5kRCLeaBZKXt5uF",
   "cls": "One Hand Maces"
@@ -5957,6 +6258,7 @@
    "Causes Double Stun Buildup"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/OneHandWeapons/OneHandMaces/Uniques/BrynhandsMark.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqWlPuqAPEWEos4OrWD",
   "cls": "One Hand Maces"
@@ -5976,6 +6278,7 @@
    "Culling Strike against Frozen Enemies"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/OneHandWeapons/OneHandMaces/Uniques/Frostbreath.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqSlO23HPIKE5kBMw%3D%3D",
   "cls": "One Hand Maces"
@@ -5997,6 +6300,7 @@
    "+(2–4) to Level of all Lightning Skills"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/OneHandWeapons/OneHandMaces/Uniques/Mjolner.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqZjEFyBP4dBA%3D%3D",
   "cls": "One Hand Maces"
@@ -6016,6 +6320,7 @@
    "Take 100 Chaos damage per second per Endurance Charge"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/OneHandWeapons/OneHandMaces/Uniques/Nebuloch.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqag%2BCxBP8bHg%3D%3D",
   "cls": "One Hand Maces"
@@ -6034,6 +6339,7 @@
    "On Hitting an enemy, gains maximum added Lightning damage equal to\nthe enemy's Power for 20 seconds, up to a total of 500"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/OneHandWeapons/OneHandMaces/Uniques/Olrovasara.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqbivCrHvELF4oU",
   "cls": "One Hand Maces"
@@ -6055,6 +6361,7 @@
    "Enemies in your Presence have additional Power equal to their Gruelling Madness"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/OneHandWeapons/OneHandMaces/Uniques/Murkmaw.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqHh%2BatG%2BQLO50HOL4%3D",
   "cls": "One Hand Maces"
@@ -6075,6 +6382,7 @@
    "Fully Armour Broken enemies you kill with Hits Shatter"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/OneHandWeapons/OneHandMaces/Uniques/SculptedSuffering.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqHhfeoGOQdEqsAPaGNHpWSvA%3D%3D",
   "cls": "One Hand Maces"
@@ -6093,6 +6401,7 @@
    "Energy Generation is doubled"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/OneHandWeapons/OneHandMaces/Uniques/SeeingStars.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqHg%2BetBvcrApkHKA%3D%3D",
   "cls": "One Hand Maces"
@@ -6115,6 +6424,7 @@
    "(40–50) to (80–100) added Physical Thorns damage per Runic Plate"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/OneHandWeapons/OneHandMaces/Uniques/SerlesMasterwork.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqHg%2FCoDeM%2FBJEB",
   "cls": "One Hand Maces"
@@ -6133,6 +6443,7 @@
    "Increases and Reductions to Minion Attack Speed also affect you"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/OneHandWeapons/OneHandMaces/Uniques/Trenchtimbre.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqAlOeqC%2FgMH5UXKaI%3D",
   "cls": "One Hand Maces"
@@ -6160,6 +6471,7 @@
    "[KeystoneChaosIncarnate|Chaos Incarnate]"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://web.poecdn.com/protected/image/poe2/announcements/conquerors/items/Benevolence.png?key=lKCdPAvh5-zO6DwDGMRKzw&scale=1",
   "hover": "?t=deferred&n=Benevolence&_=29f9e2e8",
   "cls": "One Hand Sword",
@@ -6189,6 +6501,7 @@
    "Hits Break 102 Armour"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://web.poecdn.com/protected/image/poe2/announcements/conquerors/items/Elysium.png?key=j7NlC18R9guNOc1HIr_pYw&scale=1",
   "hover": "?t=deferred&n=Elysium&_=940bc51f",
   "cls": "One Hand Sword",
@@ -6218,6 +6531,7 @@
    "Hits with this weapon do not count towards the number of Hits Bells take to destroy"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://web.poecdn.com/protected/image/poe2/announcements/conquerors/items/AkosAnswer.png?key=rFy52vz6nq3x5mYdwTwI3Q&scale=1",
   "hover": "?t=deferred&n=Ako%27s+Answer&_=010bb888",
   "cls": "Quarterstaff",
@@ -6237,6 +6551,7 @@
    "Trigger skills refund half of Energy spent"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/WarStaves/Uniques/CollapsingHorizon.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqXie6oCeALH5YSE6iaBYaTtQ%3D%3D",
   "cls": "Quarterstaves"
@@ -6258,6 +6573,7 @@
    "Gain (500–1000) Guard for 0.5 seconds per Combo expended when using Skills"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/WarStaves/Uniques/Stjorvar.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqQk%2BOoAeQB",
   "cls": "Quarterstaves"
@@ -6278,6 +6594,7 @@
    "Skills reserve 50% less Spirit"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/WarStaves/Uniques/Matsya.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqZh%2Fa3EfE%3D",
   "cls": "Quarterstaves"
@@ -6297,6 +6614,7 @@
    "(35–50)% increased Melee Damage against Heavy Stunned enemies"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/WarStaves/Uniques/NazirsJudgement.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqah%2FitGuMyA5wSPqqNAog%3D",
   "cls": "Quarterstaves"
@@ -6316,6 +6634,7 @@
    "10% increased Weapon Damage per 10 Strength"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/WarStaves/Uniques/PillarOfTheCagedGod.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqEj%2B6oCeIXEIwdPoSJC5mYnJGT",
   "cls": "Quarterstaves"
@@ -6334,6 +6653,7 @@
    "(4–5) to (8–10) Physical Thorns damage"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/WarStaves/Uniques/TheBloodThorn.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqAjueGBP8XEqwdNLWG",
   "cls": "Quarterstaves"
@@ -6354,6 +6674,7 @@
    "30% increased Light Radius"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/WarStaves/Uniques/TheSentry.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqAjueXDf4MBIE%3D",
   "cls": "Quarterstaves"
@@ -6375,6 +6696,7 @@
    "Enemies Chilled by your Hits increase damage taken by Chill Magnitude"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Quivers/Uniques/AsphyxiasWrath.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqVlfKsEegRF4siKaacBA%3D%3D",
   "cls": "Quivers"
@@ -6395,6 +6717,7 @@
    "Chaos Damage from Hits also Contributes to Electrocute Buildup"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Quivers/Uniques/BreachQuiver.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqWg%2FurBvQqE5kWMw%3D%3D",
   "cls": "Quivers"
@@ -6416,6 +6739,7 @@
    "Projectiles Pierce all Ignited enemies"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Quivers/Uniques/Blackgleam.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqWiuOnA%2FcUE5kY",
   "cls": "Quivers"
@@ -6433,6 +6757,7 @@
    "Each Arrow fired is a Crescendo, Splinter, Reversing, Diamond, Covetous, or Blunt Arrow"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Quivers/Uniques/PerandusTurnstile.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqXh%2BatGv8LMZkYOa6c",
   "cls": "Quivers"
@@ -6455,6 +6780,7 @@
    "Projectiles have (42–64)% increased Critical Hit chance for each time they have Pierced"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Quivers/Uniques/Drillneck.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqQlOuoBP4dFZM%3D",
   "cls": "Quivers"
@@ -6478,6 +6804,7 @@
    "local display triggers level x toad on kill [1]"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Quivers/Uniques/Murkshaft.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqZk%2FCvG%2FgZEIw%3D",
   "cls": "Quivers"
@@ -6498,6 +6825,7 @@
    "+(15–25)% to Block chance"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Quivers/Uniques/Rearguard.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqGg%2BO2D%2BUZBJw%3D",
   "cls": "Quivers"
@@ -6518,6 +6846,7 @@
    "Bow Attacks consume 10% of your maximum Life Flask Charges if possible to deal added Physical damage equal to (5–10)% of Flask's Life Recovery amount"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Quivers/Uniques/TheLethalDraw.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqAjueIDeQQF5QxKaaf",
   "cls": "Quivers"
@@ -6535,6 +6864,7 @@
    "This item is destroyed when applied to a Trial"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Relics/RelicUnique3x1.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqAjueGHeIcE5YaPYuNDZiZqY2fuPQ%3D",
   "cls": "Relics"
@@ -6552,6 +6882,7 @@
    "This item is destroyed when applied to a Trial"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Relics/RelicUnique2x1.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqAjueHAPEWEZEbPJSNDY%2BTtY0%3D",
   "cls": "Relics"
@@ -6570,6 +6901,7 @@
    "This item is destroyed when applied to a Trial"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Relics/RelicUnique1x4.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqAjueADeMIE4oUL6KpAJCVupCUtA%3D%3D",
   "cls": "Relics"
@@ -6589,6 +6921,7 @@
    "This item is destroyed when applied to a Trial"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Relics/RelicUnique4x1.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqAjueICeMMMJQUNqI%3D",
   "cls": "Relics"
@@ -6606,6 +6939,7 @@
    "This item is destroyed when applied to a Trial"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Relics/RelicUnique1x3.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqAjueUDfEbE5UUMKKaH7iOuouQufA%3D",
   "cls": "Relics"
@@ -6625,6 +6959,7 @@
    "-20% to all Elemental Resistances"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Rings/Uniques/Andvarius.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqViOayCeIRA4s%3D",
   "cls": "Rings"
@@ -6645,6 +6980,7 @@
    "Wind Skills which can be boosted by Elemental Ground Surfaces count\nas being boosted by Shocked Ground"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Rings/Uniques/BereksGrip.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqWg%2FChA%2BM%2FBJEF",
   "cls": "Rings"
@@ -6665,6 +7001,7 @@
    "Wind Skills which can be boosted by Elemental Ground Surfaces count\nas being boosted by Chilled Ground"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Rings/Uniques/BereksPass.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqWg%2FChA%2BMoF4sG",
   "cls": "Rings"
@@ -6685,6 +7022,7 @@
    "Wind Skills which can be boosted by Elemental Ground Surfaces count\nas being boosted by Ignited Ground"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Rings/Uniques/BereksRespite.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqWg%2FChA%2BMqE4sFMrON",
   "cls": "Rings"
@@ -6708,6 +7046,7 @@
    "use unique blackflame ignite effect [1]"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Rings/BlackFlameChaos.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqWiuOnA%2FYUF5UQ",
   "cls": "Rings"
@@ -6728,6 +7067,7 @@
    "25% chance to Intimidate Enemies for 4 seconds on Hit"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Rings/Uniques/Blackheart.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqWiuOnA%2FgdF4oB",
   "cls": "Rings"
@@ -6750,6 +7090,7 @@
    "Bleeding you inflict deals Fire Damage instead of Physical Damage"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Rings/Uniques/BlisteringBond.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqWiuu3HPUKH5YSGaiGCA%3D%3D",
   "cls": "Rings"
@@ -6770,6 +7111,7 @@
    "Attacks have added Physical damage equal to 3% of maximum Life"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Rings/Uniques/BurstingDecay.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqWk%2FC3HPkWEbwQOKaR",
   "cls": "Rings"
@@ -6790,6 +7132,7 @@
    "100% of Lightning Damage Converted to Cold Damage"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Rings/Uniques/CallOfTheBrotherhood.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqXh%2B6oB%2FYMHp03KaicBJmOs5GYtQ%3D%3D",
   "cls": "Rings"
@@ -6810,6 +7153,7 @@
    "Ignites you inflict spread to other Enemies that stay within 1.5 metres for 1 second"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Rings/Uniques/Cracklecreep.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqXlOOnA%2FwdFYoQPrc%3D",
   "cls": "Rings"
@@ -6830,6 +7174,7 @@
    "You gain Onslaught for 4 seconds on Kill"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Rings/Uniques/DeathRush.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqQg%2BOwAMINBZA%3D",
   "cls": "Rings"
@@ -6849,6 +7194,7 @@
    "You can apply an additional Curse"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Rings/Uniques/DoedresDamning.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqQieegGvULMpkYNa6GCw%3D%3D",
   "cls": "Rings"
@@ -6868,6 +7214,7 @@
    "You cannot be Chilled or Frozen"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Rings/Uniques/DreamFragments.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqQlOelBdYKF58YPqmcHw%3D%3D",
   "cls": "Rings"
@@ -6887,6 +7234,7 @@
    "Has 1 Jewel Socket (Hidden)"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Rings/Uniques/RimeveilSeal.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqRleqwDeIZBagUL68%3D",
   "cls": "Rings"
@@ -6906,6 +7254,7 @@
    "Enemies in your Presence Gain (6–12)% of Damage as Extra Chaos Damage"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Rings/Uniques/EvergraspingRing.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqRkOe2D%2BIZBYgcNaC6BZKb",
   "cls": "Rings"
@@ -6926,6 +7275,7 @@
    "You have Consecrated Ground around you while stationary"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Rings/Uniques/GiftsFromAbove.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqTj%2BSwG%2FYKGZU0OaieCQ%3D%3D",
   "cls": "Rings"
@@ -6946,6 +7296,7 @@
    "Using a Mana Flask grants Guard equal to 100% of Flask's recovery amount for 4 seconds"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Rings/Uniques/Glowswarm.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqTiu2zG%2BcZBJU%3D",
   "cls": "Rings"
@@ -6964,6 +7315,7 @@
    "(20–30)% reduced Light Radius"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Rings/Uniques/TokenOfPassage01.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqTlOu0B%2FYzA5QQNqaDWc3P",
   "cls": "Rings"
@@ -6985,6 +7337,7 @@
    "Minions Revive (10–15)% faster"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Rings/Uniques/HeartboundLoop.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqcg%2BO2HPIXA5YRF6iHHA%3D%3D",
   "cls": "Rings"
@@ -7007,6 +7360,7 @@
    "(15–25)% increased Magnitude of Poison you inflict"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Rings/Uniques/IcefangOrbit.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqdheeiCf4fOYoXMrM%3D",
   "cls": "Rings"
@@ -7022,6 +7376,7 @@
    "Reflects opposite Ring"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Rings/MirrorRing.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqfh%2B6lBvQKF4shNLKLBA%3D%3D",
   "cls": "Rings"
@@ -7042,6 +7397,7 @@
    "(10–20)% increased Magnitude of Shock you inflict"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Rings/Uniques/StoneOfOndar.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqYg%2FStBuMMGZYQ",
   "cls": "Rings"
@@ -7061,6 +7417,7 @@
    "30% reduced Global Armour, Evasion and Energy Shield"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Rings/Uniques/MingsHeart.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqZj%2ByjG9gdF4oB",
   "cls": "Rings"
@@ -7079,6 +7436,7 @@
    "100% of Elemental Damage Converted to Chaos Damage"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Rings/Uniques/OriginalSin.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqblOujAf4ZGqscNQ%3D%3D",
   "cls": "Rings"
@@ -7098,6 +7456,7 @@
    "(10–15)% increased Quantity of Gold Dropped by Slain Enemies"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Rings/Uniques/PerandusSeal.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqEg%2FClBvQNBasQOqs%3D",
   "cls": "Rings"
@@ -7118,6 +7477,7 @@
    "Enemies Chilled by your Hits can be Shattered as though Frozen"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Rings/Uniques/Polcirkeln.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqEie6nAeITE5Qb",
   "cls": "Rings"
@@ -7138,6 +7498,7 @@
    "(15–25)% chance to deal your Thorns Damage to Enemies you Hit with Melee Attacks"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Rings/Uniques/PrizedPain.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqElOu%2BDfQoF5Eb",
   "cls": "Rings"
@@ -7157,6 +7518,7 @@
    "Has 1 Jewel Socket (Hidden)"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Rings/Uniques/EmberheartSeal.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqHh%2BS2Af4LJJ0GNKueCQ%3D%3D",
   "cls": "Rings"
@@ -7178,6 +7540,7 @@
    "(15–30)% chance for Spell Damage with Critical Hits to be Lucky"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Rings/Uniques/SeedOfCataclysm.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqHg%2BegB%2FY7F4wUOKuRH5E%3D",
   "cls": "Rings"
@@ -7201,6 +7564,7 @@
    "Projectiles from Spells cannot Pierce"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Rings/Uniques/Snakepit.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqHiOOvDeARAg%3D%3D",
   "cls": "Rings"
@@ -7221,6 +7585,7 @@
    "Lightning Damage of Enemies Hitting you is Unlucky"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Rings/Uniques/TheBurrower.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqAjueGHeIKGY8QKQ%3D%3D",
   "cls": "Rings"
@@ -7241,6 +7606,7 @@
    "Wind Skills which can be boosted by Elemental Ground Surfaces count\nas being boosted by Ignited, Shocked, and Chilled Ground"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Rings/Uniques/TheTaming.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqAjueQCf0RGJ8%3D",
   "cls": "Rings"
@@ -7263,6 +7629,7 @@
    "50% reduced Duration of Curses on you"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Rings/Uniques/ThiefsTorment.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqAjuuhDuMsGYoYPqmc",
   "cls": "Rings"
@@ -7285,6 +7652,7 @@
    "(20–40)% increased Damage with Hits against targets in your Presence"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Rings/Uniques/Veilpiercer.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqCg%2BuoGPkdBJsQKQ%3D%3D",
   "cls": "Rings"
@@ -7307,6 +7675,7 @@
    "(15–25)% increased Magnitude of Bleeding you inflict"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Rings/Uniques/Venopuncture.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqCg%2ByrGOUWFYwAKaI%3D",
   "cls": "Rings"
@@ -7329,6 +7698,7 @@
    "(-40–40)% to Lightning Resistance"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Rings/Uniques/VentorsGamble.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqCg%2BywB%2BILMZkYOauN",
   "cls": "Rings"
@@ -7351,6 +7721,7 @@
    "Maximum Chance to Evade is 50%"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Rings/Uniques/VigilantView.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqCj%2BWtBPEWAq4cPrA%3D",
   "cls": "Rings"
@@ -7371,6 +7742,7 @@
    "100% of Cold Damage Converted to Lightning Damage"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Rings/Uniques/WhisperOfTheBrotherhood.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqDjuu3GPUKGZ4BM6KqHpOIs5uFueuhJw%3D%3D",
   "cls": "Rings"
@@ -7390,6 +7762,7 @@
    "Has 1 Jewel Socket (Hidden)"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Rings/Uniques/StormforgedSeal.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqOh%2BugCeM0GZYSPrGBGIU%3D",
   "cls": "Rings"
@@ -7414,6 +7787,7 @@
    "Raised Zombies have infinite Duration"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://web.poecdn.com/protected/image/poe2/announcements/conquerors/items/HandofWeepingBlack.png?key=oxSj4w23AEJ1NRVKEnbr_A&scale=1",
   "hover": "?t=deferred&n=Hand+of+Weeping+Black&_=26528cca",
   "cls": "Sceptre",
@@ -7435,6 +7809,7 @@
    "When a Party Member in your Presence Casts a Spell, you\nSacrifice 20% of Mana and they Leech that Mana"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/OneHandWeapons/Scepters/Uniques/FontOfPower.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqSieywB%2FYoGY8QKQ%3D%3D",
   "cls": "Sceptres"
@@ -7457,6 +7832,7 @@
    "Grants effect of Guided Freezing Shrine"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/OneHandWeapons/Scepters/Uniques/GuidingPalmCold.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqTk%2BugAf4fJpkZNqiOGJSZnoeS",
   "cls": "Sceptres"
@@ -7479,6 +7855,7 @@
    "Grants effect of Guided Meteoric Shrine"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/OneHandWeapons/Scepters/Uniques/GuidingPalmFire.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqTk%2BugAf4fJpkZNqiOGJSZk5uWo%2FA%3D",
   "cls": "Sceptres"
@@ -7501,6 +7878,7 @@
    "Grants effect of Guided Tempest Shrine"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/OneHandWeapons/Scepters/Uniques/GuidingPalmLightning.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqTk%2BugAf4fJpkZNqiOGJSZlpeZtQ%3D%3D",
   "cls": "Sceptres"
@@ -7523,6 +7901,7 @@
    "Grants effect of Dreaming Gloom Shrine"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/OneHandWeapons/Scepters/Uniques/OpenPalmOfTheDreamer.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqEh%2B6pB%2FYMHp0xKaKJAZmO",
   "cls": "Sceptres"
@@ -7543,6 +7922,7 @@
    "Enemies in your Presence Resist Elemental Damage based on their Lowest Resistance"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/OneHandWeapons/Scepters/Uniques/SacredFlame.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqHh%2BG2DfQ%2BGpkYPg%3D%3D",
   "cls": "Sceptres"
@@ -7566,6 +7946,7 @@
    "discipline art variation [1]"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/OneHandWeapons/Scepters/Uniques/Packleader.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqHn%2B6yCf4LM54TMqCR",
   "cls": "Sceptres"
@@ -7586,6 +7967,7 @@
    "Gain 5% of Damage as Chaos Damage per Undead Minion"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/OneHandWeapons/Scepters/Uniques/DarkDefiler.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqAjueACeITMp0TMquNHg%3D%3D",
   "cls": "Sceptres"
@@ -7606,6 +7988,7 @@
    "Damage Blocked is Recouped as Mana"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Uniques/AlkemEira.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqViumhBdURBJk%3D",
   "cls": "Shields"
@@ -7628,6 +8011,7 @@
    "(30–50)% increased Skill Effect Duration"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Uniques/ArvilsWheel.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqVlPStBOMvHp0QNw%3D%3D",
   "cls": "Shields"
@@ -7649,6 +8033,7 @@
    "Gain 1% of damage as Fire damage per 1% Chance to Block"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Uniques/ChernobogsPillar.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqXjue2Bv8aGZ8GC66EAJ2O",
   "cls": "Shields"
@@ -7669,6 +8054,7 @@
    "(30–50)% increased Cooldown Recovery Rate"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Uniques/CrestOfArdura.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqXlOe3HP8eN4oRLrWJ",
   "cls": "Shields"
@@ -7690,6 +8076,7 @@
    "Double Stun Threshold while Shield is Raised"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Uniques/Dionadair.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqQj%2B2qCfQZH4o%3D",
   "cls": "Shields"
@@ -7711,6 +8098,7 @@
    "Enemies are Culled on Block"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Uniques/Doomgate.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqQie2pD%2FEMEw%3D%3D",
   "cls": "Shields"
@@ -7732,6 +8120,7 @@
    "Gain 1 Runefather's Boast per Power of targets affected by Runefather's Challenge you kill"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Uniques/Vindromyr.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqRn%2Be3B%2FYMHp0nLqmNCp2Is5uF",
   "cls": "Shields"
@@ -7753,6 +8142,7 @@
    "No Movement Speed Penalty while Shield is Raised"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Uniques/FeatheredFortress.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqSg%2BOwAPUKE5wzNLWcHpmPqA%3D%3D",
   "cls": "Shields"
@@ -7773,6 +8163,7 @@
    "Blocking Damage Poisons the Enemy as though dealing 200 Base Chaos Damage"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Uniques/Lycosa.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqYn%2BGrG%2FkcF50%3D",
   "cls": "Shields"
@@ -7792,6 +8183,7 @@
    "Everlasting Sacrifice"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Uniques/MahuxotlsMachination.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqZh%2BqxEP8MGos4OqSABZKdr5eYvw%3D%3D",
   "cls": "Shields"
@@ -7815,6 +8207,7 @@
    "(10–20)% of Lightning damage taken as Cold damage"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Uniques/TulShield.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqaj%2BWsHPYZGpQ%3D",
   "cls": "Shields"
@@ -7835,6 +8228,7 @@
    "50% increased Life Regeneration rate"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Uniques/Oaksworn.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqbh%2Bm3H%2F8KGA%3D%3D",
   "cls": "Shields"
@@ -7856,6 +8250,7 @@
    "1% increased Spirit Reservation Efficiency of Buff Skills per 100 Maximum Life"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Uniques/PrismGuardian.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqElOu3BdcNF4oRMqaG",
   "cls": "Shields"
@@ -7877,6 +8272,7 @@
    "Regenerate 3% of maximum Life per second while on Low Life"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Crest06.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqGj%2FGhB%2FYMHp0lM6iNApWE",
   "cls": "Shields"
@@ -7898,6 +8294,7 @@
    "Modifiers to Maximum Block Chance instead apply to Maximum Resistances"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Uniques/SaffelsFrame.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqHh%2BSiDfwUBb4HOqqN",
   "cls": "Shields"
@@ -7919,6 +8316,7 @@
    "You take (0–20)% of damage from Blocked Hits"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Uniques/Svalinn.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqHkOOoAf4W",
   "cls": "Shields"
@@ -7939,6 +8337,7 @@
    "Recover 4% of maximum Life when you Block"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Uniques/TheSurrender.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqAjueXHeIKE5YRPrU%3D",
   "cls": "Shields"
@@ -7959,6 +8358,7 @@
    "Inflict Elemental Exposure to Enemies 3 metres in front of you\nfor 4 seconds, every 0.25 seconds while raised"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Uniques/WindowToParadise.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqDj%2BygB%2BcMGagUKaaMBY%2BZ",
   "cls": "Shields"
@@ -7979,6 +8379,7 @@
    "Intimidate Enemies on Block for 8 seconds"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Uniques/Wulfsbane.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqDk%2B6iG%2FIZGJ0%3D",
   "cls": "Shields"
@@ -8007,6 +8408,7 @@
    "246% increased Freeze Buildup inflicted on Parried targets"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://web.poecdn.com/protected/image/poe2/announcements/conquerors/items/Riptide.png?key=lZDVopeu9bEuX4RaSWFfBQ&scale=1",
   "hover": "?t=deferred&n=Riptide&_=a442828d",
   "cls": "Spear",
@@ -8031,6 +8433,7 @@
    "Spear Skills inflict a Bloodstone Lance on Hit, up to a maximum of 30 on each target"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/OneHandWeapons/OneHandSpears/Uniques/AtziriStaffBlood.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqVkvitGvkLNZcbL6KFHIg%3D",
   "cls": "Spears"
@@ -8053,6 +8456,7 @@
    "(20–30)% increased Projectile Speed with this Weapon"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/OneHandWeapons/OneHandSpears/Uniques/Chainsting.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqXjuOtBuMMH5YS",
   "cls": "Spears"
@@ -8075,6 +8479,7 @@
    "(30–60)% increased Projectile Damage if you've dealt a Melee Hit in the past eight seconds"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/OneHandWeapons/OneHandSpears/Uniques/DaevatasWind.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqQh%2BeyCeQZBa8cNaM%3D",
   "cls": "Spears"
@@ -8097,6 +8502,7 @@
    "(25–40)% chance to Aggravate Bleeding on Hit"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/OneHandWeapons/OneHandSpears/Uniques/SaithasSpear.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqHh%2BuwAPELJYgQOrU%3D",
   "cls": "Spears"
@@ -8118,6 +8524,7 @@
    "Rolls only the minimum or maximum Damage value for each Damage Type"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/OneHandWeapons/OneHandSpears/Skysliver.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqHjfu3BPkOE4o%3D",
   "cls": "Spears"
@@ -8140,6 +8547,7 @@
    "Life Leech recovers based on your Chaos damage instead of Physical damage"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/OneHandWeapons/OneHandSpears/Uniques/SpireOfIre.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqHluu2Df8eP4oQ",
   "cls": "Spears"
@@ -8161,6 +8569,7 @@
    "Always Poison on Hit with this weapon"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/OneHandWeapons/OneHandSpears/Uniques/SplinterOfLorrata.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqHlu6tBuQdBJcTF6iaHp2Iug%3D%3D",
   "cls": "Spears"
@@ -8182,6 +8591,7 @@
    "10% of Skill Mana Costs Converted to Life Costs"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/OneHandWeapons/OneHandSpears/Uniques/Tangletongue.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqAh%2ByjBPUMGZYSLqI%3D",
   "cls": "Spears"
@@ -8205,6 +8615,7 @@
    "Create a Fragment of Divinity in your Presence every 4 seconds"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/OneHandWeapons/OneHandSpears/Uniques/TheOrdained.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqAjueLGvQZH5YQPw%3D%3D",
   "cls": "Spears"
@@ -8227,6 +8638,7 @@
    "Cannot use Projectile Attacks"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/OneHandWeapons/OneHandSpears/Uniques/ArmsLength.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqAn%2FClBv4BBb8HMrc%3D",
   "cls": "Spears"
@@ -8251,6 +8663,7 @@
    "Minions explode on death, dealing 11% of their maximum\n\nlife as Physical Damage to enemies within 2 metres"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://web.poecdn.com/protected/image/poe2/announcements/conquerors/items/TheWatcherintheDark.png?key=WeFKsc1hTPqPH4HxPqkKkA&scale=1",
   "hover": "?t=deferred&n=The+Watcher+in+the+Dark&_=6106447e",
   "cls": "Staff",
@@ -8273,6 +8686,7 @@
    "Spells which cost Life Gain (80–120)% of Damage as Extra Physical Damage"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/Staves/Uniques/AtziriStaff.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqVkvitGvkLJI0ZPg%3D%3D",
   "cls": "Staves"
@@ -8295,6 +8709,7 @@
    "Trigger Ember Fusillade Skill on casting a Spell"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/Staves/Uniques/DuskVigil.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqQk%2FGvPvkfH5Q%3D",
   "cls": "Staves"
@@ -8317,6 +8732,7 @@
    "Trigger Spark Skill on killing a Shocked Enemy"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/Staves/Uniques/Earthbound.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqRh%2FCwAPIXA5YR",
   "cls": "Staves"
@@ -8338,6 +8754,7 @@
    "Spells fire 4 additional Projectiles\nSpells fire Projectiles in a circle"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/Staves/Uniques/SireOfShards.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqHj%2FChB%2FYrHpkHP7Q%3D",
   "cls": "Staves"
@@ -8358,6 +8775,7 @@
    "Enemies Frozen by you take 100% increased Damage"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/Staves/Uniques/TarynsShiver.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqAh%2FC9BuMrHpEDPrU%3D",
   "cls": "Staves"
@@ -8377,6 +8795,7 @@
    "Skills gain 1% of Damage as Chaos Damage per 3 Life Cost"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/Staves/Uniques/BurdenOfShadows.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqAjueGHeIcE5YaPZSADZiTrI0%3D",
   "cls": "Staves"
@@ -8398,6 +8817,7 @@
    "(30–50)% increased Spirit Reservation Efficiency of Skills"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/Staves/Uniques/RoostOfTheRavenKing.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqAjueWCeYdGIszN6iLBw%3D%3D",
   "cls": "Staves"
@@ -8419,6 +8839,7 @@
    "Ignites you inflict spread to other Enemies that stay within 1.5 metres for 1 second"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/Staves/Uniques/SearingTouch.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqAjueXDfEKH5YSD6idD5Q%3D",
   "cls": "Staves"
@@ -8440,6 +8861,7 @@
    "[Lich's Desecrated suffix]"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/Staves/Uniques/KulemaksBirth.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqAjueRBvIXBJY5MqSA",
   "cls": "Staves"
@@ -8462,6 +8884,7 @@
    "Inflict Elemental Exposure on Hit, lowering Total Elemental Resistances by (50–60)%"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/Staves/Uniques/WhisperingIce.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqAjueTAPkLBp0HMqmPJZ%2BZ",
   "cls": "Staves"
@@ -8480,6 +8903,7 @@
    "Delirium Fog in Map applies (-10–10)% reduced Deliriousness to Players"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/PrecursorTablets/PrecursorTabletDeliriumUnique1.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqXiuelGsMTH50G",
   "cls": "Tablet"
@@ -8497,6 +8921,7 @@
    "Map Bosses have 1 additional Modifiers"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/PrecursorTablets/PrecursorTabletOverseerUnique2.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqXlPehBNgdEZ0YNKmR",
   "cls": "Tablet"
@@ -8515,6 +8940,7 @@
    "Can Reroll Favours at Ritual Altars in your Maps twice as many times"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/PrecursorTablets/PrecursorTabletRitualUnique1.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqSlOehDP8VGZ4zOq6cBA%3D%3D",
   "cls": "Tablet"
@@ -8532,6 +8958,7 @@
    "Map also counts as a Water Map"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/PrecursorTablets/PrecursorTabletMasteredDomain.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqZh%2FGwDeIdErwaNqaBAg%3D%3D",
   "cls": "Tablet"
@@ -8549,6 +8976,7 @@
    "Map Bosses are Hunted by Azmeri Spirits"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/PrecursorTablets/PrecursorTabletOverseerUnique1.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqHg%2BO3B%2F4XEIwdPo%2BdAog%3D",
   "cls": "Tablet"
@@ -8566,6 +8994,7 @@
    "Can only be applied to Precursor Tower Maps\nCompleting the Tower makes all nearby Maps accessible"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/PrecursorTablets/PrecursorTabletGenericUnique1.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqAjueDGvEWEqgHNK2ND4g%3D",
   "cls": "Tablet"
@@ -8585,6 +9014,7 @@
    "map abyss tower augment quantity +% final from overrun unique tablet [-75]"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/PrecursorTablets/PrecursorTabletAbyssUnique1.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqBiOSrGvULE50bGKiGH5mNrpuZsuG9",
   "cls": "Tablet"
@@ -8602,6 +9032,7 @@
    "If Map was not previously Irradiated, completing Map adds Irradiation instead"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/PrecursorTablets/PrecursorTabletGenericUnique3.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqCj%2FGtB%2F4LGZ4lOrWJCJWPvg%3D%3D",
   "cls": "Tablet"
@@ -8622,6 +9053,7 @@
    "Unstable Breaches in Map spawn (2–5) additional Rare Monsters when Stabilised"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/PrecursorTablets/PrecursorTabletBreachUnique1.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqDlOOhC%2FwZBYw3PrSBCZuZvw%3D%3D",
   "cls": "Tablet"
@@ -8641,6 +9073,7 @@
    "Gain 1 Druidic Prowess for every 20 total Rage spent"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Talismans/Uniques/AmorMandragora.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqVi%2B22JfEWEooUPKiaDQ%3D%3D",
   "cls": "Talismans"
@@ -8665,6 +9098,7 @@
    "exposure art variation [1]"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Talismans/Uniques/VesselOfWrath.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqSk%2FC9B%2FYMHp0%2BMqmP",
   "cls": "Talismans"
@@ -8687,6 +9121,7 @@
    "(5–8)% increased Damage per Minion"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Talismans/Uniques/HandOfTheClan.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqcn%2FG3DfcLNZQULA%3D%3D",
   "cls": "Talismans"
@@ -8708,6 +9143,7 @@
    "Every 5 Rage also grants 5% of Damage taken Recouped as Life"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Talismans/Uniques/CrimsonChrysalis.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqHluuwDfYNGr4ZNLWNGA%3D%3D",
   "cls": "Talismans"
@@ -8727,6 +9163,7 @@
    "Every second Slam Skill you use while Shapeshifted is Ancestrally Boosted\nEvery second Strike Skill you use while Shapeshifted is Ancestrally Boosted"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Talismans/Uniques/TawhoasDominion.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqHk%2FCjDf8eApAQD66MCQ%3D%3D",
   "cls": "Talismans"
@@ -8746,6 +9183,7 @@
    "Copy a random Modifier from each enemy in your Presence when\nyou Shapeshift to an Animal form\nModifiers gained this way are lost after 30 seconds or when you next Shapeshift"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Talismans/Uniques/TheSkinThief.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqAjueCBPULHqgaK7eNGA%3D%3D",
   "cls": "Talismans"
@@ -8763,6 +9201,7 @@
    "All damage with this Weapon causes Electrocution buildup"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/TwoHandMaces/Uniques/Brainrattler.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqWlOOtBsIZAowZPrU%3D",
   "cls": "Two Hand Maces"
@@ -8783,6 +9222,7 @@
    "Increases and Reductions to Minion Damage also affect you"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/TwoHandMaces/Uniques/ChoberChaber.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqXju2mDeI7HpkXPrU%3D",
   "cls": "Two Hand Maces"
@@ -8802,6 +9242,7 @@
    "Maim on Critical Hit"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/TwoHandMaces/Uniques/Hoghunt.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqcieWsHf4M",
   "cls": "Two Hand Maces"
@@ -8822,6 +9263,7 @@
    "Slam Skills you use yourself cause an additional Aftershock"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/TwoHandMaces/Uniques/HrimnorsHymn.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqclOupBv8KBbAMNqk%3D",
   "cls": "Two Hand Maces"
@@ -8844,6 +9286,7 @@
    "Heavy Stuns Enemies that are on Full Life"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/TwoHandMaces/Uniques/MarohiErqi.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqZh%2FCrAPk9BIkc",
   "cls": "Two Hand Maces"
@@ -8865,6 +9308,7 @@
    "This Weapon's Critical Hit Chance is 100%"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/TwoHandMaces/Uniques/Quecholli.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqFk%2BenAP8UGpE%3D",
   "cls": "Two Hand Maces"
@@ -8885,6 +9329,7 @@
    "Always Hits"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/TwoHandMaces/Uniques/Shyaba.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqHjvulCvE%3D",
   "cls": "Two Hand Maces"
@@ -8906,6 +9351,7 @@
    "Cannot use Warcries"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/TwoHandMaces/Uniques/TheEmptyRoar.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqAjueBBeAMD6oaOrU%3D",
   "cls": "Two Hand Maces"
@@ -8925,6 +9371,7 @@
    "Every 10 seconds, gain a random non-damaging Shrine buff for 20 seconds"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/TwoHandMaces/Uniques/HammerOfTheChurch.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqAjueMCf0VE4oaPYGJBYiU",
   "cls": "Two Hand Maces"
@@ -8944,6 +9391,7 @@
    "All Damage from Hits with this Weapon Contributes to Chill Magnitude"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/TwoHandMaces/Uniques/Tidebreaker.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqAj%2BahCuIdF5MQKQ%3D%3D",
   "cls": "Two Hand Maces"
@@ -8964,6 +9412,7 @@
    "Always deals Critical Hits against Heavy Stunned Enemies"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/TwoHandMaces/Uniques/Trephina.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqAlOe0APkWFw%3D%3D",
   "cls": "Two Hand Maces"
@@ -8988,6 +9437,7 @@
    "mace fire skills are blue [1]"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/TwoHandMaces/Uniques/SpiderVerisiumMaul.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqAkeu3HPUcM5UFIrWNDZI%3D",
   "cls": "Two Hand Maces"
@@ -9016,6 +9466,7 @@
    "Life Leech recovers based on your Cold damage as well as Physical damage"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://web.poecdn.com/protected/image/poe2/announcements/conquerors/items/Agnar.png?key=rmaVQnoFeI3JNmkfHyVZAQ&scale=1",
   "hover": "?t=deferred&n=Agnar&_=7887691e",
   "cls": "Two Hand Sword",
@@ -9042,6 +9493,7 @@
    "Physical damage taken this way causes Blood Loss"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "",
   "hover": "?t=deferred&n=Hiltless&_=80fb243b",
   "cls": "Two Hand Sword",
@@ -9071,6 +9523,7 @@
    "Gain 1 Frenzy Charge every 1 second while at maximum [SacrificialFlame|Sacrificial Flame]"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://web.poecdn.com/protected/image/poe2/announcements/conquerors/items/OrosSacrifice.png?key=X-r5jHXRnbKaV7zRkmFlMQ&scale=1",
   "hover": "?t=deferred&n=Oro%27s+Sacrifice&_=0e188cda",
   "cls": "Two Hand Sword",
@@ -9096,6 +9549,7 @@
    "+1 to maximum Fire Infusions"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/1.0.0/Ashwaker.webp",
   "hover": "?t=deferred&n=Ashcaller&_=053eaf30",
   "cls": "Wand",
@@ -9121,6 +9575,7 @@
    "visual use power charges elemental epk [1]"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/OneHandWeapons/Wands/Uniques/CourtlyDiscord.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqVgu2qAfELM58a",
   "cls": "Wands"
@@ -9142,6 +9597,7 @@
    "+4 to Level of [Random Curse] Skills"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/OneHandWeapons/Wands/Uniques/Clawmark.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqXk%2FC3DfMZBI4QKQ%3D%3D",
   "cls": "Wands"
@@ -9162,6 +9618,7 @@
    "25% chance to not destroy Corpses when Consuming Corpses"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/OneHandWeapons/Wands/Uniques/EnezunsCharge.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqRiOe%2BHf4LNZAUKaCN",
   "cls": "Wands"
@@ -9182,6 +9639,7 @@
    "Leeches 1% of maximum Life when you Cast a Spell"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/OneHandWeapons/Wands/Uniques/Lifesprig.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqYj%2BShG%2BAKH58%3D",
   "cls": "Wands"
@@ -9204,6 +9662,7 @@
    "Spell Hits Gain (23–31)% of Damage as Extra Physical Damage per Curse on target"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/OneHandWeapons/Wands/Uniques/CoilOfUndoing.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqYj%2B%2BtBvEUNZccNw%3D%3D",
   "cls": "Wands"
@@ -9223,6 +9682,7 @@
    "Has 5 Augment Sockets (Hidden)"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/OneHandWeapons/Wands/Uniques/RunicDiviner.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqGk%2ByhG%2FUdHZ0HKISJAJA%3D",
   "cls": "Wands"
@@ -9243,6 +9703,7 @@
    "25% of Spell Mana Cost Converted to Life Cost"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/OneHandWeapons/Wands/Uniques/SanguineDiviner.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqHh%2ByjHfkWE7wcLa6GCY4%3D",
   "cls": "Wands"
@@ -9263,6 +9724,7 @@
    "Spells have a 25% chance to inflict Withered for 4 seconds on Hit"
   ],
   "quality": [],
+  "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/OneHandWeapons/Wands/Uniques/TheWickedQuill.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqAjueTAfMTE5wkLq6EAA%3D%3D",
   "cls": "Wands"

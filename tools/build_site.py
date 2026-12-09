@@ -201,7 +201,8 @@ def page_index(gems, uniques, patch):
         ("osnove.html", "☰", "Osnove", "Mehanike igre in vse, kar je 1.0 spremenil (crit, ailmenti, flaski)."),
         ("patch.html", "✎", "Patch 1.0", f"Celotne patch notes ({sum(len(s['items']) + sum(len(x['items']) for x in s['subs']) for s in patch['sections'])} vrstic) z iskalnikom."),
     ]
-    body = '<section><div class="grid g3">'
+    body = f'<div class="callout info">{md(G.STATUS)}</div>' if getattr(G, "STATUS", "") else ""
+    body += '<section><div class="grid g3">'
     for href, ico, t, d in navs:
         body += f'<a class="card navcard" href="{href}"><div class="card-ico">{ico}</div><h3>{t}</h3><p>{d}</p></a>'
     body += "</div></section>"

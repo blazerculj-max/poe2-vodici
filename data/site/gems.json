@@ -1,21 +1,4 @@
 {
- "": {
-  "name": "",
-  "type": "skill",
-  "tier": null,
-  "color": "white",
-  "tags": [],
-  "icon": "https://cdn.poe2db.tw/image/art/2dart/skillicons/support/4k/fantheflames.webp",
-  "desc": "",
-  "stats": [],
-  "req": "",
-  "status": "changed",
-  "renamed_to": null,
-  "renamed_from": null,
-  "cls": null,
-  "patch": [],
-  "href": ""
- },
  "Abundant Remnants I": {
   "name": "Abundant Remnants I",
   "type": "support",
@@ -540,7 +523,7 @@
    "Inflict 10 Critical Weakness with 42% increased Magnitude on the target when Activated",
    "Mark duration is 4 seconds"
   ],
-  "req": "Level 78",
+  "req": "Gem lvl 18: Level 78",
   "status": "new",
   "renamed_to": null,
   "renamed_from": null,
@@ -834,7 +817,7 @@
  "Blade Conduit": {
   "name": "Blade Conduit",
   "type": "skill",
-  "tier": null,
+  "tier": 9,
   "color": "str",
   "tags": [
    "AoE",
@@ -849,7 +832,7 @@
    "Explosion and Shocked Ground radius are 3 metres",
    "Shocked Ground duration is 4 seconds"
   ],
-  "req": "Level 52, 51 Str, 51 Dex",
+  "req": "Gem lvl 13: Level 52, 51 Str, 51 Dex",
   "status": "new",
   "renamed_to": null,
   "renamed_from": null,
@@ -860,7 +843,7 @@
  "Blade Plunge": {
   "name": "Blade Plunge",
   "type": "skill",
-  "tier": null,
+  "tier": 5,
   "color": "str",
   "tags": [
    "AoE",
@@ -874,7 +857,7 @@
   "icon": "https://cdn.poe2db.tw/image/1.0.0/Blade_Plunge.webp",
   "desc": "Plunge your blade into the ground, damaging nearby targets and sending out multiple fissures that Trigger Buried Blade when they end. All Buried Blades explode after you finish Channelling. Channelling for an additional attack time primes the Buried Blades, causing their explosions to deal more damage in a larger area. Using this Skill from Blood Stance or Sand Stance creates Blood Pools or sand disks around the Buried Blades, damaging nearby enemies for as long as you hold the Skill.",
   "stats": [],
-  "req": "Level 52, 51 Str, 51 Dex",
+  "req": "Gem lvl 13: Level 52, 51 Str, 51 Dex",
   "status": "new",
   "renamed_to": null,
   "renamed_from": null,
@@ -885,7 +868,7 @@
  "Blade Vortex": {
   "name": "Blade Vortex",
   "type": "skill",
-  "tier": null,
+  "tier": 11,
   "color": "dex",
   "tags": [
    "AoE",
@@ -897,7 +880,7 @@
   "icon": "https://cdn.poe2db.tw/image/1.0.0/Blade_Vortex.webp",
   "desc": "Channel to periodically Extract Impales from targets in a large radius around you, creating blades that are pulled into orbit around you. These blades disintegrate after Hitting enemies a fixed number of times, but continue orbiting if you stop Channelling. Your weapon also orbits you as a blade while Channelling, but returns to your hand when you stop.",
   "stats": [],
-  "req": "Level 52, 51 Dex, 51 Int",
+  "req": "Gem lvl 13: Level 52, 51 Dex, 51 Int",
   "status": "new",
   "renamed_to": null,
   "renamed_from": null,
@@ -908,7 +891,7 @@
  "Blade of Night": {
   "name": "Blade of Night",
   "type": "skill",
-  "tier": null,
+  "tier": 3,
   "color": "dex",
   "tags": [
    "AoE",
@@ -921,7 +904,7 @@
   "icon": "https://cdn.poe2db.tw/image/1.0.0/Blade_of_Night.webp",
   "desc": "Cleave with your dagger, Trigger Engulf in Darkness on enemies Hit. When Ambushing, dash to your target and Hit all enemies within a wide swathe.",
   "stats": [],
-  "req": "Level 52, 51 Dex, 51 Int",
+  "req": "Gem lvl 13: Level 52, 51 Dex, 51 Int",
   "status": "new",
   "renamed_to": null,
   "renamed_from": null,
@@ -1061,7 +1044,7 @@
  "Blood Rage": {
   "name": "Blood Rage",
   "type": "skill",
-  "tier": null,
+  "tier": 9,
   "color": "str",
   "tags": [
    "Conditional"
@@ -1072,7 +1055,7 @@
    "Consumes all Rage on use",
    "5% Surpassing Chance to gain a Frenzy Charge per Rage Consumed"
   ],
-  "req": "Level 52, 51 Str, 51 Dex",
+  "req": "Gem lvl 13: Level 52, 51 Str, 51 Dex",
   "status": "new",
   "renamed_to": null,
   "renamed_from": null,
@@ -1108,7 +1091,7 @@
  "Bloodied Blade": {
   "name": "Bloodied Blade",
   "type": "skill",
-  "tier": null,
+  "tier": 1,
   "color": "str",
   "tags": [
    "AoE",
@@ -1120,7 +1103,7 @@
   "icon": "https://web.poecdn.com/protected/image/poe2/announcements/conquerors/items/GemSkill_DuelistBloodyChannelledDash.png?key=_no1w_mZXMPuCIj9ideAKQ&scale=1",
   "desc": "Whirl forward and perform two slashing Strikes. Hitting a Parried target causes an explosion of gore that inflicts Bleeding, and consuming a Frenzy Charge to use this Skill causes the explosion from every target Hit. Holding down the Skill places you in Ready Stance, or Blood Stance if it inflicted Bleeding.",
   "stats": [],
-  "req": "Level 90, 86 Str, 86 Dex",
+  "req": "Gem lvl 20 (Max): Level 90, 86 Str, 86 Dex",
   "status": "new",
   "renamed_to": null,
   "renamed_from": null,
@@ -1150,7 +1133,7 @@
    "Recover 15% of maximum Life when your Prey is slain",
    "Killing an enemy resets this Skill’s Cooldown if it has no uses available and you are not in Stealth"
   ],
-  "req": "Level 78",
+  "req": "Gem lvl 18: Level 78",
   "status": "new",
   "renamed_to": null,
   "renamed_from": null,
@@ -1619,7 +1602,7 @@
  "Charged Slash": {
   "name": "Charged Slash",
   "type": "skill",
-  "tier": null,
+  "tier": 1,
   "color": "str",
   "tags": [
    "AoE",
@@ -1631,7 +1614,7 @@
   "icon": "https://cdn.poe2db.tw/image/1.0.0/Charged_Slash.webp",
   "desc": "Slash in front of you, dealing Shocking Hits. If used from Ready Stance, instead perform a spinning slash that creates Chaining Projectiles of electricity. Charges Buried Blades on Hit.",
   "stats": [],
-  "req": "Level 52, 51 Str, 51 Dex",
+  "req": "Gem lvl 13: Level 52, 51 Str, 51 Dex",
   "status": "new",
   "renamed_to": null,
   "renamed_from": null,
@@ -1717,7 +1700,7 @@
  "Cluster Trap": {
   "name": "Cluster Trap",
   "type": "skill",
-  "tier": null,
+  "tier": 13,
   "color": "dex",
   "tags": [
    "AoE",
@@ -1730,7 +1713,7 @@
   "icon": "https://cdn.poe2db.tw/image/1.0.0/Cluster_Trap.webp",
   "desc": "Throw a Trap that fires a mass of small bomb Projectiles when Triggered. The bombs explode after a delay, or when Detonated. Both the Trap and the bombs Impale enemies with shrapnel when they explode.",
   "stats": [],
-  "req": "Level 52, 51 Dex, 51 Int",
+  "req": "Gem lvl 13: Level 52, 51 Dex, 51 Int",
   "status": "new",
   "renamed_to": null,
   "renamed_from": null,
@@ -1829,7 +1812,7 @@
  "Concussive Trap": {
   "name": "Concussive Trap",
   "type": "skill",
-  "tier": null,
+  "tier": 3,
   "color": "dex",
   "tags": [
    "AoE",
@@ -1843,7 +1826,7 @@
   "icon": "https://web.poecdn.com/protected/image/poe2/announcements/conquerors/items/GemSkill_ShadowConcussiveTrap.png?key=bqwC5f3xfwhDWijeaUaMPw&scale=1",
   "desc": "Throw a Trap that emits a forceful blast wave when Triggered, causing significant Heavy Stun buildup. Frozen targets Hit have their icy coating shattered into an explosion, Ignited targets release a cone of embers that Spread the Ignite as Ignited Ground, and any gas clouds in the area are expanded.",
   "stats": [],
-  "req": "Level 90, 86 Dex, 86 Int",
+  "req": "Gem lvl 20 (Max): Level 90, 86 Dex, 86 Int",
   "status": "new",
   "renamed_to": null,
   "renamed_from": null,
@@ -1927,7 +1910,7 @@
  "Contingency Plan": {
   "name": "Contingency Plan",
   "type": "skill",
-  "tier": null,
+  "tier": 11,
   "color": "dex",
   "tags": [],
   "icon": "https://cdn.poe2db.tw/image/1.0.0/Contingency_Plan.webp",
@@ -1936,7 +1919,7 @@
    "36% increased Cooldown Recovery Speed",
    "Empowered Traps deal 22% increased Damage"
   ],
-  "req": "Level 52, 51 Dex, 51 Int",
+  "req": "Gem lvl 13: Level 52, 51 Dex, 51 Int",
   "status": "new",
   "renamed_to": null,
   "renamed_from": null,
@@ -1991,7 +1974,7 @@
    "Covenant duration is 8 seconds",
    "Limit 1 Covenant"
   ],
-  "req": "Level 52",
+  "req": "Gem lvl 13: Level 52",
   "status": "new",
   "renamed_to": null,
   "renamed_from": null,
@@ -2021,7 +2004,7 @@
    "Covenant duration is 10 seconds",
    "Limit 1 Covenant"
   ],
-  "req": "Level 52",
+  "req": "Gem lvl 13: Level 52",
   "status": "new",
   "renamed_to": null,
   "renamed_from": null,
@@ -2048,7 +2031,7 @@
    "Covenant duration is 10 seconds",
    "Limit 1 Covenant"
   ],
-  "req": "Level 52",
+  "req": "Gem lvl 13: Level 52",
   "status": "new",
   "renamed_to": null,
   "renamed_from": null,
@@ -2177,7 +2160,7 @@
  "Cyclone": {
   "name": "Cyclone",
   "type": "skill",
-  "tier": null,
+  "tier": 7,
   "color": "str",
   "tags": [
    "AoE",
@@ -2190,7 +2173,7 @@
   "icon": "https://web.poecdn.com/protected/image/poe2/announcements/conquerors/items/GemSkill_DuelistSwordCyclone.png?key=pGIOYiZuKIiIk7LvN_s-kA&scale=1",
   "desc": "Channel to spin rapidly, damaging targets around you and moving forward. Overlapping an Elemental Ground Surface takes on that Element, applying the Elemental Ground Surface's Debuff to enemies Hit. Using this Skill from Blood or Sand Stances causes blood waves or sand disks to fly out for the first few seconds of Channelling.",
   "stats": [],
-  "req": "Level 90, 86 Str, 86 Dex",
+  "req": "Gem lvl 20 (Max): Level 90, 86 Str, 86 Dex",
   "status": "new",
   "renamed_to": null,
   "renamed_from": null,
@@ -2290,7 +2273,7 @@
    "Maim on Hit",
    "Fires 4 Projectiles in a circle"
   ],
-  "req": "Level 78",
+  "req": "Gem lvl 18: Level 78",
   "status": "new",
   "renamed_to": null,
   "renamed_from": null,
@@ -2384,7 +2367,7 @@
    "Spells cast by Minion cost 50% less",
    "Minion deals 15% more Damage per different socketed Skill"
   ],
-  "req": "Level 90",
+  "req": "Gem lvl 20 (Max): Level 90",
   "status": "changed",
   "renamed_to": null,
   "renamed_from": null,
@@ -2419,7 +2402,7 @@
  "Detonate": {
   "name": "Detonate",
   "type": "skill",
-  "tier": null,
+  "tier": 9,
   "color": "dex",
   "tags": [],
   "icon": "https://cdn.poe2db.tw/image/1.0.0/Detonate.webp",
@@ -2428,7 +2411,7 @@
    "Has no Sockets",
    "Traps Triggered have 26% more area of effect"
   ],
-  "req": "Level 31, 32 Dex, 32 Int",
+  "req": "Gem lvl 9: Level 31, 32 Dex, 32 Int",
   "status": "new",
   "renamed_to": null,
   "renamed_from": null,
@@ -2608,7 +2591,7 @@
    "Dominated Minion duration is 15 seconds",
    "Curse duration is 9 seconds"
   ],
-  "req": "Level 90",
+  "req": "Gem lvl 20: Level 90",
   "status": "new",
   "renamed_to": null,
   "renamed_from": null,
@@ -2656,7 +2639,7 @@
   "stats": [
    "Deals 531 to 797 Chaos Damage"
   ],
-  "req": "Level 90",
+  "req": "Gem lvl 20: Level 90",
   "status": "new",
   "renamed_to": null,
   "renamed_from": null,
@@ -2667,7 +2650,7 @@
  "Duplicity": {
   "name": "Duplicity",
   "type": "skill",
-  "tier": null,
+  "tier": 9,
   "color": "dex",
   "tags": [
    "AoE",
@@ -2679,7 +2662,7 @@
   "icon": "https://cdn.poe2db.tw/image/1.0.0/Duplicity.webp",
   "desc": "Prepare yourself to bait an attack and take advantage. The next time a nearby enemy would Hit you, Trigger Engulf in Darkness on them and other enemies in the vicinity, and teleport behind them in Stealth, leaving a Shade in your position to take the Hit instead and retaliate. Avoiding damage in this way causes you to accumulate Heavy Stun buildup, and none of this Skill's other effects will occur if the Hit Heavy Stuns you.",
   "stats": [],
-  "req": "Level 31, 32 Dex, 32 Int",
+  "req": "Gem lvl 9: Level 31, 32 Dex, 32 Int",
   "status": "new",
   "renamed_to": null,
   "renamed_from": null,
@@ -2718,7 +2701,7 @@
  "Earthrend": {
   "name": "Earthrend",
   "type": "skill",
-  "tier": null,
+  "tier": 3,
   "color": "str",
   "tags": [
    "AoE",
@@ -2730,7 +2713,7 @@
   "icon": "https://cdn.poe2db.tw/image/1.0.0/Earthrend.webp",
   "desc": "Gouge the ground with your sword, creating a damaging fissure that causes a blade to erupt at its terminus. If used from Ready Stance, instead create a series of blades along the length of the fissure.",
   "stats": [],
-  "req": "Level 52, 51 Str, 51 Dex",
+  "req": "Gem lvl 13: Level 52, 51 Str, 51 Dex",
   "status": "new",
   "renamed_to": null,
   "renamed_from": null,
@@ -2769,7 +2752,7 @@
  "Echoing Strikes": {
   "name": "Echoing Strikes",
   "type": "skill",
-  "tier": null,
+  "tier": 9,
   "color": "white",
   "tags": [
    "Buff",
@@ -2793,7 +2776,7 @@
  "Eclipse": {
   "name": "Eclipse",
   "type": "skill",
-  "tier": null,
+  "tier": 13,
   "color": "dex",
   "tags": [
    "Buff",
@@ -2807,7 +2790,7 @@
    "Shades' durations are paused",
    "After the first 4 seconds, drains 6 Darkness per second, increasing by 40% each second"
   ],
-  "req": "Level 52, 51 Dex, 51 Int",
+  "req": "Gem lvl 13: Level 52, 51 Dex, 51 Int",
   "status": "new",
   "renamed_to": null,
   "renamed_from": null,
@@ -2847,7 +2830,7 @@
  "Electrocution Trap": {
   "name": "Electrocution Trap",
   "type": "skill",
-  "tier": null,
+  "tier": 9,
   "color": "dex",
   "tags": [
    "AoE",
@@ -2859,7 +2842,7 @@
   "icon": "https://cdn.poe2db.tw/image/1.0.0/Electrocution_Trap.webp",
   "desc": "Throw a Trap that discharges a blast of electricity when Triggered, Electrocuting targets caught in the blast. Any Impale on targets Hits is Electrified, causing it to deal extra Lightning damage and also Electrocute when Extracted.",
   "stats": [],
-  "req": "Level 52, 51 Dex, 51 Int",
+  "req": "Gem lvl 13: Level 52, 51 Dex, 51 Int",
   "status": "new",
   "renamed_to": null,
   "renamed_from": null,
@@ -3209,7 +3192,7 @@
  "Engage": {
   "name": "Engage",
   "type": "skill",
-  "tier": null,
+  "tier": 1,
   "color": "str",
   "tags": [
    "AoE",
@@ -3219,7 +3202,7 @@
   "icon": "https://cdn.poe2db.tw/image/1.0.0/Engage.webp",
   "desc": "Stab forward with your weapon, causing Knockback and Stun buildup. Hitting an enemy that has been Parried Consumes the Debuff to cause an explosion around them and grant you a Frenzy Charge. This Skill can be used while using other Skills to interrupt them.",
   "stats": [],
-  "req": "Level 52, 51 Str, 51 Dex",
+  "req": "Gem lvl 13: Level 52, 51 Str, 51 Dex",
   "status": "new",
   "renamed_to": null,
   "renamed_from": null,
@@ -3245,7 +3228,7 @@
    "Explosion radius is 1.8 metres",
    "Engulfed in Darkness duration is 6 seconds"
   ],
-  "req": "Level 78",
+  "req": "Gem lvl 18: Level 78",
   "status": "new",
   "renamed_to": null,
   "renamed_from": null,
@@ -3377,7 +3360,7 @@
  "Ethereal Knives": {
   "name": "Ethereal Knives",
   "type": "skill",
-  "tier": null,
+  "tier": 1,
   "color": "dex",
   "tags": [
    "Projectile",
@@ -3387,7 +3370,7 @@
   "icon": "https://web.poecdn.com/protected/image/poe2/announcements/conquerors/items/GemSkill_ShadowEtherealKnives.png?key=kclnOJNmrMAOLvBY6NTfEA&scale=1",
   "desc": "Flip backwards and throw a fan of daggers, multiple of which can Hit the same target, damaging and Impaling them. Using this Skill from Stealth does not break Stealth or backflip, and throws spectral knives in a tighter spread. The spectral knives do not Hit targets or deal damage, but inflict powerful Spectral Impales.",
   "stats": [],
-  "req": "Level 90, 86 Dex, 86 Int",
+  "req": "Gem lvl 20 (Max): Level 90, 86 Dex, 86 Int",
   "status": "new",
   "renamed_to": null,
   "renamed_from": null,
@@ -3462,7 +3445,7 @@
    "Projectiles cannot Fork",
    "Explosion radius is 2.3 metres"
   ],
-  "req": "Level 52, 51 Str, 51 Dex",
+  "req": "Gem lvl 13: Level 52, 51 Str, 51 Dex",
   "status": "changed",
   "renamed_to": null,
   "renamed_from": null,
@@ -3792,7 +3775,7 @@
  "Fire Trap": {
   "name": "Fire Trap",
   "type": "skill",
-  "tier": null,
+  "tier": 5,
   "color": "dex",
   "tags": [
    "AoE",
@@ -3805,7 +3788,7 @@
   "icon": "https://cdn.poe2db.tw/image/1.0.0/Fire_Trap.webp",
   "desc": "Throw a Trap that deals Fire damage when Triggered and is particularly effective at Igniting targets.",
   "stats": [],
-  "req": "Level 52, 51 Dex, 51 Int",
+  "req": "Gem lvl 13: Level 52, 51 Dex, 51 Int",
   "status": "new",
   "renamed_to": null,
   "renamed_from": null,
@@ -4223,7 +4206,7 @@
  "Freezing Trap": {
   "name": "Freezing Trap",
   "type": "skill",
-  "tier": null,
+  "tier": 1,
   "color": "dex",
   "tags": [
    "AoE",
@@ -4237,7 +4220,7 @@
   "icon": "https://web.poecdn.com/protected/image/poe2/announcements/conquerors/items/GemSkill_ShadowFreezingTrap.png?key=RzQ_0R-0R2lF5Ahnqdq3Yw&scale=1",
   "desc": "Throw a Trap that emits an icy burst followed by a series of smaller explosions when Triggered, with very high potential to Freeze targets. Extracting Impale from a target Triggers an Ice Fragment to fly out, and explode after a short delay.",
   "stats": [],
-  "req": "Level 90, 86 Dex, 86 Int",
+  "req": "Gem lvl 20 (Max): Level 90, 86 Dex, 86 Int",
   "status": "new",
   "renamed_to": null,
   "renamed_from": null,
@@ -4900,7 +4883,7 @@
    "5% chance per enemy Power to gain Executioner for 20 seconds on Killing Blow",
    "Guillotine fall delay is 2.5 seconds"
   ],
-  "req": "Level 52, 92 Str",
+  "req": "Gem lvl 13: Level 52, 92 Str",
   "status": "new",
   "renamed_to": null,
   "renamed_from": null,
@@ -4911,7 +4894,7 @@
  "Haemorrhage": {
   "name": "Haemorrhage",
   "type": "skill",
-  "tier": null,
+  "tier": 3,
   "color": "str",
   "tags": [
    "AoE",
@@ -4923,7 +4906,7 @@
   "icon": "https://web.poecdn.com/protected/image/poe2/announcements/conquerors/items/GemSkill_DuelistBloodlossSlash.png?key=nwcuOWGsfxdDkpLyyG1ZSw&scale=1",
   "desc": "Perform a series of three extended slashes that open wounds in your target. Bleeding targets Hit have their Bleeding Ruptured, causing the Bleeding damage to be dealt more quickly. The Final Strike has a longer range, Ruptures more Bleeding, and is performed immediately if you use this Skill from Ready Stance. Hitting a Bleeding target causes its blood to erupt in an explosion of gore.",
   "stats": [],
-  "req": "Level 90, 86 Str, 86 Dex",
+  "req": "Gem lvl 20 (Max): Level 90, 86 Str, 86 Dex",
   "status": "new",
   "renamed_to": null,
   "renamed_from": null,
@@ -5383,7 +5366,7 @@
   "icon": "https://cdn.poe2db.tw/image/1.0.0/Honourbound_Blade.webp",
   "desc": "Generate Valour in combat to become Honourbound, causing your Strikes to consume Valour to launch forward Waves of Justice.",
   "stats": [],
-  "req": "Level 52",
+  "req": "Gem lvl 13: Level 52",
   "status": "new",
   "renamed_to": null,
   "renamed_from": null,
@@ -5747,7 +5730,7 @@
  "Intimidate": {
   "name": "Intimidate",
   "type": "skill",
-  "tier": null,
+  "tier": 3,
   "color": "str",
   "tags": [
    "Warcry",
@@ -5759,7 +5742,7 @@
   "icon": "https://cdn.poe2db.tw/image/1.0.0/Intimidate.webp",
   "desc": "Perform a Warcry, Intimidating nearby enemies and Empowering subsequent Melee Attacks to Trigger a damaging shockwave on Hit. This Skill's cooldown can be bypassed by expending an Endurance Charge",
   "stats": [],
-  "req": "Level 52, 51 Str, 51 Dex",
+  "req": "Gem lvl 13: Level 52, 51 Str, 51 Dex",
   "status": "new",
   "renamed_to": null,
   "renamed_from": null,
@@ -5785,7 +5768,7 @@
    "Dulls the senses of enemies within 10 metre radius",
    "Enemy senses are dulled for 4 seconds"
   ],
-  "req": "Level 78",
+  "req": "Gem lvl 18: Level 78",
   "status": "new",
   "renamed_to": null,
   "renamed_from": null,
@@ -6062,7 +6045,7 @@
   "icon": "https://cdn.poe2db.tw/image/1.0.0/Liberators_Chariot.webp",
   "desc": "Build Glory by Attacking enemies. When you have maximum Glory, you may Channel to ride into battle on the Liberator's Chariot, causing significant Stun buildup, pushing through enemies and exploding when crashing into obstacles that cannot be pushed. A Banner is placed on the Chariot while Channelling and remains for a duration after the charge ends.",
   "stats": [],
-  "req": "Level 52",
+  "req": "Gem lvl 13: Level 52",
   "status": "new",
   "renamed_to": null,
   "renamed_from": null,
@@ -7038,7 +7021,7 @@
   "icon": "https://cdn.poe2db.tw/image/1.0.0/Nightmare.webp",
   "desc": "Build Glory by creating Shades. When you have maximum Glory, invoke unspeakable powers to create a new Shade, then transform all of your Shades into invulnerable creates of nightmare. These demonic shades act on their own and no longer copy your Skills, but can move and Attack freely until the energy animating them expires.",
   "stats": [],
-  "req": "Level 52, 51 Dex, 51 Int",
+  "req": "Gem lvl 13: Level 52, 51 Dex, 51 Int",
   "status": "new",
   "renamed_to": null,
   "renamed_from": null,
@@ -7049,7 +7032,7 @@
  "Null Trap": {
   "name": "Null Trap",
   "type": "skill",
-  "tier": null,
+  "tier": 11,
   "color": "dex",
   "tags": [
    "AoE",
@@ -7062,7 +7045,7 @@
   "icon": "https://web.poecdn.com/protected/image/poe2/announcements/conquerors/items/GemSkill_ShadowNullTrap.png?key=peLN49bGOYoUqcYuVAhGKg&scale=1",
   "desc": "Throws a Trap that rips a hole in space when Triggered, dealing chaos damage and Triggering [EngulfInDarkness|Engulf In Darkness] on each target hit.",
   "stats": [],
-  "req": "Level 90, 86 Dex, 86 Int",
+  "req": "Gem lvl 20 (Max): Level 90, 86 Dex, 86 Int",
   "status": "new",
   "renamed_to": null,
   "renamed_from": null,
@@ -7338,7 +7321,7 @@
  "Perforate": {
   "name": "Perforate",
   "type": "skill",
-  "tier": null,
+  "tier": 5,
   "color": "str",
   "tags": [
    "AoE",
@@ -7350,7 +7333,7 @@
   "icon": "https://web.poecdn.com/protected/image/poe2/announcements/conquerors/items/GemSkill_DuelistPerforate.png?key=OE7yI5niZ6ZSYPZtO14Vfw&scale=1",
   "desc": "Stab forward three times in rapid succession. The Final Strike in the sequence drills forward, causing rapid additional Hits that inflict Bleeding. Using this Skill from Ready Stance immediately performs the Final Strike, and additionally causes the drill's first Hit against each enemy to release a Blood Nova if you are in Blood Stance or Sand Disks if you are in Sand Stance.",
   "stats": [],
-  "req": "Level 90, 86 Str, 86 Dex",
+  "req": "Gem lvl 20 (Max): Level 90, 86 Str, 86 Dex",
   "status": "new",
   "renamed_to": null,
   "renamed_from": null,
@@ -7385,7 +7368,7 @@
  "Pestilent Volley": {
   "name": "Pestilent Volley",
   "type": "skill",
-  "tier": null,
+  "tier": 3,
   "color": "dex",
   "tags": [
    "AoE",
@@ -7397,7 +7380,7 @@
   "icon": "https://cdn.poe2db.tw/image/1.0.0/Pestilent_Volley.webp",
   "desc": "Jump back and throw multiple knives, which stick into their target or terrain and explode after a short delay. Knives lodged in a Poisoned enemy create a Gas Cloud in the same area, Spreading the largest active Poison affecting the enemy the knife lodged in. The cloud will detonate if hit by a Detonator skill or Ignited Ground, creating a fiery explosion.",
   "stats": [],
-  "req": "Level 52, 51 Dex, 51 Int",
+  "req": "Gem lvl 13: Level 52, 51 Dex, 51 Int",
   "status": "new",
   "renamed_to": null,
   "renamed_from": null,
@@ -7515,7 +7498,7 @@
  "Poison Trap": {
   "name": "Poison Trap",
   "type": "skill",
-  "tier": null,
+  "tier": 7,
   "color": "white",
   "tags": [
    "AoE",
@@ -7529,7 +7512,7 @@
   "icon": "https://cdn.poe2db.tw/image/1.0.0/Poison_Trap.webp",
   "desc": "Throw a Trap that spews Poisonous gas when Triggered. The cloud will detonate if hit by a Detonator skill or Ignited Ground, creating a fiery explosion.",
   "stats": [],
-  "req": "Level 52",
+  "req": "Gem lvl 13: Level 52",
   "status": "new",
   "renamed_to": null,
   "renamed_from": null,
@@ -7967,7 +7950,7 @@
  "Rain of Steel": {
   "name": "Rain of Steel",
   "type": "skill",
-  "tier": null,
+  "tier": 13,
   "color": "dex",
   "tags": [
    "AoE",
@@ -7981,7 +7964,7 @@
   "icon": "https://cdn.poe2db.tw/image/1.0.0/Rain_of_Steel.webp",
   "desc": "Build Glory by Heavy Stunning enemies. When you have maximum Glory, you can call forth a hail of swords at the target location. Each sword damages enemies as it lands and leaves behind a Buried Blade.",
   "stats": [],
-  "req": "Level 52, 51 Dex, 51 Int",
+  "req": "Gem lvl 13: Level 52, 51 Dex, 51 Int",
   "status": "new",
   "renamed_to": null,
   "renamed_from": null,
@@ -8324,7 +8307,7 @@
  "Rending Dash": {
   "name": "Rending Dash",
   "type": "skill",
-  "tier": null,
+  "tier": 5,
   "color": "str",
   "tags": [
    "AoE",
@@ -8340,7 +8323,7 @@
    "Consumes the target's Blood Loss to cause it to Lose Life equal to 70% of consumed Blood Loss at a rate of 10% of maximum Life per second",
    "Dash width is 1.2 metres"
   ],
-  "req": "Level 52, 51 Str, 51 Dex",
+  "req": "Gem lvl 13: Level 52, 51 Str, 51 Dex",
   "status": "new",
   "renamed_to": null,
   "renamed_from": null,
@@ -8770,7 +8753,7 @@
  "Sand Scour": {
   "name": "Sand Scour",
   "type": "skill",
-  "tier": null,
+  "tier": 1,
   "color": "str",
   "tags": [
    "AoE",
@@ -8782,7 +8765,7 @@
   "icon": "https://web.poecdn.com/protected/image/poe2/announcements/conquerors/items/GemSkill_DuelistSandBlade.png?key=J7-jL8AQ1R6sy-MsvtHmEQ&scale=1",
   "desc": "Step backwards and slash forward while flinging sand, Blinding enemies and Heavy Stunning enemies that are Primed for Stun. Consumes a Frenzy Charge if possible to additionally fire Sand Disks. This Skill can be used while using other Skills to interrupt them, and can be held to enter Ready Stance after use, or Sand Stance instead if an enemy was Heavy Stunned or a Frenzy Charge was Consumed.",
   "stats": [],
-  "req": "Level 90, 86 Str, 86 Dex",
+  "req": "Gem lvl 20 (Max): Level 90, 86 Str, 86 Dex",
   "status": "new",
   "renamed_to": null,
   "renamed_from": null,
@@ -8900,7 +8883,7 @@
  "Shadow Assault": {
   "name": "Shadow Assault",
   "type": "skill",
-  "tier": null,
+  "tier": 5,
   "color": "dex",
   "tags": [
    "AoE",
@@ -8910,7 +8893,7 @@
   "icon": "https://cdn.poe2db.tw/image/1.0.0/Shadow_Assault.webp",
   "desc": "Strike rapidly three times, with the Final Strike creating a Shade that dashes through enemies, and causing any other Shades you have to teleport to the target and repeat the dash. When Ambushing, dash to target and immediately perform the Final Strike.",
   "stats": [],
-  "req": "Level 52, 51 Dex, 51 Int",
+  "req": "Gem lvl 13: Level 52, 51 Dex, 51 Int",
   "status": "new",
   "renamed_to": null,
   "renamed_from": null,
@@ -8921,7 +8904,7 @@
  "Shadow Extraction": {
   "name": "Shadow Extraction",
   "type": "skill",
-  "tier": null,
+  "tier": 7,
   "color": "dex",
   "tags": [
    "AoE",
@@ -8931,7 +8914,7 @@
   "icon": "https://cdn.poe2db.tw/image/1.0.0/Shadow_Extraction.webp",
   "desc": "Spin forward, Hitting targets around you twice. Hitting an enemies that is Engulfed in Darkness Consumes the Debuff, manifesting a Shade that backstabs the enemy.",
   "stats": [],
-  "req": "Level 52, 51 Dex, 51 Int",
+  "req": "Gem lvl 13: Level 52, 51 Dex, 51 Int",
   "status": "new",
   "renamed_to": null,
   "renamed_from": null,
@@ -9249,7 +9232,7 @@
   "icon": "https://web.poecdn.com/protected/image/poe2/announcements/conquerors/items/GemSkill_ShadowSmokeBomb.png?key=Ubph18Yxgf_GZScq2BS9mw&scale=1",
   "desc": "Cloak yourself in shadow, dash in the target direction and enter Stealth, Triggering a Shade to appear at your previous location. Targets near the Shade take minor damage and are Blinded, and Unique monsters are Blinded in a much larger radius. This Skill can be used while using other Skills to interrupt them.",
   "stats": [],
-  "req": "Level 90, 86 Dex, 86 Int",
+  "req": "Gem lvl 20 (Max): Level 90, 86 Dex, 86 Int",
   "status": "new",
   "renamed_to": null,
   "renamed_from": null,
@@ -9611,7 +9594,7 @@
  "Slicing Winds": {
   "name": "Slicing Winds",
   "type": "skill",
-  "tier": null,
+  "tier": 3,
   "color": "str",
   "tags": [
    "AoE",
@@ -9623,7 +9606,7 @@
   "icon": "",
   "desc": "Perform a series of slashes forward that project solid wind, dealing damage and applying Wind Blades to enemies Hit.",
   "stats": [],
-  "req": "Level 14, 17 Str, 17 Dex",
+  "req": "Gem lvl 5: Level 14, 17 Str, 17 Dex",
   "status": "new",
   "renamed_to": null,
   "renamed_from": null,
@@ -9817,7 +9800,7 @@
    "Deals +334.5 Chaos damage per second if target has Decay",
    "Removes 334.5 Decay from targets per second"
   ],
-  "req": "Level 31, 57 Int",
+  "req": "Gem lvl 9: Level 31, 57 Int",
   "status": "new",
   "renamed_to": null,
   "renamed_from": null,
@@ -10322,7 +10305,7 @@
   "icon": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/witchsummoninfernalfamiliar.webp",
   "desc": "Summon a Reviving Infernal Hound which Ignites enemies near it. Can be Commanded to explode on a target",
   "stats": [],
-  "req": "Level 90",
+  "req": "Gem lvl 20 (Max): Level 90",
   "status": "changed",
   "renamed_to": null,
   "renamed_from": null,
@@ -11228,7 +11211,7 @@
  "Viper Strike": {
   "name": "Viper Strike",
   "type": "skill",
-  "tier": null,
+  "tier": 1,
   "color": "dex",
   "tags": [
    "AoE",
@@ -11240,7 +11223,7 @@
   "icon": "https://cdn.poe2db.tw/image/1.0.0/Viper_Strike.webp",
   "desc": "Perform a noxious stab that Poisons enemies. If the target is further away, dash to them and Trigger Virulent Burst in addition to the stab. Ambushing a target Empowers your next few Melee Attacks to also Trigger Virulent Burst the first time they Hit a target.",
   "stats": [],
-  "req": "Level 52, 51 Dex, 51 Int",
+  "req": "Gem lvl 13: Level 52, 51 Dex, 51 Int",
   "status": "new",
   "renamed_to": null,
   "renamed_from": null,
@@ -11653,7 +11636,7 @@
  "Whirling Blades": {
   "name": "Whirling Blades",
   "type": "skill",
-  "tier": null,
+  "tier": 7,
   "color": "dex",
   "tags": [
    "Projectile",
@@ -11668,7 +11651,7 @@
    "250% more magnitude of Impale",
    "Inflicts Impale on Hit"
   ],
-  "req": "Level 52, 51 Dex, 51 Int",
+  "req": "Gem lvl 13: Level 52, 51 Dex, 51 Int",
   "status": "new",
   "renamed_to": null,
   "renamed_from": null,
@@ -11732,7 +11715,7 @@
  "Whispers of the Damned": {
   "name": "Whispers of the Damned",
   "type": "skill",
-  "tier": null,
+  "tier": 5,
   "color": "dex",
   "tags": [
    "AoE",
@@ -11748,7 +11731,7 @@
    "Empowers 1 Attack for every 10 Power of enemies in range, counting up to 50 Power",
    "Empowered Attacks gain 42% of their damage as extra Chaos damage"
   ],
-  "req": "Level 52, 51 Dex, 51 Int",
+  "req": "Gem lvl 13: Level 52, 51 Dex, 51 Int",
   "status": "new",
   "renamed_to": null,
   "renamed_from": null,
@@ -12008,7 +11991,7 @@
  "Worldcutter": {
   "name": "Worldcutter",
   "type": "skill",
-  "tier": null,
+  "tier": 11,
   "color": "str",
   "tags": [
    "AoE",
@@ -12021,7 +12004,7 @@
   "icon": "https://cdn.poe2db.tw/image/1.0.0/Worldcutter.webp",
   "desc": "Channel to encase your sword with power and release to cleave the world in twain. Each Stage increases the area and damage of Strike. This Skill has its own Attack time.",
   "stats": [],
-  "req": "Level 52, 51 Str, 51 Dex",
+  "req": "Gem lvl 13: Level 52, 51 Str, 51 Dex",
   "status": "new",
   "renamed_to": null,
   "renamed_from": null,
@@ -12055,7 +12038,7 @@
  "Arcane Parry": {
   "name": "Arcane Parry",
   "type": "spirit",
-  "tier": null,
+  "tier": 4,
   "color": "white",
   "tags": [
    "Attack",
@@ -12069,7 +12052,7 @@
   "icon": "https://cdn.poe2db.tw/image/1.0.0/Arcane_Parry.webp",
   "desc": "While active, imbues your Parry with Arcane Force over time. When fully imbued, your next successful Parry will Trigger an Arcane Wave, applying the Parried Debuff to all enemies Hit and enhancing your weapons with Mana Leech for a short duration.",
   "stats": [],
-  "req": "Level 52, Dex 51, Int 51",
+  "req": "Gem lvl 13: Level 52, Dex 51, Int 51",
   "status": "new",
   "renamed_to": null,
   "renamed_from": null,
@@ -12097,7 +12080,7 @@
    "Blood expulsion duration is 4 seconds",
    "Stored Life Leech grants up to 100% more Duration"
   ],
-  "req": "Level 90",
+  "req": "Gem lvl 20: Level 90",
   "status": "new",
   "renamed_to": null,
   "renamed_from": null,
@@ -12120,7 +12103,7 @@
    "35% chance to grant two Runic Modifiers",
    "13% chance to grant three Runic Modifiers"
   ],
-  "req": "Level 78",
+  "req": "Gem lvl 18: Level 78",
   "status": "new",
   "renamed_to": null,
   "renamed_from": null,
@@ -12142,7 +12125,7 @@
    "Gain 10 Guard per Darkness consumed",
    "Guard duration is 4 seconds"
   ],
-  "req": "Level 58, Dex 57, Int 57",
+  "req": "Gem lvl 14: Level 58, Dex 57, Int 57",
   "status": "new",
   "renamed_to": null,
   "renamed_from": null,
@@ -12167,7 +12150,7 @@
    "The banner's Aura also applies socketed Curse Skills to enemies.",
    "Supported Curses have 21% reduced Magnitude."
   ],
-  "req": "Level 52",
+  "req": "Gem lvl 13: Level 52",
   "status": "new",
   "renamed_to": null,
   "renamed_from": null,
@@ -12202,7 +12185,7 @@
  "Grim Bargain": {
   "name": "Grim Bargain",
   "type": "spirit",
-  "tier": null,
+  "tier": 8,
   "color": "dex",
   "tags": [
    "Persistent"
@@ -12213,7 +12196,7 @@
    "Gain 5 Darkness on Critical Hit",
    "Skills that consume Darkness coount as consuming 10% increased amount of Darkness"
   ],
-  "req": "Level 26, 28 Dex, 28 Int",
+  "req": "Gem lvl 8: Level 26, 28 Dex, 28 Int",
   "status": "new",
   "renamed_to": null,
   "renamed_from": null,
@@ -12247,7 +12230,7 @@
    "Explosion radius is 2.8 metres",
    "50% more Damage with Hits for blasts originating from a Unique enemy"
   ],
-  "req": "Level 90",
+  "req": "Gem lvl 20: Level 90",
   "status": "new",
   "renamed_to": null,
   "renamed_from": null,
@@ -12272,7 +12255,7 @@
   "icon": "",
   "desc": "Your placed Banners periodically mark the ground with runes. These Runemarks explode when enemies approach dealing Attack damage that is not based on your Weapon’s damage, applying Electrocution Buildup, and Buffing nearby Allies.",
   "stats": [],
-  "req": "Level 64",
+  "req": "Gem lvl 15: Level 64",
   "status": "new",
   "renamed_to": null,
   "renamed_from": null,
@@ -12297,7 +12280,7 @@
   "icon": "https://cdn.poe2db.tw/image/1.0.0/Karui_Standard.webp",
   "desc": "Your placed Banners periodically thrust Earthen protrusions from the ground. Warcries performed near these protrusions will cause them to shatter, Slamming surrounding enemies and Buffing nearby Allies.",
   "stats": [],
-  "req": "Level 52",
+  "req": "Gem lvl 13: Level 52",
   "status": "new",
   "renamed_to": null,
   "renamed_from": null,
@@ -12321,7 +12304,7 @@
    "Socketed Attacks do not cost Mana",
    "Minion deals 20% more Damage per different socketed Skill"
   ],
-  "req": "Level 90",
+  "req": "Gem lvl 20: Level 90",
   "status": "new",
   "renamed_to": null,
   "renamed_from": null,
@@ -12344,7 +12327,7 @@
   "icon": "https://cdn.poe2db.tw/image/1.0.0/Maraketh_Standard.webp",
   "desc": "Your placed Banners periodically kick up Whirlwinds, Slowing enemies and Blinding them in its area of effect. Entering or leaving the Whirlwind collapses it, dealing damage, causing Knockback and Buffing nearby Allies.",
   "stats": [],
-  "req": "Level 52",
+  "req": "Gem lvl 13: Level 52",
   "status": "new",
   "renamed_to": null,
   "renamed_from": null,
@@ -12368,7 +12351,7 @@
    "Non-Channelling Spells cost an additional 6.8% of your maximum Mana",
    "Effects are Doubled while you have High Mana"
   ],
-  "req": "Level 52",
+  "req": "Gem lvl 13: Level 52",
   "status": "new",
   "renamed_to": null,
   "renamed_from": null,
@@ -12396,7 +12379,7 @@
   "stats": [
    "Shades have 1433 maximum Life"
   ],
-  "req": "Level 78",
+  "req": "Gem lvl 18: Level 78",
   "status": "new",
   "renamed_to": null,
   "renamed_from": null,
@@ -12407,7 +12390,7 @@
  "Scrap Collector": {
   "name": "Scrap Collector",
   "type": "spirit",
-  "tier": null,
+  "tier": 4,
   "color": "dex",
   "tags": [
    "Persistent",
@@ -12422,7 +12405,7 @@
    "Ordnance can be used to bypass the cooldown of Grenade and Trap Skills",
    "Maximum 3 Ordnance"
   ],
-  "req": "Level 46, 46 Dex, 46 Int",
+  "req": "Gem lvl 12: Level 46, 46 Dex, 46 Int",
   "status": "new",
   "renamed_to": null,
   "renamed_from": null,
@@ -12450,7 +12433,7 @@
    "Can only use Melee Attacks, Warcries and Marks",
    "Deal 20% more Damage for each different Skill your Squire has used in the past 8 seconds"
   ],
-  "req": "Level 52",
+  "req": "Gem lvl 13: Level 52",
   "status": "new",
   "renamed_to": null,
   "renamed_from": null,
@@ -12474,7 +12457,7 @@
   "icon": "https://cdn.poe2db.tw/image/1.0.0/Vaal_Standard.webp",
   "desc": "Your placed Banners periodically forms fields of Blood Ground, dealing damage over time and applying Corrupted Blood to enemies in its area of effect, and Buffing Allies that enter them for a short time.",
   "stats": [],
-  "req": "Level 52",
+  "req": "Gem lvl 13: Level 52",
   "status": "new",
   "renamed_to": null,
   "renamed_from": null,

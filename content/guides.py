@@ -171,8 +171,8 @@ Vsak razred ima na strani [Razredi](razredi.html) priporočen začetni skill. Na
 | Sorceress | {{g:Spark}}, {{g:Frostbolt}} | poceni in varno |
 | Witch | {{g:Skeletal Warrior}}, {{g:Contagion}}, {{g:Essence Drain}} | minioni ali DoT |
 | Druid | {{g:Volcano}}, {{g:Entangle}} | Druidovi uroki |
-| Duelist | {{g:Slicing Winds}}, {{g:Charged Slash}} | meč z daljavo |
-| Shadow | {{g:Whirling Blades}}, {{g:Viper Strike}} | bodala, nato pasti |
+| Duelist | {{g:Charged Slash}}, {{g:Slicing Winds}}, {{g:Cyclone}} | meč; Cyclone že iz Uncut gema lvl 7 |
+| Shadow | {{g:Viper Strike}}, {{g:Pestilent Volley}}, {{g:Fire Trap}} | strup od začetka, pasti od Uncut gema lvl 5 |
 """
 
 # ---------------------------------------------------------------- CRAFTING
@@ -424,3 +424,9 @@ PATCH_SUMMARY = r"""
 | **Atlas** | Core Atlas Tree prenovljen (75 točk) |
 | **Crafting** | Fracturing Orb zahteva 4 fracturable mode, ligaški material za fractured mode |
 """
+
+# ---------------------------------------------------------------- STANJE PODATKOV (začetna stran)
+STATUS = (
+    "**Stanje 9. 12. 2026:** uradne patch notes so nespremenjene od objave. Drevo pasivk za 1.0, Akta 5–6 in "
+    "Master at Arms še niso objavljeni; dopolnimo jih ob izidu 11. 12."
+)

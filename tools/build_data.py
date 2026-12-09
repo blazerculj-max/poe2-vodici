@@ -85,7 +85,36 @@ def parse_tooltip(tt, name):
     return desc, stats[:14], req
 
 
+def class_tiers():
+    """Tier skillov novih razredov s poe2db strani razreda (seznam SkillCrafting)."""
+    from common import CACHE, lines_of
+    tiers = {}
+    for cls in ("Duelist", "Shadow"):
+        f = CACHE / "poe2db" / f"{cls}.html"
+        if not f.exists():
+            continue
+        L = lines_of(f.read_text(encoding="utf-8", errors="ignore"))
+        idx = [k for k, l in enumerate(L) if "SkillCrafting" in l]
+        if not idx:
+            continue
+        lvl = None
+        for l in L[idx[-1] + 1: idx[-1] + 160]:
+            if l.isdigit():
+                lvl = int(l)
+                if lvl >= 14:
+                    break
+            elif lvl and len(l) < 40:
+                tiers.setdefault(l, lvl)
+            elif lvl:
+                break
+    return tiers
+
+
+CLASS_TIERS = {}
+
+
 def build_gems(p, flat):
+    CLASS_TIERS.update(class_tiers())
     raw = load(POE / "gems.json")
     new_sup = set(p["new_supports"])
     new_skills = set(p["new_skills"])
@@ -108,6 +137,9 @@ def build_gems(p, flat):
             desc = tdesc
         stats = v10.get("stats") or tstats
         req = v10.get("req") or treq
+        lv = next((x.split(":", 1)[1].strip() for x in v10.get("props", []) if x.startswith("Level:")), None)
+        if v10.get("req") and lv and req.startswith("Level"):
+            req = f"Gem lvl {lv}: {req}"
         if name in new_sup or desc.startswith("Supports ") or (req or "").startswith("Support Requirements"):
             typ = "support"
         color = g.get("color")
@@ -128,8 +160,9 @@ def build_gems(p, flat):
         if patch and status is None:
             status = "changed"
         icon = v10.get("icon10") or g.get("icon") or ""
+        tier = g.get("tier") or CLASS_TIERS.get(name)
         out[name] = {
-            "name": name, "type": typ, "tier": g.get("tier"), "color": color,
+            "name": name, "type": typ, "tier": tier, "color": color,
             "tags": [t for t in g.get("tags", []) if t != "Support"], "icon": icon,
             "desc": desc, "stats": stats, "req": req, "status": status,
             "renamed_to": renamed.get(name), "renamed_from": renamed_to.get(name),

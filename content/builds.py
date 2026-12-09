@@ -585,7 +585,7 @@ BUILDS = [
         "summary": "Cyclone z dvoročnim mečem, ob tebi oproda (Squire), ki uporablja tvoje melee skille, in zastava, ki krepi skupino. Nov razred, nov slog.",
         "why10": "Duelist je nov v 1.0. Cyclone se na elementarnih tleh obarva v element in nanese ustrezen debuff; Squire dobi 20 % več škode za vsak različen skill, ki ga uporabi.",
         "skills": [
-            {"main": "Cyclone", "supports": ["Brutality I", "Close Combat I", "Rapid Attacks I"], "note": "Kanaliziraj za vrtenje naprej (level 90 zahteva za max level gema; prej uporabljaj nižji level)."},
+            {"main": "Cyclone", "supports": ["Brutality I", "Close Combat I", "Rapid Attacks I"], "note": "Kanaliziraj za vrtenje naprej. Odklene se z Uncut gemom lvl 7, torej že v Aktu 1–2."},
             {"main": "Summon Squire", "supports": ["Perforate", "Engage"], "note": "Oproda uporablja vstavljene melee skille."},
             {"main": "Vaal Standard", "supports": [], "note": "Zastava: Blood Ground in buff."},
             {"main": "Liberator's Chariot", "supports": [], "note": "Voz za Stun pri največji Glory."},
@@ -595,13 +595,13 @@ BUILDS = [
         "tree": "Sword vozlišča (140 novih Duelistovih vozlišč), življenje in oklep/Evasion.",
         "gear": "- Dvoročni meč s fizično škodo (v 1.0 več kot 20 novih baz).\n- Oprema tudi za Squira (njegovo orožje in oklep).",
         "leveling": [
-            {"lv": "1–15", "title": "Slicing Winds", "text": "{{g:Slicing Winds}} od levela 1."},
-            {"lv": "15–40", "title": "Stance skilli", "text": "{{g:Charged Slash}}, {{g:Earthrend}}, {{g:Engage}}."},
+            {"lv": "1–10", "title": "Prvi meči", "text": "{{g:Charged Slash}} ali {{g:Sand Scour}} iz prvega Uncut gema, {{g:Slicing Winds}} iz Uncut gema lvl 3, {{g:Engage}} po Parryju."},
+            {"lv": "10–40", "title": "Cyclone", "text": "{{g:Cyclone}} iz Uncut gema lvl 7 postane glavni skill; {{g:Earthrend}} za šefe, {{g:Rending Dash}} za gibanje."},
             {"lv": "Trial", "title": "Knight", "text": "Esteemed Mentor za Squira, nato zastava."},
         ],
         "defense": "Squire kot vaba, Righteous Bastion (Guard iz blokiranih udarcev), življenje.",
         "pros": ["Nov razred", "Squire podvoji napade"],
-        "cons": ["Cyclone max level šele pri 90", "Negotovo pred izidom"],
+        "cons": ["Squire potrebuje svojo opremo (dodaten strošek)", "Negotovo pred izidom"],
         "patch": ["Knight", "Cyclone", "Squire", "Standard", "Duelist"],
     },
     # ------------------------------------------------------------------ SHADOW
@@ -622,7 +622,7 @@ BUILDS = [
         "tree": "Trap in Fire vozlišča (166 novih Shadowovih vozlišč), Evasion + ES.",
         "gear": "- Trap baza (v 1.0 več kot 20 novih) z Trap modi.\n- Cooldown Recovery, Fire Damage.",
         "leveling": [
-            {"lv": "1–30", "title": "Pasti", "text": "{{g:Fire Trap}} in {{g:Detonate}} (od levela 31), prej {{g:Whirling Blades}}."},
+            {"lv": "1–30", "title": "Pasti", "text": "{{g:Freezing Trap}} ali {{g:Viper Strike}} na začetku, {{g:Fire Trap}} iz Uncut gema lvl 5, {{g:Detonate}} iz Uncut gema lvl 9."},
             {"lv": "Trial", "title": "Infiltrator", "text": "Expert Planning takoj; nato Leave No Trace."},
         ],
         "defense": "Razdalja, Scapegoat (senca prevzame 20 % škode), Evasion.",
@@ -647,7 +647,7 @@ BUILDS = [
         "tree": "Dagger, Poison in Chaos vozlišča (nova Shadowova), Evasion.",
         "gear": "- Bodalo s kaos/fizično škodo in hitrostjo.\n- Chaos Resistance, Evasion.",
         "leveling": [
-            {"lv": "1–30", "title": "Bodala", "text": "{{g:Whirling Blades}} in {{g:Viper Strike}}, {{g:Pestilent Volley}} od levela ~52 gema (prej nižji level)."},
+            {"lv": "1–30", "title": "Bodala in strup", "text": "{{g:Viper Strike}} iz prvega Uncut gema, {{g:Pestilent Volley}} iz Uncut gema lvl 3 (glavni skill do konca), {{g:Whispers of the Damned}} iz lvl 5, {{g:Whirling Blades}} iz lvl 7 za gibanje."},
         ],
         "defense": "Stealth, Deflect (Elusive Shade), Shadowcloak, Evasion.",
         "pros": ["Killstreak nagrajuje hitro igro", "Necrotic Poison obide omejitve"],
