@@ -226,22 +226,48 @@ CLS_NORMAL = {
 }
 
 GROUPS = [
-    ("Orožja", {"One Hand Maces", "Two Hand Maces", "Bows", "Crossbows", "Spears", "Quarterstaves", "Wands", "Staves",
+    ("Weapons", {"One Hand Maces", "Two Hand Maces", "Bows", "Crossbows", "Spears", "Quarterstaves", "Wands", "Staves",
                 "Sceptres", "One Hand Swords", "Two Hand Swords", "Daggers", "Traps", "Claws", "Talismans", "Flails"}),
-    ("Oklep", {"Body Armours", "Helmets", "Gloves", "Boots", "Shields", "Bucklers", "Foci", "Quivers"}),
-    ("Nakit", {"Rings", "Amulets", "Belts"}),
+    ("Armour", {"Body Armours", "Helmets", "Gloves", "Boots", "Shields", "Bucklers", "Foci", "Quivers"}),
+    ("Jewellery", {"Rings", "Amulets", "Belts"}),
     ("Ostalo", {"Jewels", "Charms", "Life Flasks", "Mana Flasks", "Tablets", "Relics"}),
 ]
-CLS_SL = {
-    "Body Armours": "Prsni oklepi", "Helmets": "Čelade", "Gloves": "Rokavice", "Boots": "Škornji", "Shields": "Ščiti",
-    "Bucklers": "Bucklerji", "Foci": "Foci", "Quivers": "Tulci", "Rings": "Prstani", "Amulets": "Amuleti",
-    "Belts": "Pasovi", "Jewels": "Jeweli", "Charms": "Charmi", "Life Flasks": "Life flaski", "Mana Flasks": "Mana flaski",
-    "Tablets": "Tablets", "Relics": "Relikvije", "One Hand Maces": "Enoročni maci", "Two Hand Maces": "Dvoročni maci",
-    "Bows": "Loki", "Crossbows": "Samostreli", "Spears": "Sulice", "Quarterstaves": "Quarterstaffi", "Wands": "Palice",
-    "Staves": "Staffi", "Sceptres": "Sceptri", "One Hand Swords": "Enoročni meči", "Two Hand Swords": "Dvoročni meči",
-    "Daggers": "Bodala", "Traps": "Pasti", "Claws": "Kremplji", "Talismans": "Talismani", "Flails": "Flaili",
-    "Drugo": "Drugo",
-}
+CLS_SL = {k: k for k in [
+    "Body Armours",
+    "Helmets",
+    "Gloves",
+    "Boots",
+    "Shields",
+    "Bucklers",
+    "Foci",
+    "Quivers",
+    "Rings",
+    "Amulets",
+    "Belts",
+    "Jewels",
+    "Charms",
+    "Life Flasks",
+    "Mana Flasks",
+    "Tablets",
+    "Relics",
+    "One Hand Maces",
+    "Two Hand Maces",
+    "Bows",
+    "Crossbows",
+    "Spears",
+    "Quarterstaves",
+    "Wands",
+    "Staves",
+    "Sceptres",
+    "One Hand Swords",
+    "Two Hand Swords",
+    "Daggers",
+    "Traps",
+    "Claws",
+    "Talismans",
+    "Flails",
+]}
+CLS_SL["Drugo"] = "Drugo"
 
 
 def norm_cls(u):
@@ -326,19 +352,19 @@ def cur_cat(x):
 
 
 CUR_CATS = [
-    ("currency", "Osnovna valuta", "Orbi za spreminjanje predmetov, kvaliteto in gem sockete."),
-    ("essence", "Esence", "Zagotovljen mod: Magic → Rare ali (Perfect) zamenjava moda na Rare."),
-    ("omen", "Omeni", "V inventarju spremenijo učinek naslednje uporabljene valute."),
-    ("abyss", "Kosti (Abyss / Desecration)", "Dodajo skrit Desecrated mod, ki ga razkriješ pri Well of Souls."),
-    ("rune", "Rune", "Socketable za orožja in oklepe (Artificer's Orb doda socket)."),
+    ("currency", "Osnovni currency", "Orbi za craftanje itemov, quality in gem sockete."),
+    ("essence", "Essence", "Zagotovljen mod: Magic → Rare ali (Perfect) zamenjava moda na Rare itemu."),
+    ("omen", "Omeni", "V inventarju spremenijo učinek naslednjega currencyja, ki ga uporabiš."),
+    ("abyss", "Bones (Abyss / Desecration)", "Dodajo skrit Desecrated mod, ki ga razkriješ pri Well of Souls."),
+    ("rune", "Rune", "Socketable za weapone in armour (Artificer's Orb doda socket)."),
     ("soulcore", "Soul Cores", "Močnejši socketabli iz Trial of Chaos."),
     ("idol", "Idoli", "Socketabli z bonded modi."),
-    ("catalyst", "Katalizatorji", "Kvaliteta prstanov in amuletov za določeno vrsto modov."),
+    ("catalyst", "Catalysti", "Quality za ringe in amulete za določeno vrsto modov."),
     ("emotion", "Distilled Emotions", "Anointanje amuletov in craftanje Time-Lost jewelov."),
-    ("vaal", "Vaal in korupcija", "Korupcija predmetov in ciljane Vaal valute."),
-    ("runesmith", "Kalguuran runesmithing", "Verisium, zlitine (Alloys) in Flux za runesmithing."),
-    ("expedition", "Expedition", "Artefakti in kovanci za Expedition trgovce."),
-    ("splinter", "Splinterji", "Deli za fragmente in šefovska srečanja."),
+    ("vaal", "Vaal in corruption", "Corruptanje itemov in ciljani Vaal currency."),
+    ("runesmith", "Kalguuran runesmithing", "Verisium, Alloyi in Flux za runesmithing."),
+    ("expedition", "Expedition", "Artefakti in coini za Expedition vendorje."),
+    ("splinter", "Splinterji", "Deli za fragmente in boss encounterje."),
 ]
 
 

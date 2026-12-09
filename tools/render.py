@@ -8,10 +8,10 @@ from common import slug
 NAV = [
     ("index.html", "Domov"),
     ("buildi.html", "Buildi"),
-    ("razredi.html", "Razredi"),
+    ("razredi.html", "Classi"),
     ("leveling.html", "Leveling"),
     ("crafting.html", "Crafting"),
-    ("predmeti.html", "Unikati"),
+    ("predmeti.html", "Uniqui"),
     ("gemi.html", "Gemi"),
     ("endgame.html", "Endgame"),
     ("liga.html", "Liga"),
@@ -26,7 +26,7 @@ VERSION = datetime.now(timezone.utc).strftime("%Y%m%d%H%M")
 
 
 class Ctx:
-    """Podatki, ki jih potrebuje izris oznak (gemi, unikati) in seznam opozoril."""
+    """Podatki, ki jih potrebuje izris oznak (gemi, uniqui) in seznam opozoril."""
     gems = {}
     uniques = {}
     removed = set()
@@ -55,13 +55,13 @@ def gem_tag(name, label=None):
 
 def uni_tag(name, label=None):
     if name not in Ctx.uniques:
-        Ctx.warnings.append(f"[{Ctx.page}] neznan unikat: {name}")
+        Ctx.warnings.append(f"[{Ctx.page}] neznan unique: {name}")
         return f'<span class="uni">{esc(label or name)}</span>'
     return f'<span class="uni" tabindex="0" data-tip="u:{esc(name)}">{esc(label or name)}</span>'
 
 
 def inline(s):
-    """Inline oznake: **krepko**, *ležeče*, `koda`, [povezava](url), {{g:Gem}}, {{u:Unikat}}, {{c:valuta}}."""
+    """Inline oznake: **krepko**, *ležeče*, `koda`, [povezava](url), {{g:Gem}}, {{u:Unique}}, {{c:currency}}."""
     out = []
     pos = 0
     pat = re.compile(r"\{\{([guc]):([^}|]+)(?:\|([^}]+))?\}\}")
@@ -251,8 +251,8 @@ def layout(path, title, body, desc="", active=None, extra_head="", scripts=(), h
 {body}
 </main>
 <footer><div class="wrap">
-<div>Neuradna stran za <strong>Path of Exile 2 · 1.0 · Conquerors of Wraeclast</strong>. Imena skillov, predmetov in mehanik so v angleščini, kot v igri.</div>
-<div>Viri: uradne <a href="https://pathofexile2.com/community/post/683" target="_blank" rel="noopener">1.0.0 patch notes</a>, <a href="https://poe2db.tw" target="_blank" rel="noopener">poe2db.tw</a> (CC BY-NC-SA 3.0), <a href="https://repoe-fork.github.io/poe2/" target="_blank" rel="noopener">RePoE</a>. Slike predmetov in skillov so last Grinding Gear Games. Stran ni povezana z GGG.</div>
+<div>Neuradna stran za <strong>Path of Exile 2 · 1.0 · Conquerors of Wraeclast</strong>. Imena skillov, itemov in mehanik so v angleščini, kot v igri.</div>
+<div>Viri: uradne <a href="https://pathofexile2.com/community/post/683" target="_blank" rel="noopener">1.0.0 patch notes</a>, <a href="https://poe2db.tw" target="_blank" rel="noopener">poe2db.tw</a> (CC BY-NC-SA 3.0), <a href="https://repoe-fork.github.io/poe2/" target="_blank" rel="noopener">RePoE</a>. Slike itemov in skillov so last Grinding Gear Games. Stran ni povezana z GGG.</div>
 <div class="dim">Posodobljeno {datetime.now().strftime("%-d. %-m. %Y ob %H:%M")}</div>
 </div></footer>
 <script src="{base}assets/app.js?v={VERSION}" defer></script>

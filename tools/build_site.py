@@ -20,10 +20,10 @@ SITE = DATA / "site"
 LAUNCH_ISO = "2026-12-11T19:00:00Z"  # 20:00 CET
 
 TAG_SL = {
-    "starter": "League starter", "budget": "Poceni", "hc": "Hardcore", "ssf": "SSF", "melee": "Melee",
+    "starter": "League starter", "budget": "Budget", "hc": "Hardcore", "ssf": "SSF", "melee": "Melee",
     "ranged": "Ranged", "caster": "Caster", "minion": "Minioni", "endgame": "Endgame", "new10": "Nov v 1.0",
 }
-RATING_SL = [("clear", "Mapping"), ("boss", "Bossing"), ("def", "Obramba"), ("budget", "Poceni"), ("easy", "Enostavnost")]
+RATING_SL = [("clear", "Mapping"), ("boss", "Bossing"), ("def", "Defence"), ("budget", "Poceni"), ("easy", "Enostavnost")]
 ATTR_SL = {"str": "Strength", "dex": "Dexterity", "int": "Intelligence"}
 STATUS_BADGE = {"new": ("new", "Novo 1.0"), "changed": ("changed", "Spremenjeno"), "removed": ("removed", "Odstranjeno"),
                 "renamed": ("removed", "Preimenovano")}
@@ -138,7 +138,7 @@ def asc_info(asc_name):
 
 
 def node_desc(asc_name, node, nodes_db):
-    """Opis ascendancy vozlišča: ročno (classes.py) ali iz poe2db (0.5)."""
+    """Opis ascendancy node: ročno (classes.py) ali iz poe2db (0.5)."""
     c, a = asc_info(asc_name)
     for n in (a or {}).get("nodes", []) or []:
         if n[0] == node:
@@ -193,16 +193,16 @@ def page_index(gems, uniques, patch):
              f'<p class="small dim">Izid: <b>četrtek, 11. 12. 2026, ob 20:00</b> (CET) · liga Conquerors of Wraeclast</p>')
     h = hero("Path of Exile 2 · 1.0 · Conquerors of Wraeclast",
              'Vodiči za <span class="g">PoE2 1.0</span>',
-             "Buildi, leveling, crafting, unikati, gemi in vse spremembe polnega izida, zbrano na enem mestu v slovenščini. "
+             "Buildi, leveling, crafting, uniqui, gemi in vse spremembe polnega izida, zbrano na enem mestu v slovenščini. "
              "Imena iz igre ostanejo v angleščini.", big=True, extra=extra)
     navs = [
         ("buildi.html", "⚔", "Buildi", f"{len(BUILDS)} build vodičev za 26 ascendancyjev (Master at Arms po izidu), z oceno in levelingom."),
-        ("razredi.html", "♜", "Razredi", "10 razredov in 27 ascendancyjev, vključno z novima Duelist in Shadow."),
-        ("leveling.html", "➶", "Leveling", "Kampanja v 6 aktih: pravila, trajne nagrade, skilli po razredih."),
-        ("crafting.html", "⚒", "Crafting", "Valute, esence, omeni, desecration, rune in novi ligaški material."),
-        ("predmeti.html", "◆", "Unikati", f"{len(uniques)} unikatov z iskalnikom; novi in spremenjeni v 1.0."),
+        ("razredi.html", "♜", "Classi", "10 classov in 27 ascendancyjev, vključno z novima Duelist in Shadow."),
+        ("leveling.html", "➶", "Leveling", "Kampanja v 6 aktih: pravila, trajne nagrade, skilli po classih."),
+        ("crafting.html", "⚒", "Crafting", "Currency, essence, omeni, desecration, rune in novi league material."),
+        ("predmeti.html", "◆", "Uniqui", f"{len(uniques)} uniquov z iskalnikom; novi in spremenjeni v 1.0."),
         ("gemi.html", "✧", "Gemi", f"{len(gems)} skill, support in spirit gemov; odstranjeni in preimenovani."),
-        ("endgame.html", "⌘", "Endgame", "Atlas, Waystoni, nov Atlas Tree (75 točk), pinnacle šefi."),
+        ("endgame.html", "⌘", "Endgame", "Atlas, Waystoni, nov Atlas Tree (75 pointov), pinnacle bossi."),
         ("liga.html", "⚑", "Liga", "Conquerors of Wraeclast: vojska, gradovi, frakcije in poveljniki."),
         ("osnove.html", "☰", "Osnove", "Mehanike igre in vse, kar je 1.0 spremenil (crit, ailmenti, flaski)."),
         ("patch.html", "✎", "Patch 1.0", f"Celotne patch notes ({sum(len(s['items']) + sum(len(x['items']) for x in s['subs']) for s in patch['sections'])} vrstic) z iskalnikom."),
@@ -217,11 +217,11 @@ def page_index(gems, uniques, patch):
              '<div class="grid g2">' + "".join(build_card(b) for b in starters) + '</div>'
              '<p><a class="btn" href="buildi.html">Vsi buildi →</a></p></section>')
     body += '<section class="prose">' + md(G.PATCH_SUMMARY) + '<p><a class="btn" href="patch.html">Celotne patch notes →</a></p></section>'
-    body += '<section><div class="sec-head"><h2>Razredi</h2></div><div class="grid g3">'
+    body += '<section><div class="sec-head"><h2>Classi</h2></div><div class="grid g3">'
     for c in CLASSES:
         body += class_card(c)
     body += "</div></section>"
-    write("index.html", layout("index.html", "PoE2 vodiči", body, "Slovenski vodiči za Path of Exile 2 1.0: buildi, leveling, crafting, unikati, gemi in patch notes.",
+    write("index.html", layout("index.html", "PoE2 vodiči", body, "Slovenski vodiči za Path of Exile 2 1.0: buildi, leveling, crafting, uniqui, gemi in patch notes.",
                                active="index.html", hero=h))
 
 
@@ -236,10 +236,10 @@ def class_card(c, base=""):
 
 def page_builds():
     h = hero("Buildi · pred izidom 1.0", 'Build <span class="g">vodiči</span>',
-             f"{len(BUILDS)} buildov za vse razrede. Vsak ima skille s supporti, vrstni red ascendancyja, opremo, leveling in vse 1.0 spremembe, ki ga zadevajo.")
+             f"{len(BUILDS)} buildov za vse classe. Vsak ima skille s supporti, vrstni red ascendancyja, gear, leveling in vse 1.0 spremembe, ki ga zadevajo.")
     tiers = {"S": "Najmočnejši in najbolj zanesljivi", "A": "Zelo dobri, malo več investicije ali znanja", "B": "Dobri, nišni ali negotovi pred izidom"}
     body = ('<div class="callout warn"><b class="t">Ocene so pred izidom</b><p>Buildi so naša analiza iz uradnih 1.0 patch notes in moči arhetipov v 0.5. '
-            'Po izidu 11. 12. jih preverimo z dejanskimi podatki (poe.ninja) in posodobimo. Novi razredi (Duelist, Shadow) so najmanj preverjeni.</p></div>')
+            'Po izidu 11. 12. jih preverimo z dejanskimi podatki (poe.ninja) in posodobimo. Novi classi (Duelist, Shadow) so najmanj preverjeni.</p></div>')
     body += '<div class="toolbar"><input type="search" placeholder="Išči build, skill, ascendancy …" data-search aria-label="Išči build">'
     body += '<div class="chips" data-chips="best"><button class="chip" data-v="mapping">Najboljši za mapping</button><button class="chip" data-v="bossing">Najboljši za bossing</button><button class="chip" data-v="both">Oboje</button></div>'
     body += '<div class="chips" data-chips="cls">' + "".join(f'<button class="chip" data-v="{c["name"]}">{c["name"]}</button>' for c in CLASSES) + "</div>"
@@ -296,9 +296,9 @@ def best_for(b):
 
 
 BEST_SL = {"mapping": "Mapping", "bossing": "Bossing", "both": "Mapping in bossing"}
-BEST_TXT = {"mapping": "Najmočnejši pri čiščenju map; šefi zahtevajo več investicije.",
-            "bossing": "Najmočnejši na šefih; mape čisti počasneje.",
-            "both": "Uravnotežen: enako dober v mapah in na šefih."}
+BEST_TXT = {"mapping": "Najmočnejši v mappingu; za bosse rabi več investicije.",
+            "bossing": "Najmočnejši na bossih; clear map je počasnejši.",
+            "both": "Uravnotežen: enako dober v mapah in na bossih."}
 
 
 def overview(b):
@@ -314,10 +314,10 @@ def overview(b):
             f'<div class="ov-grid">'
             f'<div><span class="k">Mapping</span><b class="stars">{stars(r["clear"])}</b></div>'
             f'<div><span class="k">Bossing</span><b class="stars">{stars(r["boss"])}</b></div>'
-            f'<div><span class="k">Obramba</span><b class="stars">{stars(r["def"])}</b></div>'
+            f'<div><span class="k">Defence</span><b class="stars">{stars(r["def"])}</b></div>'
             f'<div><span class="k">Cena</span><b>{cost}</b></div>'
             f'<div><span class="k">Težavnost</span><b>{diff}</b></div>'
-            f'<div><span class="k">Škoda</span><b>{esc(b["dmg"])}</b></div>'
+            f'<div><span class="k">Damage</span><b>{esc(b["dmg"])}</b></div>'
             f'<div><span class="k">League start</span><b>{yes("starter")}</b></div>'
             f'<div><span class="k">Hardcore</span><b>{yes("hc")}</b></div>'
             f'<div><span class="k">SSF</span><b>{yes("ssf")}</b></div>'
@@ -350,7 +350,7 @@ def gem_unlocks(b, asc_map):
 
 
 def tree_brackets(plan, tnodes):
-    """Razdeli načrt na skupine po 10 levelov: [(do_levela, naslov, [vozlišča])]."""
+    """Razdeli načrt na skupine po 10 levelov: [(do_levela, naslov, [node])]."""
     groups = []
     order = plan["order"]
     edges = [(2, 10)] + [(a, a + 9) for a in range(11, 100, 10)]
@@ -360,7 +360,7 @@ def tree_brackets(plan, tnodes):
             groups.append((hi, f"Level {lo}–{hi}", ids))
     extra = order[99:]
     if extra:
-        groups.append((100 + len(extra), "Točke iz nalog", extra))
+        groups.append((100 + len(extra), "Pointi iz questov", extra))
     return groups
 
 
@@ -373,7 +373,7 @@ def bracket_html(groups, tnodes):
             n = tnodes.get(i)
             if n and n[3] in (0, 5):
                 small[n[6]] += 1
-        h += f'<li data-bracket="{hi}"><button class="bh" type="button"><b>{esc(title)}</b><span class="dim small">{len(ids)} točk · pokaži na drevesu</span></button><div class="bb">'
+        h += f'<li data-bracket="{hi}"><button class="bh" type="button"><b>{esc(title)}</b><span class="dim small">{len(ids)} pointov · pokaži na treeju</span></button><div class="bb">'
         if nots:
             h += "".join(f'<a href="#drevo" class="nt t{n[3]}" data-node="{n[0]}">{esc(n[6])}</a>' for n in nots)
         if small:
@@ -392,10 +392,10 @@ def level_plan(b, unlocks, groups, tnodes):
         for g_hi, title, ids in groups:
             if g_hi == hi or (hi == 10 and g_hi == 10):
                 nots = [tnodes[i] for i in ids if i in tnodes and tnodes[i][3] in (1, 2)]
-        not_html = ", ".join(f'<a href="#drevo" data-node="{n[0]}">{esc(n[6])}</a>' for n in nots) or '<span class="dim">male pasivke na poti</span>'
+        not_html = ", ".join(f'<a href="#drevo" data-node="{n[0]}">{esc(n[6])}</a>' for n in nots) or '<span class="dim">samo small nodi na poti</span>'
         rows.append(f'<tr><td class="num"><a href="#drevo" data-goto-level="{hi}">{lo}–{hi}</a></td><td>{" ".join(gem_cells) or "<span class=dim>–</span>"}</td>'
                     f'<td>{" ".join(asc) or "<span class=dim>–</span>"}</td><td class="small">{not_html}</td></tr>')
-    return ('<div class="tbl-wrap"><table class="levelplan"><thead><tr><th>Level</th><th>Novi gemi</th><th>Ascendancy</th><th>Pasivke (notable)</th></tr></thead><tbody>'
+    return ('<div class="tbl-wrap"><table class="levelplan"><thead><tr><th>Level</th><th>Novi gemi</th><th>Ascendancy</th><th>Notable nodi</th></tr></thead><tbody>'
             + "".join(rows) + "</tbody></table></div>")
 
 
@@ -405,8 +405,8 @@ def page_build(b, flat, nodes_db, asc_map, plans, tnodes, tree_ver):
     c, a = asc_info(b["asc"])
     plan = plans.get(b["slug"])
     toc = [(2, "zakaj", "Zakaj v 1.0"), (2, "skilli", "Skilli in supporti"), (2, "leveling", "Leveling po levelih"),
-           (2, "drevo", "Pasivno drevo"), (2, "ascendancy", "Ascendancy"), (2, "oprema", "Oprema"), (2, "obramba", "Obramba"),
-           (2, "plusi", "Prednosti in slabosti"), (2, "patch", "1.0 spremembe")]
+           (2, "drevo", "Passive tree"), (2, "ascendancy", "Ascendancy"), (2, "oprema", "Gear"), (2, "obramba", "Defence"),
+           (2, "plusi", "Plusi in minusi"), (2, "patch", "1.0 spremembe")]
     tags = "".join(badge("gold" if t == "starter" else ("new" if t == "new10" else ""), TAG_SL.get(t, t)) for t in b["tags"])
     extra = f'<div class="meta flex" style="gap:8px;flex-wrap:wrap;margin-top:14px"><span class="tier {b["tier"]}">{b["tier"]}</span>{tags}{badge("blue", b["dmg"])}</div>'
     h = hero(f'Build · <a href="{base}razredi.html#{c["id"]}">{b["cls"]}</a> · {b["asc"]}', esc(b["name"]), esc(b["summary"]), extra=extra)
@@ -414,40 +414,40 @@ def page_build(b, flat, nodes_db, asc_map, plans, tnodes, tree_ver):
     groups = tree_brackets(plan, tnodes) if plan else []
     m = ""
     m += f'<h2 id="zakaj">Zakaj v 1.0</h2><div class="callout ok">{md(b["why10"])}</div>'
-    m += '<h2 id="skilli">Skilli in supporti</h2><p class="muted small">Premakni miško (ali tapni) na gem za opis. Supporti so razporejeni po pomembnosti; zadnje lahko pri levelingu izpustiš.</p>'
+    m += '<h2 id="skilli">Skilli in supporti</h2><p class="muted small">Hover (ali tap) na gem pokaže opis. Supporti so razvrščeni po pomembnosti; zadnje lahko med levelanjem izpustiš.</p>'
     m += "".join(skill_setup(s) for s in b["skills"])
     # leveling
     m += '<h2 id="leveling">Leveling po levelih</h2>'
     for ph in b["leveling"]:
         m += f'<div class="phase"><div class="ph"><span class="lv">{esc(ph["lv"])}</span><b>{esc(ph["title"])}</b></div>{md(ph["text"])}</div>'
-    m += ('<h3>Načrt po levelih</h3><p class="small muted">Kaj dobiš v vsakem obdobju: nove geme, ascendancy in pasivke. '
-          'Klik na level pokaže stanje na drevesu. Leveli gemov so približni (Uncut gem tega tiera pade v območjih tega levela).</p>')
+    m += ('<h3>Načrt po levelih</h3><p class="small muted">Kaj dobiš v vsakem obdobju: nove geme, ascendancy in notable node. '
+          'Klik na level pokaže stanje na treeju. Leveli gemov so približni (Uncut gem tega tiera dropa v zonah okoli tega levela).</p>')
     m += level_plan(b, unlocks, groups, tnodes)
     m += '<details class="act"><summary><b>Kdaj dobiš posamezen gem</b><span class="dim small">' + str(len(unlocks)) + ' gemov</span></summary><div class="ab"><div class="tbl-wrap"><table><thead><tr><th>~Level</th><th>Gem</th><th>Vir</th></tr></thead><tbody>'
     m += "".join(f'<tr><td class="num">{lv or "?"}</td><td>{R.gem_tag(n)}{" <span class=\"badge gold\">glavni skill</span>" if main else ""}</td><td class="small muted">{esc(how)}</td></tr>' for lv, n, how, main in unlocks)
     m += "</tbody></table></div></div></details>"
     # drevo
-    m += '<h2 id="drevo">Pasivno drevo</h2>'
+    m += '<h2 id="drevo">Passive tree</h2>'
     m += md(b["tree"])
     if plan:
         if tree_ver.startswith("0."):
-            m += (f'<div class="callout warn"><b class="t">Drevo {esc(tree_ver)} (predogled)</b><p>Uradno drevo za 1.0 še ni objavljeno; GGG ga objavi tik pred izidom. '
-                  'Načrt je izračunan samodejno iz ključnih besed builda (npr. škoda, obramba) na trenutnem drevesu. Ob izidu se samodejno preračuna na 1.0. '
-                  'Točka n ≈ level n+1; točke iz nalog niso štete, zato boš malo pred načrtom.</p></div>')
+            m += (f'<div class="callout warn"><b class="t">Tree {esc(tree_ver)} (predogled)</b><p>Uradni passive tree za 1.0 še ni objavljen; GGG ga objavi tik pred izidom. '
+                  'Načrt je samodejno izračunan iz ključnih besed builda (npr. damage, defence) na trenutnem treeju. Ob izidu se sam preračuna na 1.0. '
+                  'Point n ≈ level n+1; pointi iz questov niso šteti, zato boš malo pred načrtom.</p></div>')
         else:
-            m += (f'<div class="callout info"><b class="t">Drevo {esc(tree_ver)}</b><p>Načrt je izračunan samodejno iz ključnih besed builda na uradnem drevesu. '
-                  'Je dobro izhodišče, ne pa edina prava pot. Točka n ≈ level n+1; točke iz nalog niso štete, zato boš malo pred načrtom.</p></div>')
+            m += (f'<div class="callout info"><b class="t">Tree {esc(tree_ver)}</b><p>Načrt je samodejno izračunan iz ključnih besed builda na uradnem treeju. '
+                  'Je dobro izhodišče, ne pa edina prava pot. Point n ≈ level n+1; pointi iz questov niso šteti, zato boš malo pred načrtom.</p></div>')
         m += (f'<div class="tree-wrap"><div class="tree-viewer" data-plan="{esc(json_dumps({"start": plan["start"], "order": plan["order"]}))}" data-level="30">'
               '<div class="tree-top"><label class="tree-lv"><span data-level-label>Level 30</span>'
-              f'<input type="range" min="1" max="{len(plan["order"]) + 1}" value="30" aria-label="Level lika"></label>'
+              f'<input type="range" min="1" max="{len(plan["order"]) + 1}" value="30" aria-label="Level chara"></label>'
               '<div class="tree-btns"><button type="button" data-act="out" aria-label="Pomanjšaj">−</button><button type="button" data-act="in" aria-label="Povečaj">+</button>'
-              '<button type="button" data-act="plan">Cel načrt</button><button type="button" data-act="all">Celo drevo</button></div></div>'
-              '<canvas aria-label="Pasivno drevo z označenim načrtom"></canvas><div class="tree-tip" hidden></div>'
-              '<div class="tree-legend"><span><i class="lg on"></i>dodeljeno</span><span><i class="lg nw"></i>trenutno obdobje (10 levelov)</span><span><i class="lg key"></i>keystone</span><span><i class="lg jw"></i>jewel socket</span><span class="dim">kolešček / prsti: povečava · vleka: premik</span></div>'
-              '<noscript><p class="small">Za prikaz drevesa potrebuješ JavaScript; seznam točk je spodaj.</p></noscript></div>')
-        m += '<h3>Katere pasivke klikniti</h3>' + bracket_html(groups, tnodes) + "</div>"
+              '<button type="button" data-act="plan">Cel načrt</button><button type="button" data-act="all">Cel tree</button></div></div>'
+              '<canvas aria-label="Passive tree z označenim načrtom"></canvas><div class="tree-tip" hidden></div>'
+              '<div class="tree-legend"><span><i class="lg on"></i>allocated</span><span><i class="lg nw"></i>trenutno obdobje (10 levelov)</span><span><i class="lg key"></i>keystone</span><span><i class="lg jw"></i>jewel socket</span><span class="dim">kolešček / dva prsta: zoom · vleka: premik</span></div>'
+              '<noscript><p class="small">Za prikaz treeja potrebuješ JavaScript; seznam pointov je spodaj.</p></noscript></div>')
+        m += '<h3>Katere node vzeti</h3>' + bracket_html(groups, tnodes) + "</div>"
     else:
-        m += '<div class="callout info"><p>Načrt drevesa za ta build bo dodan ob izidu 1.0.</p></div>'
+        m += '<div class="callout info"><p>Načrt treeja za ta build dodamo ob izidu 1.0.</p></div>'
     # ascendancy
     m += f'<h2 id="ascendancy">Ascendancy: {esc(b["asc"])}</h2>'
     m += f'<p class="muted">{inline(a["summary"])}</p>' if a else ""
@@ -460,12 +460,12 @@ def page_build(b, flat, nodes_db, asc_map, plans, tnodes, tree_ver):
         m += f'<li><p><b>{esc(n)}</b> <span class="dim small">· {label}</span></p>' + (f'<p class="small muted">{d}</p>' if d else "") + "</li>"
     m += "</ol>"
     if lang_en:
-        m += '<p class="small dim">Opisi vozlišč v angleščini so iz poe2db (0.5); 1.0 spremembe so spodaj v razdelku 1.0 spremembe.</p>'
-    m += f'<h2 id="oprema">Oprema</h2>{md(b["gear"])}'
-    m += f'<h2 id="obramba">Obramba</h2>{md(b["defense"])}'
-    m += ('<h2 id="plusi">Prednosti in slabosti</h2><div class="pros-cons">'
-          f'<div class="card pro"><b>Prednosti</b><ul>{"".join(f"<li>{inline(x)}</li>" for x in b["pros"])}</ul></div>'
-          f'<div class="card con"><b>Slabosti</b><ul>{"".join(f"<li>{inline(x)}</li>" for x in b["cons"])}</ul></div></div>')
+        m += '<p class="small dim">Opisi nodov v angleščini so iz poe2db (0.5); 1.0 spremembe so spodaj v razdelku 1.0 spremembe.</p>'
+    m += f'<h2 id="oprema">Gear</h2>{md(b["gear"])}'
+    m += f'<h2 id="obramba">Defence</h2>{md(b["defense"])}'
+    m += ('<h2 id="plusi">Plusi in minusi</h2><div class="pros-cons">'
+          f'<div class="card pro"><b>Plusi</b><ul>{"".join(f"<li>{inline(x)}</li>" for x in b["pros"])}</ul></div>'
+          f'<div class="card con"><b>Minusi</b><ul>{"".join(f"<li>{inline(x)}</li>" for x in b["cons"])}</ul></div></div>')
     pl = search_patch(flat, b["patch"], limit=10)
     m += ('<h2 id="patch">1.0 spremembe, ki zadevajo ta build</h2>'
           '<p class="small muted">Samodejno izbrane vrstice iz uradnih patch notes (v angleščini).</p>'
@@ -482,16 +482,16 @@ def page_build(b, flat, nodes_db, asc_map, plans, tnodes, tree_ver):
 
 def page_classes(flat, nodes_db):
     Ctx.page = "razredi"
-    h = hero("10 razredov · 27 ascendancyjev", 'Razredi in <span class="g">ascendancy</span>',
-             "Vsak razred z začetnim levelingom in vsi ascendancy podrazredi z opisi vozlišč in spremembami v 1.0.")
+    h = hero("10 classov · 27 ascendancyjev", 'Classi in <span class="g">ascendancy</span>',
+             "Vsak class z začetnim levelingom in vsi ascendancy podrazredi z opisi nodov in spremembami v 1.0.")
     body = '<section><div class="grid g3">' + "".join(class_card(c) for c in CLASSES) + "</div></section>"
     for c in CLASSES:
         attrs = " · ".join(ATTR_SL[a] for a in c["attrs"])
         new = " " + badge("new", "Nov v 1.0") if c.get("new") else ""
         body += f'<section id="{c["id"]}" class="prose"><h2><span class="g">{c["name"]}</span>{new}</h2>'
         body += f'<p class="lead" style="font-size:1.05rem">{esc(c["tagline"])}</p><p>{inline(c["desc"])}</p>'
-        body += (f'<div class="tbl-wrap"><table><tbody><tr><th>Atributi</th><td>{attrs}</td></tr><tr><th>Orožja</th><td>{esc(c["weapons"])}</td></tr>'
-                 f'<tr><th>Začetek na drevesu</th><td>{esc(c["start"])}</td></tr><tr><th>Leveling</th><td>{inline(c["leveling"])}</td></tr></tbody></table></div>')
+        body += (f'<div class="tbl-wrap"><table><tbody><tr><th>Atributi</th><td>{attrs}</td></tr><tr><th>Weapons</th><td>{esc(c["weapons"])}</td></tr>'
+                 f'<tr><th>Start na treeju</th><td>{esc(c["start"])}</td></tr><tr><th>Leveling</th><td>{inline(c["leveling"])}</td></tr></tbody></table></div>')
         for a in c["ascendancies"]:
             bs = [b for b in BUILDS if b["asc"] == a["name"]]
             anew = " " + badge("new", "Nov") if a.get("new") else ""
@@ -499,14 +499,14 @@ def page_classes(flat, nodes_db):
             body += f'<p class="small" style="color:var(--gold2)">{esc(a["focus"])}</p><p>{inline(a["summary"])}</p>'
             hand = a.get("nodes")
             if hand:
-                body += '<details class="act" style="margin:10px 0 0"><summary><b>Vozlišča (1.0)</b></summary><div class="ab"><ul>' + "".join(
+                body += '<details class="act" style="margin:10px 0 0"><summary><b>Nodi (1.0)</b></summary><div class="ab"><ul>' + "".join(
                     f"<li><b>{esc(n[0])}</b>: {inline(n[1])}</li>" for n in hand) + "</ul></div></details>"
             elif a.get("note"):
                 body += f'<div class="callout info"><p>{inline(a["note"])}</p></div>'
             else:
                 db = [n for n in nodes_db if n["asc"] == a["name"]]
                 if db:
-                    body += ('<details class="act" style="margin:10px 0 0"><summary><b>Vozlišča</b> <span class="dim small">(poe2db, 0.5; 1.0 spremembe spodaj)</span></summary><div class="ab"><ul>' + "".join(
+                    body += ('<details class="act" style="margin:10px 0 0"><summary><b>Nodi</b> <span class="dim small">(poe2db, 0.5; 1.0 spremembe spodaj)</span></summary><div class="ab"><ul>' + "".join(
                         f'<li><b>{esc(n["name"])}</b>: <span class="muted">{esc(" · ".join(n["lines"][:4]))}</span></li>' for n in db) + "</ul></div></details>")
             pl = asc_patch(flat, a["name"])
             if pl:
@@ -515,7 +515,7 @@ def page_classes(flat, nodes_db):
                 body += '<p style="margin:10px 0 0">' + " ".join(f'<a class="btn" href="buildi/{b["slug"]}.html">{esc(b["name"])} →</a>' for b in bs) + "</p>"
             body += "</div>"
         body += "</section>"
-    write("razredi.html", layout("razredi.html", "Razredi", body, "Razredi in ascendancy v Path of Exile 2 1.0.", active="razredi.html", hero=h))
+    write("razredi.html", layout("razredi.html", "Classi", body, "Classi in ascendancy v Path of Exile 2 1.0.", active="razredi.html", hero=h))
 
 
 def guide_page(path, title, eyebrow, title_html, lead, text, desc, after="", before=""):
@@ -527,11 +527,11 @@ def guide_page(path, title, eyebrow, title_html, lead, text, desc, after="", bef
 
 
 def page_leveling(acts):
-    after = '<h2 id="akti">Akti 1–4: območja in naloge</h2><p class="muted small">Območja z nivojem pošasti, šefi in trajnimi nagradami. Podatki iz poe2db (0.5); 1.0 lahko spremeni nivoje.</p>'
+    after = '<h2 id="akti">Akti 1–4: zone in questi</h2><p class="muted small">Zone z levelom monstrov, bossi in trajnimi nagradami. Podatki iz poe2db (0.5); 1.0 lahko spremeni levele zon.</p>'
     for act in acts[:4]:
         areas = act["areas"]
         after += f'<details class="act"{" open" if act["act"] == 1 else ""}><summary><h3>Akt {act["act"]}</h3><span class="dim small">{len(areas)} območij · lvl {min(a["level"] for a in areas)}–{max(a["level"] for a in areas)}</span></summary><div class="ab">'
-        after += '<div class="tbl-wrap"><table><thead><tr><th>Lvl</th><th>Območje</th><th>Šefi in zanimivosti</th><th>Nagrada</th></tr></thead><tbody>'
+        after += '<div class="tbl-wrap"><table><thead><tr><th>Lvl</th><th>Zona</th><th>Bossi in zanimivosti</th><th>Nagrada</th></tr></thead><tbody>'
         seen = set()
         for a in areas:
             if a["name"] in seen:
@@ -544,17 +544,17 @@ def page_leveling(acts):
         after += "</tbody></table></div>"
         qs = [q for q in act.get("quests", []) if q.get("reward")]
         if qs:
-            after += '<h4>Naloge z nagradami</h4><ul class="small">' + "".join(
+            after += '<h4>Questi z nagradami</h4><ul class="small">' + "".join(
                 f'<li><b>{esc(q["name"])}</b> <span class="dim">({"neobvezna" if q["type"] == "Optional" else "glavna"})</span>: {esc(q["reward"])}</li>' for q in qs) + "</ul>"
         after += "</div></details>"
-    after += ('<details class="act"><summary><h3>Akt 5</h3>' + badge("new", "Nov v 1.0") + '</summary><div class="ab"><p>Vrnitev v Oriath. Znane naloge iz podatkov: '
+    after += ('<details class="act"><summary><h3>Akt 5</h3>' + badge("new", "Nov v 1.0") + '</summary><div class="ab"><p>Vrnitev v Oriath. Znane questi iz podatkov: '
               '<b>The Siege of Oriath</b>, <b>Infiltrating Oriath</b>, <b>Pinned Down</b>, <b>Pleasure and Pain</b> ter neobvezni <b>Plumbing the Depths</b> in <b>Trarthan Gladiator</b>. '
-              'Območja in nagrade dodamo po izidu.</p></div></details>'
+              'Zone in nagrade dodamo po izidu.</p></div></details>'
               '<details class="act"><summary><h3>Akt 6</h3>' + badge("new", "Nov v 1.0") + '</summary><div class="ab"><p>Zadnji akt zgodbe: konec Twilight Order in Zveri (the Beast). '
               'Podatki bodo na voljo po izidu 11. 12.</p></div></details>')
     after += md(G.LEVELING_OUTRO, None)
     guide_page("leveling.html", "Leveling", "Kampanja · 6 aktov", 'Leveling <span class="g">vodič</span>',
-               "Kako hitro in varno skozi kampanjo: pravila, vse trajne nagrade in začetni skilli za vsak razred.",
+               "Kako hitro in varno skozi kampanjo: pravila, vse trajne nagrade in začetni skilli za vsak class.",
                G.LEVELING_INTRO, "Leveling vodič za Path of Exile 2 1.0.", after=after)
 
 
@@ -563,7 +563,7 @@ CUR_SHOW_ALL = {"currency", "omen", "abyss", "catalyst", "emotion", "vaal", "exp
 
 def page_crafting(currency):
     from build_data import CUR_CATS
-    after = '<h2 id="seznam">Seznam valut in materialov</h2><p class="muted small">Opisi so iz igre (poe2db, 0.5). Klikni kategorijo za seznam.</p>'
+    after = '<h2 id="seznam">Seznam currency in materialov</h2><p class="muted small">Opisi so iz igre (poe2db, 0.5). Klikni kategorijo za seznam.</p>'
     for key, title, d in CUR_CATS:
         items = currency.get(key, [])
         if not items:
@@ -580,20 +580,20 @@ def page_crafting(currency):
             after += (f'<div class="item"><div class="ih">{img(x["icon"], x["name"], size=40)}<div><b style="color:var(--gold2)">{esc(x["name"])}</b>'
                       f'<span class="sub">{esc(x["stack"])}</span></div></div><div class="ib">{lines}{bonded}</div></div>')
         after += "</div></div></details>"
-    guide_page("crafting.html", "Crafting", "Valute · esence · omeni", 'Crafting <span class="g">vodič</span>',
-               "Od prve Orb of Transmutation do Perfect Essence: kako narediti dober predmet za vsak budget, in kaj je novega v 1.0.",
+    guide_page("crafting.html", "Crafting", "Currency · essence · omeni", 'Crafting <span class="g">vodič</span>',
+               "Od prve Orb of Transmutation do Perfect Essence: kako narediti dober item za vsak budget, in kaj je novega v 1.0.",
                G.CRAFTING, "Crafting vodič za Path of Exile 2 1.0.", after=after)
 
 
 def page_uniques(uniques):
     Ctx.page = "predmeti"
-    h = hero("Unikati · 1.0", 'Unikatni <span class="g">predmeti</span>',
-             f"{len(uniques)} unikatov z iskalnikom. Novi in spremenjeni v 1.0 so označeni; za nove brez podatkov dopolnimo po izidu.")
-    groups = ["Orožja", "Oklep", "Nakit", "Ostalo"]
+    h = hero("Uniqui · 1.0", 'Unique <span class="g">itemi</span>',
+             f"{len(uniques)} uniquov z iskalnikom. Novi in spremenjeni v 1.0 so označeni; za nove brez podatkov dopolnimo po izidu.")
+    groups = ["Weapons", "Armour", "Jewellery", "Ostalo"]
     clss = sorted({u["cls"] for u in uniques.values()}, key=lambda c: (groups.index(next((g for g in groups if any(x["cls"] == c and x["group"] == g for x in uniques.values())), "Ostalo")), c))
-    body = '<div class="toolbar"><input type="search" placeholder="Išči ime, bazo ali mod …" data-search aria-label="Išči unikat">'
+    body = '<div class="toolbar"><input type="search" placeholder="Išči ime, bazo ali mod …" data-search aria-label="Išči unique">'
     body += '<div class="chips" data-chips="group">' + "".join(f'<button class="chip" data-v="{g}">{g}</button>' for g in groups) + "</div>"
-    body += '<select data-select="cls" aria-label="Vrsta predmeta"><option value="">Vse vrste</option>' + "".join(
+    body += '<select data-select="cls" aria-label="Vrsta itema"><option value="">Vse vrste</option>' + "".join(
         f'<option value="{esc(c)}">{esc(next(u["cls_sl"] for u in uniques.values() if u["cls"] == c))}</option>' for c in clss) + "</select>"
     body += '<div class="chips" data-chips="status"><button class="chip" data-v="new">Novi 1.0</button><button class="chip" data-v="changed">Spremenjeni</button></div>'
     body += '<span class="count" data-count></span></div><div class="item-grid" data-filter-list>'
@@ -605,14 +605,14 @@ def page_uniques(uniques):
         imp = "".join(f'<div class="imp">{esc(l)}</div>' for l in u["implicits"])
         exp = "".join(f'<div class="exp">{esc(l)}</div>' for l in u["explicits"])
         sep = "<hr>" if imp and exp else ""
-        pend = '<div class="dim">Nov unikat v 1.0. Modi bodo znani po izidu.</div>' if u.get("pending") else ""
+        pend = '<div class="dim">Nov unique v 1.0. Modi bodo znani po izidu.</div>' if u.get("pending") else ""
         desc = f'<div class="dim small" style="font-style:italic;margin-top:6px">{esc(u["desc"])}</div>' if u["desc"] else ""
         patch = f'<div class="patch"><b>1.0:</b>{patch_list(u["patch"], 6)}</div>' if u["patch"] else ""
         body += (f'<div class="item" data-f data-group="{esc(u["group"])}" data-cls="{esc(u["cls"])}" data-status="{u["status"] or ""}" data-text="{esc(text)}">'
                  f'<div class="ih">{img(u["icon"], u["name"], size=48)}<div><b>{esc(u["name"])}</b><span class="sub">{esc(u["base"] or u["cls_sl"])}</span> {status_badge(u["status"])}</div></div>'
                  f'<div class="ib">{props}{req}{"<hr>" if (props or req) and (imp or exp) else ""}{imp}{sep}{exp}{pend}{desc}{patch}</div></div>')
     body += "</div>"
-    write("predmeti.html", layout("predmeti.html", "Unikati", body, "Unikatni predmeti v Path of Exile 2 1.0.", active="predmeti.html", hero=h, scripts=["filter.js"]))
+    write("predmeti.html", layout("predmeti.html", "Uniqui", body, "Unique itemi v Path of Exile 2 1.0.", active="predmeti.html", hero=h, scripts=["filter.js"]))
 
 
 def page_gems(gems, patch):
@@ -702,10 +702,10 @@ def main():
     page_leveling(acts)
     page_crafting(currency)
     guide_page("osnove.html", "Osnove", "Mehanike · 1.0", 'Osnove <span class="g">igre</span>',
-               "Razredi, gemi, obramba, ailmenti in vse mehanike, ki jih je 1.0 spremenil.", G.OSNOVE,
+               "Classi, gemi, defence, ailmenti in vse mehanike, ki jih je 1.0 spremenil.", G.OSNOVE,
                "Osnove Path of Exile 2 1.0.")
-    guide_page("endgame.html", "Endgame", "Atlas · Waystoni · šefi", 'Endgame <span class="g">vodič</span>',
-               "Od prvega Waystona do pinnacle šefov, z novim Core Atlas Tree iz 1.0.", G.ENDGAME, "Endgame vodič za Path of Exile 2 1.0.")
+    guide_page("endgame.html", "Endgame", "Atlas · Waystoni · bossi", 'Endgame <span class="g">vodič</span>',
+               "Od prvega Waystona do pinnacle bossov, z novim Core Atlas Tree iz 1.0.", G.ENDGAME, "Endgame vodič za Path of Exile 2 1.0.")
     guide_page("liga.html", "Liga", "Challenge liga · 1.0", 'Conquerors of <span class="g">Wraeclast</span>',
                "Vojska, gradovi, tri frakcije, poveljniki in globalna vojna: vse o prvi ligi polnega izida.", G.LIGA,
                "Conquerors of Wraeclast liga v Path of Exile 2 1.0.")

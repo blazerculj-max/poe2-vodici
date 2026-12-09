@@ -97,7 +97,7 @@ def export_viewer(d, keep, adj, ver):
         if g not in groups:
             gg = d["groups"].get(g, {})
             groups[g] = [round(gg.get("x", 0)), round(gg.get("y", 0))]
-        nodes.append([int(k), round(n["x"]), round(n["y"]), node_type(n), int(g), n.get("orbit", 0), n.get("name", ""),
+        nodes.append([int(k), round(n["x"]), round(n["y"]), node_type(n), int(g), n.get("orbit", 0), clean(n.get("name", "")),
                       [clean(s) for s in n.get("stats", [])]])
     edges = set()
     for k, ns in adj.items():

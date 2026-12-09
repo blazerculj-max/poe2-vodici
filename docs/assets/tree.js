@@ -1,4 +1,4 @@
-/* PoE2 vodiči: pregledovalnik pasivnega drevesa z načrtom točk po levelih */
+/* PoE2 vodiči: pregledovalnik passive tree z načrtom pointov po levelih */
 (function () {
   "use strict";
   var base = document.documentElement.getAttribute("data-base") || "";
@@ -91,7 +91,7 @@
     this.level = Math.max(1, Math.min(max, lv));
     if (this.slider) this.slider.value = this.level;
     var p = this.points();
-    if (this.label) this.label.textContent = (this.level > 100 ? "Level 100 + " + (this.level - 100) + " iz nalog" : "Level " + this.level) + " · " + Math.min(p, this.plan.order.length) + " točk";
+    if (this.label) this.label.textContent = (this.level > 100 ? "Level 100 + " + (this.level - 100) + " iz questov" : "Level " + this.level) + " · " + Math.min(p, this.plan.order.length) + " pointov";
     var items = this.el.parentNode.querySelectorAll("[data-bracket]");
     for (var i = 0; i < items.length; i++) {
       var hi = parseInt(items[i].getAttribute("data-bracket"), 10);
@@ -141,7 +141,7 @@
       });
       c.stroke();
     });
-    // vozlišča
+    // node
     d.n.forEach(function (n) {
       var p = self.toScreen(n[1], n[2]);
       if (!vis(p[0], p[1])) return;
@@ -160,7 +160,7 @@
         c.stroke();
       }
     });
-    // imena notable vozlišč pri večji povečavi
+    // imena notable nodov pri večji povečavi
     if (s > 0.07) {
       c.font = "600 " + Math.round(Math.max(10, Math.min(13, 150 * s))) + "px Inter, sans-serif";
       c.textAlign = "center"; c.fillStyle = "rgba(243,212,149,.92)";
@@ -190,8 +190,8 @@
     if (i == null) { this.tip.hidden = true; return; }
     var n = this.d.n[i];
     var r = this.rank[n[0]];
-    var kind = ["Mala pasivka", "Notable", "Keystone", "Jewel socket", "Začetek", "Atribut"][n[3]];
-    var h = "<b>" + esc(n[6]) + "</b><span class='k'>" + kind + (r ? " · točka " + r + " (≈ lvl " + (r + 1) + ")" : "") + "</span>";
+    var kind = ["Small passive", "Notable", "Keystone", "Jewel socket", "Start", "Attribute"][n[3]];
+    var h = "<b>" + esc(n[6]) + "</b><span class='k'>" + kind + (r ? " · point " + r + " (≈ lvl " + (r + 1) + ")" : "") + "</span>";
     n[7].forEach(function (l) { h += "<div>" + esc(l) + "</div>"; });
     this.tip.innerHTML = h;
     this.tip.hidden = false;

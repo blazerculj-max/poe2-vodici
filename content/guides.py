@@ -1,6 +1,6 @@
 """Vodiči v mini-markdownu (glej tools/render.py: md()).
 
-Oznake: {{g:Gem}} gem s tooltipom, {{u:Unikat}} unikat, {{c:Valuta}} valuta.
+Oznake: {{g:Gem}} gem s tooltipom, {{u:Unique}} unique, {{c:Currency}} currency.
 """
 
 # ---------------------------------------------------------------- OSNOVE
@@ -8,100 +8,100 @@ OSNOVE = r"""
 > [!info] Za koga je ta stran
 > Za vse, ki začenjajo PoE2 1.0 ali se vračajo iz Early Accessa. Vse mehanike so opisane po **1.0.0 patch notes**; kjer se je kaj spremenilo, je to označeno z **1.0**.
 
-## Liki, razredi in ascendancy {#razredi}
+## Classi in ascendancy {#razredi}
 
-V 1.0 je **10 razredov**: Warrior, Ranger, Huntress, Mercenary, Monk, Sorceress, Witch, Druid ter nova **Duelist** in **Shadow**. Vsak razred ima 2 do 4 **ascendancy** podrazrede (skupaj 27). Ascendancy točke dobiš v **Trialih**:
+V 1.0 je **10 classov**: Warrior, Ranger, Huntress, Mercenary, Monk, Sorceress, Witch, Druid ter nova **Duelist** in **Shadow**. Vsak class ima 2 do 4 **ascendancyje** (skupaj 27). Ascendancy pointe dobiš v **Trialih**:
 
-| Ascendancy | Kje | Točke |
+| Ascendancy | Kje | Pointi |
 |---|---|---|
 | 1. | Trial of the Sekhemas (Akt 2) ali Trial of Chaos (Akt 3) | 2 |
-| 2. | drugi Trial v kampanji (višja stopnja) | 2 |
-| 3. in 4. | Triali v endgamu (višji nivoji Djinn Barya / Inscribed Ultimatum) | 4 |
+| 2. | drugi Trial v kampanji (višji tier) | 2 |
+| 3. in 4. | Triali v endgamu (višji tieri Djinn Barya / Inscribed Ultimatum) | 4 |
 
 > [!tip] Nasvet
-> Prvi Trial naredi takoj, ko lahko (okoli levela 22–28). Prvi ascendancy je skoraj vedno največja okrepitev v kampanji.
+> Prvi Trial naredi takoj, ko lahko (okoli levela 22–28). Prvi ascendancy je skoraj vedno največji power spike v kampanji.
 
-## Atributi in oprema {#atributi}
+## Atributi in gear {#atributi}
 
-- **Strength** (rdeči gemi): življenje, oklep (Armour), maci, ščiti.
-- **Dexterity** (zeleni gemi): natančnost (Accuracy), izmikanje (Evasion), loki, sulice, samostreli.
-- **Intelligence** (modri gemi): mana, Energy Shield, palice (Wands), Staffi, Sceptri.
+- **Strength** (rdeči gemi): life, armour, mace, shieldi.
+- **Dexterity** (zeleni gemi): Accuracy, Evasion, bowi, speari, crossbowi.
+- **Intelligence** (modri gemi): mana, Energy Shield, wandi, staffi, sceptri.
 
-Oprema ima zahteve po atributih, zato jih pobiraš na drevesu. Ni ti treba vzeti vseh malih vozlišč z atributi; pogosto zadostujejo oprema in nekaj točk v pravi smeri.
+Gear ima attribute requirements, zato atribute pobiraš na treeju. Ni ti treba vzeti vseh small attribute nodov; pogosto zadostujejo gear in nekaj pointov v pravi smeri.
 
 ## Gemi in supporti {#gemi}
 
-PoE2 nima socketov v opremi. Vse skille dobiš iz **Uncut Skill Gem** (izbereš skill) in **Uncut Support Gem** (izbereš support). Vsak skill gem ima do **5 support socketov**; socket dodajaš z {{c:Lesser Jeweller's Orb}}, {{c:Greater Jeweller's Orb}} in {{c:Perfect Jeweller's Orb}}.
+PoE2 nima socketov v gearu. Vse skille dobiš iz **Uncut Skill Gem** (izbereš skill) in **Uncut Support Gem** (izbereš support). Vsak skill gem ima do **5 support socketov**; socket dodajaš z {{c:Lesser Jeweller's Orb}}, {{c:Greater Jeweller's Orb}} in {{c:Perfect Jeweller's Orb}}.
 
-- En support gem lahko uporabiš **le enkrat** na lika (razen nekaterih izjem).
-- Supporti imajo **tier** (npr. {{g:Brutality I}}, Brutality II …). Višji tier je močnejši, a zahteva več atributov.
-- **Spirit gemi** (Heraldi, auri, minioni) rezervirajo **Spirit**. Spirit dobiš iz kampanje (+30 dvakrat), Sceptrov, amuletov in prsnih oklepov.
+- En support gem lahko uporabiš **le enkrat** na char (razen nekaterih izjem).
+- Supporti imajo **tier** (npr. {{g:Brutality I}}, Brutality II …). Višji tier je močnejši, a rabi več atributov.
+- **Spirit gemi** (Heraldi, auri, minioni) rezervirajo **Spirit**. Spirit dobiš iz kampanje (+30 dvakrat), sceptrov, amuletov in body armourjev.
 
 > [!warn] 1.0: odstranjeni in preimenovani supporti
 > **49 supportov je odstranjenih** (npr. vse Bleed I–IV in Poison I–III, Volatility, Armour Break I–III, ločeni Fire/Cold/Lightning Penetration so zdaj {{g:Elemental Penetration}}). **29 jih je preimenovanih** (npr. Ambush → {{g:Find Weakness}}). Seznam je na strani [Gemi](gemi.html) in [Patch 1.0](patch.html).
 
-## Obramba {#obramba}
+## Defence {#obramba}
 
 | Plast | Kaj dela | Glavni vir |
 |---|---|---|
-| **Life** | osnovno življenje | Strength, vozlišča, oprema |
-| **Energy Shield** | ščit pred življenjem, se polni | Intelligence oprema |
-| **Armour** | zmanjša fizično škodo (bolj pri manjših udarcih) | Strength oprema |
-| **Evasion** | možnost, da se izogneš udarcu | Dexterity oprema |
-| **Deflect** | zmanjša škodo dela udarcev | Evasion, Shadow (1.0) |
-| **Block** | blokira udarec (ščit) | ščiti, Warbringer |
-| **Resistances** | Fire/Cold/Lightning do 75 %, Chaos | oprema, kampanja |
+| **Life** | osnovni life | Strength, nodi, gear |
+| **Energy Shield** | shield pred lifeom, se rechargea | Intelligence gear |
+| **Armour** | zmanjša physical damage (bolj pri manjših hitih) | Strength gear |
+| **Evasion** | chance, da se izogneš hitu | Dexterity gear |
+| **Deflect** | zmanjša damage dela hitov | Evasion, Shadow (1.0) |
+| **Block** | blocka hit (shield) | shieldi, Warbringer |
+| **Resistances** | Fire/Cold/Lightning do 75 %, Chaos | gear, kampanja |
 
-**Odpornosti** po kampanji padejo (v endgamu je kazen), zato jih drži na **75 %**. Chaos resistance je bonus.
+**Resi** po kampanji padejo (v endgamu je penalty), zato jih drži na **75 %**. Chaos res je bonus.
 
 ## Ailmenti in debuffi (1.0) {#ailmenti}
 
 | Mehanika | 1.0 |
 |---|---|
 | **Ignite** | traja 5 s (prej 4 s) |
-| **Bleeding** | 30 % fizične škode udarca na sekundo (prej 15 %), 8 s na pošastih; viri bleeda so odstranjeni z drevesa |
-| **Poison** | traja 4 s (prej 2 s); nov **Necrotic Poison** ne šteje v omejitev strupov |
-| **Shock / Freeze / Chill** | Freeze in Pin se lahko porabita večkrat (redki 2×, unikatni 3×) |
-| **Exposure** | -30 % elementarne odpornosti (prej -20 %) |
-| **Withered** | 5 % več prejete DoT škode na sklad, do 10 skladov |
-| **Armour Break** | Fully Broken Armour = 25 % več prejete fizične škode, traja 15 s |
-| **Impale** | največ 20 skladov (prej 60), lažje nanesti |
-| **Decay** (novo) | debuff kaos skillov, ki ga {{g:Soul Extraction}} porabi za ogromno škodo |
-| **Corrupted Blood** (predelano) | dodatna izguba življenja ob prejeti škodi, do polovice življenja |
-| **Opening Blows** (novo) | prvi udarci v polnem življenju tarče, deluje tudi s soigralci |
+| **Bleeding** | 30 % physical damage hita na sekundo (prej 15 %), 8 s na monstrih; viri bleeda so odstranjeni s treeja |
+| **Poison** | traja 4 s (prej 2 s); nov **Necrotic Poison** ne šteje v poison limit |
+| **Shock / Freeze / Chill** | Freeze in Pin se lahko porabita večkrat (rari 2×, uniqui 3×) |
+| **Exposure** | -30 % elemental resi (prej -20 %) |
+| **Withered** | 5 % več prejetega DoT damage na stack, do 10 stackov |
+| **Armour Break** | Fully Broken Armour = 25 % več prejetega physical damage, traja 15 s |
+| **Impale** | največ 20 stackov (prej 60), lažje nanesti |
+| **Decay** (novo) | debuff chaos skillov, ki ga {{g:Soul Extraction}} porabi za ogromno damage |
+| **Corrupted Blood** (rework) | dodatna izguba lifea, ko prejmeš damage, do polovice lifea |
+| **Opening Blows** (novo) | prvi hiti na tarčo s polnim lifeom, deluje tudi v partyju |
 
-## Kritični udarci v 1.0 {#crit}
+## Crit v 1.0 {#crit}
 
 1.0 je crit močno spremenil:
 
-- Z drevesa so **odstranjeni skoraj vsi viri increased Critical Hit Chance**.
+- S treeja so **odstranjeni skoraj vsi viri increased Critical Hit Chance**.
 - **Critical Weakness** zdaj da +1 % *skupnega* crit chance (ni več osnovni) in traja 8 s.
-- Crit chance lahko pride na **rokavice**, crit damage pa ne več.
-- Crit modi na Martial orožjih so zdaj lokalni (veljajo za orožje).
+- Crit chance lahko pride na **gloves**, crit damage pa ne več.
+- Crit modi na Martial weaponih so zdaj local (veljajo za weapon).
 - Na jewelih ni več Critical Hit Chance modov; increased Critical Damage Bonus lahko pride na vse jewele.
 
 > [!tip] Kaj to pomeni
-> Crit buildi niso mrtvi, a potrebujejo **visoko osnovno crit možnost orožja** in ascendancy vire (npr. Amazon Critical Strike). Za prvi lik so varnejši buildi brez crita (ailmenti, minioni, DoT).
+> Crit buildi niso mrtvi, a rabijo **visok base crit chance weapona** in ascendancy vire (npr. Amazon Critical Strike). Za prvi char so varnejši buildi brez crita (ailmenti, minioni, DoT).
 
 ## Flaski in charmi (1.0) {#flaski}
 
-- Flask regeneracija na drevesu je ~2,5× večja (Mana Flask Recovery 25 %, naboji 0,25/s).
-- Bonusi *med* flaskom so zdaj bonusi za **fiksno trajanje**.
-- Lahko imaš do **6 charm slotov** (prej 3). Pasovi dajo +1–2, Rune of Liberation +1 v orožju.
-- Nov prefix na pasovih: +0,56–0,62 Flask Charges per second.
+- Flask regen na treeju je ~2,5× večji (Mana Flask Recovery 25 %, charges 0,25/s).
+- Bonusi *med* flaskom zdaj trajajo **fiksen duration**.
+- Lahko imaš do **6 charm slotov** (prej 3). Belti dajo +1–2, Rune of Liberation +1 v weaponu.
+- Nov prefix na beltih: +0,56–0,62 Flask Charges per second.
 
-## Orožja (1.0) {#orozja}
+## Weaponi (1.0) {#orozja}
 
-- Dvoročna Martial orožja (Quarterstaff, dvoročni maci, samostreli) delajo ~1,3× škode enoročnega (prej 1,4×). Added damage modi na dvoročnih so manjši za ~9 %.
-- **Ščiti** so razdeljeni na **Tower Shield** (Strength), **Crest Shield** in **Targe**. Targe daje **Parry** namesto Raise Shield.
-- Nova orožja: **meči** (Duelist), **bodala** in **pasti** (Shadow), več kot 120 novih baz v slogu Aktov 5 in 6.
-- Rune v palicah in Staffih so močnejše (npr. {{c:Storm Rune|Storm Rune}} 12–18 % dodatne strelne škode).
+- Two-hand Martial weaponi (quarterstaffi, two-hand mace, crossbowi) delajo ~1,3× damage one-hand weapona (prej 1,4×). Added damage modi na two-handih so manjši za ~9 %.
+- **Shieldi** so razdeljeni na **Tower Shield** (Strength), **Crest Shield** in **Targe**. Targe daje **Parry** namesto Raise Shield.
+- Novi weaponi: **swordi** (Duelist), **daggerji** in **trapi** (Shadow), več kot 120 novih baz v stilu Aktov 5 in 6.
+- Rune v wandih in staffih so močnejše (npr. {{c:Storm Rune|Storm Rune}} 12–18 % extra lightning damage).
 
-## Drevo pasivnih veščin (1.0) {#drevo}
+## Passive tree (1.0) {#drevo}
 
-- **Brezplačen respec** za obstoječe like.
-- **63 jewel socketov**, ki niso več na glavnih atributnih poteh, ampak za notable vozlišči.
-- Več kot 500 novih vozlišč: Duelist (140), Shadow (166), totemi (37), flaski (35 + 23), Decay (12), fizični uroki in Pin (23) …
+- **Free respec** za obstoječe chare.
+- **63 jewel socketov**, ki niso več na glavnih attribute poteh, ampak za notable nodi.
+- Več kot 500 novih nodov: Duelist (140), Shadow (166), totemi (37), flaski (35 + 23), Decay (12), physical spelli in Pin (23) …
 - Novi keystoni: **Emergency Aid**, **Trarthan Ingenuity**, **Arcane Archery**, **Withering Disintegration**, **Indomitable Will**, **Embrace the Night**.
 - Viri Endurance, Frenzy in Power Charge so večinoma odstranjeni (ostanejo notable z +1).
 """
@@ -109,121 +109,121 @@ PoE2 nima socketov v opremi. Vse skille dobiš iz **Uncut Skill Gem** (izbereš 
 # ---------------------------------------------------------------- LEVELING
 LEVELING_INTRO = r"""
 > [!ok] Kampanja v 1.0
-> Kampanja ima zdaj **6 aktov**; **Interludiji so odstranjeni** in njihova vsebina je prenesena drugam. Izkušnje v kampanji so prilagojene, da ne zaostaneš za nivojem pošasti.
+> Kampanja ima zdaj **6 aktov**; **Interludiji so odstranjeni** in njihova vsebina je prenesena drugam. XP v kampanji je prilagojen, da ne zaostaneš za levelom monstrov.
 
 ## Splošna pravila {#pravila}
 
 :::steps
-- **Menjaj orožje pogosto.** V PoE2 je škoda skoraj v celoti odvisna od orožja (pri napadih) ali od gemov in palice (pri urokih). Preveri prodajalce v vsakem mestu.
-  Za kaster like je dobra palica s +level ali Spell Damage večji skok kot nov skill.
-- **Odpornosti drži visoko.** Po Aktu 3 začni nabirati Fire/Cold/Lightning; ob začetku endgama potrebuješ 75 %.
-- **Ne izpuščaj trajnih nagrad.** Spodaj so označene z ✦. To so odpornosti, +30 Spirit, +20 Life in točke za weapon set.
+- **Pogosto menjaj weapon.** V PoE2 je damage skoraj v celoti odvisen od weapona (pri attackih) ali od gemov in wanda (pri spellih). Preveri vendorje v vsakem mestu.
+  Za caster chare je dober wand s +level ali Spell Damage večji upgrade kot nov skill.
+- **Resi drži visoko.** Po Aktu 3 začni nabirati Fire/Cold/Lightning; na začetku endgama rabiš 75 %.
+- **Ne izpuščaj trajnih nagrad.** Spodaj so označene z ✦. To so resi, +30 Spirit, +20 Life in pointi za weapon set.
 - **Prvi Trial čim prej.** Trial of the Sekhemas v Aktu 2 (ali Trial of Chaos v Aktu 3) ti da prvi ascendancy.
-- **Uporabi Uncut gem takoj.** Skill gemi rastejo z levelom lika; nov Uncut gem višjega levela ti da močnejšo verzijo.
-- **Ne kupuj dragih stvari v kampanji.** Zlato prihrani za Gamble pri prodajalcih (dobri Rare predmeti) in za respec.
+- **Uporabi Uncut gem takoj.** Skill gemi rastejo z levelom chara; nov Uncut gem višjega levela ti da močnejšo verzijo.
+- **V kampanji ne kupuj dragih stvari.** Gold prihrani za gamble pri vendorjih (dobri Rare itemi) in za respec.
 :::
 
 ## Trajne nagrade v kampanji {#nagrade}
 
-| Akt | Območje | Nagrada |
+| Akt | Zona | Nagrada |
 |---|---|---|
 | 1 | Clearfell (Beira of the Rotten Pack) | ✦ +10 % Cold Resistance |
-| 1 | Hunting Grounds | ✦ 2 Weapon Set točki |
+| 1 | Hunting Grounds | ✦ 2 weapon set pointa |
 | 1 | Freythorn (Ritual) | ✦ **+30 Spirit** |
-| 1 | Ogham Farmlands | ✦ 2 Weapon Set točki |
+| 1 | Ogham Farmlands | ✦ 2 weapon set pointa |
 | 1 | Ogham Manor (Count Geonor) | ✦ +20 maximum Life |
-| 1 | The Lost Lute (Una) | ✦ 2 pasivni točki (Book of Specialisation) |
-| 2 | Keth | ✦ 2 Weapon Set točki |
+| 1 | The Lost Lute (Una) | ✦ 2 passive pointa (Book of Specialisation) |
+| 2 | Keth | ✦ 2 weapon set pointa |
 | 2 | Valley of the Titans | ✦ izbira charm bonusa (+1 Charm Slot …) |
-| 2 | Deshar | ✦ 2 Weapon Set točki |
+| 2 | Deshar | ✦ 2 weapon set pointa |
 | 2 | The Spires of Deshar | ✦ +10 % Lightning Resistance |
-| 2 | Tradition's Toll | ✦ 2 pasivni točki |
-| 3 | Jungle Ruins | ✦ 2 Weapon Set točki |
+| 2 | Tradition's Toll | ✦ 2 passive pointa |
+| 3 | Jungle Ruins | ✦ 2 weapon set pointa |
 | 3 | The Venom Crypts | ✦ izbira: Stun / Ailment Threshold / Mana Regen |
 | 3 | Jiquani's Machinarium | ✦ +10 % Fire Resistance |
 | 3 | The Azak Bog | ✦ **+30 Spirit** |
-| 3 | Aggorat | ✦ 2 Weapon Set točki |
+| 3 | Aggorat | ✦ 2 weapon set pointa |
 | 4 | Eye of Hinekora | ✦ 5 % increased maximum Mana |
-| 4 | Halls of the Dead | ✦ 2 Weapon Set točki + izbira atributa/odpornosti |
+| 4 | Halls of the Dead | ✦ 2 weapon set pointa + izbira atributa ali resa |
 | 4 | Abandoned Prison | ✦ izbira: Life ali Mana Recovery from Flasks |
 | 5–6 | (nova akta) | dopolnimo po izidu 11. 12. |
 
 > [!info] Akta 5 in 6
-> Akta 5 (vrnitev v Oriath) in 6 sta nova v 1.0: 24 območij, 18 novih unikatnih šefov in več kot 20 novih Champion Rare srečanj. Natančne nagrade dodamo, ko bodo podatki po izidu na voljo. Znano je, da Akt 5 začne z nalogama *The Siege of Oriath* in *Infiltrating Oriath*.
+> Akta 5 (vrnitev v Oriath) in 6 sta nova v 1.0: 24 zon, 18 novih unique bossov in več kot 20 novih Champion Rare encounterjev. Natančne nagrade dodamo, ko bodo podatki po izidu na voljo. Znano je, da Akt 5 začne z questoma *The Siege of Oriath* in *Infiltrating Oriath*.
 
 ## Liga med kampanjo {#liga}
 
-V **Conquerors of Wraeclast** v vsakem območju najdeš **majhne zaloge (caches)**. Ubij pošasti, ki jih varujejo, poberi zalogo in jo odnesi **Varricu**. V kampanji je več kot **70 novih točk zanimanja**, kjer rekrutiraš enote ali opraviš misije. Več na strani [Liga](liga.html).
+V **Conquerors of Wraeclast** v vsaki zoni najdeš **majhne cache**. Ubij monstre, ki jih varujejo, poberi cache in ga odnesi **Varricu**. V kampanji je več kot **70 novih točk zanimanja**, kjer rekrutiraš enote ali narediš misije. Več na strani [Liga](liga.html).
 """
 
 LEVELING_OUTRO = r"""
-## Leveling po razredih {#razredi}
+## Leveling po classih {#razredi}
 
-Vsak razred ima na strani [Razredi](razredi.html) priporočen začetni skill. Na kratko:
+Vsak class ima na strani [Classi](razredi.html) priporočen začetni skill. Na kratko:
 
-| Razred | Začetni skilli | Zakaj |
+| Class | Začetni skilli | Zakaj |
 |---|---|---|
 | Warrior | {{g:Rolling Slam}}, {{g:Boneshatter}} | močni slami, Stun |
-| Ranger | {{g:Lightning Arrow}}, {{g:Escape Shot}} | hitro čiščenje |
-| Huntress | {{g:Twister}}, {{g:Whirling Slash}} | Twister čisti zaslon |
+| Ranger | {{g:Lightning Arrow}}, {{g:Escape Shot}} | hiter clear |
+| Huntress | {{g:Twister}}, {{g:Whirling Slash}} | Twister cleara cel ekran |
 | Mercenary | {{g:Permafrost Bolts}}, {{g:Explosive Grenade}} | Freeze in eksplozije |
-| Monk | {{g:Tempest Flurry}}, {{g:Ice Strike}} | hitra palica |
+| Monk | {{g:Tempest Flurry}}, {{g:Ice Strike}} | hiter quarterstaff |
 | Sorceress | {{g:Spark}}, {{g:Frostbolt}} | poceni in varno |
 | Witch | {{g:Skeletal Warrior}}, {{g:Contagion}}, {{g:Essence Drain}} | minioni ali DoT |
-| Druid | {{g:Volcano}}, {{g:Entangle}} | Druidovi uroki |
-| Duelist | {{g:Charged Slash}}, {{g:Slicing Winds}}, {{g:Cyclone}} | meč; Cyclone že iz Uncut gema lvl 7 |
-| Shadow | {{g:Viper Strike}}, {{g:Pestilent Volley}}, {{g:Fire Trap}} | strup od začetka, pasti od Uncut gema lvl 5 |
+| Druid | {{g:Volcano}}, {{g:Entangle}} | Druidovi spelli |
+| Duelist | {{g:Charged Slash}}, {{g:Slicing Winds}}, {{g:Cyclone}} | sword; Cyclone iz Uncut gema lvl 7 (~level 22) |
+| Shadow | {{g:Viper Strike}}, {{g:Pestilent Volley}}, {{g:Fire Trap}} | poison od začetka, trapi od Uncut gema lvl 5 |
 """
 
 # ---------------------------------------------------------------- CRAFTING
 CRAFTING = r"""
 > [!info] Kako brati ta vodič
-> Najprej so osnove (rednosti predmetov, prefixi in suffixi), nato najpomembnejša valuta, metode za vsak budget in **novosti v 1.0**. Na dnu je celoten seznam valut z opisi iz igre.
+> Najprej so osnove (rarity itemov, prefixi in suffixi), nato najpomembnejši currency, metode za vsak budget in **novosti v 1.0**. Na dnu je celoten seznam currencyja z opisi iz igre.
 
-## Osnove: rednost in modi {#osnove}
+## Osnove: rarity in modi {#osnove}
 
-| Rednost | Modi | Kako |
+| Rarity | Modi | Kako |
 |---|---|---|
 | **Normal** (bela) | 0 | drop |
 | **Magic** (modra) | do 1 prefix + 1 suffix | {{c:Orb of Transmutation}}, {{c:Orb of Augmentation}} |
 | **Rare** (rumena) | do 3 prefixe + 3 suffixe | {{c:Regal Orb}}, {{c:Orb of Alchemy}}, {{c:Exalted Orb}} |
 | **Unique** (oranžna) | fiksni modi | drop, {{c:Orb of Chance}} |
 
-- **Prefixi** so večinoma škoda, življenje, ES, oklep.
-- **Suffixi** so večinoma odpornosti, atributi, hitrost, crit.
+- **Prefixi** so večinoma damage, life, ES, armour.
+- **Suffixi** so večinoma resi, atributi, speed, crit.
 - **Item level** določa, kateri tieri modov se lahko pojavijo. Za endgame iščeš baze z ilvl 75+ (za T1 mode 80+).
-- **Greater** in **Perfect** verzije orbov (Transmutation, Augmentation, Regal, Exalted, Chaos) zagotovijo minimalni nivo moda.
+- **Greater** in **Perfect** verzije orbov (Transmutation, Augmentation, Regal, Exalted, Chaos) zagotovijo minimalni level moda.
 
-## Ključna valuta {#valuta}
+## Ključni currency {#valuta}
 
-| Valuta | Kaj dela | Kdaj |
+| Currency | Kaj dela | Kdaj |
 |---|---|---|
 | {{c:Orb of Transmutation}} | Normal → Magic (1 mod) | začetek vsakega crafta |
-| {{c:Orb of Augmentation}} | doda mod Magic predmetu | 2. mod na Magic |
-| {{c:Regal Orb}} | Magic → Rare (+1 mod) | ko imaš dober Magic predmet |
+| {{c:Orb of Augmentation}} | doda mod Magic itemu | 2. mod na Magic |
+| {{c:Regal Orb}} | Magic → Rare (+1 mod) | ko imaš dober Magic item |
 | {{c:Orb of Alchemy}} | Normal/Magic → Rare s 4 modi | hitro do Rare |
-| {{c:Exalted Orb}} | doda mod Rare predmetu | dopolnjevanje do 6 modov; glavna menjalna valuta |
+| {{c:Exalted Orb}} | doda mod Rare itemu | dopolnjevanje do 6 modov; glavni trade currency |
 | {{c:Chaos Orb}} | odstrani 1 naključen mod in doda nov | popravljanje slabega moda |
 | {{c:Orb of Annulment}} | odstrani 1 naključen mod | odstranitev slabega moda (tveganje) |
-| {{c:Divine Orb}} | ponovno vrže vrednosti modov | izboljšanje številk; visoka vrednost |
-| {{c:Vaal Orb}} | pokvari (corrupt) predmet | nepredvidljivo; zadnji korak |
-| {{c:Fracturing Orb}} | zaklene (fracture) naključen mod | **1.0:** samo na Rare s 4+ *fracturable* modi |
-| {{c:Artificer's Orb}} | doda socket za rune | vsako orožje in oklep |
-| {{c:Gemcutter's Prism}} | kvaliteta gema | izboljšanje glavnega skilla |
-| {{c:Hinekora's Lock}} | pokaže rezultat naslednje valute | za drage crafte |
+| {{c:Divine Orb}} | rerolla vrednosti modov | boljše številke; visoka vrednost |
+| {{c:Vaal Orb}} | corrupta item | nepredvidljivo; zadnji korak |
+| {{c:Fracturing Orb}} | fracturea (zaklene) naključen mod | **1.0:** samo na Rare s 4+ *fracturable* modi |
+| {{c:Artificer's Orb}} | doda socket za rune | vsak weapon in armour |
+| {{c:Gemcutter's Prism}} | gem quality | upgrade glavnega skilla |
+| {{c:Hinekora's Lock}} | pokaže rezultat naslednjega currencyja | za drage crafte |
 
-## Esence {#esence}
+## Essence {#esence}
 
-**Esence** pretvorijo Magic predmet v Rare z **zagotovljenim modom** (npr. Essence of the Body = življenje). **Perfect** esence zamenjajo naključen mod na Rare predmetu z zagotovljenim. Esence najdeš na pošastih, zaprtih v kristalu (ubij jih in poberi esenco). Corrupted esence (Hysteria, Delirium, Horror, Insanity) dajo posebne mode.
+**Essence** pretvorijo Magic item v Rare z **zagotovljenim modom** (npr. Essence of the Body = life). **Perfect** essence zamenjajo naključen mod na Rare itemu z zagotovljenim. Essence najdeš na monstrih, zaprtih v kristalu (ubij jih in poberi essence). Corrupted essence (Hysteria, Delirium, Horror, Insanity) dajo posebne mode.
 
 > [!tip] Najboljši začetni craft
-> Bela baza z visokim ilvl → **Essence** za zagotovljen mod (npr. Life) → {{c:Exalted Orb}} za ostale mode. Za orožja: Essence of Abrasion (fizična škoda), Flames/Ice/Electricity (elementarna).
+> Bela baza z visokim ilvl → **Essence** za zagotovljen mod (npr. Life) → {{c:Exalted Orb}} za ostale mode. Za weapone: Essence of Abrasion (physical damage), Flames/Ice/Electricity (elemental).
 
 ## Omeni {#omeni}
 
-**Omeni** delujejo, ko jih imaš v inventarju in uporabiš ustrezno valuto. Najpomembnejši:
+**Omeni** delujejo, ko jih imaš v inventarju in uporabiš ustrezen currency. Najpomembnejši:
 
-| Omen | Učinek |
+| Omen | Efekt |
 |---|---|
 | Omen of Sinistral / Dextral Exaltation | Exalted Orb doda le **prefix / suffix** |
 | Omen of Greater Exaltation | Exalted Orb doda **dva** moda |
@@ -231,55 +231,55 @@ CRAFTING = r"""
 | Omen of Sinistral / Dextral Erasure | Chaos Orb odstrani le prefix / suffix |
 | Omen of Whittling | Chaos Orb odstrani mod z najnižjim levelom |
 | Omen of Homogenising Exaltation | Exalted doda mod iste vrste kot obstoječi |
-| Omen of Corruption | Vaal Orb ima več možnih izidov |
+| Omen of Corruption | Vaal Orb ima več možnih outcomeov |
 | Omen of Sinistral / Dextral Coronation | Regal Orb doda le prefix / suffix |
-| Omen of Abyssal Echoes | ponovno vrže izbiro Desecrated modov |
+| Omen of Abyssal Echoes | rerolla izbiro Desecrated modov |
 | Omen of the Sovereign / Liege / Blackblooded | Desecrated mod iz Amanamu / Ulaman / Kurgal skupine |
 
 > [!warn] 1.0
-> Ritual omeni *Omen of Chaotic Rarity, Quantity, Monsters* in *Effectiveness* se **ne dobijo več**. Amanamujevi Void omeni padejo le z možnostjo.
+> Ritual omeni *Omen of Chaotic Rarity, Quantity, Monsters* in *Effectiveness* se **ne dobijo več**. Amanamujevi Void omeni dropajo le z določenim chanceom.
 
 ## Desecration (Abyss) {#desecration}
 
-Kosti iz Abyssa (**Jawbone** za orožja, **Rib** za oklepe, **Collarbone** za nakit; Gnawed, Preserved, Ancient) dodajo Rare predmetu **skrit (desecrated) mod**. Razkriješ ga pri **Well of Souls** in izbereš med ponujenimi modi. **1.0:** Desecrated modi zdaj jasno povedo, da jih ni mogoče fracturati.
+Bones iz Abyssa (**Jawbone** za weapone, **Rib** za armour, **Collarbone** za jewellery; Gnawed, Preserved, Ancient) dodajo Rare itemu **skrit (desecrated) mod**. Razkriješ ga pri **Well of Souls** in izbereš med ponujenimi modi. **1.0:** Desecrated modi zdaj jasno povedo, da jih ni mogoče fracturati.
 
 ## Runes, Soul Cores in Idoli {#socketables}
 
-Z {{c:Artificer's Orb}} dodaš socket, nato vanj vstaviš **socketable**:
+Z {{c:Artificer's Orb}} dodaš socket, nato vanj socketaš **socketable**:
 
-- **Runes** (Iron, Body, Mind, Stone, Desert, Glacial, Storm, Vision …): 1.0 jih je okrepil v palicah in Staffih (npr. Iron Rune 25–60 % Spell Damage). Vision Runes se ne dobijo več.
-- **Soul Cores**: močnejši socketabli iz Trial of Chaos. Nov **Soul Core of Vizoma**; Soul Core of Quipolatl je zdaj omejen na 1.
-- **Idoli**: socketabli za Sceptre in druge predmete (npr. Idol of Maxarius +0,30 flask nabojev).
+- **Runes** (Iron, Body, Mind, Stone, Desert, Glacial, Storm, Vision …): 1.0 jih je buffal v wandih in staffih (npr. Iron Rune 25–60 % Spell Damage). Vision Runes se ne dobijo več.
+- **Soul Cores**: močnejši socketabli iz Trial of Chaos. Nov **Soul Core of Vizoma**; Soul Core of Quipolatl ima zdaj limit 1.
+- **Idoli**: socketabli za sceptre in druge iteme (npr. Idol of Maxarius +0,30 flask chargev).
 - **Aldur's Legacy Runes** so zdaj Socket-Bound; 7 novih.
 
-## Katalizatorji in Distilled Emotions {#katalizatorji}
+## Catalysti in Distilled Emotions {#katalizatorji}
 
-- **Catalysts** (Breach) dajo kvaliteto prstanom in amuletom, ki okrepi določeno vrsto modov (npr. Flesh = življenje, Xoph's = ogenj).
-- **Distilled Emotions** (Delirium, *Liquid ...*): z njimi **anointaš** amulet (doda notable z drevesa) in craftaš Time-Lost jewele. 1.0 je spremenil nekaj Liquid učinkov na jewelih.
+- **Catalysti** (Breach) dajo ringom in amuletom quality, ki buffa določeno vrsto modov (npr. Flesh = life, Xoph's = fire).
+- **Distilled Emotions** (Delirium, *Liquid ...*): z njimi **anointaš** amulet (doda notable s treeja) in craftaš Time-Lost jewele. 1.0 je spremenil nekaj Liquid efektov na jewelih.
 
-## Vaal in korupcija {#vaal}
+## Vaal in corruption {#vaal}
 
-{{c:Vaal Orb}} pokvari predmet: lahko doda implicit, spremeni mode ali naredi nič. Pokvarjenega predmeta ne moreš več spreminjati z navadno valuto. Dodatne Vaal valute (Vaal Cultivation Orb, Orbs of Sacrifice, Vaal Infusers, Crystallised Corruption) dajo bolj ciljane korupcije.
+{{c:Vaal Orb}} corrupta item: lahko doda implicit, spremeni mode ali ne naredi nič. Corruptanega itema ne moreš več craftati z navadnim currencyjem. Dodaten Vaal currency (Vaal Cultivation Orb, Orbs of Sacrifice, Vaal Infusers, Crystallised Corruption) da bolj ciljane corruptione.
 
 ## Hooded One in Forgemaster's Bench {#bench}
 
-- **Hooded One** (Akt 1) v 1.0 za zlato **preoblikuje skill in support geme**: gem spremeni v Uncut gem iste vrste in levela, ki ga nato porabiš za drug skill. Tako ne izgubiš visokega levela, ko zamenjaš build.
-- **Reforging Bench** je preimenovan v **Forgemaster's Bench**: tri predmete iste vrste (npr. unikate ali rune) zamenjaš za naključen nov predmet te vrste.
+- **Hooded One** (Akt 1) v 1.0 za gold **preoblikuje skill in support geme**: gem spremeni v Uncut gem iste vrste in levela, ki ga nato porabiš za drug skill. Tako ne izgubiš visokega levela, ko zamenjaš build.
+- **Reforging Bench** je preimenovan v **Forgemaster's Bench**: tri iteme iste vrste (npr. unique ali rune) zamenjaš za naključen nov item te vrste.
 
-## Novo v 1.0: ligaški material {#novo}
+## Novo v 1.0: league material {#novo}
 
 > [!ok] Conquerors of Wraeclast
-> V zakladnicah osvojenih gradov najdeš **nov crafting material**, ki **zamenja neželene mode z naključnimi fractured modi**. Ti modi ostanejo zaklenjeni tudi pri nadaljnjih craftih. To je odlično za Rare predmete z dvema ali tremi dobrimi modi: slabe zamenjaš, nato pa craftaš naprej brez strahu, da izgubiš dobre.
+> V treasuryjih osvojenih gradov najdeš **nov crafting material**, ki **zamenja neželene mode z naključnimi fractured modi**. Ti modi ostanejo zaklenjeni tudi pri nadaljnjih craftih. To je odlično za Rare iteme z dvema ali tremi dobrimi modi: slabe zamenjaš, nato pa craftaš naprej brez strahu, da izgubiš dobre.
 
 ## Metode po budgetu {#metode}
 
 ### Začetek lige (skoraj zastonj)
 
 :::steps
-- Poberi **bele baze z visokim ilvl** (orožja z dobro osnovo).
+- Poberi **bele baze z visokim ilvl** (weapone z dobro bazo).
 - {{c:Orb of Transmutation}} + {{c:Orb of Augmentation}} na več baz, obdrži tiste z dobrim modom.
 - {{c:Regal Orb}}, nato {{c:Exalted Orb}}, dokler ne zapolniš.
-- Za orožje: gamble pri prodajalcih z zlatom in Essence crafti.
+- Za weapon: gamble pri vendorjih za gold in Essence crafti.
 :::
 
 ### Srednji budget
@@ -288,7 +288,7 @@ Z {{c:Artificer's Orb}} dodaš socket, nato vanj vstaviš **socketable**:
 - Kupi ali najdi bazo z **dvema dobrima modoma**.
 - Uporabi **Omen of Sinistral/Dextral Exaltation**, da dodaš mod na pravo stran.
 - Slab mod odstrani z **Omen of Sinistral/Dextral Annulment** + {{c:Orb of Annulment}}.
-- Z **ligaškim materialom** zamenjaj neželene mode s fractured.
+- Z **league materialom** zamenjaj neželene mode s fractured modi.
 :::
 
 ### Visok budget
@@ -297,7 +297,7 @@ Z {{c:Artificer's Orb}} dodaš socket, nato vanj vstaviš **socketable**:
 - **Perfect Essence** za zagotovljen T1 mod.
 - **Omen of Greater Exaltation** + {{c:Perfect Exalted Orb}} za dva moda naenkrat.
 - {{c:Hinekora's Lock}} pred dragim korakom.
-- {{c:Divine Orb}} za največje vrednosti, nato po želji {{c:Vaal Orb}} (Omen of Corruption).
+- {{c:Divine Orb}} za max rolle, nato po želji {{c:Vaal Orb}} (Omen of Corruption).
 :::
 """
 
@@ -305,54 +305,54 @@ Z {{c:Artificer's Orb}} dodaš socket, nato vanj vstaviš **socketable**:
 ENDGAME = r"""
 ## Pot v endgame {#pot}
 
-Po koncu **Akta 6** odkleneš **Atlas**: zemljevid z mapami, ki jih odpiraš z **Waystoni**. Mape imajo tier (1–16); višji tier pomeni težje pošasti in boljši plen.
+Po koncu **Akta 6** odkleneš **Atlas**: zemljevid z mapami, ki jih odpiraš z **Waystoni**. Mape imajo tier (1–16); višji tier pomeni težje monstre in boljši loot.
 
 :::steps
-- **Waystoni T1–T4**: spoznavanje Atlasa, nabiranje točk in Waystonov.
-- **Odpornosti na 75 %** in vsaj 2000 življenja (ali ekvivalent ES), preden greš na T10+.
-- **Tablets** dodajo mapam v okolici dodatne mehanike in plen.
-- **Pinnacle šefi** (Arbiter of Ash in ligaški šefi), ko je build pripravljen.
+- **Waystoni T1–T4**: spoznavanje Atlasa, nabiranje pointov in Waystonov.
+- **Resi na 75 %** in vsaj 2000 life (ali ekvivalent ES), preden greš na T10+.
+- **Tablets** dodajo mapam v okolici dodatne mehanike in loot.
+- **Pinnacle bossi** (Arbiter of Ash in league bossi), ko je build pripravljen.
 :::
 
 ## Atlas Passive Tree (1.0) {#atlas}
 
 > [!ok] Popolnoma prenovljen
-> **Core Atlas Tree** je v 1.0 na novo narejen: obstoječi bonusi so združeni v **precej manj vozlišč**, za celotno drevo potrebuješ **75 točk**. Nekatera vozlišča, ki so večala težavnost, so zdaj **izbirna** (multi-choice).
+> **Core Atlas Tree** je v 1.0 na novo narejen: obstoječi bonusi so združeni v **precej manj nodov**, za cel tree rabiš **75 pointov**. Nekateri nodi, ki so večali težavnost, so zdaj **izbirni** (multi-choice).
 
-- Točke za Core Atlas Tree dobiš **samo iz map z ikonami v trdnjavi ali iz nalog**. Točk je veliko več, kot jih potrebuješ, zato je večina teh map neobvezna.
+- Pointe za Core Atlas Tree dobiš **samo iz map z ikonami v trdnjavi ali iz questov**. Pointov je veliko več, kot jih rabiš, zato je večina teh map neobveznih.
 - Prejšnja mehanika, ki je mape v trdnjavi opravila namesto tebe, je odstranjena.
-- **League Pinnacle šefi** dajo 3 točke za svoje drevo (prej 6); Expedition ni spremenjen.
+- **League Pinnacle bossi** dajo 3 pointe za svoj tree (prej 6); Expedition ni spremenjen.
 
 ## Waystoni in Tablets {#waystoni}
 
-- **Waystone** odpre mapo. Rare Waystoni imajo mode (težje + več plena). Craftaš jih z navadno valuto.
-- **Tablets** vplivajo na mape v okolici in jim dodajo mehanike (Breach, Delirium, Ritual, Expedition, Abyss …) ali več plena.
+- **Waystone** odpre mapo. Rare Waystoni imajo mode (težje + več loota). Craftaš jih z navadnim currencyjem.
+- **Tablets** vplivajo na mape v okolici in jim dodajo mehanike (Breach, Delirium, Ritual, Expedition, Abyss …) ali več loota.
 - **1.0:** nekatere mape se lahko **izgubijo ob smrti** (The Jade Isles, Sacred Reservoir, Derelict Mansion, Sealed Vault, The Patriarch Halls, The Matriarch Halls).
 
-## Ligaške mehanike na Atlasu {#mehanike}
+## League mehanike na Atlasu {#mehanike}
 
-| Mehanika | Kaj | Plen |
+| Mehanika | Kaj | Loot |
 |---|---|---|
-| **Breach** | razpoke s pošastmi, ki jih zapreš z ubijanjem | Breach Splinters, katalizatorji |
-| **Delirium** | megla s težjimi pošastmi | Distilled Emotions, Simulacrum |
-| **Ritual** | oltarji, kjer žrtvuješ pošasti | Tribute za Omene |
+| **Breach** | razpoke z monstri, ki jih zapreš s killanjem | Breach Splinterji, catalysti |
+| **Delirium** | megla s težjimi monstri | Distilled Emotions, Simulacrum |
+| **Ritual** | oltarji, kjer žrtvuješ monstre | Tribute za Omene |
 | **Expedition** | izkopavanje z eksplozivi | Artifacts, Rogue's Marker, Exotic Coinage |
-| **Abyss** | prepadi z Abyssal pošastmi | kosti za Desecration, Abyssal Omeni |
-| **Strongboxes, Essences, Azmeri Spirits** | dodatni izzivi v mapah | valuta, esence |
+| **Abyss** | prepadi z Abyssal monstri | bones za Desecration, Abyssal Omeni |
+| **Strongboxes, Essences, Azmeri Spirits** | dodatni izzivi v mapah | currency, essence |
 | **Trial of the Sekhemas / Chaos** | endgame Triali | ascendancy, Soul Cores |
 
-## Pinnacle šefi {#sefi}
+## Pinnacle bossi {#sefi}
 
 - **Arbiter of Ash** (glavni pinnacle), **Xesht** (Breach), **The King in the Mists** (Ritual), **Olroth** (Expedition) in **Simulacrum** (Delirium).
-- **1.0:** pri šefovskih fragmentih (Crisis Fragments, Origin Cradle, Origin Spark) možnost dropa ne raste več z Waystone modom na Area Tablets, le z modi na Waystonih samih.
+- **1.0:** pri boss fragmentih (Crisis Fragments, Origin Cradle, Origin Spark) drop chance ne raste več z Waystone modom na Area Tablets, le z modi na samih Waystonih.
 
 ## Nasveti {#nasveti}
 
 > [!tip] Pred mapami
-> - Odpornosti 75 %, Chaos vsaj 0 %.
-> - Gibalni skill in hitrost gibanja (škornji 25 %+).
+> - Resi 75 %, Chaos vsaj 0 %.
+> - Movement skill in movement speed (boots 25 %+).
 > - Life flask z dobrimi modi in 6 charm slotov (1.0).
-> - Ne hiti v visoke tiere; T1–T5 so dobri za nabiranje Waystonov in točk.
+> - Ne hiti v visoke tiere; T1–T5 so dobri za nabiranje Waystonov in pointov.
 """
 
 # ---------------------------------------------------------------- LIGA
@@ -364,35 +364,35 @@ LIGA = r"""
 
 Raziskuješ novo endgame zgodbo in preprečiš prebujenje starodavnega **Blood Lorda**. Rešuješ nove zaveznike, iščeš sovražne utrdbe, razporejaš enote na bojišče in vodiš vojsko do zmage.
 
-## Kampanja: zaloge in točke zanimanja {#kampanja}
+## Kampanja: cache in točke zanimanja {#kampanja}
 
 :::steps
-- V **vsakem območju** kampanje so **majhne zaloge (caches)**. Ubij pošasti, ki jih varujejo, in jih poberi.
+- V **vsaki zoni** kampanje so **majhni cache**. Ubij monstre, ki jih varujejo, in jih poberi.
 - Vrni se k **Varricu** in pripravi naslednji bojni načrt.
-- V kampanji je **več kot 70 novih točk zanimanja**, kjer rekrutiraš enote ali opraviš posebne misije.
+- V kampanji je **več kot 70 novih točk zanimanja**, kjer rekrutiraš enote ali narediš posebne misije.
 :::
 
 ## Vojska in bitke {#vojska}
 
-- **Rekrutiraj enote**: vsaka ima svoje prednosti in slabosti, zato izbiraj premišljeno.
+- **Rekrutiraj enote**: vsaka ima svoje pluse in minuse, zato izbiraj premišljeno.
 - Ko se bitka začne, **podpri vojsko**: prodri v sovražno zaledje in ubij najmočnejše borce.
 
 ## Endgame: trdnjava in frakcije {#trdnjava}
 
 - Z Varricom zgradiš **trdnjavo** za svojo vojsko.
-- Izbereš eno od **treh frakcij**; vsaka ima svoj slog trdnjave in edinstvene enote.
-- **Osvajaj gradove** in odkrivaj njihove **zakladnice**: zlato, uporabni predmeti in pogosto **nov crafting material**, ki zamenja neželene mode z naključnimi **fractured** modi (ti ostanejo zaklenjeni tudi pri nadaljnjih craftih).
+- Izbereš eno od **treh frakcij**; vsaka ima svoj stil trdnjave in unikatne enote.
+- **Osvajaj gradove** in odkrivaj njihove **treasuryje**: gold, uporabni itemi in pogosto **nov crafting material**, ki zamenja neželene mode z naključnimi **fractured** modi (ti ostanejo zaklenjeni tudi pri nadaljnjih craftih).
 
 ## Poveljniki (commanders) {#poveljniki}
 
-Nov sistem v realnem času: napredek na Atlasu lahko **predaš svojim poveljnikom**. Dodeliš jim enote in Waystone, njihova vojska počisti mape in pobere nagrade.
+Nov sistem v realnem času: napredek na Atlasu lahko **predaš svojim poveljnikom**. Dodeliš jim enote in Waystone, njihova vojska cleara mape in pobere nagrade.
 
 ## Globalna vojna frakcij {#vojna}
 
 Ko končaš endgame zgodbo, se pridružiš **vsem igralcem svoje frakcije** v osvajanju Wraeclasta:
 
 - Več kot **100 gradov** za obleganje.
-- Grad, zavzet drugi frakciji, da **večjo rednost predmetov** in dostop do **posebnih map z donosnimi modi**.
+- Grad, zavzet drugi frakciji, da **večji item rarity** in dostop do **posebnih map z donosnimi modi**.
 - Vsak grad tvoje frakcije je izhodišče za raziskovanje Atlasa.
 
 ## Izzivi in nagrade {#izzivi}
@@ -403,7 +403,7 @@ Ko končaš endgame zgodbo, se pridružiš **vsem igralcem svoje frakcije** v os
 | od 1. naprej | kosi **Conquerors of Wraeclast Totem** za hideout |
 
 > [!tip] Nasvet za ligo
-> Zaloge v kampanji poberi sproti, ker so osnova za prve bitke. V endgamu izberi frakcijo, ki jo igrajo tvoji prijatelji: skupna vojna frakcij nagrajuje skupno igro.
+> Cache v kampanji poberi sproti, ker so osnova za prve bitke. V endgamu izberi frakcijo, ki jo igrajo tvoji prijatelji: skupna vojna frakcij nagrajuje skupno igro.
 """
 
 # ---------------------------------------------------------------- PATCH POVZETEK
@@ -412,21 +412,21 @@ PATCH_SUMMARY = r"""
 
 | Področje | Kaj je novo |
 |---|---|
-| **Kampanja** | Akta 5 in 6 (24 območij, 18 novih šefov), Interludiji odstranjeni, prilagojene izkušnje |
-| **Razredi** | **Duelist** (Knight, Master at Arms) in **Shadow** (Assassin, Infiltrator) |
+| **Kampanja** | Akta 5 in 6 (24 zon, 18 novih bossov), Interludiji odstranjeni, prilagojen XP |
+| **Classi** | **Duelist** (Knight, Master at Arms) in **Shadow** (Assassin, Infiltrator) |
 | **Liga** | Conquerors of Wraeclast: vojska, gradovi, frakcije, poveljniki |
 | **Skilli** | 58 novih skillov, 70 novih supportov, 49 supportov odstranjenih, 29 preimenovanih |
-| **Unikati** | 66 novih unikatov, 48 predelanih |
-| **Crit** | skoraj vsi viri crit chance odstranjeni z drevesa |
+| **Uniqui** | 66 novih uniquov, 48 predelanih |
+| **Crit** | skoraj vsi viri crit chancea odstranjeni s treeja |
 | **Ailmenti** | Bleed 30 %/8 s, Poison 4 s + Necrotic Poison, Ignite 5 s, nov Decay |
-| **Drevo** | 63 jewel socketov, več kot 500 novih vozlišč, 6 novih keystonov |
-| **Flaski** | ~2,5× več regeneracije, 6 charm slotov |
-| **Atlas** | Core Atlas Tree prenovljen (75 točk) |
-| **Crafting** | Fracturing Orb zahteva 4 fracturable mode, ligaški material za fractured mode |
+| **Passive tree** | 63 jewel socketov, več kot 500 novih nodov, 6 novih keystonov |
+| **Flaski** | ~2,5× več regena, 6 charm slotov |
+| **Atlas** | Core Atlas Tree prenovljen (75 pointov) |
+| **Crafting** | Fracturing Orb rabi 4 fracturable mode, league material za fractured mode |
 """
 
 # ---------------------------------------------------------------- STANJE PODATKOV (začetna stran)
 STATUS = (
-    "**Stanje 9. 12. 2026:** uradne patch notes so nespremenjene od objave. Drevo pasivk za 1.0, Akta 5–6 in "
+    "**Stanje 9. 12. 2026:** uradne patch notes so nespremenjene od objave. Passive tree za 1.0, Akta 5–6 in "
     "Master at Arms še niso objavljeni; dopolnimo jih ob izidu 11. 12."
 )

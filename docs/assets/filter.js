@@ -1,4 +1,4 @@
-/* PoE2 vodiči: filtri za sezname (buildi, unikati, gemi) in iskanje po patch notes */
+/* PoE2 vodiči: filtri za sezname (buildi, uniqui, gemi) in iskanje po patch notes */
 (function () {
   "use strict";
   function norm(s) { return (s || "").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, ""); }
