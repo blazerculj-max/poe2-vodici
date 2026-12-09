@@ -112,3 +112,38 @@
 
   document.addEventListener("DOMContentLoaded", function () { initList(); initPatch(); });
 })();
+
+/* razvrščanje tabel: <table data-sortable> */
+(function () {
+  "use strict";
+  function val(td) {
+    var v = td.getAttribute("data-v");
+    if (v == null) v = td.textContent.trim();
+    var n = parseFloat(v.replace(",", "."));
+    return isNaN(n) ? v.toLowerCase() : n;
+  }
+  document.addEventListener("DOMContentLoaded", function () {
+    document.querySelectorAll("table[data-sortable]").forEach(function (t) {
+      var ths = t.querySelectorAll("thead th");
+      ths.forEach(function (th, i) {
+        th.setAttribute("tabindex", "0");
+        function sort() {
+          var cur = th.getAttribute("aria-sort");
+          var numeric = typeof val(t.tBodies[0].rows[0].cells[i]) === "number";
+          var asc = cur == null ? (!numeric || i === 0) : cur !== "ascending";
+          ths.forEach(function (x) { x.removeAttribute("aria-sort"); });
+          th.setAttribute("aria-sort", asc ? "ascending" : "descending");
+          var rows = Array.prototype.slice.call(t.tBodies[0].rows);
+          rows.sort(function (a, b) {
+            var x = val(a.cells[i]), y = val(b.cells[i]);
+            var r = x < y ? -1 : x > y ? 1 : 0;
+            return asc ? r : -r;
+          });
+          rows.forEach(function (r) { t.tBodies[0].appendChild(r); });
+        }
+        th.addEventListener("click", sort);
+        th.addEventListener("keydown", function (e) { if (e.key === "Enter") sort(); });
+      });
+    });
+  });
+})();

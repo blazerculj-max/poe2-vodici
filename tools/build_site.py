@@ -2,6 +2,7 @@
 
 Zaženi: python3 build_data.py && python3 build_site.py
 """
+import json
 import re
 import sys
 from collections import defaultdict
@@ -22,11 +23,15 @@ TAG_SL = {
     "starter": "League starter", "budget": "Poceni", "hc": "Hardcore", "ssf": "SSF", "melee": "Melee",
     "ranged": "Ranged", "caster": "Caster", "minion": "Minioni", "endgame": "Endgame", "new10": "Nov v 1.0",
 }
-RATING_SL = [("clear", "Čiščenje"), ("boss", "Šefi"), ("def", "Obramba"), ("budget", "Poceni"), ("easy", "Enostavnost")]
+RATING_SL = [("clear", "Mapping"), ("boss", "Bossing"), ("def", "Obramba"), ("budget", "Poceni"), ("easy", "Enostavnost")]
 ATTR_SL = {"str": "Strength", "dex": "Dexterity", "int": "Intelligence"}
 STATUS_BADGE = {"new": ("new", "Novo 1.0"), "changed": ("changed", "Spremenjeno"), "removed": ("removed", "Odstranjeno"),
                 "renamed": ("removed", "Preimenovano")}
 SKIP_SECTIONS = {"Bug Fixes", "Microtransaction Changes", "User Interface Changes", "New Platforms and Languages", "Uvod"}
+
+
+def json_dumps(o):
+    return json.dumps(o, separators=(",", ":"))
 
 
 def write(path, html_):
@@ -158,12 +163,13 @@ def build_card(b, base=""):
     tags = "".join(badge("gold" if t == "starter" else ("new" if t == "new10" else ""), TAG_SL.get(t, t)) for t in b["tags"])
     c = class_of(b["cls"])
     attrs = "".join(badge(a, ATTR_SL[a][:3].upper()) for a in c["attrs"])
-    data = (f'data-f data-cls="{esc(b["cls"])}" data-tags="{esc(" ".join(b["tags"]))}" data-tier="{b["tier"]}" '
+    bf = best_for(b)
+    data = (f'data-f data-best="{bf}" data-cls="{esc(b["cls"])}" data-tags="{esc(" ".join(b["tags"]))}" data-tier="{b["tier"]}" '
             f'data-text="{esc((b["name"] + " " + b["asc"] + " " + b["cls"] + " " + b["dmg"]).lower())}"')
     return (f'<a class="card build-card" href="{base}buildi/{b["slug"]}.html" {data}>'
             f'<span class="tier {b["tier"]}">{b["tier"]}</span><div><h3>{esc(b["name"])}</h3>'
             f'<div class="small muted">{esc(b["cls"])} · <b style="color:var(--gold2)">{esc(b["asc"])}</b> · {esc(b["dmg"])}</div>'
-            f'<div class="meta">{attrs}{tags}</div><p>{esc(b["summary"])}</p></div></a>')
+            f'<div class="meta"><span class="badge best-badge {"green" if bf == "mapping" else ("new" if bf == "bossing" else "gold")}">★ {BEST_SL[bf]}</span>{attrs}{tags}</div><p>{esc(b["summary"])}</p></div></a>')
 
 
 def n_supports(n):
@@ -235,6 +241,7 @@ def page_builds():
     body = ('<div class="callout warn"><b class="t">Ocene so pred izidom</b><p>Buildi so naša analiza iz uradnih 1.0 patch notes in moči arhetipov v 0.5. '
             'Po izidu 11. 12. jih preverimo z dejanskimi podatki (poe.ninja) in posodobimo. Novi razredi (Duelist, Shadow) so najmanj preverjeni.</p></div>')
     body += '<div class="toolbar"><input type="search" placeholder="Išči build, skill, ascendancy …" data-search aria-label="Išči build">'
+    body += '<div class="chips" data-chips="best"><button class="chip" data-v="mapping">Najboljši za mapping</button><button class="chip" data-v="bossing">Najboljši za bossing</button><button class="chip" data-v="both">Oboje</button></div>'
     body += '<div class="chips" data-chips="cls">' + "".join(f'<button class="chip" data-v="{c["name"]}">{c["name"]}</button>' for c in CLASSES) + "</div>"
     body += '<div class="chips" data-chips="tags">' + "".join(f'<button class="chip" data-v="{k}">{v}</button>' for k, v in TAG_SL.items()) + "</div>"
     body += '<span class="count" data-count></span></div>'
@@ -245,28 +252,203 @@ def page_builds():
         body += "".join(build_card(b) for b in bs) + "</div></section>"
     body += "</div>"
     # tabela
-    body += '<section><h2>Pregled vseh buildov</h2><div class="tbl-wrap"><table><thead><tr><th>Tier</th><th>Build</th><th>Razred</th>' + "".join(f"<th>{l}</th>" for _, l in RATING_SL) + "</tr></thead><tbody>"
-    for b in sorted(BUILDS, key=lambda x: (x["tier"], x["cls"])):
-        body += (f'<tr><td><span class="tier {b["tier"]}">{b["tier"]}</span></td><td><a href="buildi/{b["slug"]}.html">{esc(b["name"])}</a></td>'
-                 f'<td>{esc(b["asc"])}</td>' + "".join(f'<td class="num">{b["ratings"][k]}</td>' for k, _ in RATING_SL) + "</tr>")
+    body += ('<section><h2>Primerjava vseh buildov</h2><p class="muted small">Klikni na naslov stolpca za razvrščanje (npr. po bossingu ali ceni). Ocene 1–5.</p>'
+             '<div class="tbl-wrap"><table data-sortable><thead><tr><th>Tier</th><th>Build</th><th>Ascendancy</th><th>Najboljši za</th>'
+             + "".join(f"<th>{l}</th>" for _, l in RATING_SL) + "<th>Skupaj</th></tr></thead><tbody>")
+    for b in sorted(BUILDS, key=lambda x: (x["tier"], -sum(x["ratings"].values()))):
+        tot = sum(b["ratings"].values())
+        body += (f'<tr><td data-v="{"SAB".index(b["tier"])}"><span class="tier {b["tier"]}">{b["tier"]}</span></td><td><a href="buildi/{b["slug"]}.html">{esc(b["name"])}</a></td>'
+                 f'<td>{esc(b["asc"])}</td><td>{BEST_SL[best_for(b)]}</td>' + "".join(f'<td class="num">{b["ratings"][k]}</td>' for k, _ in RATING_SL)
+                 + f'<td class="num"><b>{tot}</b></td></tr>')
     body += "</tbody></table></div></section>"
     write("buildi.html", layout("buildi.html", "Buildi", body, "Build vodiči za Path of Exile 2 1.0.", active="buildi.html", hero=h, scripts=["filter.js"]))
 
 
-def page_build(b, flat, nodes_db):
+TRIAL_LV = [25, 45, 60, 75]
+TRIAL_SL = ["1. Trial (~lvl 25)", "2. Trial (~lvl 45)", "3. Trial (~lvl 60)", "4. Trial (~lvl 75)"]
+ASC_EXTRA = {  # 1.0 skilli iz ascendancyja, ki jih poe2db (0.5) še nima
+    "Explosive Concoction": "Brew Concoction", "Shattering Concoction": "Brew Concoction",
+    "Herald of Chayula": "Herald of the Dreamer", "Keeper of the Flame": "Order of the Keepers",
+    "Dreamer's Path": "Order of the Keepers", "Demon Magus": "Vassal of K'Tash", "Covenant of K'Tash": "Infernal Covenant",
+    "Exsanguinate": "Blood Barbs", "Blood Reservoir": "Sanguine Tides", "Dominate": "Dominion of Blood",
+    "Summon Squire": "Esteemed Mentor", "Vaal Standard": "Bannerlord", "Liberator's Chariot": "Glorious Entrance",
+    "Bloodstalker": "First Blood", "Ancestral Spirits": "Answered Call",
+}
+
+
+def asc_skill_map(nodes_db):
+    m = {}
+    for n in nodes_db:
+        for l in n["lines"]:
+            mm = re.match(r"Grants Skill:\s*(.+?)(?:\s{2,}|$)", l)
+            if mm:
+                m[mm.group(1).strip()] = n["name"]
+    m.update(ASC_EXTRA)
+    return m
+
+
+def best_for(b):
+    if b.get("best"):
+        return b["best"]
+    r = b["ratings"]
+    d = r["clear"] - r["boss"]
+    return "mapping" if d >= 1 else ("bossing" if d <= -1 else "both")
+
+
+BEST_SL = {"mapping": "Mapping", "bossing": "Bossing", "both": "Mapping in bossing"}
+BEST_TXT = {"mapping": "Najmočnejši pri čiščenju map; šefi zahtevajo več investicije.",
+            "bossing": "Najmočnejši na šefih; mape čisti počasneje.",
+            "both": "Uravnotežen: enako dober v mapah in na šefih."}
+
+
+def overview(b):
+    bf = best_for(b)
+    r = b["ratings"]
+    lvl = lambda v, words: words[min(len(words) - 1, max(0, v - 1))]
+    cost = lvl(r["budget"], ["Drag", "Srednje drag", "Srednje", "Poceni", "Zelo poceni"])
+    diff = lvl(r["easy"], ["Zahteven", "Zahteven", "Srednji", "Enostaven", "Zelo enostaven"])
+    yes = lambda t: f'<span class="yes">✓</span>' if t in b["tags"] else '<span class="no">–</span>'
+    stars = lambda v: "★" * v + '<span class="dim">' + "★" * (5 - v) + "</span>"
+    return (f'<section class="overview" aria-label="Hitri pregled">'
+            f'<div class="ov-best ov-{bf}"><span class="k">Najboljši za</span><b>{BEST_SL[bf]}</b><span class="small">{BEST_TXT[bf]}</span></div>'
+            f'<div class="ov-grid">'
+            f'<div><span class="k">Mapping</span><b class="stars">{stars(r["clear"])}</b></div>'
+            f'<div><span class="k">Bossing</span><b class="stars">{stars(r["boss"])}</b></div>'
+            f'<div><span class="k">Obramba</span><b class="stars">{stars(r["def"])}</b></div>'
+            f'<div><span class="k">Cena</span><b>{cost}</b></div>'
+            f'<div><span class="k">Težavnost</span><b>{diff}</b></div>'
+            f'<div><span class="k">Škoda</span><b>{esc(b["dmg"])}</b></div>'
+            f'<div><span class="k">League start</span><b>{yes("starter")}</b></div>'
+            f'<div><span class="k">Hardcore</span><b>{yes("hc")}</b></div>'
+            f'<div><span class="k">SSF</span><b>{yes("ssf")}</b></div>'
+            f'</div></section>')
+
+
+def gem_unlocks(b, asc_map):
+    """Seznam (level, html_oznaka, opis) za vse geme builda."""
+    rows = []
+    seen = set()
+    for s in b["skills"]:
+        for i, name in enumerate([s["main"]] + s["supports"]):
+            if name in seen:
+                continue
+            seen.add(name)
+            g = Ctx.gems.get(name, {})
+            node = asc_map.get(name)
+            if node and node in b["asc_order"]:
+                k = b["asc_order"].index(node)
+                rows.append((TRIAL_LV[min(k, 3)], name, f"Ascendancy: {node} ({TRIAL_SL[min(k, 3)]})", i == 0))
+            elif node:
+                rows.append((TRIAL_LV[0], name, f"Ascendancy: {node}", i == 0))
+            elif g.get("unlock"):
+                kind = "Uncut Support Gem" if g["type"] == "support" else ("Uncut Spirit Gem" if g["type"] == "spirit" else "Uncut Skill Gem")
+                rows.append((g["unlock"], name, f"{kind} tier {g['tier']}", i == 0))
+            else:
+                rows.append((None, name, "nov v 1.0, level po izidu", i == 0))
+    rows.sort(key=lambda x: (x[0] is None, x[0] or 0, not x[3]))
+    return rows
+
+
+def tree_brackets(plan, tnodes):
+    """Razdeli načrt na skupine po 10 levelov: [(do_levela, naslov, [vozlišča])]."""
+    groups = []
+    order = plan["order"]
+    edges = [(2, 10)] + [(a, a + 9) for a in range(11, 100, 10)]
+    for lo, hi in edges:
+        ids = [x for i, x in enumerate(order, 1) if lo <= i + 1 <= hi]
+        if ids:
+            groups.append((hi, f"Level {lo}–{hi}", ids))
+    extra = order[99:]
+    if extra:
+        groups.append((100 + len(extra), "Točke iz nalog", extra))
+    return groups
+
+
+def bracket_html(groups, tnodes):
+    h = '<ol class="brackets">'
+    for hi, title, ids in groups:
+        nots = [tnodes[i] for i in ids if i in tnodes and tnodes[i][3] in (1, 2, 3)]
+        small = defaultdict(int)
+        for i in ids:
+            n = tnodes.get(i)
+            if n and n[3] in (0, 5):
+                small[n[6]] += 1
+        h += f'<li data-bracket="{hi}"><button class="bh" type="button"><b>{esc(title)}</b><span class="dim small">{len(ids)} točk · pokaži na drevesu</span></button><div class="bb">'
+        if nots:
+            h += "".join(f'<a href="#drevo" class="nt t{n[3]}" data-node="{n[0]}">{esc(n[6])}</a>' for n in nots)
+        if small:
+            h += '<div class="sm">' + ", ".join(f"{c}× {esc(nm)}" if c > 1 else esc(nm) for nm, c in sorted(small.items(), key=lambda x: -x[1])) + "</div>"
+        h += "</div></li>"
+    return h + "</ol>"
+
+
+def level_plan(b, unlocks, groups, tnodes):
+    rows = []
+    edges = [(1, 10)] + [(a, a + 9) for a in range(11, 100, 10)]
+    for lo, hi in edges:
+        gem_cells = [f'<span class="gl">{R.gem_tag(n)}<i>{lv}</i></span>' for lv, n, how, main in unlocks if lv and lo <= lv <= hi]
+        asc = [f'<b>{esc(node)}</b> <span class="dim small">{TRIAL_SL[k].split(" (")[0]}</span>' for k, node in enumerate(b["asc_order"][:4]) if lo <= TRIAL_LV[k] <= hi]
+        nots = []
+        for g_hi, title, ids in groups:
+            if g_hi == hi or (hi == 10 and g_hi == 10):
+                nots = [tnodes[i] for i in ids if i in tnodes and tnodes[i][3] in (1, 2)]
+        not_html = ", ".join(f'<a href="#drevo" data-node="{n[0]}">{esc(n[6])}</a>' for n in nots) or '<span class="dim">male pasivke na poti</span>'
+        rows.append(f'<tr><td class="num"><a href="#drevo" data-goto-level="{hi}">{lo}–{hi}</a></td><td>{" ".join(gem_cells) or "<span class=dim>–</span>"}</td>'
+                    f'<td>{" ".join(asc) or "<span class=dim>–</span>"}</td><td class="small">{not_html}</td></tr>')
+    return ('<div class="tbl-wrap"><table class="levelplan"><thead><tr><th>Level</th><th>Novi gemi</th><th>Ascendancy</th><th>Pasivke (notable)</th></tr></thead><tbody>'
+            + "".join(rows) + "</tbody></table></div>")
+
+
+def page_build(b, flat, nodes_db, asc_map, plans, tnodes, tree_ver):
     Ctx.page = f"buildi/{b['slug']}"
     base = "../"
     c, a = asc_info(b["asc"])
-    toc = [(2, "zakaj", "Zakaj v 1.0"), (2, "skilli", "Skilli in supporti"), (2, "ascendancy", "Ascendancy"),
-           (2, "drevo", "Pasivno drevo"), (2, "oprema", "Oprema"), (2, "leveling", "Leveling"), (2, "obramba", "Obramba"),
+    plan = plans.get(b["slug"])
+    toc = [(2, "zakaj", "Zakaj v 1.0"), (2, "skilli", "Skilli in supporti"), (2, "leveling", "Leveling po levelih"),
+           (2, "drevo", "Pasivno drevo"), (2, "ascendancy", "Ascendancy"), (2, "oprema", "Oprema"), (2, "obramba", "Obramba"),
            (2, "plusi", "Prednosti in slabosti"), (2, "patch", "1.0 spremembe")]
     tags = "".join(badge("gold" if t == "starter" else ("new" if t == "new10" else ""), TAG_SL.get(t, t)) for t in b["tags"])
     extra = f'<div class="meta flex" style="gap:8px;flex-wrap:wrap;margin-top:14px"><span class="tier {b["tier"]}">{b["tier"]}</span>{tags}{badge("blue", b["dmg"])}</div>'
     h = hero(f'Build · <a href="{base}razredi.html#{c["id"]}">{b["cls"]}</a> · {b["asc"]}', esc(b["name"]), esc(b["summary"]), extra=extra)
+    unlocks = gem_unlocks(b, asc_map)
+    groups = tree_brackets(plan, tnodes) if plan else []
     m = ""
     m += f'<h2 id="zakaj">Zakaj v 1.0</h2><div class="callout ok">{md(b["why10"])}</div>'
     m += '<h2 id="skilli">Skilli in supporti</h2><p class="muted small">Premakni miško (ali tapni) na gem za opis. Supporti so razporejeni po pomembnosti; zadnje lahko pri levelingu izpustiš.</p>'
     m += "".join(skill_setup(s) for s in b["skills"])
+    # leveling
+    m += '<h2 id="leveling">Leveling po levelih</h2>'
+    for ph in b["leveling"]:
+        m += f'<div class="phase"><div class="ph"><span class="lv">{esc(ph["lv"])}</span><b>{esc(ph["title"])}</b></div>{md(ph["text"])}</div>'
+    m += ('<h3>Načrt po levelih</h3><p class="small muted">Kaj dobiš v vsakem obdobju: nove geme, ascendancy in pasivke. '
+          'Klik na level pokaže stanje na drevesu. Leveli gemov so približni (Uncut gem tega tiera pade v območjih tega levela).</p>')
+    m += level_plan(b, unlocks, groups, tnodes)
+    m += '<details class="act"><summary><b>Kdaj dobiš posamezen gem</b><span class="dim small">' + str(len(unlocks)) + ' gemov</span></summary><div class="ab"><div class="tbl-wrap"><table><thead><tr><th>~Level</th><th>Gem</th><th>Vir</th></tr></thead><tbody>'
+    m += "".join(f'<tr><td class="num">{lv or "?"}</td><td>{R.gem_tag(n)}{" <span class=badge>glavni</span>" if main else ""}</td><td class="small muted">{esc(how)}</td></tr>' for lv, n, how, main in unlocks)
+    m += "</tbody></table></div></div></details>"
+    # drevo
+    m += '<h2 id="drevo">Pasivno drevo</h2>'
+    m += md(b["tree"])
+    if plan:
+        if tree_ver.startswith("0."):
+            m += (f'<div class="callout warn"><b class="t">Drevo {esc(tree_ver)} (predogled)</b><p>Uradno drevo za 1.0 še ni objavljeno; GGG ga objavi tik pred izidom. '
+                  'Načrt je izračunan samodejno iz ključnih besed builda (npr. škoda, obramba) na trenutnem drevesu. Ob izidu se samodejno preračuna na 1.0. '
+                  'Točka n ≈ level n+1; točke iz nalog niso štete, zato boš malo pred načrtom.</p></div>')
+        else:
+            m += (f'<div class="callout info"><b class="t">Drevo {esc(tree_ver)}</b><p>Načrt je izračunan samodejno iz ključnih besed builda na uradnem drevesu. '
+                  'Je dobro izhodišče, ne pa edina prava pot. Točka n ≈ level n+1; točke iz nalog niso štete, zato boš malo pred načrtom.</p></div>')
+        m += (f'<div class="tree-wrap"><div class="tree-viewer" data-plan="{esc(json_dumps({"start": plan["start"], "order": plan["order"]}))}" data-level="30">'
+              '<div class="tree-top"><label class="tree-lv"><span data-level-label>Level 30</span>'
+              f'<input type="range" min="1" max="{len(plan["order"]) + 1}" value="30" aria-label="Level lika"></label>'
+              '<div class="tree-btns"><button type="button" data-act="out" aria-label="Pomanjšaj">−</button><button type="button" data-act="in" aria-label="Povečaj">+</button>'
+              '<button type="button" data-act="plan">Cel načrt</button><button type="button" data-act="all">Celo drevo</button></div></div>'
+              '<canvas aria-label="Pasivno drevo z označenim načrtom"></canvas><div class="tree-tip" hidden></div>'
+              '<div class="tree-legend"><span><i class="lg on"></i>dodeljeno</span><span><i class="lg nw"></i>trenutno obdobje (10 levelov)</span><span><i class="lg key"></i>keystone</span><span><i class="lg jw"></i>jewel socket</span><span class="dim">kolešček / prsti: povečava · vleka: premik</span></div>'
+              '<noscript><p class="small">Za prikaz drevesa potrebuješ JavaScript; seznam točk je spodaj.</p></noscript></div>')
+        m += '<h3>Katere pasivke klikniti</h3>' + bracket_html(groups, tnodes) + "</div>"
+    else:
+        m += '<div class="callout info"><p>Načrt drevesa za ta build bo dodan ob izidu 1.0.</p></div>'
+    # ascendancy
     m += f'<h2 id="ascendancy">Ascendancy: {esc(b["asc"])}</h2>'
     m += f'<p class="muted">{inline(a["summary"])}</p>' if a else ""
     m += '<ol class="steps">'
@@ -274,17 +456,12 @@ def page_build(b, flat, nodes_db):
     for i, n in enumerate(b["asc_order"], 1):
         d, lang = node_desc(b["asc"], n, nodes_db)
         lang_en = lang_en or lang == "en"
-        label = ["1. Trial (lvl ~25)", "2. Trial (kampanja)", "3. Trial (endgame)", "4. Trial (endgame)"][i - 1] if i <= 4 else ""
+        label = TRIAL_SL[i - 1] if i <= 4 else ""
         m += f'<li><p><b>{esc(n)}</b> <span class="dim small">· {label}</span></p>' + (f'<p class="small muted">{d}</p>' if d else "") + "</li>"
     m += "</ol>"
     if lang_en:
         m += '<p class="small dim">Opisi vozlišč v angleščini so iz poe2db (0.5); 1.0 spremembe so spodaj v razdelku 1.0 spremembe.</p>'
-    m += f'<h2 id="drevo">Pasivno drevo</h2>{md(b["tree"])}'
-    m += '<div class="callout info"><p>Uradni JSON drevesa za 1.0 bo objavljen tik pred izidom. Takrat dodamo točne poti in povezave do planerja.</p></div>'
     m += f'<h2 id="oprema">Oprema</h2>{md(b["gear"])}'
-    m += '<h2 id="leveling">Leveling</h2>'
-    for ph in b["leveling"]:
-        m += f'<div class="phase"><div class="ph"><span class="lv">{esc(ph["lv"])}</span><b>{esc(ph["title"])}</b></div>{md(ph["text"])}</div>'
     m += f'<h2 id="obramba">Obramba</h2>{md(b["defense"])}'
     m += ('<h2 id="plusi">Prednosti in slabosti</h2><div class="pros-cons">'
           f'<div class="card pro"><b>Prednosti</b><ul>{"".join(f"<li>{inline(x)}</li>" for x in b["pros"])}</ul></div>'
@@ -298,8 +475,9 @@ def page_build(b, flat, nodes_db):
     if others:
         side += '<div class="card" style="margin-top:14px"><b>Drugi buildi za ' + esc(b["cls"]) + "</b>" + "".join(
             f'<p class="small" style="margin:6px 0 0"><a href="{o["slug"]}.html">{esc(o["name"])}</a></p>' for o in others) + "</div>"
-    body = f'<div class="two-col"><article class="prose">{m}</article><aside>{side}</aside></div>'
-    write(f"buildi/{b['slug']}.html", layout(f"buildi/{b['slug']}.html", b["name"], body, b["summary"], active="buildi.html", hero=h))
+    body = overview(b) + f'<div class="two-col"><article class="prose">{m}</article><aside>{side}</aside></div>'
+    write(f"buildi/{b['slug']}.html", layout(f"buildi/{b['slug']}.html", b["name"], body, b["summary"], active="buildi.html", hero=h,
+                                             scripts=["tree.js"] if plan else []))
 
 
 def page_classes(flat, nodes_db):
@@ -514,8 +692,12 @@ def main():
     Ctx.page = "index"
     page_index(gems, uniques, patch)
     page_builds()
+    asc_map = asc_skill_map(nodes_db)
+    plans = load(SITE / "tree_plans.json") if (SITE / "tree_plans.json").exists() else {}
+    tj = load(DOCS / "assets" / "tree.json") if (DOCS / "assets" / "tree.json").exists() else {"n": [], "v": "?"}
+    tnodes = {n[0]: n for n in tj["n"]}
     for b in BUILDS:
-        page_build(b, flat, nodes_db)
+        page_build(b, flat, nodes_db, asc_map, plans, tnodes, tj.get("v", "?"))
     page_classes(flat, nodes_db)
     page_leveling(acts)
     page_crafting(currency)

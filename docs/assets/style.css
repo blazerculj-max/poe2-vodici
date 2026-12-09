@@ -1,3 +1,4 @@
+[hidden] { display: none !important; }
 /* PoE2 vodiči — skupni slog */
 :root {
   --bg: #0c0a08;
@@ -354,7 +355,7 @@ footer a { color: var(--muted); }
 .right { margin-left: auto; }
 
 @media (max-width: 900px) {
-  .two-col { grid-template-columns: 1fr; }
+  .two-col { grid-template-columns: minmax(0, 1fr); }
   .toc { position: static; max-height: none; }
 }
 @media (max-width: 600px) {
@@ -373,3 +374,75 @@ footer a { color: var(--muted); }
   .toolbar .chips::-webkit-scrollbar { display: none; }
   .toolbar .chip { flex: none; }
 }
+
+/* ---------- hitri pregled builda ---------- */
+.overview { display: grid; grid-template-columns: minmax(220px, 300px) 1fr; gap: 14px; margin: 0 0 28px; }
+.ov-best { border: 1px solid var(--gold-dim); border-radius: var(--radius-lg); padding: 16px 18px; display: flex; flex-direction: column; gap: 4px;
+  background: linear-gradient(160deg, rgba(214, 175, 102, .16), rgba(214, 175, 102, .03)); }
+.ov-best .k, .ov-grid .k { font-size: .7rem; text-transform: uppercase; letter-spacing: .12em; color: var(--dim); font-weight: 600; }
+.ov-best b { font: 700 1.7rem/1.1 var(--display); color: var(--gold2); }
+.ov-best.ov-mapping b { color: #b9e3a5; }
+.ov-best.ov-bossing b { color: #ffc59e; }
+.ov-best .small { color: var(--muted); }
+.ov-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(118px, 1fr)); gap: 8px; }
+.ov-grid > div { border: 1px solid var(--line); border-radius: 12px; background: var(--card); padding: 10px 12px; display: flex; flex-direction: column; gap: 3px; }
+.ov-grid b { font-size: .98rem; }
+.stars { color: var(--gold); letter-spacing: 1px; font-size: .95rem; }
+.stars .dim { color: #3d3326; }
+.yes { color: var(--green); font-weight: 700; }
+.no { color: var(--dim); }
+.best-badge { font-weight: 600; }
+
+/* ---------- načrt po levelih ---------- */
+table.levelplan td { vertical-align: top; }
+table.levelplan td:first-child { white-space: nowrap; }
+table.levelplan .gem { margin: 0 4px 4px 0; }
+table.levelplan a[data-node] { color: var(--gold2); }
+
+/* ---------- pasivno drevo ---------- */
+.tree-wrap { margin: 14px 0 8px; }
+.tree-viewer { position: relative; border: 1px solid var(--line2); border-radius: var(--radius-lg); overflow: hidden; background: #0b0907; }
+.tree-viewer canvas { display: block; width: 100%; height: 560px; touch-action: none; cursor: grab; }
+.tree-viewer canvas:active { cursor: grabbing; }
+.tree-top { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; justify-content: space-between; padding: 10px 12px;
+  border-bottom: 1px solid var(--line); background: var(--card2); }
+.tree-lv { display: flex; align-items: center; gap: 12px; flex: 1 1 280px; font-weight: 600; color: var(--gold2); font-size: .92rem; }
+.tree-lv span { min-width: 150px; font-family: var(--mono); font-size: .85rem; }
+.tree-lv input { flex: 1; accent-color: var(--gold); }
+.tree-btns { display: flex; gap: 6px; }
+.tree-btns button { background: var(--card3); color: var(--text); border: 1px solid var(--line2); border-radius: 8px; padding: 5px 10px; font: inherit; font-size: .84rem; cursor: pointer; }
+.tree-btns button:hover { border-color: var(--gold-dim); color: var(--gold2); }
+.tree-tip { position: absolute; z-index: 5; max-width: 300px; background: rgba(14, 11, 8, .97); border: 1px solid var(--gold-dim); border-radius: 10px;
+  padding: 9px 11px; font-size: .82rem; line-height: 1.4; pointer-events: none; box-shadow: 0 10px 30px rgba(0, 0, 0, .55); color: #b7c3ff; }
+.tree-tip b { display: block; color: var(--gold2); font-size: .92rem; }
+.tree-tip .k { display: block; color: var(--dim); font-size: .74rem; margin-bottom: 4px; }
+.tree-legend { display: flex; flex-wrap: wrap; gap: 6px 16px; padding: 8px 12px; border-top: 1px solid var(--line); font-size: .78rem; color: var(--muted); background: var(--card2); }
+.lg { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-right: 6px; vertical-align: -1px; }
+.lg.on { background: #d6af66; } .lg.nw { background: #e8834a; } .lg.key { background: #3a2f52; border: 2px solid #8f6fd1; } .lg.jw { background: #1d2c3a; border: 2px solid #5f9fd6; border-radius: 2px; transform: rotate(45deg); }
+.brackets { list-style: none; padding: 0; margin: 10px 0; display: grid; gap: 8px; }
+.brackets > li { border: 1px solid var(--line); border-radius: 12px; background: var(--card); overflow: hidden; }
+.brackets > li.on { border-color: rgba(232, 131, 74, .6); box-shadow: 0 0 0 1px rgba(232, 131, 74, .25) inset; }
+.brackets > li.done { opacity: .78; }
+.brackets .bh { width: 100%; display: flex; justify-content: space-between; gap: 10px; align-items: baseline; padding: 9px 12px; background: var(--card2);
+  border: 0; border-bottom: 1px solid var(--line); color: var(--text); font: inherit; cursor: pointer; text-align: left; }
+.brackets .bh:hover b { color: var(--gold2); }
+.brackets .bb { padding: 8px 12px 10px; display: flex; flex-wrap: wrap; gap: 6px; align-items: baseline; }
+.brackets .nt { display: inline-block; padding: 2px 9px; border-radius: 999px; border: 1px solid var(--gold-dim); color: var(--gold2); font-size: .84rem; text-decoration: none; }
+.brackets .nt.t2 { border-color: #8f6fd1; color: #d9c8ff; }
+.brackets .nt.t3 { border-color: #5f9fd6; color: #cfe3ff; }
+.brackets .nt:hover { background: rgba(214, 175, 102, .12); }
+.brackets .sm { flex-basis: 100%; color: var(--muted); font-size: .8rem; }
+table[data-sortable] th { cursor: pointer; user-select: none; }
+table[data-sortable] th[aria-sort="ascending"]::after { content: " ▲"; color: var(--gold); font-size: .7em; }
+table[data-sortable] th[aria-sort="descending"]::after { content: " ▼"; color: var(--gold); font-size: .7em; }
+@media (max-width: 900px) {
+  .overview { grid-template-columns: 1fr; }
+}
+@media (max-width: 600px) {
+  .tree-viewer canvas { height: 430px; }
+  .tree-lv span { min-width: 0; }
+  .ov-grid { grid-template-columns: repeat(3, 1fr); }
+  .ov-grid > div { padding: 8px 9px; }
+}
+table.levelplan .gl { display: inline-flex; align-items: baseline; gap: 4px; white-space: nowrap; margin: 0 10px 4px 0; }
+table.levelplan .gl i { font-style: normal; font-size: .72rem; color: var(--dim); font-family: var(--mono); }

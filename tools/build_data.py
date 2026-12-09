@@ -112,6 +112,24 @@ def class_tiers():
 
 CLASS_TIERS = {}
 
+# level gema -> potreben level lika (iz poe2db 1.0 podatkov, vmesne vrednosti interpolirane)
+GEM_REQ = {1: 1, 2: 3, 3: 6, 4: 10, 5: 14, 6: 18, 7: 22, 8: 26, 9: 31, 10: 36, 11: 41, 12: 46, 13: 52, 14: 58,
+           15: 64, 16: 69, 17: 73, 18: 78, 19: 84, 20: 90}
+# tier supporta -> item level Uncut Support Gema (≈ level območja)
+SUP_REQ = {1: 1, 2: 16, 3: 33, 4: 45, 5: 55}
+
+
+def unlock_level(typ, tier):
+    if not tier:
+        return None
+    try:
+        t = int(tier)
+    except (TypeError, ValueError):
+        return None
+    if typ == "support":
+        return SUP_REQ.get(t)
+    return GEM_REQ.get(t)
+
 
 def build_gems(p, flat):
     CLASS_TIERS.update(class_tiers())
@@ -167,6 +185,7 @@ def build_gems(p, flat):
             "desc": desc, "stats": stats, "req": req, "status": status,
             "renamed_to": renamed.get(name), "renamed_from": renamed_to.get(name),
             "cls": new_skills_cls(p, name), "patch": patch[:6], "href": g.get("href", ""),
+            "unlock": unlock_level(typ, tier),
         }
     # novi gemi iz patcha, ki jih poe2db še nima
     for name in sorted(new_sup | new_skills):
@@ -183,7 +202,7 @@ def build_gems(p, flat):
         out[name] = {"name": name, "type": typ, "tier": None, "color": "white", "tags": [], "icon": "",
                      "desc": desc, "stats": [], "req": "", "status": "new", "renamed_to": None,
                      "renamed_from": renamed_to.get(name), "cls": new_skills_cls(p, name),
-                     "patch": sec_lines[:4], "href": ""}
+                     "patch": sec_lines[:4], "href": "", "unlock": None}
     return out
 
 
@@ -351,8 +370,11 @@ def tips(gems, uniques, currency):
             note = f"V 1.0 preimenovan v {x['renamed_to']}"
         elif x["status"] == "changed":
             note = "Spremenjen v 1.0 (glej stran Gemi)"
+        r = x["req"]
+        if x.get("unlock"):
+            r = f"Dosegljiv od ~levela {x['unlock']}" + (f" · {r}" if r else "")
         g[n] = {"c": x["color"], "k": kind_sl.get(x["type"], x["type"]), "tier": x["tier"], "t": x["tags"][:6],
-                "r": x["req"], "d": x["desc"], "s": x["stats"][:8], "n": note}
+                "r": r, "d": x["desc"], "s": x["stats"][:8], "n": note}
     u = {}
     for n, x in uniques.items():
         note = {"new": "Nov unikat v 1.0", "changed": "Spremenjen v 1.0"}.get(x["status"], "")
