@@ -328,7 +328,7 @@ def gem_unlocks(b, asc_map):
     """Seznam (level, html_oznaka, opis) za vse geme builda."""
     rows = []
     seen = set()
-    for s in b["skills"]:
+    for si, s in enumerate(b["skills"]):
         for i, name in enumerate([s["main"]] + s["supports"]):
             if name in seen:
                 continue
@@ -337,14 +337,14 @@ def gem_unlocks(b, asc_map):
             node = asc_map.get(name)
             if node and node in b["asc_order"]:
                 k = b["asc_order"].index(node)
-                rows.append((TRIAL_LV[min(k, 3)], name, f"Ascendancy: {node} ({TRIAL_SL[min(k, 3)]})", i == 0))
+                rows.append((TRIAL_LV[min(k, 3)], name, f"Ascendancy: {node} ({TRIAL_SL[min(k, 3)]})", i == 0 and si == 0))
             elif node:
-                rows.append((TRIAL_LV[0], name, f"Ascendancy: {node}", i == 0))
+                rows.append((TRIAL_LV[0], name, f"Ascendancy: {node}", i == 0 and si == 0))
             elif g.get("unlock"):
                 kind = "Uncut Support Gem" if g["type"] == "support" else ("Uncut Spirit Gem" if g["type"] == "spirit" else "Uncut Skill Gem")
-                rows.append((g["unlock"], name, f"{kind} tier {g['tier']}", i == 0))
+                rows.append((g["unlock"], name, f"{kind} tier {g['tier']}", i == 0 and si == 0))
             else:
-                rows.append((None, name, "nov v 1.0, level po izidu", i == 0))
+                rows.append((None, name, "nov v 1.0, level po izidu", i == 0 and si == 0))
     rows.sort(key=lambda x: (x[0] is None, x[0] or 0, not x[3]))
     return rows
 
@@ -424,7 +424,7 @@ def page_build(b, flat, nodes_db, asc_map, plans, tnodes, tree_ver):
           'Klik na level pokaže stanje na drevesu. Leveli gemov so približni (Uncut gem tega tiera pade v območjih tega levela).</p>')
     m += level_plan(b, unlocks, groups, tnodes)
     m += '<details class="act"><summary><b>Kdaj dobiš posamezen gem</b><span class="dim small">' + str(len(unlocks)) + ' gemov</span></summary><div class="ab"><div class="tbl-wrap"><table><thead><tr><th>~Level</th><th>Gem</th><th>Vir</th></tr></thead><tbody>'
-    m += "".join(f'<tr><td class="num">{lv or "?"}</td><td>{R.gem_tag(n)}{" <span class=badge>glavni</span>" if main else ""}</td><td class="small muted">{esc(how)}</td></tr>' for lv, n, how, main in unlocks)
+    m += "".join(f'<tr><td class="num">{lv or "?"}</td><td>{R.gem_tag(n)}{" <span class=\"badge gold\">glavni skill</span>" if main else ""}</td><td class="small muted">{esc(how)}</td></tr>' for lv, n, how, main in unlocks)
     m += "</tbody></table></div></div></details>"
     # drevo
     m += '<h2 id="drevo">Pasivno drevo</h2>'
