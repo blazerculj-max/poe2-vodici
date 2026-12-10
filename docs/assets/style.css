@@ -629,3 +629,51 @@ a.card.build-card { display: grid; grid-template-columns: auto 1fr; gap: 16px; o
 .two-col > aside .toc { position: static; max-height: none; overflow: visible; }
 @media (max-width: 900px) { .two-col > aside { position: static; max-height: none; overflow: visible; } }
 @media (max-width: 600px) { .hero.has-ico h1 { font-size: 1.75rem; } }
+
+/* ---------- kako igraš: damage, combo, vrstni red gemov ---------- */
+.play-dmg {
+  display: flex; gap: 16px; align-items: flex-start; padding: 16px 18px; margin: 6px 0 18px;
+  border: 1px solid color-mix(in srgb, var(--ac) 45%, var(--line)); border-radius: var(--radius-lg);
+  background: radial-gradient(500px 160px at 0% 0%, var(--acg), transparent 70%), linear-gradient(180deg, #1f1913, #15110d);
+}
+.play-dmg .socket { --sz: 62px; border-color: color-mix(in srgb, var(--ac) 70%, transparent); }
+.play-dmg .k { display: block; font-size: .72rem; text-transform: uppercase; letter-spacing: .14em; color: var(--ac); font-weight: 700; margin-bottom: 4px; }
+.play-dmg p { margin: 0; }
+ol.combo { counter-reset: c; list-style: none; padding: 0; margin: 8px 0 18px; display: grid; gap: 8px; }
+ol.combo > li { counter-increment: c; position: relative; padding: 10px 14px 10px 50px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--card); }
+ol.combo > li::before {
+  content: counter(c); position: absolute; left: 11px; top: 50%; transform: translateY(-50%);
+  width: 26px; height: 26px; display: grid; place-items: center; border: 1px solid var(--gold); border-radius: 50%; background: #1a140e;
+  color: var(--gold2); font: 700 .8rem var(--mono); box-shadow: 0 0 10px rgba(214, 175, 102, .3);
+}
+ol.combo > li:not(:last-child)::after { content: ""; position: absolute; left: 24px; bottom: -9px; width: 1px; height: 9px; background: var(--gold-dim); }
+.gem-order { border: 1px solid var(--line); border-radius: var(--radius-lg); overflow: hidden; background: var(--card); margin: 8px 0 10px; }
+.go-ph { display: flex; gap: 12px; align-items: center; padding: 10px 14px; background: linear-gradient(90deg, rgba(214, 175, 102, .1), transparent 70%), var(--card2); border-top: 1px solid var(--line); }
+.go-ph:first-child { border-top: 0; }
+.go-ph b { display: block; font-family: var(--display); font-size: 1rem; letter-spacing: .03em; }
+.go-ph span:not(.go-n) { color: var(--muted); font-size: .84rem; }
+.go-n { width: 26px; height: 26px; flex: none; display: grid; place-items: center; border-radius: 50%; border: 1px solid var(--gold); color: var(--gold2); font: 700 .85rem var(--display); }
+.gem-order ul { list-style: none; margin: 0; padding: 4px 0; }
+.gem-order li { display: grid; grid-template-columns: 72px minmax(0, 1fr) minmax(0, 200px); grid-template-areas: "k g w" "k r w"; row-gap: 1px; gap: 10px; align-items: center; padding: 7px 14px; border-top: 1px dashed rgba(70, 58, 44, .6); font-size: .92rem; }
+.gem-order li:first-child { border-top: 0; }
+.go-r { color: var(--muted); font-size: .84rem; grid-area: r; }
+.go-g { grid-area: g; }
+.gem-order .kind { grid-area: k; align-self: center; }
+.go-w { color: var(--dim); font: .78rem/1.35 var(--mono); text-align: right; grid-area: w; align-self: center; }
+.go-g .gem { white-space: normal; }
+#meta { scroll-margin-top: 210px; }
+.kind { font-size: .68rem; font-weight: 700; text-transform: uppercase; letter-spacing: .08em; text-align: center; padding: 3px 6px; border-radius: 4px; border: 1px solid; }
+.kind.skill { color: var(--gold2); border-color: rgba(214, 175, 102, .5); background: rgba(214, 175, 102, .1); }
+.kind.support { color: #cfe0ff; border-color: rgba(116, 163, 232, .5); background: rgba(116, 163, 232, .1); }
+.kind.spirit { color: #e3d6ff; border-color: rgba(179, 148, 232, .55); background: rgba(179, 148, 232, .12); }
+.kind.meta { color: #c7f0e4; border-color: rgba(95, 192, 170, .5); background: rgba(95, 192, 170, .1); }
+.chg { font-weight: 700; white-space: nowrap; }
+.chg.up { color: var(--green); }
+.chg.down { color: var(--red); }
+table.meta-tbl td { vertical-align: top; }
+table.meta-tbl .tier { width: 26px; height: 26px; font-size: .8rem; }
+@media (max-width: 700px) {
+  .gem-order li { grid-template-columns: 64px minmax(0, 1fr); grid-template-areas: "k g" "k r" "k w"; row-gap: 2px; }
+  .go-w { text-align: left; }
+  .play-dmg { flex-direction: column; }
+}

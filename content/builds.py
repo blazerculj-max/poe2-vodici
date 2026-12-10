@@ -35,7 +35,7 @@ BUILDS = [
     },
     {
         "slug": "shield-wall-warbringer", "name": "Shield Wall Warbringer", "cls": "Warrior", "asc": "Warbringer",
-        "tier": "A", "tags": ["starter", "melee", "hc", "ssf"], "dmg": "Physical",
+        "tier": "S", "tags": ["starter", "melee", "hc", "ssf"], "dmg": "Physical",
         "ratings": {"clear": 3, "boss": 3, "def": 5, "budget": 4, "easy": 4},
         "summary": "Shield, zidovi iz zemlje, ki jih razbiješ s slami in warcryji, in totemi, ki prevzamejo del damage. Prvi build, za katerega je Maxroll že objavil 1.0 starter vodič.",
         "why10": "Wooden Wall zdaj preusmeri 30 % damage na totem (prej 20 %), Turtle Charm zmanjša damage blockanih hitov na 15 %, Ancestral Spirits dobijo dodatne efekte (npr. Spirit Turtle da Endurance Charge). Block nodi dajo 8 %.",
@@ -61,7 +61,7 @@ BUILDS = [
     },
     {
         "slug": "manifest-weapon-smith", "name": "Fire Spell on Hit Smith of Kitava", "cls": "Warrior", "asc": "Smith of Kitava",
-        "tier": "B", "tags": ["melee", "endgame"], "dmg": "Fire / Physical",
+        "tier": "A", "tags": ["melee", "endgame"], "dmg": "Fire / Physical",
         "ratings": {"clear": 4, "boss": 3, "def": 4, "budget": 3, "easy": 3},
         "summary": "Mace melee, ki ob hitih sproža fire spelle (Fire Spell on Hit), ob tebi pa se bori Manifest Weapon. Body armour prilagodiš za resi ali life.",
         "why10": "Fire Spell on Hit v 1.0 da vstavljenim spellom 20–400 % več damage (lv 1–20), Manifest Weapon pa 50 % več damage. Smith je eden glavnih zmagovalcev 1.0 med Warriorji.",
@@ -86,7 +86,7 @@ BUILDS = [
     # ------------------------------------------------------------------ RANGER
     {
         "slug": "lightning-arrow-deadeye", "name": "Lightning Arrow Deadeye", "cls": "Ranger", "asc": "Deadeye",
-        "tier": "S", "tags": ["starter", "ranged", "budget", "ssf"], "dmg": "Lightning",
+        "tier": "A", "tags": ["starter", "ranged", "budget", "ssf"], "dmg": "Lightning",
         "ratings": {"clear": 5, "boss": 3, "def": 2, "budget": 5, "easy": 5},
         "summary": "Klasika: arrowi, ki chainajo lightning po celem ekranu. Najhitrejši clear kampanje in map z enim gumbom.",
         "why10": "Deadeye v 1.0 ostane skoraj nespremenjen, kar je v patchu z velikim crit nerfom prednost. Novi skupni Exposure (-30 % resi) in Elemental Penetration support pomagata lightning buildom.",
@@ -139,7 +139,7 @@ BUILDS = [
     # ------------------------------------------------------------------ HUNTRESS
     {
         "slug": "lightning-spear-amazon", "name": "Lightning Spear Amazon", "cls": "Huntress", "asc": "Amazon",
-        "tier": "S", "tags": ["starter", "ranged", "endgame"], "dmg": "Lightning",
+        "tier": "A", "tags": ["starter", "ranged", "endgame"], "dmg": "Lightning",
         "ratings": {"clear": 5, "boss": 4, "def": 3, "budget": 4, "easy": 4},
         "summary": "Mečeš spear, ki ob hitu izstreli lightning na vse okoli. Odličen clear in dober damage na bossih zaradi Amazoninih weak pointov.",
         "why10": "Amazonin crit pride iz Accuracy (Critical Strike), zato jo crit nerf na treeju zadene manj kot ostale. Speari so dobili manjše spremembe attack speeda; Exposure je zdaj -30 %.",
@@ -166,7 +166,7 @@ BUILDS = [
     },
     {
         "slug": "twister-spirit-walker", "name": "Twister Spirit Walker", "cls": "Huntress", "asc": "Spirit Walker",
-        "tier": "A", "tags": ["starter", "ranged", "ssf"], "dmg": "Physical / Wind",
+        "tier": "B", "tags": ["starter", "ranged", "ssf"], "dmg": "Physical / Wind",
         "ratings": {"clear": 5, "boss": 3, "def": 3, "budget": 4, "easy": 4},
         "summary": "Twisterji, ki jih buffajo Whirlwindi in sove iz Primal Bounty, ob tebi pa medved in tamed beast.",
         "why10": "Primal Bounty da v 1.0 manj projectile speeda, a 5–8 % damage kot extra Cold. Dve novi unique zveri za The Natural Order (The Vermin Lord, Siro). Twister quality je nerfan pri Gemlingu, pri Spirit Walkerju ne.",
@@ -216,7 +216,7 @@ BUILDS = [
     # ------------------------------------------------------------------ MERCENARY
     {
         "slug": "supporting-fire-tactician", "name": "Supporting Fire Tactician", "cls": "Mercenary", "asc": "Tactician",
-        "tier": "S", "tags": ["starter", "ranged", "minion", "hc"], "dmg": "Physical / Fire",
+        "tier": "A", "tags": ["starter", "ranged", "minion", "hc"], "dmg": "Physical / Fire",
         "ratings": {"clear": 4, "boss": 5, "def": 4, "budget": 4, "easy": 3},
         "summary": "Topničarji (Supporting Fire) streljajo, kamor jim ukažeš, totem iz Cannons, Ready! pa sledi tvojim shotom. Zelo močan damage na bossih in dober defence.",
         "why10": "Whoever Pays Best zdaj omogoča dvakratni maksimum Glory; neomejeni bannerji so zdaj default za vse. Tactician v 1.0 sicer ni bil direktno buffan, a je bil že prej v vrhu.",
@@ -316,7 +316,7 @@ BUILDS = [
     },
     {
         "slug": "whirling-assault-martial-artist", "name": "Hollow Form Whirling Assault Martial Artist", "cls": "Monk", "asc": "Martial Artist",
-        "tier": "A", "tags": ["melee", "endgame"], "dmg": "Physical / Elemental",
+        "tier": "A", "tags": ["starter", "melee", "endgame"], "dmg": "Physical / Elemental",
         "ratings": {"clear": 5, "boss": 4, "def": 3, "budget": 3, "easy": 3},
         "summary": "Hollow Form ustvarja astralne kopije, ki izvajajo Whirling Assault. V 0.5.5 je bil S-tier; v 1.0 rahlo nerfan, a še vedno zelo močan.",
         "why10": "Med Hollow Form ne dobivaš Power Chargev, Fist of Stone ima nižje vrednosti (crit, AoE, ES), modi na level so zdaj na 2 levela. Runic Meridians ne sprejme več Legacy run.",
@@ -436,7 +436,7 @@ BUILDS = [
     # ------------------------------------------------------------------ WITCH
     {
         "slug": "hound-magus-infernalist", "name": "Hellhound Demon Magus Infernalist", "cls": "Witch", "asc": "Infernalist",
-        "tier": "S", "tags": ["starter", "minion", "caster", "new10"], "dmg": "Fire",
+        "tier": "A", "tags": ["starter", "minion", "caster", "new10"], "dmg": "Fire",
         "ratings": {"clear": 4, "boss": 4, "def": 3, "budget": 5, "easy": 4},
         "summary": "Trije hellhoundi (Loyal Pack) in Demon Magus, ki casta tvoje fire spelle. Nov 1.0 playstyle z velikim potencialom.",
         "why10": "Loyal Hellhound ni več Companion in ima command za eksplozijo; nov Loyal Pack doda 2 psa; nov Vassal of K'Tash da Demon Magusa (se revivea, casta socketane spelle); Pyromantic Pact je zdaj skill. Infernal Covenant (Ghorr, Beidat, K'Tash) buffa celo ekipo.",
@@ -580,7 +580,7 @@ BUILDS = [
     # ------------------------------------------------------------------ DUELIST
     {
         "slug": "cyclone-squire-knight", "name": "Cyclone Squire Knight", "cls": "Duelist", "asc": "Knight",
-        "tier": "A", "tags": ["melee", "new10", "starter"], "dmg": "Physical / Elemental",
+        "tier": "B", "tags": ["melee", "new10", "starter"], "dmg": "Physical / Elemental",
         "ratings": {"clear": 4, "boss": 3, "def": 4, "budget": 3, "easy": 4},
         "summary": "Cyclone s two-hand swordom, ob tebi Squire, ki uporablja tvoje melee skille, in banner, ki buffa ekipo. Nov class, nov playstyle.",
         "why10": "Duelist je nov v 1.0. Cyclone na elemental groundu prevzame element in nanese ustrezen debuff; Squire dobi 20 % več damage za vsak različen skill, ki ga uporabi.",

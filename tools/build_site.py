@@ -16,6 +16,8 @@ from builds import BUILDS  # noqa: E402
 from classes import CLASSES  # noqa: E402
 import guides as G  # noqa: E402
 import viri as V  # noqa: E402
+import igra as P  # noqa: E402
+import meta as M  # noqa: E402
 
 SITE = DATA / "site"
 CDN = "https://cdn.poe2db.tw/image/Art/2DItems/"
@@ -256,8 +258,9 @@ def page_builds():
     h = hero("Buildi · pred izidom 1.0", 'Build <span class="g">vodiči</span>',
              f"{len(BUILDS)} buildov za vse classe. Vsak ima skille s supporti, vrstni red ascendancyja, gear, leveling in vse 1.0 spremembe, ki ga zadevajo.")
     tiers = {"S": "Najmočnejši in najbolj zanesljivi", "A": "Zelo dobri, malo več investicije ali znanja", "B": "Dobri, nišni ali negotovi pred izidom"}
-    body = ('<div class="callout warn"><b class="t">Ocene so pred izidom</b><p>Buildi so naša analiza iz uradnih 1.0 patch notes in moči arhetipov v 0.5. '
-            'Po izidu 11. 12. jih preverimo z dejanskimi podatki (poe.ninja) in posodobimo. Novi classi (Duelist, Shadow) so najmanj preverjeni.</p></div>')
+    body = (f'<div class="callout warn"><b class="t">Ocene so pred izidom (preverjeno {M.DATE})</b><p>Tiere smo primerjali s tier listami in creatorji '
+            f'pred izidom in jih ponekod popravili (<a href="#meta">primerjava spodaj</a>). Ladder podatkov še ni: igra izide 11. 12. ob 20:00, '
+            f'po izidu jih preverimo s poe.ninja.</p><p>{inline(M.SAFEST)}</p></div>')
     body += '<div class="toolbar"><input type="search" placeholder="Išči build, skill, ascendancy …" data-search aria-label="Išči build">'
     body += '<div class="chips" data-chips="best"><button class="chip" data-v="mapping">Najboljši za mapping</button><button class="chip" data-v="bossing">Najboljši za bossing</button><button class="chip" data-v="both">Oboje</button></div>'
     body += '<div class="chips" data-chips="cls">' + "".join(f'<button class="chip" data-v="{c["name"]}">{c["name"]}</button>' for c in CLASSES) + "</div>"
@@ -269,6 +272,7 @@ def page_builds():
         body += f'<section data-group><div class="sec-head"><h2><span class="tier {t}" style="display:inline-grid;vertical-align:middle;margin-right:8px">{t}</span>Tier {t}</h2><p>{d}</p></div><div class="grid g2">'
         body += "".join(build_card(b) for b in bs) + "</div></section>"
     body += "</div>"
+    body += meta_section()
     # tabela
     body += ('<section><h2>Primerjava vseh buildov</h2><p class="muted small">Klikni na naslov stolpca za razvrščanje (npr. po bossingu ali ceni). Ocene 1–5.</p>'
              '<div class="tbl-wrap"><table data-sortable><thead><tr><th>Tier</th><th>Build</th><th>Ascendancy</th><th>Najboljši za</th>'
@@ -371,6 +375,117 @@ def gem_unlocks(b, asc_map):
     return rows
 
 
+KIND_SL = {"skill": "Skill", "support": "Support", "spirit": "Spirit", "meta": "Meta"}
+PHASES = [("Najprej", "glavni skill in prva dva supporta (gem ima na začetku 2 support socketa)"),
+          ("Nato", "setup, combo in utility skilli s prvim supportom"),
+          ("Ko dobiš Spirit", "+30 Spirit v Aktu 1 (Freythorn) in +30 v Aktu 3 (The Azak Bog)"),
+          ("Kasneje", "ostali supporti: 3., 4. in 5. socket dodaš z Lesser, Greater in Perfect Jeweller's Orb")]
+
+
+def gem_kind(name):
+    g = Ctx.gems.get(name, {})
+    t = g.get("tags", [])
+    if g.get("type") == "support":
+        return "support"
+    if g.get("type") == "spirit" or "Persistent" in t:
+        return "spirit"
+    if "Meta" in t:
+        return "meta"
+    return "skill"
+
+
+def gem_order(b, unlocks):
+    """Vrstni red gemov po fazah: glavni skill, setup/utility, spirit, ostali supporti."""
+    info = {name: (lv, desc) for lv, name, desc, _ in unlocks}
+    main = b["skills"][0]
+    seen = set()
+    phases = [[], [], [], []]
+
+    def add(ph, name, role):
+        if name not in seen:
+            seen.add(name)
+            phases[ph].append((name, role))
+
+    lvl = lambda n: info.get(n, (None, ""))[0] or 999
+    add(0, main["main"], "<b>primarni damage</b>")
+    early = sorted(main["supports"], key=lambda n: (lvl(n), main["supports"].index(n)))[:2]
+    for x in early:
+        add(0, x, f"za {esc(main['main'])}")
+    for sk in b["skills"][1:]:
+        ph = 2 if gem_kind(sk["main"]) == "spirit" else 1
+        add(ph, sk["main"], inline(sk["note"]))
+        if sk["supports"]:
+            add(ph, sk["supports"][0], f"za {esc(sk['main'])}")
+    for x in main["supports"]:
+        add(3, x, f"za {esc(main['main'])}")
+    for sk in b["skills"][1:]:
+        for x in sk["supports"][1:]:
+            add(3, x, f"za {esc(sk['main'])}")
+    phases[3].sort(key=lambda it: lvl(it[0]))
+    h = '<div class="gem-order">'
+    n = 0
+    for (title, sub), items in zip(PHASES, phases):
+        if not items:
+            continue
+        n += 1
+        h += f'<div class="go-ph"><span class="go-n">{n}</span><div><b>{title}</b><span>{sub}</span></div></div><ul>'
+        for name, role in items:
+            lv, desc = info.get(name, (None, ""))
+            when = (re.sub(r"^Ascendancy: (.+?) \((.+)\)$", r"Ascendancy: \1 · \2", desc) if desc.startswith("Ascendancy")
+                    else (f"~level {lv}" if lv else "po izidu"))
+            k = gem_kind(name)
+            h += (f'<li><span class="kind {k}">{KIND_SL[k]}</span><span class="go-g">{R.gem_tag(name)}</span>'
+                  f'<span class="go-r">{role}</span><span class="go-w">{esc(when)}</span></li>')
+        h += "</ul>"
+    return h + "</div>"
+
+
+def play_section(b, unlocks):
+    p = P.PLAY.get(b["slug"])
+    if not p:
+        Ctx.warnings.append(f"[{Ctx.page}] manjka PLAY v igra.py")
+        return ""
+    ico = gem_icon(b["skills"][0]["main"])
+    h = '<h2 id="igra">Kako igraš</h2>'
+    h += (f'<div class="play-dmg a-{build_attr(b)}"><span class="socket">{R.icon(ico, "", 48)}</span><div>'
+          f'<span class="k">Primarni damage</span><p>{inline(p["dmg"])}</p></div></div>')
+    h += '<h3>Combo in rotacija</h3><ol class="combo">' + "".join(f"<li>{inline(x)}</li>" for x in p["combo"]) + "</ol>"
+    h += ('<h3>Vrstni red gemov</h3><p class="muted small">Kaj vzameš najprej in kaj kasneje. Leveli so približni. '
+          'Splošna pravila so na strani <a href="../osnove.html#izbira-gemov">Osnove → Kako izbiraš geme</a>.</p>')
+    return h + gem_order(b, unlocks)
+
+
+def tier_change(prev, now):
+    if not prev or prev == now:
+        return '<span class="dim">–</span>'
+    up = "SAB".index(now) < "SAB".index(prev)
+    return f'<span class="chg {"up" if up else "down"}">{prev} → {now} {"↑" if up else "↓"}</span>'
+
+
+def meta_callout(b):
+    row = M.ROWS.get(b["slug"])
+    if not row:
+        return ""
+    prev, txt = row
+    chg = f"Tier {prev} → {b['tier']}. " if prev and prev != b["tier"] else ""
+    return (f'<div class="callout info"><b class="t">Meta pred izidom ({M.DATE})</b><p>{chg}{inline(txt)} '
+            f'<a href="../buildi.html#meta">Vsi buildi in viri →</a></p></div>')
+
+
+def meta_section():
+    h = (f'<section id="meta"><h2>Meta pred izidom <span class="g">({M.DATE})</span></h2>'
+         '<p class="muted">Kaj o naših buildih pravijo tier liste in creatorji dan pred izidom. Kjer se je več virov strinjalo, smo tier popravili. '
+         'Pravo meto bo pokazal ladder na poe.ninja nekaj dni po začetku lige.</p>'
+         '<div class="tbl-wrap"><table class="meta-tbl"><thead><tr><th>Build</th><th>Tier</th><th>Sprememba</th><th>Kaj pravijo viri</th></tr></thead><tbody>')
+    for b in sorted(BUILDS, key=lambda x: ("SAB".index(x["tier"]), x["name"])):
+        prev, txt = M.ROWS.get(b["slug"], (None, ""))
+        h += (f'<tr><td><a href="buildi/{b["slug"]}.html">{esc(b["name"])}</a></td><td><span class="tier {b["tier"]}">{b["tier"]}</span></td>'
+              f'<td>{tier_change(prev, b["tier"])}</td><td class="small">{inline(txt)}</td></tr>')
+    h += '</tbody></table></div><p class="small muted">Viri: ' + " · ".join(
+        f'<a href="{esc(u)}" target="_blank" rel="noopener">{esc(n)}</a> ({esc(d)})' for n, u, d in M.SOURCES) + "</p></section>"
+    return h
+
+
 def tree_brackets(plan, tnodes):
     """Razdeli načrt na skupine po 10 levelov: [(do_levela, naslov, [node])]."""
     groups = []
@@ -426,7 +541,7 @@ def page_build(b, flat, nodes_db, asc_map, plans, tnodes, tree_ver):
     base = "../"
     c, a = asc_info(b["asc"])
     plan = plans.get(b["slug"])
-    toc = [(2, "zakaj", "Zakaj v 1.0"), (2, "skilli", "Skilli in supporti"), (2, "leveling", "Leveling po levelih"),
+    toc = [(2, "zakaj", "Zakaj v 1.0"), (2, "igra", "Kako igraš"), (2, "skilli", "Skilli in supporti"), (2, "leveling", "Leveling po levelih"),
            (2, "drevo", "Passive tree"), (2, "ascendancy", "Ascendancy"), (2, "oprema", "Gear"), (2, "obramba", "Defence"),
            (2, "plusi", "Plusi in minusi"), (2, "patch", "1.0 spremembe")]
     tags = "".join(badge("gold" if t == "starter" else ("new" if t == "new10" else ""), TAG_SL.get(t, t)) for t in b["tags"])
@@ -437,6 +552,8 @@ def page_build(b, flat, nodes_db, asc_map, plans, tnodes, tree_ver):
     groups = tree_brackets(plan, tnodes) if plan else []
     m = ""
     m += f'<h2 id="zakaj">Zakaj v 1.0</h2><div class="callout ok">{md(b["why10"])}</div>'
+    m += meta_callout(b)
+    m += play_section(b, unlocks)
     m += '<h2 id="skilli">Skilli in supporti</h2><p class="muted small">Hover (ali tap) na gem pokaže opis. Supporti so razvrščeni po pomembnosti; zadnje lahko med levelanjem izpustiš.</p>'
     m += "".join(skill_setup(s) for s in b["skills"])
     # leveling

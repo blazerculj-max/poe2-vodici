@@ -31,7 +31,7 @@ Neuradna slovenska stran za **Path of Exile 2 · 1.0 · Conquerors of Wraeclast*
 ./tools/update.sh --force  # na novo prenese vse (po izidu 1.0, ko poe2db preklopi na 1.0)
 ```
 
-Vsebina vodičev je v `content/` (`builds.py`, `classes.py`, `guides.py`, `viri.py` za stran z viri buildov). Imena gemov v vodičih (`{{g:Ime}}`) se ob gradnji preverijo; neznani, odstranjeni ali preimenovani gemi se izpišejo kot opozorilo.
+Vsebina vodičev je v `content/` (`builds.py`, `classes.py`, `guides.py`, `viri.py` za stran z viri buildov, `igra.py` za primarni damage in combo vsakega builda, `meta.py` za primerjavo z meto). Imena gemov v vodičih (`{{g:Ime}}`) se ob gradnji preverijo; neznani, odstranjeni ali preimenovani gemi se izpišejo kot opozorilo.
 
 **Pasivno drevo:** `tools/tree.py` prenese uradni `data.json`, izvozi `docs/assets/tree.json` za pregledovalnik (`docs/assets/tree.js`) in za vsak build izračuna načrt točk. Načrt je požrešen: išče vozlišča po ključnih besedah in utežeh iz `content/tree_plans.py` (npr. `mace`, `stun`, `maximum life`) in jih dodaja v vrstnem redu najboljše vrednosti na točko. Ko GGG objavi 1.0 drevo, `./tools/update.sh --force` vse preračuna.
 

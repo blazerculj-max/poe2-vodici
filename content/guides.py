@@ -40,6 +40,63 @@ PoE2 nima socketov v gearu. Vse skille dobiš iz **Uncut Skill Gem** (izbereš s
 > [!warn] 1.0: odstranjeni in preimenovani supporti
 > **49 supportov je odstranjenih** (npr. vse Bleed I–IV in Poison I–III, Volatility, Armour Break I–III, ločeni Fire/Cold/Lightning Penetration so zdaj {{g:Elemental Penetration}}). **29 jih je preimenovanih** (npr. Ambush → {{g:Find Weakness}}). Seznam je na strani [Gemi](gemi.html) in [Patch 1.0](patch.html).
 
+## Kako izbiraš geme {#izbira-gemov}
+
+Vrstni red, ki velja za skoraj vsak build. Na vsaki strani builda je pod **Kako igraš** isti vrstni red že pripravljen za ta build.
+
+:::steps
+- **Glavni skill = tvoj primary damage source.** Prvi Uncut Skill Gem porabi za skill, ki bo ubijal. Vse ostalo (supporti, tree, gear) mora buffati prav ta skill.
+- **Prva dva supporta na glavni skill.** Vsak skill gem ima na začetku 2 support socketa. Najprej supporti, ki dajo največ damagea (*more* damage, added damage, penetration), nato tisti za clear (area, chain, pierce, fork).
+- **Setup ali combo skill.** Skill, ki pripravi tarčo za glavni skill: Heavy Stun, Freeze, Shock, Exposure, plin ali oil … Glej combo spodaj.
+- **Movement in defence.** Dodge roll je zastonj; dodaj še escape ali movement skill in warcry ali buff za bosse.
+- **Spirit gemi, ko imaš Spirit.** Prvih +30 Spirit dobiš v Aktu 1 (Freythorn), drugih +30 v Aktu 3 (The Azak Bog), več še na sceptrih, amuletih in body armourju. Najprej Herald ali aura, ki buffa glavni skill, nato defence.
+- **Ostali supporti in socketi.** {{c:Lesser Jeweller's Orb}} in ostale Jeweller's Orbe porabi najprej na glavni skill (do 5 support socketov), šele nato na pomožne skille.
+:::
+
+### Skill, support, spirit: kaj je kaj
+
+| Vrsta | Kaj je | Kdaj |
+|---|---|---|
+| **Skill gem** | aktiven skill na gumbu: attack, spell, warcry, minion … | glavni skill takoj, pomožni pozneje |
+| **Support gem** | gre v socket skill gema in ga spremeni (več damagea, area, chain …) | prva dva na glavni skill čim prej |
+| **Spirit gem** | trajen efekt, ki rezervira Spirit: heraldi, aure, persistent minioni | ko dobiš Spirit (Akt 1 in 3) |
+| **Meta gem** | skill, v katerega socketaš druge skille (npr. {{g:Spell Totem}}, {{g:Fire Spell on Hit}}, {{g:Hollow Form}}) | ko je glavni del builda |
+
+### Level gemov
+
+- Skill gemi v PoE2 ne dobivajo XP. Level dvigneš z **Uncut Skill Gemom** višjega levela: z njim upgradeaš obstoječi gem.
+- Najprej vedno dvigni **glavni skill**, ker ima od levela največ damagea. Pomožni skilli lahko čakajo.
+- Supporti nimajo levelov, ampak **tiere** (I, II, III …). Višji tier dobiš iz Uncut Support Gema višjega tiera in rabi več atributov.
+- En support lahko uporabiš **le enkrat na char**, zato ga daj tja, kjer dela največ (običajno na glavni skill).
+
+### Primary damage source
+
+To je skill, ki ubije večino mobov in bossov. Od njegove vrste je odvisno, kaj buffaš:
+
+| Damage | Skaliraš z | Ne skalira |
+|---|---|---|
+| **Attack** (melee, bow, spear, crossbow) | damage weapona, attack speed, accuracy | spell damage |
+| **Spell** | spell damage, **+level to spell skills** (wand, staff, focus, amulet), cast speed | damage weapona |
+| **Minioni** | minion damage, level gemov, Spirit | tvoj damage in weapon |
+| **DoT in ailmenti** (poison, bleed, ignite, chaos DoT) | magnitude in duration ailmenta, DoT damage, damage hita, ki ga nanese | – |
+| **Totemi in trapi** | damage skilla v totemu ali trapu, število totemov ali trapov | – |
+
+### Combo: povezovanje skillov
+
+PoE2 ima veliko skillov, ki delujejo v paru: **setup** pripravi tarčo, **payoff** to stanje porabi za velik damage. Zato vrstni red pritiskov šteje.
+
+| Setup (pripravi) | Payoff (porabi) | Primer |
+|---|---|---|
+| **Heavy Stun** (poln stun bar) | skill z dodatnim efektom na Heavy Stunned tarči | {{g:Rolling Slam}} → {{g:Boneshatter}} (shockwave) |
+| **Freeze** | skill, ki porabi Freeze za velik hit | {{g:Permafrost Bolts}} → {{g:Fragmentation Rounds}}; {{g:Wave of Frost}} → {{g:Glacial Cascade}} |
+| **Plin, oil, ground** | Detonator ali ignite, ki ga razstreli | {{g:Gas Grenade}} → {{g:Explosive Grenade}}; {{g:Gas Arrow}} → {{g:Explosive Concoction}} |
+| **Infusion in remnant** | spell, ki porabi infusion za močnejšo verzijo | {{g:Frostbolt}} → {{g:Spark}} (krog sparkov) |
+| **Charge** (Frenzy, Endurance, Power) | skill, ki porabi charge | {{g:Barrage}} → {{g:Lightning Arrow}}; {{g:Spell Totem}} porabi 3 charge |
+| **Debuff** (Decay, Contagion, curse) | skill, ki ga porabi ali razširi | {{g:Essence Drain}} z Decayem → {{g:Soul Extraction}} |
+
+> [!tip] Pravilo za bosse
+> Najprej **curse ali debuff**, nato **setup**, šele nato **payoff**. Buffe (warcry, Barrage, Temper Weapon) uporabi tik pred payoffom, ker Empower velja le za naslednjih nekaj attackov.
+
 ## Defence {#obramba}
 
 | Plast | Kaj dela | Glavni vir |
@@ -427,6 +484,6 @@ PATCH_SUMMARY = r"""
 
 # ---------------------------------------------------------------- STANJE PODATKOV (začetna stran)
 STATUS = (
-    "**Stanje 9. 12. 2026:** uradne patch notes so nespremenjene od objave. Passive tree za 1.0, Akta 5–6 in "
+    "**Stanje 10. 12. 2026:** patch notes so nespremenjene, tiere buildov smo primerjali s tier listami pred izidom ([Buildi → meta](buildi.html#meta)). Passive tree za 1.0, Akta 5–6 in "
     "Master at Arms še niso objavljeni; dopolnimo jih ob izidu 11. 12."
 )
