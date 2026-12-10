@@ -26,12 +26,12 @@
   --str: #e07466;
   --dex: #86c86f;
   --int: #78a6ee;
-  --radius: 10px;
-  --radius-lg: 16px;
+  --radius: 6px;
+  --radius-lg: 10px;
   --shadow: 0 10px 30px rgba(0, 0, 0, .45);
   --wrap: 1180px;
   --font: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-  --display: "Cormorant Garamond", "Georgia", serif;
+  --display: "Cinzel", "Georgia", serif;
   --mono: "JetBrains Mono", ui-monospace, Menlo, monospace;
   color-scheme: dark;
 }
@@ -304,7 +304,6 @@ a.btn:hover, button.btn:hover { background: rgba(214, 175, 102, .2); text-decora
 .skill-setup .sh { padding: 10px 14px; background: var(--card2); border-bottom: 1px solid var(--line); display: flex; justify-content: space-between; gap: 10px; flex-wrap: wrap; align-items: center; }
 .skill-setup .sh .main { font-weight: 650; }
 .skill-setup .sb { padding: 10px 14px; display: flex; flex-wrap: wrap; gap: 6px 14px; font-size: .92rem; }
-.skill-setup .sb .gem::before { content: "◆ "; font-size: .7em; vertical-align: 1px; }
 .skill-setup .note { padding: 0 14px 10px; color: var(--muted); font-size: .88rem; }
 .pros-cons { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 12px; }
 .pros-cons ul { margin: 6px 0 0; padding-left: 1.1em; }
@@ -344,7 +343,7 @@ a.btn:hover, button.btn:hover { background: rgba(214, 175, 102, .2); text-decora
 mark { background: rgba(214, 175, 102, .35); color: inherit; border-radius: 3px; padding: 0 1px; }
 
 /* noga */
-footer { border-top: 1px solid var(--line); padding: 30px 0 50px; color: var(--dim); font-size: .86rem; }
+footer { position: relative; padding: 30px 0 50px; color: var(--dim); font-size: .86rem; }
 footer .wrap { display: grid; gap: 10px; }
 footer a { color: var(--muted); }
 
@@ -446,3 +445,187 @@ table[data-sortable] th[aria-sort="descending"]::after { content: " ▼"; color:
 }
 table.levelplan .gl { display: inline-flex; align-items: baseline; gap: 4px; white-space: nowrap; margin: 0 10px 4px 0; }
 table.levelplan .gl i { font-style: normal; font-size: .72rem; color: var(--dim); font-family: var(--mono); }
+
+/* =====================================================================
+   DIZAJN v2 — PoE okraski, socketi z ikonami, kovinske tier značke
+   ===================================================================== */
+:root {
+  --ac: var(--gold);
+  --acg: rgba(214, 175, 102, .12);
+  --orn-l: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 10'%3E%3Cdefs%3E%3ClinearGradient id='g'%3E%3Cstop offset='0' stop-color='%23d6af66'/%3E%3Cstop offset='1' stop-color='%23d6af66' stop-opacity='0'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpath d='M5 .8L9.2 5 5 9.2.8 5z' fill='none' stroke='%23d6af66' stroke-width='1.1'/%3E%3Cpath d='M5 3.4L6.6 5 5 6.6 3.4 5z' fill='%23d6af66'/%3E%3Crect x='12' y='4.5' width='108' height='1' fill='url(%23g)'/%3E%3C/svg%3E");
+}
+.a-str { --ac: #e07466; --acg: rgba(224, 116, 102, .16); }
+.a-dex { --ac: #86c86f; --acg: rgba(134, 200, 111, .15); }
+.a-int { --ac: #78a6ee; --acg: rgba(120, 166, 238, .17); }
+
+/* tipografija */
+h1 { font-size: clamp(2rem, 4.4vw, 3.3rem); letter-spacing: .015em; line-height: 1.12; text-shadow: 0 2px 30px rgba(214, 175, 102, .14); }
+h2 { font-size: clamp(1.4rem, 2.5vw, 1.85rem); letter-spacing: .02em; }
+h2::after { content: ""; display: block; width: 120px; height: 10px; margin-top: 10px; background: var(--orn-l) left center / contain no-repeat; }
+h1 span, h2 span.g {
+  background: linear-gradient(180deg, #fff2cf 0%, #e6bf72 55%, #a8793a 100%);
+  -webkit-background-clip: text; background-clip: text; color: transparent;
+}
+.brand { font: 700 1.08rem/1 var(--display); letter-spacing: .05em; }
+.brand .sigil svg { display: block; filter: drop-shadow(0 0 4px rgba(214, 175, 102, .6)); }
+.navcard h3, .class-card h3 { font-size: 1.22rem; letter-spacing: .03em; }
+.build-card h3 { font-family: var(--display); font-size: 1.08rem; letter-spacing: .02em; }
+
+/* zgornja vrstica */
+.topbar { border-bottom: 1px solid transparent; border-image: linear-gradient(90deg, transparent, rgba(214, 175, 102, .4), transparent) 1; }
+
+/* glava strani */
+.hero { overflow: hidden; }
+.hero::before {
+  content: ""; position: absolute; inset: 0; pointer-events: none;
+  background:
+    radial-gradient(760px 340px at 84% -10%, var(--acg), transparent 70%),
+    radial-gradient(500px 260px at 8% 120%, rgba(232, 131, 74, .06), transparent 70%),
+    repeating-linear-gradient(135deg, rgba(255, 255, 255, .013) 0 2px, transparent 2px 7px);
+}
+.hero.big::before {
+  background:
+    radial-gradient(900px 420px at 78% -5%, rgba(214, 175, 102, .16), transparent 70%),
+    radial-gradient(700px 380px at 5% 110%, rgba(232, 131, 74, .10), transparent 70%),
+    repeating-linear-gradient(135deg, rgba(255, 255, 255, .013) 0 2px, transparent 2px 7px);
+}
+.hero .wrap { position: relative; }
+.hero-in { display: flex; align-items: center; gap: 28px; }
+.hero-tx { flex: 1; min-width: 0; }
+.hero.has-ico .eyebrow { color: var(--ac); }
+.hero.has-ico .eyebrow a { color: var(--ac); }
+.hero-orn, .foot-orn {
+  position: absolute; left: 0; right: 0; height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(214, 175, 102, .45) 25%, rgba(214, 175, 102, .45) 75%, transparent);
+}
+.hero-orn { bottom: 0; }
+.foot-orn { top: 0; }
+.hero-orn span, .foot-orn span {
+  position: absolute; left: 50%; top: -5px; width: 10px; height: 10px; transform: translateX(-50%) rotate(45deg);
+  background: var(--bg); border: 1px solid var(--gold); box-shadow: 0 0 12px rgba(214, 175, 102, .55);
+}
+
+/* iskre (samo velika glava) */
+.embers { position: absolute; inset: 0; overflow: hidden; pointer-events: none; }
+.embers i {
+  position: absolute; left: var(--x); bottom: -12px; width: var(--s); height: var(--s); border-radius: 50%;
+  background: #ffbf7a; box-shadow: 0 0 6px 2px rgba(255, 140, 60, .55); opacity: 0;
+  animation: ember var(--d) linear var(--dl) infinite;
+}
+@keyframes ember {
+  0% { transform: translate(0, 0); opacity: 0; }
+  12% { opacity: .85; }
+  60% { opacity: .5; }
+  100% { transform: translate(40px, -460px); opacity: 0; }
+}
+@media (prefers-reduced-motion: reduce) { .embers { display: none; } }
+
+/* socket za ikone iz igre */
+.socket {
+  --sz: 60px; width: var(--sz); height: var(--sz); flex: none; border-radius: 50%;
+  display: grid; place-items: center; position: relative;
+  background: radial-gradient(circle at 50% 36%, #2c2218, #0a0806 72%);
+  border: 1px solid var(--gold-dim);
+  box-shadow: inset 0 0 0 3px #0b0907, inset 0 0 0 4px rgba(214, 175, 102, .25), inset 0 6px 16px rgba(0, 0, 0, .85), 0 0 18px var(--acg);
+}
+.socket img { width: 74%; height: 74%; object-fit: contain; filter: drop-shadow(0 2px 4px rgba(0, 0, 0, .7)); }
+.socket.sm { --sz: 38px; box-shadow: inset 0 0 0 2px #0b0907, inset 0 4px 10px rgba(0, 0, 0, .8); }
+.socket.xl { --sz: 112px; border: 2px solid var(--ac); box-shadow: inset 0 0 0 4px #0b0907, inset 0 0 0 5px rgba(214, 175, 102, .3), inset 0 10px 24px rgba(0, 0, 0, .9), 0 0 40px var(--acg), 0 0 80px var(--acg); }
+.socket.xl::after { content: ""; position: absolute; inset: -9px; border-radius: 50%; border: 1px solid rgba(214, 175, 102, .28); }
+.socket.xl::before {
+  content: ""; position: absolute; inset: -14px; border-radius: 50%;
+  background:
+    linear-gradient(var(--gold), var(--gold)) top center / 1px 8px,
+    linear-gradient(var(--gold), var(--gold)) bottom center / 1px 8px,
+    linear-gradient(var(--gold), var(--gold)) left center / 8px 1px,
+    linear-gradient(var(--gold), var(--gold)) right center / 8px 1px;
+  background-repeat: no-repeat; opacity: .7;
+}
+
+/* kartice: temnejše plošče z zlatimi vogali */
+.card {
+  background: linear-gradient(180deg, #201a14, #15110d);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .035), 0 2px 0 rgba(0, 0, 0, .35);
+}
+.card::before {
+  --c: rgba(214, 175, 102, .6);
+  content: ""; position: absolute; inset: 5px; pointer-events: none; opacity: .45; transition: opacity .2s;
+  background:
+    linear-gradient(var(--c), var(--c)) top left / 12px 1px,
+    linear-gradient(var(--c), var(--c)) top left / 1px 12px,
+    linear-gradient(var(--c), var(--c)) top right / 12px 1px,
+    linear-gradient(var(--c), var(--c)) top right / 1px 12px,
+    linear-gradient(var(--c), var(--c)) bottom left / 12px 1px,
+    linear-gradient(var(--c), var(--c)) bottom left / 1px 12px,
+    linear-gradient(var(--c), var(--c)) bottom right / 12px 1px,
+    linear-gradient(var(--c), var(--c)) bottom right / 1px 12px;
+  background-repeat: no-repeat;
+}
+.card.gem-list::before { display: none; }
+a.card:hover { border-color: color-mix(in srgb, var(--ac) 55%, transparent); box-shadow: 0 12px 30px rgba(0, 0, 0, .5), 0 0 26px var(--acg); }
+a.card:hover::before { opacity: 1; }
+
+.navcard .socket { margin-bottom: 10px; }
+.navcard .socket { --sz: 58px; }
+.navcard h3 { margin: 4px 0 4px; }
+.navcard:hover .socket { border-color: var(--gold); }
+
+a.card.build-card { display: grid; grid-template-columns: auto 1fr; gap: 16px; overflow: hidden; }
+.build-card::after { content: ""; position: absolute; left: 0; top: 10%; bottom: 10%; width: 2px; background: linear-gradient(180deg, transparent, var(--ac), transparent); opacity: .85; }
+.build-card .bc-ico { position: relative; }
+.build-card .bc-ico .socket { --sz: 66px; border-color: color-mix(in srgb, var(--ac) 70%, transparent); }
+.build-card .bc-ico .tier { position: absolute; right: -6px; bottom: -6px; width: 26px; height: 26px; font-size: .82rem; }
+
+.class-card .ico { border-radius: 50%; border-color: color-mix(in srgb, var(--ac) 70%, transparent); color: var(--ac); box-shadow: inset 0 0 0 3px #15110d, 0 0 16px var(--acg); font-family: var(--display); }
+
+/* kovinske tier značke */
+.tier { font: 800 .95rem/1 var(--display); border-radius: 5px; box-shadow: inset 0 1px 0 rgba(255, 255, 255, .5), 0 2px 8px rgba(0, 0, 0, .55); text-shadow: 0 1px 0 rgba(255, 255, 255, .35); }
+.tier.S { color: #2a1a05; background: linear-gradient(160deg, #fff1c9, #e2b866 45%, #8a6326); border-color: #5a4018; }
+.tier.A { color: #141b23; background: linear-gradient(160deg, #f1f5fa, #b4c2d2 45%, #5d6b7b); border-color: #3c4652; }
+.tier.B { color: #231206; background: linear-gradient(160deg, #f6d2ae, #c08552 45%, #6a4022); border-color: #4a2c16; }
+
+/* gemi in currency z ikonami */
+.gem, .cur { white-space: nowrap; }
+.gem .gi, .cur .ci { width: 1.3em; height: 1.3em; vertical-align: -.32em; margin-right: .22em; object-fit: contain; }
+.gem.sup::before {
+  content: ""; display: inline-block; width: .46em; height: .46em; transform: rotate(45deg); background: currentColor;
+  margin: 0 .42em .12em .12em; opacity: .85; border-radius: 1px; box-shadow: 0 0 6px currentColor;
+}
+.skill-setup { border-radius: var(--radius-lg); background: linear-gradient(180deg, #1c1712, #14100c); }
+.skill-setup .sh { background: linear-gradient(90deg, rgba(214, 175, 102, .08), transparent 60%), var(--card2); }
+.skill-setup .sh .main { display: flex; align-items: center; gap: 10px; font-size: 1.04rem; }
+.skill-setup .sh .main .gi { display: none; }
+
+/* odštevalnik */
+.countdown .u { border-radius: 6px; box-shadow: inset 0 0 0 3px #15110d, inset 0 0 0 4px rgba(214, 175, 102, .2), 0 6px 18px rgba(0, 0, 0, .4); }
+.countdown .n { text-shadow: 0 0 18px rgba(214, 175, 102, .35); }
+
+/* viri in CTA */
+.src-card { display: flex; flex-direction: column; }
+.src-h { display: flex; gap: 12px; align-items: center; margin-bottom: 10px; }
+.src-h h3 { margin: 0 0 5px; font-family: var(--display); font-size: 1.12rem; }
+.src-h h3 a { color: var(--text); }
+.src-card .when { color: var(--muted); margin-top: auto; }
+.src-links { display: flex; flex-wrap: wrap; gap: 6px 14px; font-size: .88rem; padding-top: 8px; border-top: 1px solid var(--line); }
+.prose .grid { margin: 14px 0 8px; }
+.cta { display: flex; gap: 16px; align-items: center; flex-wrap: wrap; }
+.cta > div { flex: 1; min-width: 220px; }
+.cta h3 { margin: 0 0 4px; font-family: var(--display); }
+.cta p { margin: 0; }
+
+@media (max-width: 600px) {
+  .hero-in { gap: 16px; align-items: flex-start; }
+  .socket.xl { --sz: 68px; }
+  .socket.xl::before { inset: -10px; }
+  .socket.xl::after { inset: -6px; }
+  a.card.build-card { grid-template-columns: auto 1fr; gap: 12px; }
+  .build-card .bc-ico .socket { --sz: 54px; }
+  .navcard .socket { --sz: 48px; }
+  h2::after { width: 96px; }
+}
+
+/* stranski stolpec: lepljiv kot celota, da se kartice ne prekrivajo */
+.two-col > aside { position: sticky; top: 76px; max-height: calc(100vh - 92px); overflow-y: auto; scrollbar-width: thin; align-self: start; }
+.two-col > aside .toc { position: static; max-height: none; overflow: visible; }
+@media (max-width: 900px) { .two-col > aside { position: static; max-height: none; overflow: visible; } }
+@media (max-width: 600px) { .hero.has-ico h1 { font-size: 1.75rem; } }

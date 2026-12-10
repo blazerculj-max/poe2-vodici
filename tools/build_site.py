@@ -15,8 +15,10 @@ sys.path.insert(0, str(CONTENT))
 from builds import BUILDS  # noqa: E402
 from classes import CLASSES  # noqa: E402
 import guides as G  # noqa: E402
+import viri as V  # noqa: E402
 
 SITE = DATA / "site"
+CDN = "https://cdn.poe2db.tw/image/Art/2DItems/"
 LAUNCH_ISO = "2026-12-11T19:00:00Z"  # 20:00 CET
 
 TAG_SL = {
@@ -85,6 +87,7 @@ def load_all():
     acts = load(DATA / "poe2db" / "acts.json")
     Ctx.gems = gems
     Ctx.uniques = uniques
+    Ctx.cur = {i["name"]: i.get("icon") for v in currency.values() for i in v}
     Ctx.removed = set(patch["removed_supports"])
     Ctx.renamed = patch["renamed"]
     return gems, uniques, currency, flat, patch, nodes, acts
@@ -166,10 +169,21 @@ def build_card(b, base=""):
     bf = best_for(b)
     data = (f'data-f data-best="{bf}" data-cls="{esc(b["cls"])}" data-tags="{esc(" ".join(b["tags"]))}" data-tier="{b["tier"]}" '
             f'data-text="{esc((b["name"] + " " + b["asc"] + " " + b["cls"] + " " + b["dmg"]).lower())}"')
-    return (f'<a class="card build-card" href="{base}buildi/{b["slug"]}.html" {data}>'
-            f'<span class="tier {b["tier"]}">{b["tier"]}</span><div><h3>{esc(b["name"])}</h3>'
+    return (f'<a class="card build-card a-{build_attr(b)}" href="{base}buildi/{b["slug"]}.html" {data}>'
+            f'<div class="bc-ico"><span class="socket">{R.icon(gem_icon(b["skills"][0]["main"]), "", 52)}</span>'
+            f'<span class="tier {b["tier"]}">{b["tier"]}</span></div><div><h3>{esc(b["name"])}</h3>'
             f'<div class="small muted">{esc(b["cls"])} · <b style="color:var(--gold2)">{esc(b["asc"])}</b> · {esc(b["dmg"])}</div>'
             f'<div class="meta"><span class="badge best-badge {"green" if bf == "mapping" else ("new" if bf == "bossing" else "gold")}">★ {BEST_SL[bf]}</span>{attrs}{tags}</div><p>{esc(b["summary"])}</p></div></a>')
+
+
+def gem_icon(name):
+    return Ctx.gems.get(name, {}).get("icon", "")
+
+
+def build_attr(b):
+    """Barva builda: barva glavnega gema, sicer prvi atribut classa."""
+    col = Ctx.gems.get(b["skills"][0]["main"], {}).get("color")
+    return col if col in ("str", "dex", "int") else class_of(b["cls"])["attrs"][0]
 
 
 def n_supports(n):
@@ -181,7 +195,9 @@ def n_supports(n):
 def skill_setup(s):
     main = R.gem_tag(s["main"])
     sups = "".join(R.gem_tag(x) for x in s["supports"]) or '<span class="dim small">brez supportov (Spirit / ascendancy skill)</span>'
-    return (f'<div class="skill-setup"><div class="sh"><span class="main">{main}</span>'
+    ico = gem_icon(s["main"])
+    sock = f'<span class="socket sm">{R.icon(ico, "", 30)}</span>' if ico else ""
+    return (f'<div class="skill-setup"><div class="sh"><span class="main">{sock}{main}</span>'
             f'<span class="dim small">{n_supports(len(s["supports"]))}</span></div>'
             f'<div class="sb">{sups}</div><div class="note">{inline(s["note"])}</div></div>')
 
@@ -196,21 +212,23 @@ def page_index(gems, uniques, patch):
              "Buildi, leveling, crafting, uniqui, gemi in vse spremembe polnega izida, zbrano na enem mestu v slovenščini. "
              "Imena iz igre ostanejo v angleščini.", big=True, extra=extra)
     navs = [
-        ("buildi.html", "⚔", "Buildi", f"{len(BUILDS)} build vodičev za 26 ascendancyjev (Master at Arms po izidu), z oceno in levelingom."),
-        ("razredi.html", "♜", "Classi", "10 classov in 27 ascendancyjev, vključno z novima Duelist in Shadow."),
-        ("leveling.html", "➶", "Leveling", "Kampanja v 6 aktih: pravila, trajne nagrade, skilli po classih."),
-        ("crafting.html", "⚒", "Crafting", "Currency, essence, omeni, desecration, rune in novi league material."),
-        ("predmeti.html", "◆", "Uniqui", f"{len(uniques)} uniquov z iskalnikom; novi in spremenjeni v 1.0."),
-        ("gemi.html", "✧", "Gemi", f"{len(gems)} skill, support in spirit gemov; odstranjeni in preimenovani."),
-        ("endgame.html", "⌘", "Endgame", "Atlas, Waystoni, nov Atlas Tree (75 pointov), pinnacle bossi."),
-        ("liga.html", "⚑", "Liga", "Conquerors of Wraeclast: vojska, gradovi, frakcije in poveljniki."),
-        ("osnove.html", "☰", "Osnove", "Mehanike igre in vse, kar je 1.0 spremenil (crit, ailmenti, flaski)."),
-        ("patch.html", "✎", "Patch 1.0", f"Celotne patch notes ({sum(len(s['items']) + sum(len(x['items']) for x in s['subs']) for s in patch['sections'])} vrstic) z iskalnikom."),
+        ("buildi.html", gem_icon("Boneshatter"), "Buildi", f"{len(BUILDS)} build vodičev za 26 ascendancyjev (Master at Arms po izidu), z oceno in levelingom."),
+        ("razredi.html", CDN + "Currency/Sanctum/BalbalaCoin1.webp", "Classi", "10 classov in 27 ascendancyjev, vključno z novima Duelist in Shadow."),
+        ("leveling.html", CDN + "QuestItems/Skillbooks/BileSoakedTome.webp", "Leveling", "Kampanja v 6 aktih: pravila, trajne nagrade, skilli po classih."),
+        ("crafting.html", CDN + "Currency/CurrencyAddModToRare.webp", "Crafting", "Currency, essence, omeni, desecration, rune in novi league material."),
+        ("predmeti.html", uniques.get("Astramentis", {}).get("icon", ""), "Uniqui", f"{len(uniques)} uniquov z iskalnikom; novi in spremenjeni v 1.0."),
+        ("gemi.html", CDN + "Gems/UncutSkillGem.webp", "Gemi", f"{len(gems)} skill, support in spirit gemov; odstranjeni in preimenovani."),
+        ("endgame.html", CDN + "Maps/EndgameMaps/EndgameMap15.webp", "Endgame", "Atlas, Waystoni, nov Atlas Tree (75 pointov), pinnacle bossi."),
+        ("liga.html", CDN + "Currency/CurrencyModValues.webp", "Liga", "Conquerors of Wraeclast: vojska, gradovi, frakcije in poveljniki."),
+        ("osnove.html", CDN + "Currency/CurrencyIdentification.webp", "Osnove", "Mehanike igre in vse, kar je 1.0 spremenil (crit, ailmenti, flaski)."),
+        ("patch.html", CDN + "Currency/CurrencyRerollRare.webp", "Patch 1.0", f"Celotne patch notes ({sum(len(s['items']) + sum(len(x['items']) for x in s['subs']) for s in patch['sections'])} vrstic) z iskalnikom."),
+        ("viri.html", CDN + "Currency/CurrencyDuplicate.webp", "Viri buildov", "Mobalytics, Maxroll, poe.ninja ladder in Path of Building: kje najti še več buildov."),
     ]
     body = f'<div class="callout info">{md(G.STATUS)}</div>' if getattr(G, "STATUS", "") else ""
     body += '<section><div class="grid g3">'
     for href, ico, t, d in navs:
-        body += f'<a class="card navcard" href="{href}"><div class="card-ico">{ico}</div><h3>{t}</h3><p>{d}</p></a>'
+        body += (f'<a class="card navcard" href="{href}"><span class="socket">{R.icon(ico, "", 44)}</span>'
+                 f'<div><h3>{t}</h3><p>{d}</p></div></a>')
     body += "</div></section>"
     body += ('<section><div class="sec-head"><h2>Najboljši <span class="g">league starterji</span></h2>'
              '<p>Naša izbira za začetek lige: poceni, varni in dovolj močni za prve mape. Ocene so pred izidom; po izidu jih preverimo.</p></div>'
@@ -229,7 +247,7 @@ def class_card(c, base=""):
     attrs = "".join(badge(a, ATTR_SL[a]) for a in c["attrs"])
     new = badge("new", "Nov v 1.0") if c.get("new") else ""
     ascs = "".join(badge("new" if a.get("new") else "gold", a["name"]) for a in c["ascendancies"])
-    return (f'<a class="card class-card" href="{base}razredi.html#{c["id"]}"><div class="top"><span class="ico">{c["letter"]}</span>'
+    return (f'<a class="card class-card a-{c["attrs"][0]}" href="{base}razredi.html#{c["id"]}"><div class="top"><span class="ico">{c["letter"]}</span>'
             f'<div><h3>{c["name"]}</h3><div class="attrs">{attrs}{new}</div></div></div>'
             f'<p class="small muted" style="margin:0">{esc(c["tagline"])}</p><div class="asc-list">{ascs}</div></a>')
 
@@ -261,6 +279,10 @@ def page_builds():
                  f'<td>{esc(b["asc"])}</td><td>{BEST_SL[best_for(b)]}</td>' + "".join(f'<td class="num">{b["ratings"][k]}</td>' for k, _ in RATING_SL)
                  + f'<td class="num"><b>{tot}</b></td></tr>')
     body += "</tbody></table></div></section>"
+    body += ('<section class="card cta"><span class="socket">' + R.icon(CDN + "Currency/CurrencyDuplicate.webp", "", 44) + '</span>'
+             '<div><h3>Še več buildov</h3><p class="muted">Mobalytics, Maxroll, poe.ninja ladder, Path of Building in skupnost: '
+             'kje najti nove builde in kako po izidu preveriš, kaj res igrajo top igralci.</p></div>'
+             '<a class="btn" href="viri.html">Viri buildov →</a></section>')
     write("buildi.html", layout("buildi.html", "Buildi", body, "Build vodiči za Path of Exile 2 1.0.", active="buildi.html", hero=h, scripts=["filter.js"]))
 
 
@@ -409,7 +431,8 @@ def page_build(b, flat, nodes_db, asc_map, plans, tnodes, tree_ver):
            (2, "plusi", "Plusi in minusi"), (2, "patch", "1.0 spremembe")]
     tags = "".join(badge("gold" if t == "starter" else ("new" if t == "new10" else ""), TAG_SL.get(t, t)) for t in b["tags"])
     extra = f'<div class="meta flex" style="gap:8px;flex-wrap:wrap;margin-top:14px"><span class="tier {b["tier"]}">{b["tier"]}</span>{tags}{badge("blue", b["dmg"])}</div>'
-    h = hero(f'Build · <a href="{base}razredi.html#{c["id"]}">{b["cls"]}</a> · {b["asc"]}', esc(b["name"]), esc(b["summary"]), extra=extra)
+    h = hero(f'Build · <a href="{base}razredi.html#{c["id"]}">{b["cls"]}</a> · {b["asc"]}', esc(b["name"]), esc(b["summary"]), extra=extra,
+             ico=gem_icon(b["skills"][0]["main"]), attr=build_attr(b))
     unlocks = gem_unlocks(b, asc_map)
     groups = tree_brackets(plan, tnodes) if plan else []
     m = ""
@@ -682,6 +705,31 @@ def page_patch(patch):
     write("patch.html", layout("patch.html", "Patch 1.0", body, "Uradne Path of Exile 2 1.0.0 patch notes z iskalnikom.", active="patch.html", hero=h, scripts=["filter.js"]))
 
 
+def page_viri():
+    Ctx.page = "viri"
+    h = hero("Viri · buildi in meta", 'Kje najti <span class="g">še več buildov</span>', esc(V.INTRO))
+    toc = [(2, s["id"], s["title"]) for s in V.SECTIONS] + [(2, "postopek", "Kako najdeš build po izidu")]
+    m = ""
+    for s in V.SECTIONS:
+        m += f'<h2 id="{s["id"]}">{esc(s["title"])}</h2><p class="muted">{esc(s["lead"])}</p><div class="grid g2">'
+        for it in s["items"]:
+            links = "".join(f'<a href="{esc(u)}" target="_blank" rel="noopener">{esc(t)} ↗</a>' for t, u in it["links"])
+            m += (f'<div class="card src-card"><div class="src-h"><span class="socket">{R.icon(CDN + it["icon"] + ".webp", "", 40)}</span>'
+                  f'<div><h3><a href="{esc(it["url"])}" target="_blank" rel="noopener">{esc(it["name"])} ↗</a></h3>'
+                  f'<span class="badge gold">{esc(it["tag"])}</span></div></div>'
+                  f'<p>{inline(it["desc"])}</p><p class="small when"><b>Kdaj:</b> {inline(it["when"])}</p>'
+                  + (f'<div class="src-links">{links}</div>' if links else "") + "</div>")
+        m += "</div>"
+    m += ('<h2 id="postopek">Kako najdeš build po izidu</h2><p class="muted">Postopek, ki ga uporabljajo izkušeni igralci, '
+          'ko se liga začne in vodičev še ni dovolj.</p><ol class="steps">'
+          + "".join(f"<li><p>{inline(x)}</p></li>" for x in V.STEPS) + "</ol>")
+    m += ('<div class="callout tip"><b class="t">Naši buildi</b><p>Vseh 26 naših buildov s passive treejem po levelih je na strani '
+          '<a href="buildi.html">Buildi</a>. Po izidu jih preverimo s podatki s poe.ninja.</p></div>')
+    body = f'<div class="two-col"><article class="prose">{m}</article><aside>{toc_html(toc)}</aside></div>'
+    write("viri.html", layout("viri.html", "Viri buildov", body, "Kje najti build vodiče za Path of Exile 2 1.0: Mobalytics, Maxroll, poe.ninja, Path of Building.",
+                              active="viri.html", hero=h))
+
+
 def page_404():
     body = '<section class="prose" style="text-align:center;padding:60px 0"><h1>Ta stran ne obstaja</h1><p><a class="btn" href="index.html">Na začetno stran</a></p></section>'
     write("404.html", layout("404.html", "Ni najdeno", body, "", active=None))
@@ -712,6 +760,7 @@ def main():
     page_uniques(uniques)
     page_gems(gems, patch)
     page_patch(patch)
+    page_viri()
     page_404()
     (DOCS / ".nojekyll").write_text("")
     w = sorted(set(Ctx.warnings))

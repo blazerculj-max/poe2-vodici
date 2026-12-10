@@ -17,9 +17,10 @@ NAV = [
     ("liga.html", "Liga"),
     ("osnove.html", "Osnove"),
     ("patch.html", "Patch 1.0"),
+    ("viri.html", "Viri"),
 ]
 
-FONTS = ("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700"
+FONTS = ("https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800"
          "&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap")
 
 VERSION = datetime.now(timezone.utc).strftime("%Y%m%d%H%M")
@@ -29,6 +30,7 @@ class Ctx:
     """Podatki, ki jih potrebuje izris oznak (gemi, uniqui) in seznam opozoril."""
     gems = {}
     uniques = {}
+    cur = {}
     removed = set()
     renamed = {}
     warnings = []
@@ -37,6 +39,15 @@ class Ctx:
 
 def esc(s):
     return html.escape(str(s), quote=True)
+
+
+def icon(src, cls, size=None):
+    """Majhna ikona iz igre (gem, currency); ob napaki se skrije."""
+    if not src:
+        return ""
+    sz = f' width="{size}" height="{size}"' if size else ""
+    return (f'<img class="{cls}" src="{esc(src)}" alt=""{sz} loading="lazy" decoding="async" '
+            f'referrerpolicy="no-referrer" onerror="this.remove()">')
 
 
 def gem_tag(name, label=None):
@@ -50,7 +61,8 @@ def gem_tag(name, label=None):
         Ctx.warnings.append(f"[{Ctx.page}] gem preimenovan v 1.0: {name} -> {Ctx.renamed[name]}")
     cls = g.get("color", "white")
     sup = " sup" if g.get("type") == "support" else ""
-    return f'<span class="gem {cls}{sup}" tabindex="0" data-tip="g:{esc(name)}">{esc(label or name)}</span>'
+    ico = icon(g.get("icon"), "gi") if not sup else ""
+    return f'<span class="gem {cls}{sup}" tabindex="0" data-tip="g:{esc(name)}">{ico}{esc(label or name)}</span>'
 
 
 def uni_tag(name, label=None):
@@ -73,7 +85,7 @@ def inline(s):
         elif kind == "u":
             out.append(uni_tag(name, label))
         else:
-            out.append(f'<span class="cur">{esc(label or name)}</span>')
+            out.append(f'<span class="cur">{icon(Ctx.cur.get(name), "ci")}{esc(label or name)}</span>')
         pos = m.end()
     out.append(_basic(s[pos:]))
     return "".join(out)
@@ -245,12 +257,12 @@ def layout(path, title, body, desc="", active=None, extra_head="", scripts=(), h
 {extra_head}
 </head>
 <body>
-<div class="topbar"><div class="wrap"><a class="brand" href="{base}index.html"><span class="sigil">✦</span><span>PoE2 <b>1.0</b> <span class="txt-long">vodiči</span></span></a><nav aria-label="Strani">{nav}</nav></div></div>
+<div class="topbar"><div class="wrap"><a class="brand" href="{base}index.html"><span class="sigil" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16"><path d="M12 2l2.6 7.4L22 12l-7.4 2.6L12 22l-2.6-7.4L2 12l7.4-2.6z" fill="currentColor"/></svg></span><span>PoE2 <b>1.0</b> <span class="txt-long">vodiči</span></span></a><nav aria-label="Strani">{nav}</nav></div></div>
 {hero}
 <main class="wrap">
 {body}
 </main>
-<footer><div class="wrap">
+<footer><div class="foot-orn" aria-hidden="true"><span></span></div><div class="wrap">
 <div>Neuradna stran za <strong>Path of Exile 2 · 1.0 · Conquerors of Wraeclast</strong>. Imena skillov, itemov in mehanik so v angleščini, kot v igri.</div>
 <div>Viri: uradne <a href="https://pathofexile2.com/community/post/683" target="_blank" rel="noopener">1.0.0 patch notes</a>, <a href="https://poe2db.tw" target="_blank" rel="noopener">poe2db.tw</a> (CC BY-NC-SA 3.0), <a href="https://repoe-fork.github.io/poe2/" target="_blank" rel="noopener">RePoE</a>. Slike itemov in skillov so last Grinding Gear Games. Stran ni povezana z GGG.</div>
 <div class="dim">Posodobljeno {datetime.now().strftime("%-d. %-m. %Y ob %H:%M")}</div>
@@ -262,6 +274,23 @@ def layout(path, title, body, desc="", active=None, extra_head="", scripts=(), h
 """
 
 
-def hero(eyebrow, title_html, lead_html, big=False, extra=""):
-    return (f'<header class="hero{" big" if big else ""}"><div class="wrap">'
-            f'<div class="eyebrow">{eyebrow}</div><h1>{title_html}</h1><p class="lead">{lead_html}</p>{extra}</div></header>')
+def embers(n=18):
+    """Deterministične iskre za veliko glavo (brez JS)."""
+    out = []
+    for i in range(n):
+        x = (i * 37 + 11) % 100
+        d = 7 + (i * 13) % 9
+        dl = -((i * 29) % 17)
+        sz = 2 + (i * 7) % 3
+        out.append(f'<i style="--x:{x}%;--d:{d}s;--dl:{dl}s;--s:{sz}px"></i>')
+    return '<div class="embers" aria-hidden="true">' + "".join(out) + "</div>"
+
+
+def hero(eyebrow, title_html, lead_html, big=False, extra="", ico="", attr=""):
+    """Glava strani. ico: URL ikone (npr. glavni skill builda), attr: str/dex/int za barvo."""
+    cls = "hero" + (" big" if big else "") + (f" a-{attr}" if attr else "") + (" has-ico" if ico else "")
+    sock = (f'<div class="socket xl">{icon(ico, "", 84)}</div>') if ico else ""
+    fx = embers() if big else ""
+    return (f'<header class="{cls}">{fx}<div class="wrap"><div class="hero-in">{sock}<div class="hero-tx">'
+            f'<div class="eyebrow">{eyebrow}</div><h1>{title_html}</h1><p class="lead">{lead_html}</p>{extra}</div></div></div>'
+            f'<div class="hero-orn" aria-hidden="true"><span></span></div></header>')
