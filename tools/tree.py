@@ -161,6 +161,37 @@ def score_fn(cfg):
     return score
 
 
+def route_order(d, adj, start, sc, stages):
+    """Pot po vnaprej izbranih notablih (cfg["route"]: seznam obdobij). V vsakem obdobju gre najprej k najbližjemu."""
+    N = d["nodes"]
+    alloc, order = {start}, []
+    for names in stages:
+        want = set(names)
+        while want:
+            par, q, hit = {k: None for k in sorted(alloc, key=int)}, deque(sorted(alloc, key=int)), None
+            while q and hit is None:
+                u = q.popleft()
+                for v in sorted(adj[u], key=lambda k: (-max(sc.get(k, 0), 0), int(k))):
+                    if v in par or v not in sc or node_type(N[v]) in (2, 4):
+                        continue
+                    par[v] = u
+                    if N[v].get("name") in want and node_type(N[v]) == 1:
+                        hit = v
+                        break
+                    q.append(v)
+            if hit is None:
+                raise SystemExit(f"route: ne najdem notablov {sorted(want)}")
+            want.discard(N[hit]["name"])
+            path = []
+            while hit not in alloc:
+                path.append(hit)
+                hit = par[hit]
+            for u in reversed(path):
+                alloc.add(u)
+                order.append(u)
+    return order
+
+
 def plan(d, keep, adj, start, cfg, budget=BUDGET, tries=8):
     """Najboljši načrt od več poskusov. Enakovredne poti razreši stalno seme, zato je rezultat vsakič isti."""
     score = score_fn(cfg)
@@ -169,6 +200,7 @@ def plan(d, keep, adj, start, cfg, budget=BUDGET, tries=8):
     def value(order):  # šteje tudi, kako dober je načrt sredi levelinga
         return sum(sum(sc[k] for k in order[:n]) / n for n in (30, 60, 90, budget))
 
+    pre = route_order(d, adj, start, sc, cfg["route"]) if cfg.get("route") else []
     best = None
     for seed in range(tries):
         rnd = random.Random(seed)
@@ -176,18 +208,17 @@ def plan(d, keep, adj, start, cfg, budget=BUDGET, tries=8):
         for k in sc:
             nb[k] = sorted(adj[k], key=int)
             rnd.shuffle(nb[k])
-        order = plan_once(d, keep, nb, start, sc, budget)
+        order = plan_once(d, keep, nb, start, sc, budget, pre)
         if best is None or value(order) > best[0]:
             best = (value(order), order)
     return best[1]
 
 
-def plan_once(d, keep, adj, start, sc, budget):
+def plan_once(d, keep, adj, start, sc, budget, pre=()):
     N = d["nodes"]
     other_starts = {k for k in keep if node_type(N[k]) == 4 and k != start}
-    alloc = [start]
-    allocated = {start}
-    order = []
+    allocated = {start, *pre}
+    order = list(pre)
     while len(order) < budget:
         # BFS iz vseh dodeljenih vozlišč
         roots = [start] + order

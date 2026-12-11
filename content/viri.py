@@ -4,7 +4,7 @@ icon: pot ikone iz igre na cdn.poe2db.tw (Art/2DItems/...), samo za okras.
 """
 
 INTRO = (
-    "Naših 27 buildov je dober začetek, a meta se po izidu hitro spreminja. Tukaj so najboljši viri za "
+    "Naši buildi so dober začetek, a meta se po izidu hitro spreminja. Tukaj so najboljši viri za "
     "nove builde, PoB-je in to, kar dejansko igrajo top igralci."
 )
 

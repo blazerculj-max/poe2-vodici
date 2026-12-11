@@ -18,6 +18,7 @@ import guides as G  # noqa: E402
 import viri as V  # noqa: E402
 import igra as P  # noqa: E402
 import meta as M  # noqa: E402
+import page_deadeye  # noqa: E402
 
 SITE = DATA / "site"
 CDN = "https://cdn.poe2db.tw/image/Art/2DItems/"
@@ -264,7 +265,8 @@ def page_index(gems, uniques, patch):
              "Buildi, leveling, crafting, uniqui, gemi in vse spremembe polnega izida, zbrano na enem mestu v slovenščini. "
              "Imena iz igre ostanejo v angleščini.", big=True, extra=extra)
     navs = [
-        ("buildi.html", gem_icon("Boneshatter"), "Buildi", f"{len(BUILDS)} build vodičev, po eden za vsak ascendancy, z oceno in levelingom."),
+        ("deadeye.html", gem_icon("Lightning Arrow"), "Lightning Arrow Deadeye", "Vse verzije, kaj je matematično najboljše (s kalkulatorjem), budget, leveling in video vodiči."),
+        ("buildi.html", gem_icon("Boneshatter"), "Buildi", f"{len(BUILDS)} build vodičev za vseh 27 ascendancyjev, z oceno in levelingom."),
         ("razredi.html", CDN + "Currency/Sanctum/BalbalaCoin1.webp", "Classi", "10 classov in 27 ascendancyjev, vključno z novima Duelist in Shadow."),
         ("leveling.html", CDN + "QuestItems/Skillbooks/BileSoakedTome.webp", "Leveling", "Kampanja v 6 aktih: pravila, trajne nagrade, skilli po classih."),
         ("crafting.html", CDN + "Currency/CurrencyAddModToRare.webp", "Crafting", "Currency, essence, omeni, desecration, rune in novi league material."),
@@ -605,6 +607,9 @@ def page_build(b, flat, nodes_db, asc_map, plans, tnodes, tree_ver):
     unlocks = gem_unlocks(b, asc_map)
     groups = tree_brackets(plan, tnodes) if plan else []
     m = ""
+    if b["asc"] == "Deadeye":
+        m += ('<div class="callout tip"><b class="t">Podrobna stran za bow Deadeye</b><p>Primerjava verzij, izračun damagea s kalkulatorjem, budget gear in video vodiči: '
+              '<a href="../deadeye.html">Lightning Arrow Deadeye →</a></p></div>')
     m += f'<h2 id="zakaj">Zakaj v 1.0</h2><div class="callout ok">{md(b["why10"])}</div>'
     m += meta_callout(b)
     m += play_section(b, unlocks)
@@ -891,7 +896,7 @@ def page_viri():
     m += ('<h2 id="postopek">Kako najdeš build po izidu</h2><p class="muted">Postopek, ki ga uporabljajo izkušeni igralci, '
           'ko se liga začne in vodičev še ni dovolj.</p><ol class="steps">'
           + "".join(f"<li><p>{inline(x)}</p></li>" for x in V.STEPS) + "</ol>")
-    m += ('<div class="callout tip"><b class="t">Naši buildi</b><p>Vseh 27 naših buildov s passive treejem po levelih je na strani '
+    m += ('<div class="callout tip"><b class="t">Naši buildi</b><p>Vseh ' + str(len(BUILDS)) + ' naših buildov s passive treejem po levelih je na strani '
           '<a href="buildi.html">Buildi</a>. Po izidu jih preverimo s podatki s poe.ninja.</p></div>')
     body = f'<div class="two-col"><article class="prose">{m}</article><aside>{toc_html(toc)}</aside></div>'
     write("viri.html", layout("viri.html", "Viri buildov", body, "Kje najti build vodiče za Path of Exile 2 1.0: Mobalytics, Maxroll, poe.ninja, Path of Building.",
@@ -929,6 +934,7 @@ def main():
     page_gems(gems, patch)
     page_patch(patch)
     page_viri()
+    page_deadeye.build(write, BUILDS, gem_icon)
     page_404()
     (DOCS / ".nojekyll").write_text("")
     w = sorted(set(Ctx.warnings))

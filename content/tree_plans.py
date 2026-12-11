@@ -3,6 +3,7 @@
 Načrtovalnik (tools/tree.py) od začetne točke razreda pohlepno izbira vozlišča z največ "vrednosti na točko".
 Vrednost vozlišča = vsota uteži ključnih besed (regex, neobčutljiv na velike črke), ki se pojavijo v njegovih statih.
 Notable vozlišča štejejo več. Keystone vzame samo, če je naveden v "keystones".
+"route" (neobvezno): notabli po obdobjih, ki jih načrt vzame najprej; ostale pointe zapolni planer.
 "uses" pove, kaj build dejansko uporablja; vrstice o drugih stvareh (glej GATES) ne štejejo.
 
 def: obrambni profil, doda splošne ključne besede (life / es / hybrid) in odpornosti.
@@ -73,7 +74,25 @@ TREE = {
     "manifest-weapon-smith": {"uses": ["mace", "melee", "attack", "fire", "slam", "minion"], "def": "life", "kw": {r"\bmace": 3, r"fire damage": 2, r"melee": 2, r"\barmour": 2,
                                                     r"elemental damage": 1, r"ignite": 1}},
     "lightning-arrow-deadeye": {"uses": ["bow", "projectile", "attack", "lightning", "rechar", "mark"], "def": "life", "kw": {r"\bbow": 3, r"projectile": 3, r"lightning": 3, r"attack speed": 2,
-                                                      r"evasion": 2, r"frenzy": 1, r"accuracy": 1.5, r"elemental damage": 1.5, r"shock": 1.5}},
+                                                      r"evasion": 2, r"frenzy": 1, r"accuracy": 1.5, r"elemental damage": 1.5, r"shock": 1.5},
+        # vrstni red notablov po Fubgunovem 1.0 vodiču; pot med njimi izračuna planer
+        "route": [
+            ["Honed Instincts", "Clean Shot", "Primal Sundering"],
+            ["Harness the Elements", "Catalysis", "Maiming Strike", "Vile Wounds"],
+            ["Acceleration", "Escape Velocity", "Marked Agility", "Marked for Sickness", "Electrocution", "Coming Calamity"],
+            ["The Wild Cat", "Agile Succession", "Surging Currents", "Frazzled", "Blinding Strike", "Imbibed Power"],
+            ["Flow State", "Flow Like Water", "Mindful Awareness", "Step Like Mist", "Quick Fingers", "The Noble Wolf",
+             "Concussive Attack", "Shimmering", "Beastial Skin"],
+        ]},
+    "ice-shot-deadeye": {"uses": ["bow", "projectile", "attack", "cold", "rechar", "mark"], "def": "life", "kw": {r"\bbow": 3, r"projectile": 3, r"\bcold\b": 3, r"freeze|frozen": 2,
+                                                      r"attack speed": 2, r"evasion": 2, r"frenzy": 1, r"elemental damage": 1.5},
+        "route": [
+            ["Honed Instincts", "Clean Shot", "Primal Sundering"],
+            ["Harness the Elements", "Catalysis", "Maiming Strike"],
+            ["Acceleration", "Escape Velocity", "Marked Agility", "Marked for Sickness", "Coming Calamity", "Deep Freeze", "Piercing Ice"],
+            ["The Wild Cat", "Agile Succession", "Blinding Strike", "Imbibed Power", "Essence of the Mountain"],
+            ["Flow State", "Flow Like Water", "Mindful Awareness", "Step Like Mist", "Quick Fingers", "The Noble Wolf", "Concussive Attack", "Beastial Skin"],
+        ]},
     "explosive-concoction-pathfinder": {"uses": ["projectile", "fire", "attack", "charm"], "def": "life", "kw": {r"flask": 4, r"fire damage": 2, r"area of effect": 2, r"charm": 2,
                                                               r"evasion": 2, r"ignite": 1.5, r"projectile": 1}},
     "lightning-spear-amazon": {"uses": ["spear", "projectile", "attack", "lightning", "parry", "rechar", "melee", "crit"], "def": "life", "kw": {r"\bspear": 3, r"projectile": 2.5, r"lightning": 3, r"accuracy": 2,

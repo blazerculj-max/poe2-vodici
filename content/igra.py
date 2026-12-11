@@ -36,13 +36,26 @@ PLAY = {
         ],
     },
     "lightning-arrow-deadeye": {
-        "dmg": "{{g:Lightning Arrow}} (bow attack, lightning). Puščica ob hitu sproži **chaining lightning beame** na bližnje mobe. "
-               "Skaliraš z damageem bowa, lightning damageem, attack speedom in projectile damageem.",
+        "dmg": "V mapah {{g:Lightning Arrow}} (bow attack, lightning): puščica ob hitu sproži **chaining lightning beame** na bližnje mobe. "
+               "Na bossih {{g:Lightning Rod}}: vsak beam, ki chaina v rod, sproži **burst**. Z rodi narediš 2- do 4-krat toliko damagea kot s samo puščico. "
+               "Skaliraš z damageem bowa, flat damageem, attack speedom in levelom projectile skillov.",
         "combo": [
             "Mapping: samo {{g:Lightning Arrow}} v pack; {{g:Herald of Thunder}} doda bolte, ko ubiješ shockane mobe.",
-            "Boss: najprej 2–3× {{g:Lightning Rod}} pod bossa (rodi ostanejo v tleh).",
-            "{{g:Barrage}} (porabi Frenzy Charge za več ponovitev), nato {{g:Lightning Arrow}}: beami chainajo v rode, ti pa sprožijo dodaten burst.",
-            "Ko te obkolijo, {{g:Escape Shot}} za odskok in freeze.",
+            "Rare ali map boss: 8–10 rodov ({{g:Lightning Rod}} 4–5× z Endless Munitions), enkrat {{g:Tornado Shot}} na bossa, nato {{g:Lightning Arrow}}.",
+            "Težji boss: rodi → {{g:Electrocuting Arrow}} → {{g:Voltaic Mark}} → {{g:Lightning Arrow}}. Ko dobi Electrocute, imaš 10 s buffa.",
+            "{{g:Barrage}} na cooldownu pred Lightning Arrowom. Rod izgine po 8 chainih ali 20 s, zato jih na približno 10 strelov obnovi.",
+            "Stoj blizu (do 3,5 m), če si na Projectile Proximity izbral Point Blank.",
+        ],
+    },
+    "ice-shot-deadeye": {
+        "dmg": "V mapah {{g:Ice Shot}} (bow attack, cold): puščica ob hitu raztrosi 7 ledenih shardov in freeza. Na bossih {{g:Snipe}}: "
+               "**perfektno tempiran strel na zamrznjenega bossa** naredi Icy Blast, po naših izračunih vreden približno 20 Lightning Arrow strelov. "
+               "Skaliraš z damageem bowa, cold in projectile damageem.",
+        "combo": [
+            "Mapping: {{g:Ice Shot}} v pack; {{g:Herald of Ice}} razstreli shattane mobe.",
+            "Boss: {{g:Freezing Mark}}, nato {{g:Tornado Shot}} in {{g:Ice-Tipped Arrows}} ter {{g:Ice Shot}}, dokler ne zamrzne.",
+            "Ko zamrzne: {{g:Barrage}} in takoj {{g:Snipe}}; spusti ga ob Perfect Timingu (utrip na bowu).",
+            "Če boss še ni zamrznjen, je perfekten Snipe še vedno boljši od navadnega streljanja.",
         ],
     },
     "explosive-concoction-pathfinder": {

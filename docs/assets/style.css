@@ -677,3 +677,49 @@ table.meta-tbl .tier { width: 26px; height: 26px; font-size: .8rem; }
   .go-w { text-align: left; }
   .play-dmg { flex-direction: column; }
 }
+
+/* ---------- stran Deadeye: damage graf, kalkulator, verzije, video ---------- */
+.qa { margin: 12px 0 8px; border: 1px solid var(--line); border-radius: var(--radius-lg); background: var(--card); padding: 6px 18px; }
+.qa dt { font-weight: 600; color: var(--gold2); padding-top: 12px; }
+.qa dd { margin: 2px 0 0; padding-bottom: 12px; border-bottom: 1px solid var(--line); }
+.qa dd:last-child { border-bottom: 0; }
+.var-card h3 { margin: 0 0 6px; }
+.var-card p { margin: 10px 0 12px; }
+.var-card { display: flex; flex-direction: column; align-items: flex-start; }
+.var-card .src-links { margin-top: auto; width: 100%; }
+.var-r { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2px 18px; font-size: .86rem; color: var(--muted); margin: 0 0 12px; width: 100%; }
+.var-r span:not(.stars):not(.dim) { display: flex; justify-content: space-between; gap: 8px; }
+.dmg { padding: 18px; margin: 16px 0; }
+.dmg-h { margin-bottom: 12px; }
+.dmg-bars { display: grid; gap: 10px; }
+.db-row { display: grid; grid-template-columns: 210px minmax(0, 1fr) 118px; gap: 12px; align-items: center; font-size: .92rem; }
+.db-track { height: 16px; border-left: 1px solid var(--line2); }
+.db-track i { display: block; height: 100%; background: var(--gold); border-radius: 0 4px 4px 0; transition: width .25s ease; }
+.db-v { font-variant-numeric: tabular-nums; white-space: nowrap; }
+.dmg-one { margin: 14px 0 0; color: var(--muted); }
+.dmg-one b { color: var(--text); }
+.dmg-form { margin-top: 14px; display: grid; gap: 14px; }
+.dmg-form fieldset { border: 0; border-top: 1px solid var(--line); padding: 12px 0 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(130px, 1fr)); gap: 12px 16px; align-items: start; }
+.dmg-form legend { padding: 0 10px 0 0; color: var(--gold); font-size: .8rem; font-weight: 600; }
+.dmg-form label { display: grid; gap: 4px; font-size: .86rem; color: var(--muted); }
+.dmg-form label b { color: var(--text); font-family: var(--mono); }
+.dmg-form input[type="number"] { width: 100%; min-height: 40px; font: 500 16px var(--mono); color: var(--text); background: var(--bg2); border: 1px solid var(--line2); border-radius: var(--radius); padding: 6px 10px; }
+.dmg-form input[type="range"] { width: 100%; min-height: 40px; accent-color: var(--gold); margin: 0; }
+.dmg-form .ck { display: flex; align-items: center; gap: 8px; min-height: 40px; color: var(--text); }
+.dmg-form .ck input { width: 18px; height: 18px; accent-color: var(--gold); flex: none; }
+.dmg-form input:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
+.rot { margin: 6px 0 0; padding-left: 20px; }
+.rot li { margin: 6px 0; }
+.vids { border: 1px solid var(--line); border-radius: var(--radius-lg); background: var(--card); margin: 8px 0 20px; }
+.vid { display: grid; grid-template-columns: minmax(0, 1fr) 170px; gap: 6px 20px; padding: 14px 16px; border-top: 1px solid var(--line); }
+.vid:first-child { border-top: 0; }
+.vid-t { font-weight: 600; }
+.vid p { margin: 4px 0 0; }
+.vid-m { display: flex; flex-direction: column; font-size: .9rem; }
+@media (max-width: 640px) {
+  .db-row { grid-template-columns: minmax(0, 1fr) auto; gap: 4px 12px; }
+  .db-track { grid-column: 1 / -1; grid-row: 2; }
+  .vid { grid-template-columns: minmax(0, 1fr); }
+  .vid-m { flex-direction: row; gap: 10px; align-items: baseline; flex-wrap: wrap; }
+}
+@media (prefers-reduced-motion: reduce) { .db-track i { transition: none; } }
