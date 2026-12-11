@@ -172,7 +172,7 @@ CLASSES = [
         "desc": "**Nov class v 1.0.** Duelist se bori s swordi, menja stance (Ready, Blood, Sand), uporablja Parry in Frenzy Charge. "
                 "Skilli: {{g:Cyclone}}, {{g:Perforate}}, {{g:Haemorrhage}}, {{g:Charged Slash}}, {{g:Worldcutter}}, {{g:Rain of Steel}}, {{g:Blade Plunge}}, {{g:Earthrend}}, {{g:Engage}} in drugi. "
                 "Nov keystone **Emergency Aid** da companionom tvoje life flaske; **Dance with Death** je v 1.0 odstranjen.",
-        "leveling": "Prvi Uncut gem (lvl 1): {{g:Charged Slash}}, {{g:Sand Scour}} ali {{g:Engage}} (Frenzy Charge po Parryju). Uncut gem lvl 3: {{g:Slicing Winds}} in {{g:Earthrend}}; lvl 5: {{g:Rending Dash}} za movement in {{g:Perforate}}; lvl 7: {{g:Cyclone}}.",
+        "leveling": "Prvi Uncut gem (lvl 1): {{g:Charged Slash}}, {{g:Sand Scour}} ali {{g:Engage}} (Frenzy Charge po Parryju). Uncut gem lvl 3: {{g:Earthrend}} in {{g:Intimidate}}; lvl 5: {{g:Rending Dash}} za movement in {{g:Blade Plunge}} za bosse; lvl 7: {{g:Cyclone}} in {{g:Blood Rage}}; lvl 11: {{g:Worldcutter}}.",
         "ascendancies": [
             {"name": "Knight", "new": True, "focus": "Squire, bannerji, Liberator's Chariot",
              "summary": "Leader na bojišču: summona **Squire** companiona, ki mu daš weapon in armour in uporablja tvoje melee skille. "
@@ -190,7 +190,7 @@ CLASSES = [
             {"name": "Master at Arms", "new": True, "focus": "Tretji weapon set, vrženi weaponi (fire, cold, lightning), Weapon Mastery",
              "summary": "Duelist, ki zna uporabljati vse weapone. **Manifold Master** da dodaten weapon set in brezplačno Weapon Mastery za vsak set. "
                         "**Lessons in War** ponudi tri skille, pri katerih weapon vržeš na tla in ga izkoriščaš s Strikei, Slami ali projectili: fire (Redblade), cold (Mutewind) ali lightning (Brinerot). "
-                        "Izbrani skill odklene svoje štiri node. Opisi so iz uradnega 1.0 treeja; builda zanj še nimamo.",
+                        "Izbrani skill odklene svoje štiri node. Opisi so iz uradnega 1.0 treeja.",
              "nodes": [
                  ("Manifold Master", "Dodaten weapon set; za vsak set izbereš eno brezplačno Weapon Mastery. 20 % manjši attribute requirementi za Martial weapone, 6 passive pointov postane Weapon Set pointi."),
                  ("Weapon Mastery", "Izbiraš med sedmimi: Ruin (Strikei delajo Splash, dodaten Empowered attack od Warcryja), Determination (Intimidate on kill, daljši Parry debuff), Pinpoint (20 % more Ignite duration, hitrejši cooldowni), "
@@ -200,7 +200,7 @@ CLASSES = [
                  ("Fire nodi (Redblade)", "Forged in Pain, Heat Mirage (mirage ponovi Strike), From the Ashes (Ignite se širi na bližnje mobe), Molten Offering (added fire damage v višini 30 % fire damagea vrženega weapona)."),
                  ("Cold nodi (Mutewind)", "Myriad Flurry (3 tempesti z manj durability), Avalanche (uničen tempest sproži Icy Slam), One with Winter (Freeze lahko porabiš enkrat več), Mountain's Favour (added cold damage, 30 %)."),
                  ("Lightning nodi (Brinerot)", "Deadly Current (dodaten Chain, dva conduita), Lightning Strikes (Strike ob conduitu sproži Brinerot Arc), The Storm Lord (lightning hiti gradijo Electrocute, electrocutane tarče so Shockane), Tsoatha's Blessing (added lightning damage, 30 %)."),
-                 ("Formative Years", "Izbira: Blades of the Blackguard (Slami sprožijo lightning rezila), Blood of the Arena (physical hiti povzročijo Blood Loss in Leech) ali Sand of the Dunes (Sand Disk ob Heavy Stunu, a sam ne moreš Stunati)."),
+                 ("Formative Years", "Izbira: Blades of the Blackguard (Slami sprožijo lightning rezila), Blood of the Arena (physical hiti povzročijo Blood Loss in Leech) ali Sand of the Dunes (Heavy Stun sproži Sand Disk; disk sam ne more Stunati)."),
                  ("Defensive Styles", "Izbira: Rage zmanjša izgubo lifea od hitov (do 50 %, nato jo izgubiš čez 4 s), Life Leech gre čez maximum life, ali Deflect hitov, če nedavno nisi Deflectal (da Frenzy Charge)."),
                  ("Traditions of Combat", "Izbira kulture: Karui (+200 life, Guard ob uporabi mana flaska), Vaal (Aggravate Bleeding, Leech tudi iz fire damagea) ali Maraketh (cold hiti prispevajo k Ignite, 15 % več Strengtha)."),
              ]},

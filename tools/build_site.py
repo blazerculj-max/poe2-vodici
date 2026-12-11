@@ -264,7 +264,7 @@ def page_index(gems, uniques, patch):
              "Buildi, leveling, crafting, uniqui, gemi in vse spremembe polnega izida, zbrano na enem mestu v slovenščini. "
              "Imena iz igre ostanejo v angleščini.", big=True, extra=extra)
     navs = [
-        ("buildi.html", gem_icon("Boneshatter"), "Buildi", f"{len(BUILDS)} build vodičev za 26 od 27 ascendancyjev (Master at Arms ima samo opis), z oceno in levelingom."),
+        ("buildi.html", gem_icon("Boneshatter"), "Buildi", f"{len(BUILDS)} build vodičev, po eden za vsak ascendancy, z oceno in levelingom."),
         ("razredi.html", CDN + "Currency/Sanctum/BalbalaCoin1.webp", "Classi", "10 classov in 27 ascendancyjev, vključno z novima Duelist in Shadow."),
         ("leveling.html", CDN + "QuestItems/Skillbooks/BileSoakedTome.webp", "Leveling", "Kampanja v 6 aktih: pravila, trajne nagrade, skilli po classih."),
         ("crafting.html", CDN + "Currency/CurrencyAddModToRare.webp", "Crafting", "Currency, essence, omeni, desecration, rune in novi league material."),
@@ -420,6 +420,11 @@ def gem_unlocks(b, asc_map):
                 rows.append((g["unlock"], name, f"{kind} tier {g['tier']}", i == 0 and si == 0))
             else:
                 rows.append((None, name, "nov v 1.0, level še ni znan", i == 0 and si == 0))
+    for name in re.findall(r"\{\{g:([^}|]+)", " ".join(x["text"] for x in b["leveling"])):  # skilli samo za leveling
+        g = Ctx.gems.get(name, {})
+        if name not in seen and name not in asc_map and g.get("unlock") and g["type"] != "support":
+            seen.add(name)
+            rows.append((g["unlock"], name, f"Uncut {'Spirit' if g['type'] == 'spirit' else 'Skill'} Gem tier {g['tier']} · za leveling", False))
     rows.sort(key=lambda x: (x[0] is None, x[0] or 0, not x[3]))
     return rows
 
@@ -886,7 +891,7 @@ def page_viri():
     m += ('<h2 id="postopek">Kako najdeš build po izidu</h2><p class="muted">Postopek, ki ga uporabljajo izkušeni igralci, '
           'ko se liga začne in vodičev še ni dovolj.</p><ol class="steps">'
           + "".join(f"<li><p>{inline(x)}</p></li>" for x in V.STEPS) + "</ol>")
-    m += ('<div class="callout tip"><b class="t">Naši buildi</b><p>Vseh 26 naših buildov s passive treejem po levelih je na strani '
+    m += ('<div class="callout tip"><b class="t">Naši buildi</b><p>Vseh 27 naših buildov s passive treejem po levelih je na strani '
           '<a href="buildi.html">Buildi</a>. Po izidu jih preverimo s podatki s poe.ninja.</p></div>')
     body = f'<div class="two-col"><article class="prose">{m}</article><aside>{toc_html(toc)}</aside></div>'
     write("viri.html", layout("viri.html", "Viri buildov", body, "Kje najti build vodiče za Path of Exile 2 1.0: Mobalytics, Maxroll, poe.ninja, Path of Building.",

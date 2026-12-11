@@ -8,7 +8,7 @@ Neuradna slovenska stran za **Path of Exile 2 · 1.0 · Conquerors of Wraeclast*
 
 | Stran | Kaj |
 |---|---|
-| Buildi | 26 build vodičev (vsi ascendancyji razen Master at Arms): hitri pregled (najboljši za mapping / bossing / oboje), skilli in supporti, načrt po levelih (kdaj dobiš kateri gem), interaktivno pasivno drevo s točkami po levelih, ascendancy, oprema in 1.0 spremembe |
+| Buildi | 27 build vodičev (po eden za vsak ascendancy): hitri pregled (najboljši za mapping / bossing / oboje), skilli in supporti, načrt po levelih (kdaj dobiš kateri gem), interaktivno pasivno drevo s točkami po levelih, ascendancy, oprema in 1.0 spremembe |
 | Razredi | 10 razredov, 27 ascendancyjev, vozlišča in 1.0 spremembe |
 | Leveling | pravila, trajne nagrade v kampanji, akti 1–6, začetni skilli |
 | Crafting | valute, esence, omeni, desecration, rune, novi ligaški material, metode po budgetu |

@@ -228,7 +228,7 @@ Vsak class ima na strani [Classi](razredi.html) priporočen začetni skill. Na k
 | Sorceress | {{g:Spark}}, {{g:Frostbolt}} | poceni in varno |
 | Witch | {{g:Skeletal Warrior}}, {{g:Contagion}}, {{g:Essence Drain}} | minioni ali DoT |
 | Druid | {{g:Volcano}}, {{g:Entangle}} | Druidovi spelli |
-| Duelist | {{g:Charged Slash}}, {{g:Slicing Winds}}, {{g:Cyclone}} | sword; Cyclone iz Uncut gema lvl 7 (~level 22) |
+| Duelist | {{g:Bloodied Blade}}, {{g:Charged Slash}}, {{g:Cyclone}} | sword; Cyclone iz Uncut gema lvl 7 (~level 22) |
 | Shadow | {{g:Viper Strike}}, {{g:Pestilent Volley}}, {{g:Fire Trap}} | poison od začetka, trapi od Uncut gema lvl 5 |
 """
 
@@ -484,6 +484,6 @@ PATCH_SUMMARY = r"""
 
 # ---------------------------------------------------------------- STANJE PODATKOV (začetna stran)
 STATUS = (
-    "**Stanje 11. 12. 2026 (pred startom lige ob 20:00):** načrti treeja in opisi ascendancyjev so na **uradnem 1.0 treeju**, dodani so Akta 5–6 in **Master at Arms**. "
+    "**Stanje 11. 12. 2026 (pred startom lige ob 20:00):** načrti treeja in opisi ascendancyjev so na **uradnem 1.0 treeju**, dodani so Akta 5–6 in build za **Master at Arms**. "
     "Tieri so iz tier list pred izidom ([Buildi → meta](buildi.html#meta)); po izidu jih preverimo s poe.ninja."
 )

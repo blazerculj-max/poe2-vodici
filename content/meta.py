@@ -3,7 +3,7 @@
 Igra izide 11. 12. ob 20:00, zato ladder podatkov (poe.ninja) še ni. Po izidu to zamenjamo s pravimi podatki.
 """
 
-DATE = "10. 12. 2026"
+DATE = "10.–11. 12. 2026"
 
 SOURCES = [
     ("Geeky Inc: tier list 1.0", "https://www.geekyinc.com/path-of-exile-2-tier-list-1-0-classes-ascendancies/",
@@ -12,12 +12,16 @@ SOURCES = [
      "izhodišče je Maxroll tier list iz 0.5.5"),
     ("Evergamer: starter za vsak class", "https://poe2.evergamer.com/best-1-0-starter-build-for-each-class-as-of-dec-9-2026",
      "povzetek ocen CrimsonCasts in Nova Gaming (10. 12.)"),
+    ("Mobalytics: Cyclone / Worldcutter Master at Arms", "https://mobalytics.gg/poe-2/builds/cyclone-duelist-build-leveling-starter",
+     "Ronarray, 11. 12., v izdelavi"),
+    ("Guides Factory: Master at Arms", "https://guides-factory.com/guides/poe2-master-at-arms-build",
+     "two-hand sword starter, 10. 12."),
 ]
 
 SAFEST = (
     "Viri se najbolj strinjajo pri teh starterjih: **Djinn Disciple of Varashta**, **Shield Wall Warbringer**, "
     "**Titan**, **Pathfinder** (Concoction) in **Deadeye** (creatorji raje Ice Shot kot Lightning Arrow). "
-    "Za **Duelista** in **Shadowa** vsi svetujejo, da ju igraš kot drugi char, ko bodo znane številke ascendancyjev."
+    "Za **Duelista** in **Shadowa** so 10. 12. vsi svetovali, da ju igraš kot drugi char, ker številke ascendancyjev še niso bile znane. Zdaj so, a v ligi ju še nihče ni preizkusil."
 )
 
 # slug -> (prejšnji tier ali None, kaj pravijo viri)
@@ -46,6 +50,7 @@ ROWS = {
     "spell-totem-oracle": (None, "Geeky: S (totemi buffani), a Grim Pillars je nerfan in Grim Pillars Oracle je izpadel s seznama starterjev."),
     "walking-calamity-shaman": (None, "Geeky: A. Evergamer: Start, B (Bear z Rampage)."),
     "cyclone-squire-knight": ("A", "Geeky: B* (začasno, ascendancy še ni znan). Evergamer: Start, Squire build je 'vsaj high B'."),
+    "worldcutter-master-at-arms": (None, "Mobalytics (Ronarray) in Ulfhednar ga igrata za league start, oba s Cyclonom. Guides Factory: bossing 4/5, za začetnike 2/5. Vsi vodiči so napisani pred startom."),
     "fire-trap-infiltrator": (None, "Geeky: B* (začasno). Evergamer: počakaj, predvidoma S (s Freezing Trapom)."),
     "poison-assassin": (None, "Geeky: B* (začasno). Evergamer: Viper Strike in poison daggerji so zelo močni, za nove igralce A."),
 }

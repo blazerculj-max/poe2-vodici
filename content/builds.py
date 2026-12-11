@@ -50,8 +50,8 @@ BUILDS = [
         "tree": "Proti **Shield** in **Block** nodom ob Warriorju, nato totemi (37 novih totem nodov v 1.0 je med Warriorjem in Druidom) in life.",
         "gear": "- **Shield (Tower Shield)** z visokim armourjem in Blockom; to je tvoj glavni 'weapon'.\n- One-hand mace s physical damage.\n- Life, resi, Strength povsod.",
         "leveling": [
-            {"lv": "1–12", "title": "Mace in shield", "text": "{{g:Rolling Slam}} za začetek, {{g:Shield Wall}} takoj, ko ga dobiš."},
-            {"lv": "12–35", "title": "Kombinacija zid + slam", "text": "Postavi zid, nato {{g:Earthquake}} ali warcry. Dodaj totem, ko imaš dovolj Endurance Charge."},
+            {"lv": "1–21", "title": "Mace in shield", "text": "{{g:Rolling Slam}} za začetek, {{g:Earthquake}} za večje packe."},
+            {"lv": "22–35", "title": "Kombinacija zid + slam", "text": "{{g:Shield Wall}} iz Uncut gema lvl 7 postane glavni skill: postavi zid, nato {{g:Earthquake}} ali warcry. Dodaj totem, ko imaš dovolj Endurance Charge."},
             {"lv": "35+", "title": "Warbringer", "text": "Answered Call za dodaten totem in Ancestral Spirits, nato Wooden Wall."},
         ],
         "defense": "Block (Renly's Training 35 % osnovnega Blocka), Turtle Charm (15 % damage od blockanih hitov), 30 % damage na totem.",
@@ -181,7 +181,7 @@ BUILDS = [
         "tree": "Spear in Projectile nodi, Companion nodi za zveri, Evasion + life.",
         "gear": "- Spear s physical damage in attack speedom.\n- Life, resi, Accuracy.\n- Idoli pomagajo z Idolatry (companioni).",
         "leveling": [
-            {"lv": "1–35", "title": "Twister", "text": "{{g:Twister}} od levela 1, {{g:Whirlwind Lance}} ko ga dobiš."},
+            {"lv": "1–41", "title": "Twister", "text": "{{g:Twister}} od levela 1, {{g:Whirlwind Lance}} iz Uncut gema lvl 11 (~level 41)."},
             {"lv": "Trial", "title": "Companioni", "text": "Wild Protector za medveda, nato Primal Bounty."},
         ],
         "defense": "Evasion, medved Intimidate, razdalja.",
@@ -330,7 +330,7 @@ BUILDS = [
         "tree": "Quarterstaff in Combo nodi, Evasion + ES.",
         "gear": "- Quarterstaff z visokim damage.\n- Gloves z dobrimi explicit modi (Way of the Stonefist jih buffa).",
         "leveling": [
-            {"lv": "1–35", "title": "Quarterstaff", "text": "{{g:Tempest Flurry}} in {{g:Ice Strike}}, nato {{g:Whirling Assault}}."},
+            {"lv": "1–41", "title": "Quarterstaff", "text": "{{g:Tempest Flurry}} in {{g:Ice Strike}} iz Uncut gema lvl 5 (~level 14), nato {{g:Whirling Assault}} iz Uncut gema lvl 11 (~level 41)."},
         ],
         "defense": "Evasion, ES, movement.",
         "pros": ["Odličen clear", "Preverjen arhetip"],
@@ -378,8 +378,8 @@ BUILDS = [
         "tree": "Lightning, Spell in Cast Speed nodi, ES ali life + ES.",
         "gear": "- **Wand** s Spell Damage, Lightning Damage in Storm Rune.\n- **Focus** z ES in Cast Speed.\n- ES ali life na armourju.",
         "leveling": [
-            {"lv": "1–10", "title": "Spark", "text": "{{g:Spark}} od levela 1, {{g:Frostbolt}} za Infusion."},
-            {"lv": "10–40", "title": "Kombo", "text": "{{g:Arc}} za packe, {{g:Flame Wall}} za fire skozi zid."},
+            {"lv": "1–14", "title": "Spark", "text": "{{g:Spark}} od levela 1, {{g:Frostbolt}} za Infusion iz Uncut gema lvl 5 (~level 14)."},
+            {"lv": "14–40", "title": "Kombo", "text": "{{g:Arc}} za packe, {{g:Flame Wall}} za fire skozi zid."},
         ],
         "defense": "Energy Shield, razdalja, Force of Will (damage gre na mano).",
         "pros": ["Poceni in hiter", "Odlična kampanja"],
@@ -571,7 +571,7 @@ BUILDS = [
         "tree": "Bear in Shapeshift nodi, Rage, life.",
         "gear": "- Talisman s damage.\n- Life, resi.",
         "leveling": [
-            {"lv": "1–35", "title": "Medved", "text": "{{g:Furious Slam}} in {{g:Rampage}}."},
+            {"lv": "1–41", "title": "Medved", "text": "{{g:Furious Slam}} od začetka, {{g:Rampage}} iz Uncut gema lvl 11 (~level 41)."},
         ],
         "defense": "Reactive Growth (10 % manj elemental damage), life.",
         "pros": ["Exposure buff v 1.0", "Dober elemental defence"],
@@ -586,7 +586,7 @@ BUILDS = [
         "summary": "Cyclone s two-hand swordom, ob tebi Squire, ki uporablja tvoje melee skille, in banner, ki buffa ekipo. Nov class, nov playstyle.",
         "why10": "Duelist je nov v 1.0. Cyclone na elemental groundu prevzame element in nanese ustrezen debuff; Squire dobi 20 % več damage za vsak različen skill, ki ga uporabi.",
         "skills": [
-            {"main": "Cyclone", "supports": ["Brutality I", "Close Combat I", "Rapid Attacks I"], "note": "Channelaj za vrtenje naprej. Odklene se z Uncut gemom lvl 7 (~level 22), torej v Aktu 2."},
+            {"main": "Cyclone", "supports": ["Brutality I", "Close Combat I", "Rapid Attacks I"], "note": "Channelaj za vrtenje naprej. Brutality izklopi elemental damage, zato tu igraš na Blood Groundu; za Shocked Ground ga zamenjaj z Burgeon I."},
             {"main": "Summon Squire", "supports": ["Perforate", "Engage"], "note": "Squire uporablja socketane melee skille."},
             {"main": "Vaal Standard", "supports": [], "note": "Banner: Blood Ground in buff."},
             {"main": "Liberator's Chariot", "supports": [], "note": "Chariot za Stun pri polni Glory."},
@@ -596,14 +596,52 @@ BUILDS = [
         "tree": "Sword nodi (140 novih Duelistovih nodov), life in armour/Evasion.",
         "gear": "- Two-hand sword s physical damage (v 1.0 več kot 20 novih baz).\n- Gear tudi za Squirea (njegov weapon in armour).",
         "leveling": [
-            {"lv": "1–10", "title": "Prvi swordi", "text": "{{g:Charged Slash}} ali {{g:Sand Scour}} iz prvega Uncut gema, {{g:Slicing Winds}} iz Uncut gema lvl 3, {{g:Engage}} po Parryju."},
-            {"lv": "10–40", "title": "Cyclone", "text": "{{g:Cyclone}} iz Uncut gema lvl 7 postane glavni skill; {{g:Earthrend}} za bosse, {{g:Rending Dash}} za movement."},
+            {"lv": "1–10", "title": "Prvi swordi", "text": "{{g:Charged Slash}} ali {{g:Sand Scour}} iz prvega Uncut gema, {{g:Earthrend}} iz Uncut gema lvl 3 za bosse, {{g:Engage}} po Parryju."},
+            {"lv": "10–40", "title": "Cyclone", "text": "{{g:Cyclone}} iz Uncut gema lvl 7 postane glavni skill; {{g:Rending Dash}} (lvl 5) za movement, {{g:Slicing Winds}} (lvl 7) porabi Frenzy Charge za dodaten damage."},
             {"lv": "Trial", "title": "Knight", "text": "Esteemed Mentor za Squirea, nato banner."},
         ],
         "defense": "Squire kot vaba, Righteous Bastion (Guard iz blockanih hitov), life.",
         "pros": ["Nov class", "Squire podvoji attacke"],
         "cons": ["Squire rabi svoj gear (dodaten strošek)", "Negotovo pred izidom"],
         "patch": ["Knight", "Cyclone", "Squire", "Standard", "Duelist"],
+    },
+    {
+        "slug": "worldcutter-master-at-arms", "name": "Cyclone Worldcutter Master at Arms", "cls": "Duelist", "asc": "Master at Arms",
+        "tier": "A", "tags": ["melee", "new10", "starter", "endgame"], "dmg": "Physical / Elemental",
+        "ratings": {"clear": 4, "boss": 5, "def": 3, "budget": 4, "easy": 2},
+        "summary": "Dva finisherja z istim two-hand swordom: Cyclone za packe, poln Worldcutter za bosse. Ob njih ti ognjena krogla na tleh ponavlja Strike.",
+        "why10": "Duelist in Master at Arms sta nova v 1.0. Cyclone in Worldcutter sta oba **Strike**, zato oba porabita Redblade-Forged iz {{g:Forge of the Molten One}}: vsak tak Strike sproži flare, Heat Mirage pa ga še ponovi. "
+                 "Večina 1.0 vodičev za ta ascendancy uporablja isto kombinacijo, a v ligi je ni igral še nihče, zato je tier začasen.",
+        "skills": [
+            {"main": "Cyclone", "supports": ["Rage I", "Burgeon I", "Close Combat I"], "note": "Mapping. Na Shocked Groundu dobi 50 % damagea kot extra lightning. Brutality ne daj gor, ker ta bonus izklopi."},
+            {"main": "Worldcutter", "supports": ["Burgeon I", "Heavy Swing", "Execute I"], "note": "Boss finisher: channelaj do 3 Stagev, vsak dodaten Stage da 150 % more damage. Rabi two-hand sword."},
+            {"main": "Blade Conduit", "supports": ["Magnified Area I"], "note": "Lightning nova in Shocked Ground (4 s) za Cyclone."},
+            {"main": "Intimidate", "supports": ["Tireless"], "note": "Warcry pred velikim hitom: Empowered attacki sprožijo shockwave."},
+            {"main": "Blood Rage", "supports": ["Charge Profusion I"], "note": "Porabi ves Rage in da Frenzy Charge. Več ko je Ragea, več jih dobiš."},
+            {"main": "Echoing Strikes", "supports": [], "note": "Porabi vse Frenzy Charge; naslednji Strike ponovijo afterimagei (1 + 1 na charge)."},
+            {"main": "Sand Scour", "supports": ["Stun I"], "note": "Heavy Stun na Primed tarčah in vstop v Sand Stance."},
+            {"main": "Herald of Ash", "supports": [], "note": "Overkill zažge mobe okoli tarče."},
+        ],
+        "asc_order": ["Manifold Master", "Lessons in War", ("Heat Mirage", "Molten Offering"), "Formative Years"],
+        "tree": "Two-hand, sword in melee nodi, physical damage, attack speed, Rage in warcry nodi; za defence life in armour.",
+        "gear": "- **Main weapon:** two-hand sword z najvišjim physical DPS; to je največji upgrade na vsaki stopnji.\n"
+                "- **Weapon za Forge:** poljuben melee Martial weapon s čim več fire damagea v drugem weapon setu. Molten Offering ti da 30 % njegovega fire damagea. {{g:Forge of the Molten One}} v skill panelu dodeli samo temu setu, sicer vržeš glavni sword in z njim ne moreš napadati.\n"
+                "- **Boots:** {{u:Wake of Destruction}} (od levela 16) med hojo pušča Shocked Ground, ki ga Cyclone pobere brez {{g:Blade Conduit}}.\n"
+                "- **Gloves in amulet:** +level of melee skills, nato physical damage in attack speed.\n"
+                "- **Kasneje:** {{u:Berek's Grip}} ali {{u:The Taming}}, ker Cyclone šteje kot Wind skill.\n"
+                "- **Mana:** {{g:Cyclone}} jo porablja ves čas, zato vzemi mana regen na ringih in amuletu ter dober mana flask.\n"
+                "- Life in resi na vsem ostalem.",
+        "leveling": [
+            {"lv": "1–21", "title": "Ready Stance", "text": "Drži {{g:Bloodied Blade}} za Ready Stance, nato {{g:Charged Slash}}: izstreli 5 projectilov, ki se chainajo med mobi. Oba dobiš iz prvih Uncut gemov. {{g:Sand Scour}} uporabi, ko je tarča Primed for Stun, {{g:Intimidate}} dodaj iz Uncut gema lvl 3."},
+            {"lv": "22–40", "title": "Cyclone", "text": "{{g:Cyclone}} in {{g:Blood Rage}} iz Uncut gema lvl 7. Od levela 31 (Uncut gem lvl 9) dodaj {{g:Blade Conduit}} in {{g:Echoing Strikes}}. Do Worldcutterja bosse ubijaj s {{g:Sand Scour}} in {{g:Blade Plunge}}."},
+            {"lv": "41+", "title": "Worldcutter", "text": "{{g:Worldcutter}} iz Uncut gema lvl 11 prevzame bosse. Zdaj imaš cel combo."},
+            {"lv": "Trial", "title": "Master at Arms", "text": "**Manifold Master** da tretji weapon set in eno brezplačno Weapon Mastery na set: Determination za glavni sword, nato Conviction in Ruin. "
+                                                                     "Pri **Lessons in War** izberi {{g:Forge of the Molten One}}, pri **Formative Years** pa {{g:Blood of the Arena}} (Leech)."},
+        ],
+        "defense": "Leech iz Blood of the Arena, life in armour. Med channelom stojiš skoraj pri miru, zato Worldcutter držiš samo med Heavy Stunom ali takoj po bossovem slamu. Sand Scour te umakne nazaj in prekine channel.",
+        "pros": ["Cyclone za packe je en gumb", "Ogromen hit na bossih", "Dela s katerimkoli two-hand swordom"],
+        "cons": ["Boss combo ima 5–6 gumbov", "Worldcutter te zaklene na mesto", "Ni še preizkušen v ligi"],
+        "patch": ["Duelist", "Master at Arms", "Cyclone", "Worldcutter"],
     },
     # ------------------------------------------------------------------ SHADOW
     {
@@ -623,7 +661,7 @@ BUILDS = [
         "tree": "Trap in Fire nodi (166 novih Shadowovih nodov), Evasion + ES.",
         "gear": "- Trap baza (v 1.0 več kot 20 novih) z Trap modi.\n- Cooldown Recovery, Fire Damage.",
         "leveling": [
-            {"lv": "1–30", "title": "Trapi", "text": "{{g:Freezing Trap}} ali {{g:Viper Strike}} na začetku, {{g:Fire Trap}} iz Uncut gema lvl 5, {{g:Detonate}} iz Uncut gema lvl 9."},
+            {"lv": "1–31", "title": "Trapi", "text": "{{g:Freezing Trap}} ali {{g:Viper Strike}} na začetku, {{g:Fire Trap}} iz Uncut gema lvl 5, {{g:Detonate}} iz Uncut gema lvl 9."},
             {"lv": "Trial", "title": "Infiltrator", "text": "Expert Planning takoj; nato Leave No Trace."},
         ],
         "defense": "Razdalja, Scapegoat (senca tanka 20 % damage), Evasion.",

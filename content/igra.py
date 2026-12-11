@@ -241,6 +241,18 @@ PLAY = {
             "Postavljen banner z {{g:Vaal Standard}} ustvarja Blood Ground in buffa allye.",
         ],
     },
+    "worldcutter-master-at-arms": {
+        "dmg": "{{g:Cyclone}} (channel Strike) za packe in {{g:Worldcutter}} (channel Strike, 3 Stagi) za bosse. Oba skalirata s physical damageem istega two-hand sworda, "
+               "melee damageem in Burgeonom, ki nagradi daljši channel. Elemental damage je dodatek: lightning s Shocked Grounda in fire iz krogle.",
+        "combo": [
+            "Mapping: {{g:Blade Conduit}} pusti Shocked Ground → {{g:Cyclone}} skozenj in naprej skozi pack. Po želji prej {{g:Intimidate}}.",
+            "Boss, priprava: {{g:Forge of the Molten One}} vrže drugi weapon pod bossa. Stoj do 3 m od krogle; Redblade-Forged dobiš vsake 0,6 s.",
+            "Boss, nabiranje: {{g:Cyclone}} za Rage → {{g:Blood Rage}} ga spremeni v Frenzy Charge → {{g:Echoing Strikes}} jih porabi.",
+            "Boss, finisher: {{g:Intimidate}} → drži {{g:Worldcutter}} do 3. Staga in spusti. Afterimagei in mirage hit ponovijo.",
+            "Ko je boss Primed for Stun, ga prej Heavy Stunaj s {{g:Sand Scour}}: dobiš varno okno za channel in Sand Stance.",
+            "Len način: samo Cyclone za packe in Worldcutter za rare in bosse. Ostalo dodajaj po en gumb naenkrat.",
+        ],
+    },
     "fire-trap-infiltrator": {
         "dmg": "{{g:Fire Trap}} (trap, fire) in **Detonate** vseh trapov naenkrat. Fire Trap zelo dobro Ignita. "
                "Skaliraš s trap damageem, fire damageem in številom trapov.",

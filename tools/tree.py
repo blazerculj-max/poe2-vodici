@@ -5,6 +5,7 @@ Vir: https://github.com/grindinggear/poe2-skilltree-export (data.json)
   python3 tree.py --force   – na novo prenese data.json (npr. ko GGG objavi 1.0)
 """
 import json
+import random
 import re
 import subprocess
 import sys
@@ -160,19 +161,39 @@ def score_fn(cfg):
     return score
 
 
-def plan(d, keep, adj, start, cfg, budget=BUDGET):
-    N = d["nodes"]
+def plan(d, keep, adj, start, cfg, budget=BUDGET, tries=8):
+    """Najboljši načrt od več poskusov. Enakovredne poti razreši stalno seme, zato je rezultat vsakič isti."""
     score = score_fn(cfg)
-    sc = {k: score(N[k]) for k in keep}
+    sc = {k: score(d["nodes"][k]) for k in sorted(keep, key=int)}
+
+    def value(order):  # šteje tudi, kako dober je načrt sredi levelinga
+        return sum(sum(sc[k] for k in order[:n]) / n for n in (30, 60, 90, budget))
+
+    best = None
+    for seed in range(tries):
+        rnd = random.Random(seed)
+        nb = {}
+        for k in sc:
+            nb[k] = sorted(adj[k], key=int)
+            rnd.shuffle(nb[k])
+        order = plan_once(d, keep, nb, start, sc, budget)
+        if best is None or value(order) > best[0]:
+            best = (value(order), order)
+    return best[1]
+
+
+def plan_once(d, keep, adj, start, sc, budget):
+    N = d["nodes"]
     other_starts = {k for k in keep if node_type(N[k]) == 4 and k != start}
     alloc = [start]
     allocated = {start}
     order = []
     while len(order) < budget:
         # BFS iz vseh dodeljenih vozlišč
-        par = {k: None for k in allocated}
-        dist = {k: 0 for k in allocated}
-        q = deque(allocated)
+        roots = [start] + order
+        par = {k: None for k in roots}
+        dist = {k: 0 for k in roots}
+        q = deque(roots)
         while q:
             u = q.popleft()
             if dist[u] >= 14:
