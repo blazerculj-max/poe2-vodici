@@ -42,7 +42,7 @@ ROWS = {
     "hound-magus-infernalist": ("S", "Geeky: A, rework (Demon Magus casta socketane spelle). Nova Gaming: zmagovalec patcha."),
     "essence-drain-lich": (None, "Geeky: A. Evergamer: Start, Essence Drain je močnejši na gem levelu 20 in 30."),
     "exsanguinate-blood-mage": (None, "Geeky: B, rework brez številk."),
-    "skeleton-abyssal-lich": (None, "Abyssal Lich je rebalansiran; viri ga ne ocenjujejo posebej."),
+    "comet-abyssal-lich": (None, "Abyssal Lich je rebalansiran; viri ga ne ocenjujejo posebej. Build je naš koncept iz uradnih opisov."),
     "spell-totem-oracle": (None, "Geeky: S (totemi buffani), a Grim Pillars je nerfan in Grim Pillars Oracle je izpadel s seznama starterjev."),
     "walking-calamity-shaman": (None, "Geeky: A. Evergamer: Start, B (Bear z Rampage)."),
     "cyclone-squire-knight": ("A", "Geeky: B* (začasno, ascendancy še ni znan). Evergamer: Start, Squire build je 'vsaj high B'."),

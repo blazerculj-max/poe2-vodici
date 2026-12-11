@@ -13,7 +13,7 @@ from collections import deque
 from common import CONTENT, DATA, DOCS, fetch, save
 
 sys.path.insert(0, str(CONTENT))
-from tree_plans import DEF, TREE  # noqa: E402
+from tree_plans import DEF, GATES, TREE  # noqa: E402
 
 TDIR = DATA / "tree"
 RAW = TDIR / "data.json"
@@ -128,6 +128,20 @@ def score_fn(cfg):
         weights[k] = max(weights.get(k, 0), v)
     pats = [(re.compile(k, re.I), w) for k, w in weights.items()]
     keystones = set(cfg.get("keystones", []))
+    # vrstice o stvareh, ki jih build ne uporablja (minioni, totemi, drug weapon ...), ne štejejo
+    closed = [re.compile(rx, re.I) for name, rx in GATES.items() if name not in cfg.get("uses", [])]
+
+    def line_score(line):
+        if any(g.search(line) for g in closed):
+            return 0
+        v = sum(w for p, w in pats if p.search(line))
+        if re.search(r"placement range|light radius|stun recovery|reflected back", line, re.I):
+            return 0
+        if re.search(r"low life|while surrounded|while ignited|curse on you|each different", line, re.I):
+            v *= 0.35
+        if re.search(r"\b(reduced|less) (maximum|attack speed|cast speed|(spell |attack |melee |projectile )?damage|(spell )?area)|^lose |^-\d|\btake \d+% (more|increased)", line, re.I):
+            v = -v
+        return v
 
     def score(n):
         t = node_type(n)
@@ -135,8 +149,7 @@ def score_fn(cfg):
             return 0
         if t == 2:
             return 40 if n.get("name") in keystones else -999
-        text = " ".join(clean(s) for s in n.get("stats", []))
-        s = sum(w for p, w in pats if p.search(text))
+        s = sum(line_score(x) for st in n.get("stats", []) for x in clean(st).split("\n"))
         if t == 1:
             s *= 2.6
         elif t == 3:
@@ -199,11 +212,66 @@ def plan(d, keep, adj, start, cfg, budget=BUDGET):
     return order[:budget]
 
 
+def plain(s):
+    s = re.sub(r"<[^>]+>\{([^}]*)\}", r"\1", clean(str(s)))
+    return re.sub(r"\s*\n\s*", " ", s).strip()
+
+
+def granted(raw):
+    """Skill, ki ga da ascendancy node -> zapis v obliki gema."""
+    pages = [pg for t in raw.get("gemTabs", []) for pg in t.get("pages", [])]
+    tags = plain(raw["properties"][0]["name"]) if raw.get("properties") else ""
+    return {"name": plain(raw["typeLine"]), "desc": plain(raw.get("secDescrText", "")), "icon": raw.get("gemSkill", ""),
+            "tags": [t.strip() for t in tags.split(",") if t.strip()],
+            "stats": [plain(x) for pg in pages[:2] for x in pg.get("stats", [])][:8]}
+
+
+def ascendancies(d):
+    """Uradni opisi ascendancy nodov, povezave med njimi (za preverjanje pointov) in skilli, ki jih dajo."""
+    N, over = d["nodes"], d.get("skillOverrides", {})
+    adj = {}
+    for k, n in N.items():
+        for o in n.get("out", []) + n.get("in", []):
+            adj.setdefault(k, set()).add(str(o))
+            adj.setdefault(str(o), set()).add(k)
+    nodes, skills, graph = [], {}, {}
+    for c in d["classes"]:
+        for a in c.get("ascendancies", []):
+            if not a.get("name"):
+                continue
+            pairs = a.get("overridePairs") if isinstance(a.get("overridePairs"), dict) else {}
+            base = re.sub(r"b$", "", a["id"])
+            own = {k: {**n, **{f: v for f, v in over.get(str(pairs.get(k)), {}).items() if f in ("name", "stats", "grantedSkill", "variantEffects")}}
+                   for k, n in N.items() if n.get("ascendancyId") == base}
+            start = next(k for k, n in own.items() if n.get("isAscendancyStart"))
+            graph[a["name"]] = {"start": start, "free": [k for k, n in own.items() if n.get("isFree")],
+                                "names": {n["name"]: k for k, n in own.items() if n.get("isNotable")},
+                                "adj": {k: sorted(v for v in adj.get(k, ()) if v in own) for k in own}}
+            for k, n in own.items():
+                if not (n.get("isNotable") or n.get("isMultipleChoiceOption")):
+                    continue
+                lines = [plain(x) for x in n.get("stats", [])]
+                for v in n.get("variantEffects") or []:
+                    lines.append("Choice: " + " · ".join(plain(x) for x in v.get("stats", [])))
+                    if v.get("grantedSkill"):
+                        g = granted(v["grantedSkill"])
+                        skills[g["name"]] = {**g, "asc": a["name"], "node": n["name"]}
+                if n.get("grantedSkill"):
+                    g = granted(n["grantedSkill"])
+                    skills[g["name"]] = {**g, "asc": a["name"], "node": n["name"]}
+                nodes.append({"name": n["name"], "asc": a["name"], "char": c["name"], "lines": [x for x in lines if x]})
+    save(DATA / "site" / "asc_graph.json", graph)
+    save(DATA / "site" / "asc_nodes.json", nodes)
+    save(DATA / "site" / "asc_skills.json", skills)
+    return nodes, skills
+
+
 def main():
     force = "--force" in sys.argv
     d, ver = load_tree(force)
     keep, adj = build_graph(d)
     view = export_viewer(d, keep, adj, ver)
+    anodes, askills = ascendancies(d)
     starts = class_starts(d)
     plans = {}
     for slug, cfg in TREE.items():
@@ -218,7 +286,7 @@ def main():
         plans[slug] = {"start": int(start), "order": [int(k) for k in order], "notables": nots}
     save(DATA / "site" / "tree_plans.json", plans)
     print(f"drevo {ver}: {len(view['n'])} vozlišč, {len(view['e'])} povezav, "
-          f"tree.json {round((DOCS / 'assets' / 'tree.json').stat().st_size / 1024)} KB, načrtov: {len(plans)}")
+          f"tree.json {round((DOCS / 'assets' / 'tree.json').stat().st_size / 1024)} KB, načrtov: {len(plans)}, ascendancy nodov: {len(anodes)}, ascendancy skillov: {len(askills)}")
 
 
 if __name__ == "__main__":

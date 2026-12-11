@@ -1,0 +1,1848 @@
+{
+ "Summon Infernal Hound": {
+  "name": "Summon Infernal Hound",
+  "desc": "Summon a Reviving Infernal Hound which Ignites enemies near it. Can be Commanded to explode on a target.",
+  "icon": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJEQXJ0L1NraWxsSWNvbnMvV2l0Y2hTdW1tb25JbmZlcm5hbEZhbWlsaWFyIiwicmVhbG0iOiJwb2UyIn1d/6916023a7e/WitchSummonInfernalFamiliar.png",
+  "tags": [
+   "Minion",
+   "Persistent",
+   "Command",
+   "Fire"
+  ],
+  "stats": [
+   "Minions Ignite Enemies within a radius of 2.5 metres as though dealt Base Fire Damage equal to 20% of Minion's Maximum Life",
+   "Deals 40 to 61 Fire Damage",
+   "Explosion radius is 1.9 metres"
+  ],
+  "asc": "Infernalist",
+  "node": "Loyal Hellhound"
+ },
+ "Demon Form": {
+  "name": "Demon Form",
+  "desc": "Shapeshift into a demon, vastly boosting the power of your Spells. You gain Demonflame every second you remain in demon form, causing your Life to be lost at an ever-increasing rate. Maximum 10 Demonflame. Revert to human form if you reach 1 Life, use a Skill that isn't a Spell, or reactivate this Skill.",
+  "icon": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJEQXJ0L1NraWxsSWNvbnMvV2l0Y2hUcmFuc2Zvcm1EZW1vbiIsInJlYWxtIjoicG9lMiJ9XQ/d0c0e07c77/WitchTransformDemon.png",
+  "tags": [
+   "Shapeshift",
+   "Buff"
+  ],
+  "stats": [
+   "12% increased Cast Speed while in Demon Form",
+   "0.8 Life Loss per second per Demonflame",
+   "Deal 3% more Spell damage per Demonflame"
+  ],
+  "asc": "Infernalist",
+  "node": "Demonic Possession"
+ },
+ "Demon Magus": {
+  "name": "Demon Magus",
+  "desc": "Summon a Reviving Demon Magus which casts socketed Spells.",
+  "icon": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJEQXJ0L1NraWxsSWNvbnMvU3BlbGxjYXN0aW5nTWluaW9uU3VwcG9ydCIsInJlYWxtIjoicG9lMiJ9XQ/4ed14aa78a/SpellcastingMinionSupport.png",
+  "tags": [
+   "Minion",
+   "Companion",
+   "Persistent",
+   "Meta"
+  ],
+  "stats": [
+   "Cost of Spells cast by Minion are paid by you",
+   "Spells cast by Minion cost 50% less",
+   "Minion deals 15% more Damage per different socketed Skill"
+  ],
+  "asc": "Infernalist",
+  "node": "Vassal of K'Tash"
+ },
+ "Covenant of Beidat": {
+  "name": "Covenant of Beidat",
+  "desc": "Forms a Covenant of Beidat, draining your Mana while active and sacrificing all your Undead Minions on Cast to grant you Tribute of Beidat. You and Allies deal more Spell Damage and recover Mana on Kill while within the Covenant.",
+  "icon": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJEQXJ0L1NraWxsSWNvbnMvQ29udmVuYW50b2ZCZWlkYXQiLCJyZWFsbSI6InBvZTIifV0/183c88468e/ConvenantofBeidat.png",
+  "tags": [
+   "Spell",
+   "AoE",
+   "Physical",
+   "Duration"
+  ],
+  "stats": [
+   "Sacrifices your Undead Minions when Cast to grant Tribute of Beidat for 20.2 seconds",
+   "Covenant Buff grants 10% more Spell Damage",
+   "Covenant Buff grants Recover 1% of maximum Mana on Kill",
+   "Covenant radius is 4 metres",
+   "Covenant duration is 10 seconds",
+   "Limit 1 Covenant"
+  ],
+  "asc": "Infernalist",
+  "node": "Infernal Covenant"
+ },
+ "Covenant of Ghorr": {
+  "name": "Covenant of Ghorr",
+  "desc": "Forms a Covenant of Ghorr that drains your Life while active to create a Swarm of Withering Bloatflies every few seconds. You and Allies deal more Damage over Time and recover Life on Kill while within the Covenant.",
+  "icon": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJEQXJ0L1NraWxsSWNvbnMvQ29udmVuYW50b2ZHaG9yciIsInJlYWxtIjoicG9lMiJ9XQ/d652c94da7/ConvenantofGhorr.png",
+  "tags": [
+   "Spell",
+   "Minion",
+   "AoE",
+   "Duration"
+  ],
+  "stats": [
+   "Spawns a Swarm every 2 seconds",
+   "Modifiers to Cooldown Recovery Rate also apply to Swarm spawn frequency",
+   "Swarm duration is 6 seconds",
+   "Covenant Buff grants 10% more Damage over Time",
+   "Covenant Buff grants Recover 1% of maximum Life on Kill",
+   "Covenant radius is 4 metres",
+   "Covenant duration is 10 seconds",
+   "Limit 1 Covenant"
+  ],
+  "asc": "Infernalist",
+  "node": "Infernal Covenant"
+ },
+ "Covenant of K'Tash": {
+  "name": "Covenant of K'Tash",
+  "desc": "Forms a Covenant of K'Tash that drains your Energy Shield and interrupts Energy Shield Recharge while it is active. You and Allies have more Minion Damage and recover Energy Shield on Kill while within the Covenant. All Allied Minions within the Covenant gain a Soul when any Ally within the Covenant Kills.",
+  "icon": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJEQXJ0L1NraWxsSWNvbnMvQ29udmVuYW50b2ZLdGFzaCIsInJlYWxtIjoicG9lMiJ9XQ/5643145a25/ConvenantofKtash.png",
+  "tags": [
+   "Spell",
+   "AoE",
+   "Duration"
+  ],
+  "stats": [
+   "Covenant Buff grants a Soul to all Minions within the Covenant on Kill",
+   "Covenant Buff grants 10% more Minion Damage",
+   "Covenant Buff grants Recover 1% of maximum Energy Shield on Kill",
+   "Covenant radius is 4 metres",
+   "Covenant duration is 10 seconds",
+   "Limit 1 Covenant"
+  ],
+  "asc": "Infernalist",
+  "node": "Infernal Covenant"
+ },
+ "Pyromantic Pact": {
+  "name": "Pyromantic Pact",
+  "desc": "Causes your Non-Channelling Spells to cost additional mana based on your maximum Mana and deal extra Fire damage based on your current Mana, both doubled while you have High Mana.",
+  "icon": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJEQXJ0L1NraWxsSWNvbnMvUHlyb21hbnRpY1BhY3RTa2lsbCIsInJlYWxtIjoicG9lMiJ9XQ/0ebec7e957/PyromanticPactSkill.png",
+  "tags": [
+   "Buff",
+   "Persistent",
+   "Fire"
+  ],
+  "stats": [
+   "Non-Channelling Spells Gain 4% of Damage as extra Fire damage for each 100 current Mana you have",
+   "Non-Channelling Spells cost an additional 8% of your maximum Mana",
+   "Effects are Doubled while you have High Mana"
+  ],
+  "asc": "Infernalist",
+  "node": "Pyromantic Pact"
+ },
+ "Blood Reservoir": {
+  "name": "Blood Reservoir",
+  "desc": "While active, stores blood equal to a percentage of the life you recover from Leech. Using this Skill violently expels the stored blood, damaging enemies around you for a short duration.",
+  "icon": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJEQXJ0L1NraWxsSWNvbnMvQmxvb2RNYWdlTGVlY2hCZWFyZXIiLCJyZWFsbSI6InBvZTIifV0/6571009add/BloodMageLeechBearer.png",
+  "tags": [
+   "Buff",
+   "Persistent",
+   "AoE",
+   "Physical",
+   "Duration"
+  ],
+  "stats": [
+   "Stores 200% of Life granted by Life Remnants as blood",
+   "Stores 100% of Life recovered from Leech as blood",
+   "Maximum 58 blood stored Blood Expulsion deals unscalable Physical damage per second equal to the stored blood",
+   "Blood Expulsion radius is 3 metres",
+   "Blood Expulsion duration is 4 seconds",
+   "Stored blood grants up to 100% more Duration"
+  ],
+  "asc": "Blood Mage",
+  "node": "Sanguine Tides"
+ },
+ "Life Remnants": {
+  "name": "Life Remnants",
+  "desc": "Drink the blood of your enemies to restore your Life. While active, enemies you kill have a chance to spawn a Life Remnant, and Hitting a target spawns a Life Remnant every few seconds. Picking up a Life Remnant grants you Life which can Overflow maximum Life.",
+  "icon": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJEQXJ0L1NraWxsSWNvbnMvQmxvb2RDaGFubmVsIiwicmVhbG0iOiJwb2UyIn1d/e1168cc6f7/BloodChannel.png",
+  "tags": [
+   "Buff",
+   "Persistent",
+   "Remnant"
+  ],
+  "stats": [
+   "Remnants last for 8 seconds",
+   "25% chance to spawn a Remnant on killing an enemy",
+   "Spawn a Remnant on Hitting a target, no more than once every 3 seconds",
+   "Each Remnant grants 11 Life"
+  ],
+  "asc": "Blood Mage",
+  "node": "Sanguimancy"
+ },
+ "Exsanguinate": {
+  "name": "Exsanguinate",
+  "desc": "Expel your own blood as Chaining blood tendrils in a cone in front of you. Enemies Hit by the tendrils take Physical damage and are inflicted with Corrupted Blood.",
+  "icon": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJEQXJ0L1NraWxsSWNvbnMvQmxvb2RUZW5kcmlsc1NraWxsIiwicmVhbG0iOiJwb2UyIn1d/3ab672d1ec/BloodTendrilsSkill.png",
+  "tags": [
+   "Spell",
+   "Physical",
+   "Chaining",
+   "Repeatable"
+  ],
+  "stats": [
+   "Deals 7 to 10 Physical Damage",
+   "20% more Damage with Hits for each time this Skill has Chained",
+   "Inflicts Corrupted Blood on Hit equal to 200% of Damage Dealt",
+   "Fires tendrils at up to 3 Targets",
+   "Chains 2 times"
+  ],
+  "asc": "Blood Mage",
+  "node": "Blood Barbs"
+ },
+ "Dominate": {
+  "name": "Dominate",
+  "desc": "Curse all targets in an area after a short delay, summoning any slain monsters under your control for a short duration.",
+  "icon": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJEQXJ0L1NraWxsSWNvbnMvQmxvb2RtYWdlRG9taW5hdGlvbiIsInJlYWxtIjoicG9lMiJ9XQ/3ab5dbf519/BloodmageDomination.png",
+  "tags": [
+   "Spell",
+   "Minion",
+   "Trigger",
+   "AoE",
+   "Duration",
+   "Curse",
+   "Repeatable"
+  ],
+  "stats": [
+   "Curse applies after 1.5 seconds delay",
+   "Curse does not apply to enemies above level 20",
+   "Curse radius is 1.5 metres",
+   "Dominated Minion duration is 15 seconds",
+   "Curse duration is 8 seconds",
+   "Limit 12 Dominated Minions"
+  ],
+  "asc": "Blood Mage",
+  "node": "Dominion of Blood"
+ },
+ "Abyssal Apparition": {
+  "name": "Abyssal Apparition",
+  "desc": "Consume a Power Charge when you cast a damaging Spell to trigger an Abyssal Apparition who will also cast that same Spell for you. Does not work with Channelling Spells, Spells with a Cooldown, Triggered Spells, Spells granted by items, or Spells which already consume a Power Charge. This Skill is not directly Supportable.",
+  "icon": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJEQXJ0L1NraWxsSWNvbnMvQWJ5c3NhbExpY2hBcHBhcml0aW9uU2tpbGwiLCJyZWFsbSI6InBvZTIifV0/74f8ee5906/AbyssalLichApparitionSkill.png",
+  "tags": [
+   "Spell",
+   "Trigger"
+  ],
+  "stats": [
+   "Spells cast by Apparition deal 60% less Damage"
+  ],
+  "asc": "Abyssal Lich",
+  "node": "Steward of Kulemak"
+ },
+ "Called Shots": {
+  "name": "Called Shots",
+  "desc": "Applies a socketed Mark Skill to a nearby unmarked Enemy every few seconds. Consuming socketed Marks will cause them to be reapplied to an unmarked Enemy. This reapplication can happen at most once every few seconds.",
+  "icon": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJEQXJ0L1NraWxsSWNvbnMvRGVhZGV5ZU1hcmtNZXRhZ2VtU2tpbGwiLCJyZWFsbSI6InBvZTIifV0/f9ccf2d67e/DeadeyeMarkMetagemSkill.png",
+  "tags": [
+   "Buff",
+   "Persistent",
+   "AoE",
+   "Meta"
+  ],
+  "stats": [
+   "Applies a socketed Mark to 1 Enemy every five seconds",
+   "Applies socketed Marks to Enemies within 10 metres",
+   "When your Marks are Consumed, they have 100% chance to Mark another Enemy within 3 metres"
+  ],
+  "asc": "Deadeye",
+  "node": "Called Shots"
+ },
+ "Mirage Deadeye": {
+  "name": "Mirage Deadeye",
+  "desc": "While active, firing a Projectile Attack will Trigger a Mirage that uses Socketed Projectile Attacks for a short duration, then vanishes.",
+  "icon": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJEQXJ0L1NraWxsSWNvbnMvUmFuZ2VyRGVhZGV5ZU1pcmFnZVNraWxsIiwicmVhbG0iOiJwb2UyIn1d/99b0aee7ab/RangerDeadeyeMirageSkill.png",
+  "tags": [
+   "Buff",
+   "Persistent",
+   "Trigger",
+   "Duration",
+   "Meta"
+  ],
+  "stats": [
+   "Socketed Skills cannot consume Charges",
+   "Mirage duration is 4.05 seconds"
+  ],
+  "asc": "Deadeye",
+  "node": "Mirage Deadeye"
+ },
+ "Explosive Concoction": {
+  "name": "Explosive Concoction",
+  "desc": "Consume charges from your Mana Flask to throw a flask that explodes, dealing Fire Attack damage in an area. Additional smaller flasks are thrown at nearby Ignited Enemies. This damage is not based on your unarmed damage, so this is not considered an Unarmed Attack.",
+  "icon": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJEQXJ0L1NraWxsSWNvbnMvUmFuZ2VyQnJld0NvbmNvY3Rpb25GaXJlU2tpbGwiLCJyZWFsbSI6InBvZTIifV0/f1fc1c34e4/RangerBrewConcoctionFireSkill.png",
+  "tags": [
+   "Attack",
+   "Projectile",
+   "AoE",
+   "Fire"
+  ],
+  "stats": [
+   "17 to 25 base Fire Damage",
+   "Inflicts 100% more Flammability Magnitude",
+   "Consumes 5 Charges from your Mana Flask",
+   "Explosion radius is 2 metres",
+   "17 to 25 base Fire Damage",
+   "Explosion radius is 1.4 metres",
+   "Throw additional Projectiles at up to 4 Ignited Enemies",
+   "Cannot Ignite"
+  ],
+  "asc": "Pathfinder",
+  "node": "Brew Concoction"
+ },
+ "Shattering Concoction": {
+  "name": "Shattering Concoction",
+  "desc": "Consume charges from your Mana Flask to throw a flask that explodes, dealing Cold Attack damage in an area and inflicting Exposure. This damage is not based on your unarmed damage, so this is not considered an Unarmed Attack.",
+  "icon": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJEQXJ0L1NraWxsSWNvbnMvUmFuZ2VyQnJld0NvbmNvY3Rpb25Db2xkU2tpbGwiLCJyZWFsbSI6InBvZTIifV0/b3d14383b1/RangerBrewConcoctionColdSkill.png",
+  "tags": [
+   "Attack",
+   "Projectile",
+   "AoE",
+   "Cold"
+  ],
+  "stats": [
+   "12 to 18 base Cold Damage",
+   "20% increased Freeze Duration on enemies",
+   "Consumes 5 Charges from your Mana Flask",
+   "Freeze enemies that are Primed for Freeze",
+   "Inflicts Exposure on Hit",
+   "Explosion radius is 1.8 metres"
+  ],
+  "asc": "Pathfinder",
+  "node": "Brew Concoction"
+ },
+ "Fulminating Concoction": {
+  "name": "Fulminating Concoction",
+  "desc": "Consume charges from your Mana Flask to throw a flask that explodes, dealing Lightning Attack damage in an area with high chance to Shock. This damage is not based on your unarmed damage, so this is not considered an Unarmed Attack.",
+  "icon": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJEQXJ0L1NraWxsSWNvbnMvUmFuZ2VyQnJld0NvbmNvY3Rpb25MaWdodG5pbmdTa2lsbCIsInJlYWxtIjoicG9lMiJ9XQ/b585eb322f/RangerBrewConcoctionLightningSkill.png",
+  "tags": [
+   "Attack",
+   "Projectile",
+   "AoE",
+   "Lightning"
+  ],
+  "stats": [
+   "8 to 24 base Lightning Damage",
+   "200% more chance to Shock",
+   "50% more Magnitude of Shock inflicted",
+   "Consumes 5 Charges from your Mana Flask",
+   "Explosion radius is 1.8 metres"
+  ],
+  "asc": "Pathfinder",
+  "node": "Brew Concoction"
+ },
+ "Acidic Concoction": {
+  "name": "Acidic Concoction",
+  "desc": "Consume charges from your Mana Flask to throw a flask that explodes, dealing Physical Attack damage in an area and creating a cloud of flammable Poisonous gas if hitting a target that is Poisoned. The cloud will explode if hit by a Detonator Skill, creating a fiery blast. If a target that is hit is Poisoned, all regular Poison on the target is transformed into Necrotic Poison and its duration is refreshed. This damage is not based on your unarmed damage, so this is not considered an Unarmed Attack.",
+  "icon": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJEQXJ0L1NraWxsSWNvbnMvUmFuZ2VyQnJld0NvbmNvY3Rpb25Qb2lzb25Ta2lsbCIsInJlYWxtIjoicG9lMiJ9XQ/a42255a78a/RangerBrewConcoctionPoisonSkill.png",
+  "tags": [
+   "Attack",
+   "Projectile",
+   "AoE",
+   "Physical",
+   "Duration",
+   "Payoff"
+  ],
+  "stats": [
+   "9 to 14 base Physical Damage",
+   "Poison inflicted is Necrotic",
+   "Consumes 5 Charges from your Mana Flask",
+   "Explosion radius is 1.8 metres",
+   "30% More Damage per Poison consumed affecting the enemy",
+   "9 to 14 base Physical Damage",
+   "Inflicts Necrotic Poison on targets within the cloud as though Hitting them",
+   "Gains +20% more Radius per second, up to a maximum of +80%"
+  ],
+  "asc": "Pathfinder",
+  "node": "Brew Concoction"
+ },
+ "Bleeding Concoction": {
+  "name": "Bleeding Concoction",
+  "desc": "Consume charges from your Mana Flask to throw a flask that explodes, dealing Physical Attack damage in an area and Aggravating Bleeding on Enemies hit. This damage is not based on your unarmed damage, so this is not considered an Unarmed Attack.",
+  "icon": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJEQXJ0L1NraWxsSWNvbnMvUmFuZ2VyQnJld0NvbmNvY3Rpb25CbGVlZFNraWxsIiwicmVhbG0iOiJwb2UyIn1d/14f95689d2/RangerBrewConcoctionBleedSkill.png",
+  "tags": [
+   "Attack",
+   "Projectile",
+   "AoE",
+   "Physical"
+  ],
+  "stats": [
+   "11 to 21 base Physical Damage",
+   "Inflicts Bleeding on Hit",
+   "Consumes 5 Charges from your Mana Flask",
+   "Explosion radius is 1.8 metres",
+   "Aggravate Bleeding on Hit"
+  ],
+  "asc": "Pathfinder",
+  "node": "Brew Concoction"
+ },
+ "Forge of the Molten One": {
+  "name": "Forge of the Molten One",
+  "desc": "Superheat your weapon and hurl it at the target location, encapsulating it in a molten sphere. Standing near the sphere periodically grants you Redblade-Forged, which is Consumed by your Strikes to unleash a fiery flare. Slams that hit the sphere cause an eruption of lava. Reusing this Skill recalls your weapon.",
+  "icon": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJEQXJ0L1NraWxsSWNvbnMvUmVkYmxhZGVGb3JnZVNraWxsIiwicmVhbG0iOiJwb2UyIn1d/1f83ff878d/RedbladeForgeSkill.png",
+  "tags": [
+   "Attack",
+   "Trigger",
+   "AoE",
+   "Fire",
+   "Duration"
+  ],
+  "stats": [
+   "Cannot Attack with thrown weapon until recalled",
+   "Molten Sphere can be Slammed up to 6 times",
+   "Gain Redblade-Forged every 0.6 seconds while within 3 metres of your Molten Sphere",
+   "Redblade-Forged causes Strikes to Trigger a Flare",
+   "Molten sphere duration is 10 seconds",
+   "Converts 100% of Physical damage to Fire damage",
+   "While Dual Wielding, both weapons Hit separately with 30% less damage",
+   "Flare length is 5 metres"
+  ],
+  "asc": "Master at Arms",
+  "node": "Lessons in War"
+ },
+ "Tempest of the Snowy Peaks": {
+  "name": "Tempest of the Snowy Peaks",
+  "desc": "Coat your weapon in frost and hurl it at the target location, enveloping it in an icy Tempest. Projectiles that touch the Tempest are copied and Trigger a burst of ice at the end of their flight. Slamming the Tempest Triggers bursts of ice under nearby enemies. Reusing this Skill recalls your weapon.",
+  "icon": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJEQXJ0L1NraWxsSWNvbnMvVGVtcGVzdG9mdGhlTXV0ZXdpbmQiLCJyZWFsbSI6InBvZTIifV0/b057182794/TempestoftheMutewind.png",
+  "tags": [
+   "Attack",
+   "Trigger",
+   "Melee",
+   "AoE",
+   "Cold",
+   "Duration"
+  ],
+  "stats": [
+   "Cannot Attack with thrown weapon until recalled",
+   "Tempest can be Hit up to 10 times",
+   "Slamming the Tempest counts as 2 Hits",
+   "Icy Slam targets enemies within radius of 4 metres",
+   "Tempest duration is 10 seconds",
+   "Converts 100% of Physical damage to Cold damage",
+   "While Dual Wielding, both weapons Hit separately with 30% less damage",
+   "Explosion radius is 1 metre"
+  ],
+  "asc": "Master at Arms",
+  "node": "Lessons in War"
+ },
+ "Conduit of the Stormy Seas": {
+  "name": "Conduit of the Stormy Seas",
+  "desc": "Charge your weapon and hurl it at the target location, creating an electrified Conduit. Striking the Conduit Triggers Living Conduits to emerge and fire lightning bolts at enemies. Projectiles that pass through the Conduit cause it to Trigger deadly Brinerot Arcs. Reusing this Skill recalls your weapon.",
+  "icon": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJEQXJ0L1NraWxsSWNvbnMvQ29uZHVpdG9mQnJpbmVyb3QiLCJyZWFsbSI6InBvZTIifV0/1ec97bfcc4/ConduitofBrinerot.png",
+  "tags": [
+   "Attack",
+   "Trigger",
+   "Melee",
+   "Projectile",
+   "AoE",
+   "Lightning",
+   "Duration",
+   "Chaining"
+  ],
+  "stats": [
+   "Conduit can be Hit up to 10 times",
+   "Cannot Attack with thrown weapon until recalled",
+   "Limit 5 Living Conduits",
+   "Living Conduit duration is 30 seconds",
+   "Living Conduits disperse after 3 Bolts"
+  ],
+  "asc": "Master at Arms",
+  "node": "Lessons in War"
+ },
+ "Blades of the Blackguard": {
+  "name": "Blades of the Blackguard",
+  "desc": "Your Blackguard training showed you the power of shocking brutality. Your Slams Trigger Blades of the Blackguard to erupt at their target location, dealing damage to nearby targets. These blades can be charged with Chaining Lightning beams, causing them to fire their own periodic Chain Lightning.",
+  "icon": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJEQXJ0L1NraWxsSWNvbnMvQmxhZGVzb2Z0aGVCbGFja2d1YXJkVHJpZ2dlcmVkU2tpbGwiLCJyZWFsbSI6InBvZTIifV0/57dca86b26/BladesoftheBlackguardTriggeredSkill.png",
+  "tags": [
+   "Attack",
+   "Trigger",
+   "Melee",
+   "Sustained",
+   "Duration"
+  ],
+  "stats": [
+   "This Skill is Triggered when you use a Slam",
+   "Triggers a Blade eruption per 2.5 square metres of Slam area, up to 5 Blades",
+   "Eruption radius is 1 metre",
+   "Blade duration is 8 seconds",
+   "Blades charge for 4 seconds when Hit by Lightning beams",
+   "Limit 10 active Blades",
+   "Converts 100% of Physical damage to Lightning damage",
+   "Zaps every 0.8 seconds"
+  ],
+  "asc": "Master at Arms",
+  "node": "Formative Years"
+ },
+ "Blood of the Arena": {
+  "name": "Blood of the Arena",
+  "desc": "Your formative years were bathed in blood. Your Physical Hits cause Blood Loss, and Leech Life based on the target's Blood Loss.",
+  "icon": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJEQXJ0L1NraWxsSWNvbnMvQmxvb2RvZnRoZUFyZW5hUmVzZXJ2YXRpb24iLCJyZWFsbSI6InBvZTIifV0/2843c84119/BloodoftheArenaReservation.png",
+  "tags": [
+   "Buff",
+   "Persistent",
+   "Physical"
+  ],
+  "stats": [
+   "20% of Physical damage dealt by your Hits causes Blood Loss",
+   "25% of Blood Loss on enemies Leeched as Life on Killing Blow",
+   "11% of Blood Loss Consumed is Leeched as Life"
+  ],
+  "asc": "Master at Arms",
+  "node": "Formative Years"
+ },
+ "Sand of the Dunes": {
+  "name": "Sand of the Dunes",
+  "desc": "Barely scraping a living surrounded by the sands of a harsh desert has taught you many tricks. Trigger a Sand Disk when you Heavy Stun a target.",
+  "icon": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJEQXJ0L1NraWxsSWNvbnMvU2FuZEVuY3J1c3RlZFJlc2VydmF0aW9uU2tpbGwiLCJyZWFsbSI6InBvZTIifV0/5c8574ab3e/SandEncrustedReservationSkill.png",
+  "tags": [
+   "Attack",
+   "Trigger",
+   "AoE",
+   "Sustained",
+   "Duration"
+  ],
+  "stats": [
+   "Cannot Stun enemies",
+   "Disks gain up to 150% more area of effect over their base duration",
+   "Disks Hit every 0.15 seconds",
+   "Disk duration is 1.4 seconds"
+  ],
+  "asc": "Master at Arms",
+  "node": "Formative Years"
+ },
+ "Liberator's Chariot": {
+  "name": "Liberator's Chariot",
+  "desc": "Build Glory by Attacking enemies. When you have maximum Glory, you may Channel to ride into battle on the Liberator's Chariot, causing significant Stun buildup, pushing through enemies and exploding when crashing into obstacles that cannot be pushed. Provides a Banner Aura while Channelling which is placed when the charge ends. The speed of this Skill is affected by movement speed insteaf of Attack speed.",
+  "icon": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJEQXJ0L1NraWxsSWNvbnMvS25pZ2h0Q2hhcmlvdENoYXJnZVNraWxsIiwicmVhbG0iOiJwb2UyIn1d/3de6a7ed0c/KnightChariotChargeSkill.png",
+  "tags": [
+   "Banner",
+   "Attack",
+   "Melee",
+   "AoE",
+   "Physical",
+   "Duration",
+   "Channelling",
+   "Travel",
+   "Conditional"
+  ],
+  "stats": [
+   "This skill generates 50% less Glory from Unique Monsters",
+   "Requires 100 Glory to use",
+   "This skill generates 100% of Monster Power as Glory when you Hit with an Attack",
+   "400% more Stun buildup",
+   "Charge speed is affected by movement speed modifiers instead of Attack speed modifiers",
+   "30% increased Movement Speed while Charging",
+   "Standards are Triggered while Charging with 100% increased Cooldown Recovery Rate",
+   "400% more Stun buildup"
+  ],
+  "asc": "Knight",
+  "node": "Glorious Entrance"
+ },
+ "Maraketh Standard": {
+  "name": "Maraketh Standard",
+  "desc": "Your placed Banners periodically kick up Whirlwinds, Slowing enemies and Blinding them in its area of effect. Entering or leaving the Whirlwind collapses it, dealing damage, causing Knockback and Buffing nearby Allies.",
+  "icon": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJEQXJ0L1NraWxsSWNvbnMvS25pZ2h0QmFubmVyTWFyYWtldGhTa2lsbCIsInJlYWxtIjoicG9lMiJ9XQ/5ba95ca6e7/KnightBannerMarakethSkill.png",
+  "tags": [
+   "Attack",
+   "Buff",
+   "Persistent",
+   "Trigger",
+   "AoE",
+   "Duration"
+  ],
+  "stats": [
+   "Create 3 Whirlwinds when you place a Banner",
+   "Placed Banners create a Whirlwind every 2.5 seconds",
+   "Placed Banners add a stage to a Whirlwind in their area every second",
+   "Modifiers to Cooldown Recovery Rate also apply to Whirlwind creation and stage gain frequency",
+   "Knocks Back Enemies",
+   "Slows enemy movement speed by 30%",
+   "Maximum 3 stages",
+   "Collapse deals +150% more damage per additional stage"
+  ],
+  "asc": "Knight",
+  "node": "Bannerlord"
+ },
+ "Karui Standard": {
+  "name": "Karui Standard",
+  "desc": "Your placed Banners periodically thrust Earthen protrusions from the ground. Warcries performed near these protrusions will cause them to shatter, Slamming surrounding enemies and Buffing nearby Allies.",
+  "icon": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJEQXJ0L1NraWxsSWNvbnMvS25pZ2h0QmFubmVyS2FydWlTa2lsbCIsInJlYWxtIjoicG9lMiJ9XQ/04e2913264/KnightBannerKaruiSkill.png",
+  "tags": [
+   "Attack",
+   "Buff",
+   "Persistent",
+   "Trigger",
+   "Melee",
+   "Slam",
+   "AoE",
+   "Duration"
+  ],
+  "stats": [
+   "Create 3 Earthen Protrusions when you place a Banner",
+   "Placed Banners create an Earthen Protrusion every 1.5 seconds",
+   "Modifiers to Cooldown Recovery Rate also apply to Earthen Protrusion frequency",
+   "Explosion radius is 1 metre",
+   "Explosion Buffs Allies within 3 metres for 8 seconds",
+   "Buff grants +4 to Total Armour per 10 Item Armour on your Equipped Armour Items",
+   "Limit 10 Earthen Protrusions"
+  ],
+  "asc": "Knight",
+  "node": "Bannerlord"
+ },
+ "Vaal Standard": {
+  "name": "Vaal Standard",
+  "desc": "Your placed Banners periodically forms fields of Blood Ground, dealing damage over time to enemies in its area of effect, and Buffing Allies that enter them for a short time.",
+  "icon": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJEQXJ0L1NraWxsSWNvbnMvS25pZ2h0QmFubmVyVmFhbFNraWxsIiwicmVhbG0iOiJwb2UyIn1d/9392e73187/KnightBannerVaalSkill.png",
+  "tags": [
+   "Spell",
+   "Buff",
+   "Persistent",
+   "Trigger",
+   "AoE",
+   "Physical",
+   "Duration"
+  ],
+  "stats": [
+   "Create 2 Blood Fields when you place a Banner",
+   "Placed Banners create a Blood Field every 8 seconds",
+   "Modifiers to Cooldown Recovery Rate also apply to Blood Field frequency",
+   "Blood Field deals 10.1 Physical damage per second",
+   "Blood Field radius is 2 metres",
+   "Blood Fields Buff Allies and lingers for 1 second after they leave the area",
+   "Buff grants 30% of damage taken Recouped as Life",
+   "Limit 3 Blood Fields"
+  ],
+  "asc": "Knight",
+  "node": "Bannerlord"
+ },
+ "Ezomyte Standard": {
+  "name": "Ezomyte Standard",
+  "desc": "Your placed Banners apply the socketed Curse Skill to any enemies within their area.",
+  "icon": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJEQXJ0L1NraWxsSWNvbnMvS25pZ2h0QmFubmVyRXpvbXl0ZVNraWxsIiwicmVhbG0iOiJwb2UyIn1d/d2f98881f4/KnightBannerEzomyteSkill.png",
+  "tags": [
+   "Buff",
+   "Persistent",
+   "AoE",
+   "Aura",
+   "Meta"
+  ],
+  "stats": [
+   "Banner Auras also apply socketed Curse Skills to enemies",
+   "Supported Curses have 55% less Magnitudes",
+   "Socketed Curse Skills ignore Attribute Requirements"
+  ],
+  "asc": "Knight",
+  "node": "Bannerlord"
+ },
+ "Kalguuran Standard": {
+  "name": "Kalguuran Standard",
+  "desc": "Your placed Banners periodically mark the ground with runes. These Runemarks explode when enemies approach dealing Attack damage that is not based on your Weapon's damage, applying Electrocution Buildup, and Buffing nearby Allies.",
+  "icon": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJEQXJ0L1NraWxsSWNvbnMvS25pZ2h0QmFubmVyS2FsZ3V1clNraWxsIiwicmVhbG0iOiJwb2UyIn1d/596e037993/KnightBannerKalguurSkill.png",
+  "tags": [
+   "Attack",
+   "Buff",
+   "Persistent",
+   "Trigger",
+   "AoE",
+   "Lightning",
+   "Duration",
+   "Hazard"
+  ],
+  "stats": [
+   "Create 5 Runemarks when you place a Banner",
+   "Placed Banners creates a Runemark every 0.8 seconds",
+   "Modifiers to Cooldown Recovery Rate also apply to Runemark frequency",
+   "Runemarks arm after 0.4 seconds",
+   "Runemarks explode 0.3 seconds after activation",
+   "Activation radius is 0.5 metres",
+   "Limit 20 Runemarks"
+  ],
+  "asc": "Knight",
+  "node": "Bannerlord"
+ },
+ "Honourbound Blade": {
+  "name": "Honourbound Blade",
+  "desc": "Generate Valour in combat to become Honourbound, causing your Strikes to consume Valour to launch forward Waves of Justice.",
+  "icon": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJEQXJ0L1NraWxsSWNvbnMvS25pZ2h0SG9ub3VyYWJsZUNvbWJhdGFudFNraWxsIiwicmVhbG0iOiJwb2UyIn1d/2b99b05eee/KnightHonourableCombatantSkill.png",
+  "tags": [
+   "Attack",
+   "Trigger",
+   "Melee",
+   "AoE"
+  ],
+  "stats": [
+   "Become Honourbound on reaching maximum Valour",
+   "While Honourbound, Strikes Consume 5 Valour to Trigger Waves of Justice",
+   "Cannot gain Valour while Honourbound",
+   "Count as having maximum Valour while Honourbound",
+   "Wave radius is 5 metres"
+  ],
+  "asc": "Knight",
+  "node": "Honourbound"
+ },
+ "Summon Squire": {
+  "name": "Summon Squire",
+  "desc": "Summon a Reviving Companion to aid you in combat. Your Squire can be given equipment in the Skills Panel and will use socketed Skills.",
+  "icon": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJEQXJ0L1NraWxsSWNvbnMvS25pZ2h0U3VtbW9uU3F1aXJlU2tpbGwiLCJyZWFsbSI6InBvZTIifV0/61edfd7a3c/KnightSummonSquireSkill.png",
+  "tags": [
+   "Minion",
+   "Companion",
+   "Persistent",
+   "Meta"
+  ],
+  "stats": [
+   "Squire is one level lower than you",
+   "Squire has 6 to all Attributes",
+   "Squire has +25 to each Attribute per Socketed Gem which requires that Attribute, doubled for Single-Attribute Gems",
+   "Can only use Non-Talisman Melee Martial Weapons Can only use Melee Attacks, Warcries and Marks Cannot use Skills granted by Equipment",
+   "Squire deals 20% more Damage for each different Skill they have used in the past 8 seconds",
+   "Squire takes 80% less Damage",
+   "Increases and Reductions to Squire's maximum Life instead apply to Toughness",
+   "Squire has +30% to all Elemental Resistances"
+  ],
+  "asc": "Knight",
+  "node": "Esteemed Mentor"
+ },
+ "Assassin's Mark": {
+  "name": "Assassin's Mark",
+  "desc": "Mark a target, making them more susceptible to being Immobilised. Immobilising the target Activates the Mark, inflicting potent Critical Weakness and Consuming the Mark.",
+  "icon": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJEQXJ0L1NraWxsSWNvbnMvQXNzYXNzaW5NYXJrZWRGb3JEZWF0aFNraWxsIiwicmVhbG0iOiJwb2UyIn1d/6f4db89d34/AssassinMarkedForDeathSkill.png",
+  "tags": [
+   "Mark",
+   "Duration"
+  ],
+  "stats": [
+   "Limit 1 Marked target",
+   "Hits against Marked target cause 25% increased Immobilisation buildup",
+   "Marked target is Frozen, Electrocuted, Stunned or Pinned when Hit while Primed for the corresponding Debuff",
+   "Inflict 10 Critical Weakness with 25% increased Magnitude on the target when Activated",
+   "Mark duration is 4 seconds"
+  ],
+  "asc": "Assassin",
+  "node": "Marked for Death"
+ },
+ "Bloodstalker": {
+  "name": "Bloodstalker",
+  "desc": "Single out your prey and close in for the kill, entering Stealth and creating a Shade. A random nearby enemy is chosen as your Prey, and all other nearby enemies are Deathtouched, reducing their detection range. Killing your Prey heals you and Triggers a bloodsoaked dagger that Chains between Deathtouched enemies. This Skill can be used while using other Skills to interrupt them.",
+  "icon": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJEQXJ0L1NraWxsSWNvbnMvQXNzYXNzaW5CbG9vZHN0YWxrZXJTa2lsbCIsInJlYWxtIjoicG9lMiJ9XQ/78e8a2b384/AssassinBloodstalkerSkill.png",
+  "tags": [
+   "Spell",
+   "Attack",
+   "Trigger",
+   "Projectile",
+   "AoE",
+   "Duration"
+  ],
+  "stats": [
+   "Shades have 25 maximum Life",
+   "Deathtouch radius is 10 metres",
+   "10% increased movement speed while in Stealth",
+   "Your Prey is singled out for 8 second duration",
+   "Recover 15% of maximum Life when your Prey is slain",
+   "Killing an enemy resets this Skill's Cooldown if it has no uses available and you are not in Stealth",
+   "Can't be Evaded",
+   "Always Chains from Deathmarked targets"
+  ],
+  "asc": "Assassin",
+  "node": "First Blood"
+ },
+ "Into The Shadows": {
+  "name": "Into The Shadows",
+  "desc": "Your supernaturally enhanced reflexes allow you to turn the tables on enemies. This Skill is automatically Triggered when you are Hit, causing you to enter Stealth, create a Shade, and dull the senses of enemies around you, reducing their ability to detect you as if they were Blinded.",
+  "icon": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJEQXJ0L1NraWxsSWNvbnMvQXNzYXNzaW5JbnRvVGhlU2hhZG93c1NraWxsIiwicmVhbG0iOiJwb2UyIn1d/9f3380fcd1/AssassinIntoTheShadowsSkill.png",
+  "tags": [
+   "Spell",
+   "Trigger",
+   "AoE",
+   "Duration"
+  ],
+  "stats": [
+   "Cannot be detected for 2 seconds after entering Stealth",
+   "Shades have 25 maximum Life",
+   "Dulls the senses of enemies within 10 metre radius",
+   "Enemy senses are dulled for 4 seconds"
+  ],
+  "asc": "Assassin",
+  "node": "Into the Shadows"
+ },
+ "Izaro's Prototype": {
+  "name": "Izaro's Prototype",
+  "desc": "Raise Izaro's Prototype Totem, which holds your Hazards in stasis, preventing them from being triggered by enemies. It periodically releases a Pulse, triggering and Rearming the Hazards.",
+  "icon": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJEQXJ0L1NraWxsSWNvbnMvSW5mbGl0cmF0b3JJemFyb3NQcm90b3R5cGVTa2lsbCIsInJlYWxtIjoicG9lMiJ9XQ/ecd4ebadf3/InflitratorIzarosPrototypeSkill.png",
+  "tags": [
+   "Totem",
+   "AoE",
+   "Duration",
+   "Nova"
+  ],
+  "stats": [
+   "Totem duration is 10 seconds",
+   "Limit 1 Totem",
+   "Pulse radius is 4 metres",
+   "Pulses every 2.5 seconds",
+   "Modifiers to Cooldown Recovery Rate also apply to Pulse frequency",
+   "Detonated Hazards deal 30% less Damage"
+  ],
+  "asc": "Infiltrator",
+  "node": "The Grand Heist"
+ },
+ "Cadigan's Masterwork": {
+  "name": "Cadigan's Masterwork",
+  "desc": "You are accompanied by a Masterwork Verisium Sentry that grants you random Runic Modifiers. The Modifiers granted change randomly between areas.",
+  "icon": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJEQXJ0L1NraWxsSWNvbnMvSW5mbGl0cmF0b3JWZXJpc2l1bVNlbnRyeSIsInJlYWxtIjoicG9lMiJ9XQ/9ed3140dbf/InflitratorVerisiumSentry.png",
+  "tags": [
+   "Buff",
+   "Persistent"
+  ],
+  "stats": [
+   "60% chance to grant one Runic Modifier",
+   "30% chance to grant two Runic Modifiers",
+   "10% chance to grant three Runic Modifiers"
+  ],
+  "asc": "Infiltrator",
+  "node": "The Grand Heist"
+ },
+ "Scapegoat": {
+  "name": "Scapegoat",
+  "desc": "When you're caught in a sticky situation, a decoy is the perfect tool to throw pursuers off the scent. While active, being Hit Triggers the creation of a Shade near you.",
+  "icon": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJEQXJ0L1NraWxsSWNvbnMvSW5mbGl0cmF0b3JQZXJmZWN0Q3JpbWVTa2lsbCIsInJlYWxtIjoicG9lMiJ9XQ/6f0508f5e6/InflitratorPerfectCrimeSkill.png",
+  "tags": [
+   "Buff",
+   "Persistent",
+   "Trigger",
+   "Duration"
+  ],
+  "stats": [
+   "Shades have 25 maximum Life"
+  ],
+  "asc": "Infiltrator",
+  "node": "Perfect Crime"
+ },
+ "Dart Traps": {
+  "name": "Dart Traps",
+  "desc": "This skill is Triggered when your Hazards are activated, and fires Maiming and Poisoning darts in a cross pattern.",
+  "icon": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJEQXJ0L1NraWxsSWNvbnMvSW5mbGl0cmF0b3JSZWxlYXNlRGFydHNTa2lsbCIsInJlYWxtIjoicG9lMiJ9XQ/140c0cb081/InflitratorReleaseDartsSkill.png",
+  "tags": [
+   "Attack",
+   "Trigger",
+   "Projectile"
+  ],
+  "stats": [
+   "Hits inflict Poison",
+   "Maim on Hit",
+   "Fires 4 Projectiles in a circle"
+  ],
+  "asc": "Infiltrator",
+  "node": "Target: The Lord's Labyrinth"
+ },
+ "Leylines": {
+  "name": "Leylines",
+  "desc": "While active, areas of intense runic energy are revealed to you. Standing over them grants you a powerful damage boost but constantly drains your Runic Ward. Running out of Runic Ward causes the energy to temporarily dissipate.",
+  "icon": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJEQXJ0L1NraWxsSWNvbnMvRXhwZWRpdGlvbkxleWxpbmVzIiwicmVhbG0iOiJwb2UyIn1d/183da9448d/ExpeditionLeylines.png",
+  "tags": [
+   "Buff",
+   "Persistent",
+   "AoE"
+  ],
+  "stats": [
+   "Deal 10% more damage while on a Leyline",
+   "Lose 3.43 Runic Ward per second while on a Leyline Cannot Recover Runic Ward while on a Leyline",
+   "Leyline radius is 1.6 metres",
+   "Leylines reappear 8 seconds after dissipating"
+  ],
+  "asc": "Infiltrator",
+  "node": "Target: Cadigan's Forge"
+ },
+ "Remnants of Kalguur": {
+  "name": "Remnants of Kalguur",
+  "desc": "While active, enemies you Immobilise or kill have a chance to generate a Runic Ward Remnant. These Remnants can Overflow your Runic Ward.",
+  "icon": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJEQXJ0L1NraWxsSWNvbnMvRXhwZWRpdGlvblJlbW5hbnRzb2ZLYWxndXVyIiwicmVhbG0iOiJwb2UyIn1d/c10573f519/ExpeditionRemnantsofKalguur.png",
+  "tags": [
+   "Buff",
+   "Persistent",
+   "Remnant"
+  ],
+  "stats": [
+   "Remnants last for 8 seconds",
+   "25% chance to spawn a Remnant on killing an enemy",
+   "Each Remnant grants 5 Runic Ward",
+   "50% chance to spawn a Remnant on Immobilising an Enemy, no more than once every 3 seconds"
+  ],
+  "asc": "Infiltrator",
+  "node": "Target: Cadigan's Forge"
+ },
+ "Conductive Runes": {
+  "name": "Conductive Runes",
+  "desc": "Spend Runic Ward to create a number of Hazardous Runes in a cone in front of you, which arm after a time. After arming, these Runes will activate when enemies step on them, exploding to deal Attack damage that is not based on your Weapon's damage and apply Electrocution buildup.",
+  "icon": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJEQXJ0L1NraWxsSWNvbnMvRXhwZWRpdGlvblJ1bmV3b3JkSGF6YXJkIiwicmVhbG0iOiJwb2UyIn1d/55947e1bd2/ExpeditionRunewordHazard.png",
+  "tags": [
+   "Attack",
+   "AoE",
+   "Lightning",
+   "Duration",
+   "Hazard"
+  ],
+  "stats": [
+   "Runes emerge within a 8.5 metre length cone",
+   "Rune duration is 10 seconds",
+   "Runes arm after 0.4 seconds",
+   "Limit 20 active Runes",
+   "Runes detonate 0.3 seconds after activation",
+   "Creates 10 Runes",
+   "1 to 11 base Lightning Damage",
+   "Converts 100% of Physical damage to Lightning damage"
+  ],
+  "asc": "Infiltrator",
+  "node": "Target: Cadigan's Forge"
+ },
+ "Fragments Of The Past": {
+  "name": "Fragments Of The Past",
+  "desc": "Spend Runic Ward to create a Verisium volcano that deals damage on initial eruption and Triggers Ice Fragments.",
+  "icon": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJEQXJ0L1NraWxsSWNvbnMvRXhwZWRpdGlvbkZyYWdtZW50c29mdGhlUGFzdCIsInJlYWxtIjoicG9lMiJ9XQ/bf3e318f30/ExpeditionFragmentsofthePast.png",
+  "tags": [
+   "Attack",
+   "Trigger",
+   "Projectile",
+   "AoE",
+   "Sustained",
+   "Cold",
+   "Duration",
+   "Fragment"
+  ],
+  "stats": [
+   "Eruption radius is 1.2 metres",
+   "Limit 1 Volcano",
+   "Volcano duration is 8 seconds",
+   "Initial eruption Triggers Ice Fragments with 2 additional Projectiles",
+   "Triggers Ice Fragments every 0.5 seconds",
+   "Detonation Time is 2.5 seconds",
+   "Converts 100% of Physical damage to Cold damage",
+   "Fires 2 Projectiles"
+  ],
+  "asc": "Infiltrator",
+  "node": "Target: Cadigan's Forge"
+ },
+ "Encase in Jade": {
+  "name": "Encase in Jade",
+  "desc": "Consume all stacks of Jade to grant Guard based off your maximum Life for each Jade consumed. You cannot gain Jade stacks while you have Guard.",
+  "icon": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJEQXJ0L1NraWxsSWNvbnMvQnJ1dGVXYXJicmluZ2VyRW5jYXNlZEphZGUiLCJyZWFsbSI6InBvZTIifV0/3bc44682af/BruteWarbringerEncasedJade.png",
+  "tags": [
+   "Spell",
+   "Buff",
+   "Physical",
+   "Duration"
+  ],
+  "stats": [
+   "Gain Guard equal to 6% of your maximum life per Jade consumed",
+   "Guard duration is 4 seconds"
+  ],
+  "asc": "Warbringer",
+  "node": "Jade Heritage"
+ },
+ "Ancestral Spirits": {
+  "name": "Ancestral Spirits",
+  "desc": "This skill is Triggered each time you summon a Totem, summoning an Ancestral Spirit Minion to fight for you. If the Totem dies then the Ancestral Spirit triggered by it's summoning will die too.",
+  "icon": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJEQXJ0L1NraWxsSWNvbnMvQnJ1dGVXYXJicmluZ2VyRGVmZW5kZXJzIiwicmVhbG0iOiJwb2UyIn1d/b7df69d37a/BruteWarbringerDefenders.png",
+  "tags": [
+   "Minion",
+   "Trigger",
+   "Duration"
+  ],
+  "stats": [
+   "Minions from this skill have 1% increased Attack Speed per 3 of your Dexterity",
+   "Modifiers to Totem Life also affects Minions from this Skill",
+   "Minions from this skill have 1% increased Damage per 1 of your Strength"
+  ],
+  "asc": "Warbringer",
+  "node": "Answered Call"
+ },
+ "Fire Spell on Hit": {
+  "name": "Fire Spell on Hit",
+  "desc": "While active, gains Energy when you Hit enemies with Melee Attacks and triggers socketed Fire spells on reaching maximum Energy.",
+  "icon": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJEQXJ0L1NraWxsSWNvbnMvU21pdGhPZktpdGF2YVRyaWdnZXJGaXJlYmFsbHNTa2lsbEljb24iLCJyZWFsbSI6InBvZTIifV0/a1ca8da3fd/SmithOfKitavaTriggerFireballsSkillIcon.png",
+  "tags": [
+   "Buff",
+   "Persistent",
+   "Trigger",
+   "Fire",
+   "Meta"
+  ],
+  "stats": [
+   "Gains 3 Energy per Power of enemies you Hit with Melee Attacks, modified by the percentage of the enemy's Ailment Threshold the Hit will deal",
+   "Can only socket Fire Spells Triggers all Socketed Spells and loses all Energy on reaching maximum Energy",
+   "Socketed Skills deal 20% increased damage",
+   "Has 10 maximum Energy per 0.1 seconds of base cast time of Socketed Spells"
+  ],
+  "asc": "Smith of Kitava",
+  "node": "Heat of the Forge"
+ },
+ "Temper Weapon": {
+  "name": "Temper Weapon",
+  "desc": "Channel to temper your main hand Melee Martial Weapon. Each hit of the hammer against the anvil Empowers subsequent Attacks to Combust when Hitting enemies.",
+  "icon": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJEQXJ0L1NraWxsSWNvbnMvU21pdGhPZktpdGF2YUltYnVlV2VhcG9uU2tpbGxJY29uIiwicmVhbG0iOiJwb2UyIn1d/584dd3911d/SmithOfKitavaImbueWeaponSkillIcon.png",
+  "tags": [
+   "Attack",
+   "Buff",
+   "Trigger",
+   "Melee",
+   "AoE",
+   "Fire",
+   "Channelling"
+  ],
+  "stats": [
+   "Maximum of 12 Empowered Attacks",
+   "While Channelling each strike of the anvil Empowers your next 3 Melee Attacks Empowered Attacks Trigger Combust on Hit",
+   "Converts 100% of Physical damage to Fire damage",
+   "Can't be Evaded",
+   "Explosion radius is 3 metres"
+  ],
+  "asc": "Smith of Kitava",
+  "node": "Against the Anvil"
+ },
+ "Manifest Weapon": {
+  "name": "Manifest Weapon",
+  "desc": "Manifest a copy of your main hand Melee Martial Weapon as an immortal Companion to fight by your side. In addition to its standard Strikes, the Manifested Weapon gains an additional Attack depending on its weapon type.",
+  "icon": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJEQXJ0L1NraWxsSWNvbnMvU21pdGhPZktpdGF2YUNyZWF0ZVdlYXBvblNraWxsSWNvbiIsInJlYWxtIjoicG9lMiJ9XQ/bfcbf4bffd/SmithOfKitavaCreateWeaponSkillIcon.png",
+  "tags": [
+   "Minion",
+   "Companion",
+   "Persistent"
+  ],
+  "stats": [
+   "Minions from this skill have 1% increased Attack Speed per 3 of your Dexterity",
+   "Minions from this skill have 1% increased Damage per 1 of your Strength"
+  ],
+  "asc": "Smith of Kitava",
+  "node": "Living Weapon"
+ },
+ "Elemental Storm": {
+  "name": "Elemental Storm",
+  "desc": "Create a stationary Fire, Cold or Lightning storm at a target location for a duration, based on the highest Elemental Damage type for the Hit that Triggered the storm. Hits which do not deal Elemental Damage will not Trigger the storm.",
+  "icon": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJEQXJ0L1NraWxsSWNvbnMvU29yY2VyZXNzRWxlbWVudGFsU3Rvcm0iLCJyZWFsbSI6InBvZTIifV0/bc7cf79677/SorceressElementalStorm.png",
+  "tags": [
+   "Spell",
+   "Trigger",
+   "AoE",
+   "Lightning",
+   "Cold",
+   "Fire",
+   "Duration",
+   "Orb"
+  ],
+  "stats": [
+   "Deals 2 to 3 Fire Damage",
+   "Cannot deal Critical Hits",
+   "Deals Damage every 0.25 seconds",
+   "Storm radius is 1.8 metres",
+   "Storm duration is 5 seconds",
+   "Enemies inside the storm are Hindered",
+   "Deals 1 to 3 Lightning Damage",
+   "Cannot deal Critical Hits"
+  ],
+  "asc": "Stormweaver",
+  "node": "Tempest Caller"
+ },
+ "Temporal Rift": {
+  "name": "Temporal Rift",
+  "desc": "While active, passively leaves afterimages of your recent past. Cast the Spell to return to the oldest afterimage, teleporting to that location and resetting your Life, Mana and Energy Shield to the values they had at the time. Removes any upcoming damage delayed by Phased Form on use.",
+  "icon": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJEQXJ0L1NraWxsSWNvbnMvU29yY2VyZXNzVGVtcG9yYWxpc3RUZW1wb3JhbFJpZnQiLCJyZWFsbSI6InBvZTIifV0/de55803d6e/SorceressTemporalistTemporalRift.png",
+  "tags": [
+   "Spell",
+   "Buff",
+   "Persistent"
+  ],
+  "stats": [
+   "This Spell's Cast Speed cannot be modified",
+   "Removes damage delayed by Phased Form",
+   "Maximum 16 afterimages",
+   "Creates an afterimage every 0.25 seconds"
+  ],
+  "asc": "Chronomancer",
+  "node": "Footprints in the Sand"
+ },
+ "Inevitable Agony": {
+  "name": "Inevitable Agony",
+  "desc": "Debuff all targets in an area, causing a portion of Damage they take from Hits to be tracked by the Debuff. When the debuff's duration expires or can kill the target, the target loses life equal to that tracked damage all at once.",
+  "icon": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJEQXJ0L1NraWxsSWNvbnMvVGVtcG9yYWxpc3RTeW5jaHJvbmlzYXRpb25vZlBhaW5Ta2lsbCIsInJlYWxtIjoicG9lMiJ9XQ/a39b5cdb03/TemporalistSynchronisationofPainSkill.png",
+  "tags": [
+   "Spell",
+   "AoE",
+   "Duration",
+   "Repeatable"
+  ],
+  "stats": [
+   "Initial cast radius is 1.5 metres",
+   "Debuff duration is 12 seconds",
+   "Debuffed targets lose life equal to 25% of Hit Damage dealt to them while Debuffed when Debuff expires Culls enemies if Debuff reaches Culling Strike Threshold"
+  ],
+  "asc": "Chronomancer",
+  "node": "Inevitability"
+ },
+ "Time Freeze": {
+  "name": "Time Freeze",
+  "desc": "Release a large wave that stops time for all affected enemies for a duration. Duration is lower the more times the enemy has had time stopped for them.",
+  "icon": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJEQXJ0L1NraWxsSWNvbnMvU29yY2VyZXNzVGVtcG9yYWxpc3RUaW1lU3RvcCIsInJlYWxtIjoicG9lMiJ9XQ/0420b28213/SorceressTemporalistTimeStop.png",
+  "tags": [
+   "Spell",
+   "AoE",
+   "Duration"
+  ],
+  "stats": [
+   "Wave radius is 10 metres",
+   "Time Freeze duration is 3 seconds",
+   "Affected Enemies have Time Freeze duration halved for each time they've been Time Frozen in the past 30 seconds"
+  ],
+  "asc": "Chronomancer",
+  "node": "Ultimate Command"
+ },
+ "Time Snap": {
+  "name": "Time Snap",
+  "desc": "Manipulate time, resetting the cooldowns of your other Skills.",
+  "icon": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJEQXJ0L1NraWxsSWNvbnMvU29yY2VyZXNzVGVtcG9yYWxpc3RSZWxvYWRDb29sZG93biIsInJlYWxtIjoicG9lMiJ9XQ/04fca47803/SorceressTemporalistReloadCooldown.png",
+  "tags": [
+   "Spell"
+  ],
+  "stats": [],
+  "asc": "Chronomancer",
+  "node": "Unbound Encore"
+ },
+ "Navira's Fracturing": {
+  "name": "Navira's Fracturing",
+  "desc": "Command Navira to fracture all nearby areas of Chilled Ground that have enemies standing on them, doing high Spell damage with extreme Freeze potential.",
+  "icon": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJEQXJ0L1NraWxsSWNvbnMvU29yY2VyZXNzV2F0ZXJEamlubkNoaWlsbGRlZEdyb3VuZEJ1cnN0IiwicmVhbG0iOiJwb2UyIn1d/9aab36f756/SorceressWaterDjinnChiilldedGroundBurst.png",
+  "tags": [
+   "Command",
+   "AoE",
+   "Cold"
+  ],
+  "stats": [
+   "Deals 58 to 86 Cold Damage",
+   "Chills Enemies as though dealing 200% more damage",
+   "200% more Freeze Buildup",
+   "Fractures Chilled Ground within 6 metres"
+  ],
+  "asc": "Disciple of Varashta",
+  "node": "Navira's Fracturing"
+ },
+ "Navira's Well": {
+  "name": "Navira's Well",
+  "desc": "Command Navira to bolster your Energy Shield, causing it to begin Recharging immediately and granting you increased Energy Shield Recharge Rate for a duration.",
+  "icon": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJEQXJ0L1NraWxsSWNvbnMvU29yY2VyZXNzV2F0ZXJEamlubkVTUmVjaGFyZ2VDb21tYW5kIiwicmVhbG0iOiJwb2UyIn1d/3aa7f0afad/SorceressWaterDjinnESRechargeCommand.png",
+  "tags": [
+   "Command",
+   "Duration"
+  ],
+  "stats": [
+   "Buff duration is 6 seconds",
+   "Buff grants 11% Increased Energy Shield Recharge Rate"
+  ],
+  "asc": "Disciple of Varashta",
+  "node": "Navira's Well"
+ },
+ "Navira's Oasis": {
+  "name": "Navira's Oasis",
+  "desc": "Command Navira to turn nearby Chilled Ground into Navira's Oasis, a mirage which grants you and Allies standing in it Flask charges and damage Recouped as Life and Mana. Plants in the area become Overgrown.",
+  "icon": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJEQXJ0L1NraWxsSWNvbnMvU29yY2VyZXNzV2F0ZXJEamlubkNvbW1hbmRPYXNpcyIsInJlYWxtIjoicG9lMiJ9XQ/abf685b4c3/SorceressWaterDjinnCommandOasis.png",
+  "tags": [
+   "Command",
+   "AoE",
+   "Duration"
+  ],
+  "stats": [
+   "Converts Chilled Ground within 8 metres",
+   "Oasis duration is 15 seconds",
+   "Oasis grants 31% of damage taken Recouped as Life",
+   "Oasis grants 20% of damage taken Recouped as Mana",
+   "Oasis grants 0.5 Flask charges per second"
+  ],
+  "asc": "Disciple of Varashta",
+  "node": "Navira's Oasis"
+ },
+ "Kelari's Deception": {
+  "name": "Kelari's Deception",
+  "desc": "Command Kelari to create a blast at the target location that deals Spell damage, and leave behind a clone that persists for a short duration. This skill can store multiple charges, and using it again while a clone from a previous use is still alive causes that clone to explode, dealing even more damage.",
+  "icon": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJEQXJ0L1NraWxsSWNvbnMvU29yY2VyZXNzU2FuZERqaW5uRXhwbG9zaXZlVGVsZXBvcnQiLCJyZWFsbSI6InBvZTIifV0/994ea355f8/SorceressSandDjinnExplosiveTeleport.png",
+  "tags": [
+   "Command",
+   "AoE",
+   "Physical",
+   "Duration"
+  ],
+  "stats": [
+   "Deals 20 to 30 Physical Damage",
+   "Explosion radius is 2.5 metres",
+   "50% more damage for each previous time this Skill has been used consecutively, up to 300%"
+  ],
+  "asc": "Disciple of Varashta",
+  "node": "Kelari's Deception"
+ },
+ "Kelari's Judgement": {
+  "name": "Kelari's Judgement",
+  "desc": "Channel and Command Kelari to Channel alongside you, creating blades that hang over the target location. The longer you Channel, the more blades Kelari will create. Upon release, his blades plunge into the ground and create shockwaves that deal Spell damage.",
+  "icon": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJEQXJ0L1NraWxsSWNvbnMvU29yY2VyZXNzU2FuZERqaW5uRGFnZ2Vyc2xhbVNraWxsIiwicmVhbG0iOiJwb2UyIn1d/a6f636cc72/SorceressSandDjinnDaggerslamSkill.png",
+  "tags": [
+   "Command",
+   "AoE",
+   "Physical",
+   "Channelling"
+  ],
+  "stats": [
+   "Deals 20 to 30 Physical Damage",
+   "100% more Stun buildup",
+   "Shockwave length is 3.5 metres",
+   "Inflicts 4 additional Critical Weakness on Hit",
+   "25% more area of effect per stage",
+   "125% more Damage with Hits for each stage",
+   "4 maximum stages"
+  ],
+  "asc": "Disciple of Varashta",
+  "node": "Kelari's Judgement"
+ },
+ "Kelari's Malediction": {
+  "name": "Kelari's Malediction",
+  "desc": "Harness Kelari's power to passively Consume Corpses in your Presence, causing Corpse Beetle Minions to burst forth. The Beetles passively follow you until Commanded. On your Command, they rush the target and explode.",
+  "icon": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJEQXJ0L1NraWxsSWNvbnMvU29yY2VyZXNzU2FuZERqaW5uQ29ycHNlQmVldGxlcyIsInJlYWxtIjoicG9lMiJ9XQ/b44c934fba/SorceressSandDjinnCorpseBeetles.png",
+  "tags": [
+   "Minion",
+   "Persistent",
+   "Command",
+   "Duration"
+  ],
+  "stats": [
+   "1.5 second duration between Corpse consumptions",
+   "Summons 2 Beetles per Corpse consumed",
+   "Modifiers to Cooldown Recovery Rate also apply to Corpse Consumption frequency",
+   "Maximum 4 Corpse Beetles",
+   "Deals 12 to 18 Physical Damage",
+   "Inflicts Critical Weakness on Hit",
+   "50% increased Critical Damage Bonus",
+   "20% chance to Blind enemies on Hit"
+  ],
+  "asc": "Disciple of Varashta",
+  "node": "Kelari's Malediction"
+ },
+ "Ruzhan's Gambit": {
+  "name": "Ruzhan's Gambit",
+  "desc": "Command Ruzhan to hurl his greatsword, spreading hazardous runes on the ground where it lands. If an enemy steps on a rune, it erupts in a fiery tornado that deals Spell damage.",
+  "icon": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJEQXJ0L1NraWxsSWNvbnMvU29yY2VyZXNzRmlyZURqaW5uRmxhbWVSdW5lcyIsInJlYWxtIjoicG9lMiJ9XQ/dcea8498e8/SorceressFireDjinnFlameRunes.png",
+  "tags": [
+   "Command",
+   "Projectile",
+   "AoE",
+   "Fire",
+   "Duration",
+   "Hazard"
+  ],
+  "stats": [
+   "Deals 5 to 7 Fire Damage",
+   "Pierces all Targets",
+   "Creates runes within a 5 metre radius",
+   "Limit 21 Runes",
+   "Creates 8 Runes",
+   "Rune trigger radius is 0.8 metres",
+   "Rune duration is 6 seconds"
+  ],
+  "asc": "Disciple of Varashta",
+  "node": "Ruzhan's Gambit"
+ },
+ "Ruzhan's Reckoning": {
+  "name": "Ruzhan's Reckoning",
+  "desc": "Command Ruzhan to teleport to the target location. Upon arrival, the Djinn deals Spell damage to enemies around him then slams his blazing sword into the ground, creating a wave of lava that also deals Spell damage.",
+  "icon": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJEQXJ0L1NraWxsSWNvbnMvU29yY2VyZXNzRmlyZURqaW5uTWV0ZW9yaWNTbGFtIiwicmVhbG0iOiJwb2UyIn1d/73ff678d0d/SorceressFireDjinnMeteoricSlam.png",
+  "tags": [
+   "Command",
+   "AoE",
+   "Fire"
+  ],
+  "stats": [
+   "Deals 11 to 17 Fire Damage",
+   "Damage radius is 1.5 metres",
+   "Deals 38 to 57 Fire Damage",
+   "100% more Ignite Magnitude",
+   "Wave length is 4 metres"
+  ],
+  "asc": "Disciple of Varashta",
+  "node": "Ruzhan's Reckoning"
+ },
+ "Ruzhan's Fury": {
+  "name": "Ruzhan's Fury",
+  "desc": "Command Ruzhan to conjure two volleys of flaming embers and fire them forward. The embers explode on impact, dealing Spell damage.",
+  "icon": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJEQXJ0L1NraWxsSWNvbnMvU29yY2VyZXNzRmlyZURqaW5uRW1iZXJTbGFzaCIsInJlYWxtIjoicG9lMiJ9XQ/30dda0e616/SorceressFireDjinnEmberSlash.png",
+  "tags": [
+   "Command",
+   "Projectile",
+   "AoE",
+   "Fire"
+  ],
+  "stats": [
+   "Deals 4 to 6 Fire Damage",
+   "Fires 20 Projectiles",
+   "60% more damage against Immobilised enemies",
+   "Deals 4 to 6 Fire Damage",
+   "60% more damage against Immobilised enemies",
+   "Ember Explosion Radius is 0.9 metres"
+  ],
+  "asc": "Disciple of Varashta",
+  "node": "Ruzhan's Fury"
+ },
+ "Navira, the Last Mirage": {
+  "name": "Navira, the Last Mirage",
+  "desc": "Summon Navira, an invulnerable Water Djinn Minion to do your bidding. Navira will only act when you Command her to do so, bestowing restorative blessings upon you and your Allies with her Spells.",
+  "icon": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJEQXJ0L1NraWxsSWNvbnMvU29yY2VyZXNzU3VtbW9uV2F0ZXJEamlubiIsInJlYWxtIjoicG9lMiJ9XQ/0e7b0c1e3b/SorceressSummonWaterDjinn.png",
+  "tags": [
+   "Minion",
+   "Persistent",
+   "Command",
+   "Cold"
+  ],
+  "stats": [
+   "Triggers Navira's Calming when Commanded to use a Skill, granting nearby Allies 10% increased Mana Regeneration for 4 seconds",
+   "Bubble radius is 2.5 metres",
+   "Chilled Ground duration is 6 seconds",
+   "Bubble duration is 5.1 seconds",
+   "Absorbs 70% of damage dealt by enemies outside the bubble",
+   "Bubble has 60 maximum Life per 100 of your maximum Mana"
+  ],
+  "asc": "Disciple of Varashta",
+  "node": "Barya of Navira"
+ },
+ "Kelari, the Tainted Sands": {
+  "name": "Kelari, the Tainted Sands",
+  "desc": "Summon Kelari, an invulnerable Sand Djinn Minion, to do your bidding. Kelari will only act when you Command him to do so. Kelari delivers swift Hits with massive Critical Hit potential.",
+  "icon": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJEQXJ0L1NraWxsSWNvbnMvU29yY2VyZXNzU3VtbW9uU2FuZERqaW5uIiwicmVhbG0iOiJwb2UyIn1d/2bd9dde8b4/SorceressSummonSandDjinn.png",
+  "tags": [
+   "Minion",
+   "Persistent",
+   "Command",
+   "Physical"
+  ],
+  "stats": [
+   "Inflicts Critical Weakness on Hit",
+   "50% increased Critical Damage Bonus",
+   "Deals 7 to 11 Physical Damage",
+   "Pierces all Targets",
+   "Projectiles cannot Split",
+   "Creates erupting blades within 3 metre radius",
+   "Creates 12 erupting blades"
+  ],
+  "asc": "Disciple of Varashta",
+  "node": "Barya of Kelari"
+ },
+ "Ruzhan, the Blazing Sword": {
+  "name": "Ruzhan, the Blazing Sword",
+  "desc": "Summon Ruzhan, an invulnerable Flame Djinn Minion, to do your bidding. Ruzhan emerges to Strike enemies with his greatsword whenever you use a damaging Skill, and casts devastating Fire Spells when Commanded to do so.",
+  "icon": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJEQXJ0L1NraWxsSWNvbnMvU29yY2VyZXNzU3VtbW9uRmlyZURqaW5uIiwicmVhbG0iOiJwb2UyIn1d/a2d694f94e/SorceressSummonFireDjinn.png",
+  "tags": [
+   "Minion",
+   "Persistent",
+   "Command",
+   "Fire"
+  ],
+  "stats": [
+   "Ruzhan deals 10% more damage for each damaging Skill you've used Recently",
+   "Attacks with Ruzhan's Zealotry when you use a damaging Skill with a 4 second cooldown, inflicting enemies Struck with Exposure",
+   "Deals 11 to 16 Fire Damage",
+   "Detonation Time is 3 seconds",
+   "50% more Damage with Hits against Burning Enemies",
+   "Explosion radius is 2 metres",
+   "Limit 3 active Brands"
+  ],
+  "asc": "Disciple of Varashta",
+  "node": "Barya of Ruzhan"
+ },
+ "Elemental Surge": {
+  "name": "Elemental Surge",
+  "desc": "Grants your weapon Surges. Non-Melee Projectile Attacks with that weapon Consume Surges to cause the Projectiles fired to explode at the end of their flight.",
+  "icon": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJEQXJ0L1NraWxsSWNvbnMvQW1hem9uRWxlbWVudGFsSW5mdXNpb25Ta2lsbEljb24iLCJyZWFsbSI6InBvZTIifV0/c500eac916/AmazonElementalInfusionSkillIcon.png",
+  "tags": [
+   "Attack",
+   "Trigger",
+   "AoE",
+   "Lightning",
+   "Cold",
+   "Fire",
+   "Duration"
+  ],
+  "stats": [
+   "Converts 100% of Physical damage to Cold damage",
+   "Cannot Consume Charges",
+   "Explosion radius is 1.8 metres",
+   "Converts 100% of Physical damage to Fire damage",
+   "Cannot Consume Charges",
+   "Explosion radius is 1.8 metres"
+  ],
+  "asc": "Amazon",
+  "node": "Elemental Surge"
+ },
+ "Vivid Stampede": {
+  "name": "Vivid Stampede",
+  "desc": "Call upon Spirits of the Stag, sending them leaping forward. Each Stag releases a damaging shockwave each time it lands, and any Stags that travel the maximum possible distance also leave behind Shocked Ground.",
+  "icon": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJEQXJ0L1NraWxsSWNvbnMvV2lsZHNwZWFrZXJWaXZpZFN0YWdzU2tpbGwiLCJyZWFsbSI6InBvZTIifV0/9d7d551582/WildspeakerVividStagsSkill.png",
+  "tags": [
+   "Attack",
+   "Trigger",
+   "AoE",
+   "Lightning",
+   "Duration"
+  ],
+  "stats": [
+   "Triggered when you Attack, creating one Stag per Vivid Wisp",
+   "Converts 60% of Physical damage to Lightning damage",
+   "50% more chance to Shock",
+   "Shockwave radius is 2 metres",
+   "Stags leap 4 times",
+   "Shocked Ground duration is 4 seconds"
+  ],
+  "asc": "Spirit Walker",
+  "node": "Vivid Stampede"
+ },
+ "Wild Protector": {
+  "name": "Wild Protector",
+  "desc": "Call upon a Bear Spirit Companion to maul your foes. The Bear Spirit leaps at enemies to Maim them, Leeches Life with its slam, and periodically roars to Intimidate enemies. The Bear Spirit does not count toward your Companion limit.",
+  "icon": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJEQXJ0L1NraWxsSWNvbnMvV2lsZHNwZWFrZXJCZWFyU2tpbGwiLCJyZWFsbSI6InBvZTIifV0/501bf0e55d/WildspeakerBearSkill.png",
+  "tags": [
+   "Minion",
+   "Companion",
+   "Persistent",
+   "Physical"
+  ],
+  "stats": [],
+  "asc": "Spirit Walker",
+  "node": "Wild Protector"
+ },
+ "Primal Bounty": {
+  "name": "Primal Bounty",
+  "desc": "Empowers the next Projectile Skill you use, causing it to create additional Projectiles and fly faster.",
+  "icon": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJEQXJ0L1NraWxsSWNvbnMvV2lsZHNwZWFrZXJPd2xGZWF0aGVyc1NraWxsIiwicmVhbG0iOiJwb2UyIn1d/108305e9e5/WildspeakerOwlFeathersSkill.png",
+  "tags": [
+   "Buff",
+   "Trigger"
+  ],
+  "stats": [
+   "Empowered Skills Gain 5% of Damage as Extra Cold Damage",
+   "Empowered Skills fire 2 additional Projectiles Empowered Skills have 20% increased Projectile speed",
+   "This Skill is Triggered by consuming a Primal Owl Feather when you Dodge Roll"
+  ],
+  "asc": "Spirit Walker",
+  "node": "Primal Bounty"
+ },
+ "Queen's Procession": {
+  "name": "Queen's Procession",
+  "desc": "While active, Sprinting turns you into a locust swarm which deals Physical Attack damage, which is not based on your Weapon's damage, in an area around you. You take damage and gain Heavy Stun buildup if this Hits any targets, but damage you take from other sources while sprinting will not apply Heavy Stun or interrupt your sprinting.",
+  "icon": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJEQXJ0L1NraWxsSWNvbnMvUml0dWFsaXN0UXVlZW5JblRoZU1pc3RzU2tpbGwiLCJyZWFsbSI6InBvZTIifV0/92b05344f4/RitualistQueenInTheMistsSkill.png",
+  "tags": [
+   "Buff",
+   "Attack",
+   "Persistent",
+   "AoE",
+   "Physical"
+  ],
+  "stats": [
+   "Swarm radius is 3 metres",
+   "Swarm Hits all targets in area every 0.3 seconds",
+   "Modifiers to Cooldown Recovery Rate apply to Hit frequency",
+   "If Swarm Hits any targets, you take 6 to 9 Physical Damage and gain 1 Swarm's Advance, to a maximum of 50",
+   "Damage taken this way applies 100% more Stun buildup to you",
+   "Swarm deals 2% more Damage per Swarm's Advance",
+   "Stun Buildup cannot empty while you have Swarm's Advance Lose all Swarm's Advance 4 seconds after you finish Sprinting"
+  ],
+  "asc": "Ritualist",
+  "node": "Devotion to the King"
+ },
+ "Blood Boil": {
+  "name": "Blood Boil",
+  "desc": "Enemies in your Presence accumulate blood boils periodically. When they die, the boils pop applying Corrupted Blood to enemies near them.",
+  "icon": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJEQXJ0L1NraWxsSWNvbnMvUHJpbWFsaXN0Qmxvb2RCb2lsc1NraWxsSWNvbiIsInJlYWxtIjoicG9lMiJ9XQ/045e901a65/PrimalistBloodBoilsSkillIcon.png",
+  "tags": [
+   "Buff",
+   "Persistent",
+   "AoE",
+   "Physical",
+   "Duration"
+  ],
+  "stats": [
+   "Blood Boil applies to non-Unique enemies in your Presence every 2 seconds",
+   "Applying Blood Boils cause targets to take 0.2% of their Corrupted Blood as Physical damage over 1 second per Blood Boil",
+   "Each Blood Boil on slain enemies pops to inflict Corrupted Blood equal to 2% of slain Enemy Life",
+   "Corrupted Blood infliction radius is 1.5 metres",
+   "20% more Corrupted Blood infliction Area of Effect per Blood Boil on slain Enemy"
+  ],
+  "asc": "Ritualist",
+  "node": "Corrupted Lifeforce"
+ },
+ "Ritual Sacrifice": {
+  "name": "Ritual Sacrifice",
+  "desc": "Sacrifice the Corpse of a Rare Monster to grant you its Modifiers for a duration, or gain a single random Modifier at the cost of your own life force.",
+  "icon": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJEQXJ0L1NraWxsSWNvbnMvUHJpbWFsaXN0U3RhYkNvcnBzZVNraWxsSWNvbiIsInJlYWxtIjoicG9lMiJ9XQ/a0700b24f9/PrimalistStabCorpseSkillIcon.png",
+  "tags": [
+   "Buff",
+   "Duration"
+  ],
+  "stats": [
+   "Modifier duration is 82 seconds",
+   "When used on yourself, removes 20% of maximum Life to grant a random Monster Modifier, replacing any previous Modifier gained this way"
+  ],
+  "asc": "Ritualist",
+  "node": "As the Whispers Demand"
+ },
+ "Supporting Fire": {
+  "name": "Supporting Fire",
+  "desc": "Recruit artillery Minions that take up positions behind you. They will lie in wait for your Command, then fire volleys of arrows at the target location.",
+  "icon": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJEQXJ0L1NraWxsSWNvbnMvVGFjdGljaWFuRGVhdGhGcm9tQWJvdmVTa2lsbEljb24iLCJyZWFsbSI6InBvZTIifV0/ad1fdffa27/TacticianDeathFromAboveSkillIcon.png",
+  "tags": [
+   "Minion",
+   "Persistent"
+  ],
+  "stats": [
+   "Minions from this skill have 1% increased Area of Effect per 3 of your Dexterity",
+   "Minions from this skill have 1% increased Damage per 1 of your Strength",
+   "Volley length is 14 metres",
+   "Volley width is 14 metres",
+   "6 Volleys",
+   "0.75 seconds between each Volley"
+  ],
+  "asc": "Tactician",
+  "node": "Unleash Hell!"
+ },
+ "Sorcery Ward": {
+  "name": "Sorcery Ward",
+  "desc": "Passively manifests a protective barrier which takes Elemental Damage from Hits for you until depleted. The barrier instantly recharges to its full value a short time after it stops taking damage or is fully depleted.",
+  "icon": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJEQXJ0L1NraWxsSWNvbnMvV2l0Y2h1bnRlclNwZWxsQWVnaXMiLCJyZWFsbSI6InBvZTIifV0/599070d9f1/WitchunterSpellAegis.png",
+  "tags": [
+   "Spell",
+   "Buff",
+   "Persistent",
+   "Lightning",
+   "Cold",
+   "Fire"
+  ],
+  "stats": [
+   "Barrier recharges after 8 seconds",
+   "Elemental Damage from Hits is taken from the Barrier before your Life, Mana or Energy Shield Barrier can take Elemental Damage equal to 30% of your Armour and Evasion Rating, up to a maximum of 5000"
+  ],
+  "asc": "Witchhunter",
+  "node": "Obsessive Rituals"
+ },
+ "Virtuous Barrier": {
+  "name": "Virtuous Barrier",
+  "desc": "While active, conjures a glittering barrier that accumulates protective gemstone Motes of each Attribute type over time, but loses a random Mote when you are Hit.",
+  "icon": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJEQXJ0L1NraWxsSWNvbnMvR2VtQmFycmllciIsInJlYWxtIjoicG9lMiJ9XQ/b1110f4b01/GemBarrier.png",
+  "tags": [
+   "Buff",
+   "Persistent"
+  ],
+  "stats": [
+   "Gains a random Mote every 2 seconds",
+   "Maximum of each Attribute of Mote is 3 plus the number of Skills you have which require that Attribute Single-Attribute Skills grant twice as many maximum Motes",
+   "2% increased maximum Life per Strength Mote",
+   "5% increased Armour, Evasion and Energy Shield per Dexterity Mote",
+   "5% increased Life Regeneration rate per Intelligence Mote",
+   "5% increased Mana Regeneration rate per Intelligence Mote"
+  ],
+  "asc": "Gemling Legionnaire",
+  "node": "Essence of Virtue"
+ },
+ "Hollow Focus": {
+  "name": "Hollow Focus",
+  "desc": "While active, ethereal bells periodically appear near you. Your Hits immediately destroy the bells, creating a shockwave that damages nearby enemies and causes a Heavy Stun on enemies that are Primed for Stun. The bells are themselves always Primed for Stun, they can be Culled, and Hits against them are always Critical Hits.",
+  "icon": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJEQXJ0L1NraWxsSWNvbnMvTWFydGlhbEFydGlzdFNwZWN0cmFsQmVsbFNraWxsIiwicmVhbG0iOiJwb2UyIn1d/f7cbe7917d/MartialArtistSpectralBellSkill.png",
+  "tags": [
+   "Attack",
+   "Buff",
+   "Persistent",
+   "AoE",
+   "Duration"
+  ],
+  "stats": [
+   "Bells appear within 3 metre radius of you",
+   "A bell appears every 3 seconds",
+   "Bell duration is 21 seconds",
+   "Bells are destroyed after 1 Hit",
+   "Modifiers to Cooldown Recovery Rate also apply to bell appearance frequency",
+   "Limit 3 active Bells",
+   "Cannot cause Stun Buildup",
+   "Shockwave radius is 2.3 metres"
+  ],
+  "asc": "Martial Artist",
+  "node": "Hollow Focus Technique"
+ },
+ "Hollow Resonance": {
+  "name": "Hollow Resonance",
+  "desc": "Attaches an ethereal bell to your back. Critical Hits with other Skills will cause the bell to ring out, damaging nearby enemies.",
+  "icon": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJEQXJ0L1NraWxsSWNvbnMvTWFydGlhbEFydGlzdENhcnJ5U3BlY3RyYWxCZWxsU2tpbGwiLCJyZWFsbSI6InBvZTIifV0/87e40ff3b2/MartialArtistCarrySpectralBellSkill.png",
+  "tags": [
+   "Attack",
+   "Trigger",
+   "AoE"
+  ],
+  "stats": [
+   "150% more Stun buildup",
+   "Shockwave radius is 2 metres"
+  ],
+  "asc": "Martial Artist",
+  "node": "Hollow Resonance Technique"
+ },
+ "Hollow Form": {
+  "name": "Hollow Form",
+  "desc": "Channel to create fleeting images of your astral self near the target location. The images perform a Socketed Melee Attack once then vanish, targeting the closest enemy if possible. The images cannot perform Channelled Skills or Conditional Skills. Consuming a Power Charge creates additional images.",
+  "icon": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJEQXJ0L1NraWxsSWNvbnMvTWFydGlhbEFydGlzdE1hbnRyYW9mSWxsdXNpb25zU2tpbGwiLCJyZWFsbSI6InBvZTIifV0/985f50f2d5/MartialArtistMantraofIllusionsSkill.png",
+  "tags": [
+   "Attack",
+   "Melee",
+   "Sustained",
+   "Channelling",
+   "Meta"
+  ],
+  "stats": [
+   "Images can be created within 6 metre radius of you",
+   "Creating an Image spends 80% of Socketed Skill's Cost",
+   "Consumes a Power Charge to create 2 additional Images",
+   "You cannot gain Power Charges while using this Skill",
+   "Socketed Skills cannot consume Charges",
+   "Socketed Skills have 30% less Attack speed",
+   "Socketed Skills deal 15% less damage"
+  ],
+  "asc": "Martial Artist",
+  "node": "Hollow Form Technique"
+ },
+ "Unbound Avatar": {
+  "name": "Unbound Avatar",
+  "desc": "Gain Unbound Fury by inflicting Elemental Ailments with Hits on enemies. Once you reach maximum Unbound Fury, consume it to become Unbound for a duration, vastly augmenting your Elemental prowess.",
+  "icon": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJEQXJ0L1NraWxsSWNvbnMvTW9ua0ludm9rZXJVbmJvdW5kQXZhdGFyIiwicmVhbG0iOiJwb2UyIn1d/61e9c0ebb5/MonkInvokerUnboundAvatar.png",
+  "tags": [
+   "Buff",
+   "Lightning",
+   "Cold",
+   "Fire",
+   "Duration",
+   "Conditional"
+  ],
+  "stats": [
+   "Gain Unbound Fury when you inflict an Elemental Ailment with a Hit on an Enemy Maximum 100 Unbound Fury Cannot gain Unbound Fury while Unbound All Damage from Hits Contributes to Shock, Ignite, Chill and Freeze while Unbound",
+   "50% more Elemental Damage while Unbound",
+   "Unbound duration is 8 seconds"
+  ],
+  "asc": "Invoker",
+  "node": "...and I Shall Rage"
+ },
+ "Elemental Expression": {
+  "name": "Elemental Expression",
+  "desc": "Create a fiery explosion, an arcing bolt of lightning, or an icy wave of projectiles. The chance for an explosion is proportional to your Strength, for a bolt proportional to your Dexterity, and for a wave proportional to your Intelligence.",
+  "icon": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJEQXJ0L1NraWxsSWNvbnMvTW9ua0ludm9rZXJXaWxkU3RyaWtlIiwicmVhbG0iOiJwb2UyIn1d/560e4952fd/MonkInvokerWildStrike.png",
+  "tags": [
+   "Attack",
+   "Trigger",
+   "Projectile",
+   "AoE",
+   "Lightning",
+   "Cold",
+   "Fire",
+   "Chaining"
+  ],
+  "stats": [
+   "Triggers Fiery Explosion, Arcing Bolt, or Icy Wave on Melee Critical Hit",
+   "Converts 100% of Physical damage to Fire damage",
+   "Explosion radius is 3.6 metres"
+  ],
+  "asc": "Invoker",
+  "node": "...and Scatter Them to the Winds"
+ },
+ "Meditate": {
+  "name": "Meditate",
+  "desc": "Channel to Recharge Energy Shield and allow that Recharge to Overflow. Channelling ends when you take damage or your Energy Shield is fully Overflowed.",
+  "icon": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJEQXJ0L1NraWxsSWNvbnMvTW9ua0ludm9rZXJNZWRpdGF0ZSIsInJlYWxtIjoicG9lMiJ9XQ/cbab65c063/MonkInvokerMeditate.png",
+  "tags": [
+   "Spell",
+   "Channelling"
+  ],
+  "stats": [
+   "24% more Energy Shield Recharge Rate"
+  ],
+  "asc": "Invoker",
+  "node": "Faith is a Choice"
+ },
+ "Keeper of the Flame": {
+  "name": "Keeper of the Flame",
+  "desc": "Summon a Reviving Companion to aid you in combat. The Keeper will use socketed Quarterstaff Skills.",
+  "icon": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJEQXJ0L1NraWxsSWNvbnMvU3VtbW9uS2VlcGVyb2Z0aGVGbGFtZU1vbmsiLCJyZWFsbSI6InBvZTIifV0/57699f9824/SummonKeeperoftheFlameMonk.png",
+  "tags": [
+   "Minion",
+   "Companion",
+   "Persistent",
+   "Meta"
+  ],
+  "stats": [
+   "Socketed Attacks do not cost Mana",
+   "Minion deals 20% more Damage per different socketed Skill"
+  ],
+  "asc": "Acolyte of Chayula",
+  "node": "Order of the Keepers"
+ },
+ "Archon of Chayula": {
+  "name": "Archon of Chayula",
+  "desc": "Build Glory by dealing Chaos damage to enemies. When you have maximum Glory, you can entreat the Dreamer to inhabit you, briefly becoming his Archon.",
+  "icon": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJEQXJ0L1NraWxsSWNvbnMvQWNvbHl0ZU9mQ2hheXVsYVNwZWNpYWxOb2RlU2tpbGwiLCJyZWFsbSI6InBvZTIifV0/479ff25235/AcolyteOfChayulaSpecialNodeSkill.png",
+  "tags": [
+   "Buff",
+   "Attack",
+   "Trigger",
+   "AoE",
+   "Sustained",
+   "Physical",
+   "Chaos",
+   "Duration",
+   "Conditional",
+   "Storm"
+  ],
+  "stats": [
+   "Requires 100 Glory to use",
+   "This skill generates 100% of Monster Power as Glory when you deal Chaos Hit or inflict a Chaos damage over time Debuff",
+   "Grants 20% more Physical and Chaos damage",
+   "Grants 25% chance to Wither enemies for 4 seconds on Hit",
+   "Trigger Chayula's Will every 3 seconds",
+   "Converts 70% of Physical damage to Chaos damage",
+   "Tornado radius is 2.8 metres",
+   "Tornado duration is 8 seconds"
+  ],
+  "asc": "Acolyte of Chayula",
+  "node": "Archon of Chayula"
+ },
+ "Into the Breach": {
+  "name": "Into the Breach",
+  "desc": "Create a Breach around you, allowing you to see nearby Flames of Chayula. You are considered to be in a Breach while this skill is active.",
+  "icon": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJEQXJ0L1NraWxsSWNvbnMvTW9ua0JyZWFjaFdhbGsiLCJyZWFsbSI6InBvZTIifV0/0448439393/MonkBreachWalk.png",
+  "tags": [
+   "Buff",
+   "Persistent",
+   "Remnant"
+  ],
+  "stats": [
+   "A Flame of Chayula manifests within 8.5m of you every 1.4 seconds",
+   "Flame of Chayula within 5m of you are revealed",
+   "Flames of Chayula fade after 25 seconds if not picked up"
+  ],
+  "asc": "Acolyte of Chayula",
+  "node": "Waking Dream"
+ },
+ "Dreamer's Path": {
+  "name": "Dreamer's Path",
+  "desc": "Take on the position of your Keeper of the Flame, exploding your old body to deal Chaos damage around you. Your Keeper of the Flame is sacrificed in the process and will Revive after a short delay.",
+  "icon": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJEQXJ0L1NraWxsSWNvbnMvS2VlcGVyb2Z0aGVGbGFtZVRlbGVwb3J0IiwicmVhbG0iOiJwb2UyIn1d/663a6d49c0/KeeperoftheFlameTeleport.png",
+  "tags": [
+   "Spell",
+   "AoE",
+   "Chaos",
+   "Travel"
+  ],
+  "stats": [
+   "Deals 16 to 23 Chaos Damage"
+  ],
+  "asc": "Acolyte of Chayula",
+  "node": "Shared Teachings"
+ },
+ "Void Illusion": {
+  "name": "Void Illusion",
+  "desc": "While active, creates a short-lived Shade whenever you dodge roll. Shades created this way have 1 Life, and Trigger an explosion if destroyed by an enemy Hit.",
+  "icon": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJEQXJ0L1NraWxsSWNvbnMvTW9ua1ZvaWRJbGx1c2lvbiIsInJlYWxtIjoicG9lMiJ9XQ/ab9da74c6d/MonkVoidIllusion.png",
+  "tags": [
+   "Attack",
+   "Buff",
+   "Persistent",
+   "Trigger",
+   "AoE",
+   "Duration"
+  ],
+  "stats": [
+   "Shade duration is 2 seconds"
+  ],
+  "asc": "Acolyte of Chayula",
+  "node": "Grasp of the Void"
+ },
+ "Herald of Chayula": {
+  "name": "Herald of Chayula",
+  "desc": "Makes your non-Herald Attack Hits inflict Decay, and when your Attacks land Killing Blows on targets, will Consume Decay on those targets to cause explosions of Chaos damage which are not based on your weapon. These explosions can also be caused before a target is killed by using Dreamer's Wrath.",
+  "icon": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJEQXJ0L1NraWxsSWNvbnMvSGVyYWxkb2ZDaGF5dWxhU2tpbGxJY29uIiwicmVhbG0iOiJwb2UyIn1d/5c2b117204/HeraldofChayulaSkillIcon.png",
+  "tags": [
+   "Buff",
+   "Attack",
+   "Persistent",
+   "AoE",
+   "Chaos",
+   "Herald",
+   "Payoff"
+  ],
+  "stats": [
+   "Can't be Evaded",
+   "Cannot inflict Decay",
+   "Deals 1 Chaos damage per Decay Consumed",
+   "Explosion damage is not based on Weapon Damage",
+   "Explosion radius is 2 metres",
+   "Non-Herald Attack Hits inflict 10 Decay",
+   "Attack Killing Blows on targets with Decay cause an Explosion"
+  ],
+  "asc": "Acolyte of Chayula",
+  "node": "Herald of the Dreamer"
+ },
+ "Moment of Vulnerability": {
+  "name": "Moment of Vulnerability",
+  "desc": "Send out a temporal Nova to take advantage of enemies' moment of vulnerability. Hitting enemies that are Primed for Stun, Electrocution, or Freeze causes a visage of them to appear, lasting as long as the original target would have been affected by the form of Immobilisation used to create the visage. A portion of the damage dealt to visages is also dealt to the original.",
+  "icon": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJEQXJ0L1NraWxsSWNvbnMvcGFzc2l2ZXMvRHJ1aWRPcmFjbGVSaXBGcm9tVGltZVNraWxsIiwicmVhbG0iOiJwb2UyIn1d/9b9beef493/DruidOracleRipFromTimeSkill.png",
+  "tags": [
+   "Spell",
+   "AoE",
+   "Nova"
+  ],
+  "stats": [
+   "Deals 1 to 2 Physical Damage",
+   "Nova radius is 4 metres",
+   "10 second delay before enemy can be affected again",
+   "60% of damage dealt to temporal visages is also dealt to the original targets"
+  ],
+  "asc": "Oracle",
+  "node": "Converging Paths"
+ },
+ "Align Fate": {
+  "name": "Align Fate",
+  "desc": "While active, visages of yourself from alternate timelines will occasionally appear and cast one of your Spells from your first valid Weapon Set. Until the next visage appears, your next cast of the same Spell aligns your fate, Empowering that Spell. Visages can only cast damaging, non-Channelling, non-Buff Spells you could cast that have no cooldown.",
+  "icon": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJEQXJ0L1NraWxsSWNvbnMvRHJ1aWRPcmFjbGVTcGVsbGZsdXhTa2lsbCIsInJlYWxtIjoicG9lMiJ9XQ/5145b78868/DruidOracleSpellfluxSkill.png",
+  "tags": [
+   "Buff",
+   "Persistent"
+  ],
+  "stats": [
+   "12 second delay between Visages",
+   "Modifiers to Cooldown Recovery Rate also apply to Visage appearance frequency",
+   "25% more Visage frequency per Spell Visages could cast",
+   "Casting the matching Spell before the next Visage appears Empowers that Spell Empowered Spells deal 30% more damage"
+  ],
+  "asc": "Oracle",
+  "node": "Fateful Vision"
+ },
+ "Apocalypse": {
+  "name": "Apocalypse",
+  "desc": "Build Glory by Hitting enemies with Elemental damage. When you have maximum Glory, you may become the walking Apocalypse for a duration, Triggering one of multiple powerful Elemental Skills at an interval while this Buff lasts.",
+  "icon": "https://web.poecdn.com/gen/image/WzIxLDE0LHsiayI6IjJEQXJ0L1NraWxsSWNvbnMvRHJ1aWRTaGFtYW5VbmxlYXNodGhlRWxlbWVudHNTa2lsbCIsInJlYWxtIjoicG9lMiJ9XQ/bb47c1f930/DruidShamanUnleashtheElementsSkill.png",
+  "tags": [
+   "Buff",
+   "Spell",
+   "Trigger",
+   "AoE",
+   "Lightning",
+   "Cold",
+   "Fire",
+   "Duration",
+   "Conditional",
+   "Storm"
+  ],
+  "stats": [
+   "Requires 100 Glory to use",
+   "Duration of the Apocalypse is 12 seconds",
+   "Triggers one of three disasters every 0.75 seconds",
+   "Deals 3 to 4 Cold Damage",
+   "Hailstorm radius is 2 metres",
+   "Hail impact radius is 0.8 metres",
+   "Hailstorm creates 9 chunks of ice"
+  ],
+  "asc": "Shaman",
+  "node": "Bringer of the Apocalypse"
+ }
+}

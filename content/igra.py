@@ -201,14 +201,14 @@ PLAY = {
             "Ko je {{g:Blood Reservoir}} poln (iz leecha), ga sprosti za burst okoli sebe.",
         ],
     },
-    "skeleton-abyssal-lich": {
-        "dmg": "**Skeletoni** (minioni): {{g:Skeletal Warrior}} tankajo spredaj, {{g:Skeletal Frost Mage}} in {{g:Skeletal Sniper}} delajo damage od daleč. "
-               "Skaliraš z minion damageem, levelom gemov in številom minionov.",
+    "comet-abyssal-lich": {
+        "dmg": "{{g:Comet}} (spell, cold). Skeleton gemi po Umbral Wellu ne summonajo minionov, ampak buffajo tebe: {{g:Skeletal Frost Mage}} da 10 % damage kot extra Cold. "
+               "Skaliraš s spell in cold damageem, levelom gemov in cast speedom.",
         "combo": [
-            "{{g:Unearth}} na corpse: kratkotrajni Bone Constructi in damage.",
-            "Boss: Command na {{g:Skeletal Sniper}} (gas arrow).",
-            "Command na {{g:Skeletal Frost Mage}}, ko minioni prejemajo damage (icy shield).",
-            "V težkih fightih {{g:Bone Offering}} za shield minionom.",
+            "{{g:Profane Ritual}} na corpse: dobiš Power Charge.",
+            "{{g:Elemental Weakness}} na pack ali bossa (manj elemental resov).",
+            "{{g:Comet}}: porabi Power Charge in Abyssal Apparition ponovi isti spell (60 % less damage).",
+            "Ponavljaj Comet, dokler imaš charge; na bossih obnovi curse in charge med njegovimi premori.",
         ],
     },
     "spell-totem-oracle": {

@@ -1,7 +1,7 @@
 """Classi in ascendancyji (1.0). Vsebina v gaming slovenščini, imena iz igre v angleščini.
 
-Nodi obstoječih ascendancyjev pridejo samodejno iz poe2db (0.5) + 1.0 spremembe iz patch notes.
-Za nove ascendancyje (Knight, Assassin, Infiltrator) so nodi zapisani tukaj (uradne slike dreves iz 1.0 patch notes).
+Nodi obstoječih ascendancyjev pridejo samodejno iz uradnega 1.0 treeja (tools/tree.py) + spremembe iz patch notes.
+Za nove ascendancyje (Knight, Master at Arms, Assassin, Infiltrator) so nodi zapisani tukaj v slovenščini.
 """
 
 CLASSES = [
@@ -71,7 +71,7 @@ CLASSES = [
         "tagline": "Crossbowi, grenade in različne vrste ammota.",
         "desc": "Mercenary strelja s crossbowom, ki ga polniš z različnim ammom, in meče grenade. "
                 "V 1.0 so crossbowi spremenjeni (attack speed, implicit modi), two-hand weaponi pa naredijo ~1,3× damage one-hand weapona (prej 1,4×). Nov keystone **Trarthan Ingenuity** dovoli grenade s katerimkoli weaponom, a porabi 10 chargev mana flaska.",
-        "leveling": "{{g:Permafrost Bolts}} in {{g:Fragmentation Rounds}} od začetka, {{g:Explosive Grenade}} in {{g:Gas Grenade}} za packe, {{g:Galvanic Shards}} za lightning, {{g:Armour Piercing Rounds}} za bosse.",
+        "leveling": "{{g:Permafrost Bolts}} in {{g:Fragmentation Rounds}} od začetka, {{g:Explosive Grenade}} in {{g:Gas Grenade}} za packe, {{g:Shockburst Shards}} za lightning, {{g:Armour Piercing Rounds}} za bosse.",
         "ascendancies": [
             {"name": "Tactician", "focus": "Artillery (Supporting Fire), bannerji, Pin",
              "summary": "Najmočnejši Mercenary za league start: Unleash Hell! da Supporting Fire (topničarji, ki streljajo na ukaz), Cannons, Ready! doda totem, A Solid Plan pa prepolovi reservation permanentnih buffov. "
@@ -143,7 +143,8 @@ CLASSES = [
              "summary": "Eternal Life (life se ne spreminja, dokler imaš ES), neskončen curse in dodaten curse, 40 % več spell damage za Power Charge. "
                         "Odlična baza za chaos (Essence Drain, Contagion) z novo mehaniko Decay."},
             {"name": "Abyssal Lich", "focus": "Umbral Souls, skeletoni, Abyss",
-             "summary": "Abyss verzija Licha, ki iz duš skeletonov dobiva bonuse. V 1.0 so bonusi Umbral Souls prerazporejeni (npr. Frost Mage da 10 % damage kot extra Cold, Cleric 15 % več ES)."},
+             "summary": "Abyss verzija Licha. **Umbral Well** zamenja skeletone za buffe: skeleton gemi ne summonajo minionov, ampak ti dajo Umbral Souls (npr. Frost Mage 10 % damage kot extra Cold, Cleric 15 % več ES). "
+                        "**Steward of Kulemak** porabi Power Charge in ponovi tvoj damaging spell. Za vojsko skeletonov je zato boljši navaden Lich."},
         ],
     },
     {
@@ -170,7 +171,7 @@ CLASSES = [
         "tagline": "Nov class: swordi, stance, Parry in bleed.",
         "desc": "**Nov class v 1.0.** Duelist se bori s swordi, menja stance (Ready, Blood, Sand), uporablja Parry in Frenzy Charge. "
                 "Skilli: {{g:Cyclone}}, {{g:Perforate}}, {{g:Haemorrhage}}, {{g:Charged Slash}}, {{g:Worldcutter}}, {{g:Rain of Steel}}, {{g:Blade Plunge}}, {{g:Earthrend}}, {{g:Engage}} in drugi. "
-                "Keystone **Dance with Death** (Parry) je prestavljen v njegov del treeja, **Emergency Aid** pa da companionom tvoje life flaske.",
+                "Nov keystone **Emergency Aid** da companionom tvoje life flaske; **Dance with Death** je v 1.0 odstranjen.",
         "leveling": "Prvi Uncut gem (lvl 1): {{g:Charged Slash}}, {{g:Sand Scour}} ali {{g:Engage}} (Frenzy Charge po Parryju). Uncut gem lvl 3: {{g:Slicing Winds}} in {{g:Earthrend}}; lvl 5: {{g:Rending Dash}} za movement in {{g:Perforate}}; lvl 7: {{g:Cyclone}}.",
         "ascendancies": [
             {"name": "Knight", "new": True, "focus": "Squire, bannerji, Liberator's Chariot",
@@ -186,10 +187,23 @@ CLASSES = [
                  ("Oathsworn", "Ko postaneš Honourbound, dobiš naključen non-damaging Shrine buff za 20 s."),
                  ("Righteous Bastion", "Dobiš Guard za 4 s v višini 25 % blockanega damage."),
              ]},
-            {"name": "Master at Arms", "new": True, "focus": "Mojster vseh weaponov (podrobnosti še niso objavljene)",
-             "summary": "Drugi Duelistov ascendancy. Uradne 1.0 patch notes ga navajajo kot nov ascendancy, a brez podrobnosti, in njegov ascendancy tree še ni pokazan; nekateri viri pišejo, da bo prišel šele po izidu. Po opisu GGG je to mojster tisočerih oblik boja s pravim weaponom za vsak fight. "
-                        "Neuraden datamine na poe2db (lahko je napačen) omenja **tretji weapon slot** in **dodaten efekt weapon qualityja**. Ko bo tree potrjen, stran osvežimo.",
-             "nodes": []},
+            {"name": "Master at Arms", "new": True, "focus": "Tretji weapon set, vrženi weaponi (fire, cold, lightning), Weapon Mastery",
+             "summary": "Duelist, ki zna uporabljati vse weapone. **Manifold Master** da dodaten weapon set in brezplačno Weapon Mastery za vsak set. "
+                        "**Lessons in War** ponudi tri skille, pri katerih weapon vržeš na tla in ga izkoriščaš s Strikei, Slami ali projectili: fire (Redblade), cold (Mutewind) ali lightning (Brinerot). "
+                        "Izbrani skill odklene svoje štiri node. Opisi so iz uradnega 1.0 treeja; builda zanj še nimamo.",
+             "nodes": [
+                 ("Manifold Master", "Dodaten weapon set; za vsak set izbereš eno brezplačno Weapon Mastery. 20 % manjši attribute requirementi za Martial weapone, 6 passive pointov postane Weapon Set pointi."),
+                 ("Weapon Mastery", "Izbiraš med sedmimi: Ruin (Strikei delajo Splash, dodaten Empowered attack od Warcryja), Determination (Intimidate on kill, daljši Parry debuff), Pinpoint (20 % more Ignite duration, hitrejši cooldowni), "
+                                    "Bombardment (ponovitve attackov, Chain, +1 poison), Conviction (physical hit damage je Lucky, Leech iz Blood Lossa), Consideration (+15 % Block, 10 % več Spirita), Malice (Empowered attacki nanesejo Impale, Ambush Corrupted Blood)."),
+                 ("Lessons in War", "Izbira: **Forge of the Molten One** (fire krogla; ob njej dobivaš Redblade-Forged, ki ga Strikei porabijo za flare, Slami v kroglo sprožijo izbruh lave), **Tempest of the Snowy Peaks** (cold; projectili skozi tempest se kopirajo), "
+                                    "**Conduit of the Stormy Seas** (lightning; Strikei v conduit summonajo Living Conduite, projectili sprožijo Brinerot Arc). Z vrženim weaponom ne moreš napadati, dokler ga ne pokličeš nazaj."),
+                 ("Fire nodi (Redblade)", "Forged in Pain, Heat Mirage (mirage ponovi Strike), From the Ashes (Ignite se širi na bližnje mobe), Molten Offering (added fire damage v višini 30 % fire damagea vrženega weapona)."),
+                 ("Cold nodi (Mutewind)", "Myriad Flurry (3 tempesti z manj durability), Avalanche (uničen tempest sproži Icy Slam), One with Winter (Freeze lahko porabiš enkrat več), Mountain's Favour (added cold damage, 30 %)."),
+                 ("Lightning nodi (Brinerot)", "Deadly Current (dodaten Chain, dva conduita), Lightning Strikes (Strike ob conduitu sproži Brinerot Arc), The Storm Lord (lightning hiti gradijo Electrocute, electrocutane tarče so Shockane), Tsoatha's Blessing (added lightning damage, 30 %)."),
+                 ("Formative Years", "Izbira: Blades of the Blackguard (Slami sprožijo lightning rezila), Blood of the Arena (physical hiti povzročijo Blood Loss in Leech) ali Sand of the Dunes (Sand Disk ob Heavy Stunu, a sam ne moreš Stunati)."),
+                 ("Defensive Styles", "Izbira: Rage zmanjša izgubo lifea od hitov (do 50 %, nato jo izgubiš čez 4 s), Life Leech gre čez maximum life, ali Deflect hitov, če nedavno nisi Deflectal (da Frenzy Charge)."),
+                 ("Traditions of Combat", "Izbira kulture: Karui (+200 life, Guard ob uporabi mana flaska), Vaal (Aggravate Bleeding, Leech tudi iz fire damagea) ali Maraketh (cold hiti prispevajo k Ignite, 15 % več Strengtha)."),
+             ]},
         ],
     },
     {
@@ -203,16 +217,16 @@ CLASSES = [
         "ascendancies": [
             {"name": "Assassin", "new": True, "focus": "Killanje rarov, Necrotic Poison, Killstreak, Stealth",
              "summary": "Assassin, ki postaja močnejši z vsakim killom: **Killstreak** v vsaki zoni odklepa bonuse (od 25 do 1000 killov), Reaper's Touch omogoča Culling Strike na normal mobih, "
-                        "Lethal Venom pa prinese Necrotic Poison (ne šteje v poison limit). Bloodstalker in Assassin's Mark za bosse, Elusive Shade za Deflect v Stealthu.",
+                        "Lethal Venom pa prinese Necrotic Poison (ne šteje v poison limit). Bloodstalker in Assassin's Mark za bosse, Into the Shadows za Stealth ob hitu.",
              "nodes": [
                  ("Soul Collector", "1 Killstreak na Power ubitega monstra. Milestoni v zoni: 25 = 15 % več Evasion in ES; 60 = 20 Reaper's Touch; 100 = 5 life na Opening Blow; 150 = Haunted; 250 = 8 % hitrejši skilli; 400 = Intimidate on kill; 600 = crit chance do 40 %; 800 = višji threshold za Opening Blow; 1000 = Culling Strike proti uniquom."),
                  ("Reaper's Touch", "1 Reaper's Touch na Power ubitega rare/unique monstra (do 100), 15 % več damage proti uniquom; zadeti normal ali magic mobi dobijo Culling Strike z neskončnim thresholdom."),
-                 ("Lethal Venom", "Poisoni tickajo 30 % hitreje; na poisoned tarče ne moreš nanesti navadnega poisona, ob izteku pa ima 20 % chance, da postane Necrotic Poison (20 s)."),
+                 ("Lethal Venom", "Poisoni tickajo 30 % hitreje; na poisoned tarče ne moreš nanesti navadnega poisona, ob izteku pa ima 50 % chance, da postane Necrotic Poison (16 s, trajanje se ne skalira)."),
                  ("Prospero's Blade", "Odklene Soul Contracts; unique bossi dropajo Prospero's Coins; nosiš lahko do 2 coina."),
                  ("First Blood", "Grants Skill: Bloodstalker – greš v Stealth in pustiš Shade; označiš tarčo, kill te heala (15 % life) in sproži krvav dagger."),
                  ("Marked for Death", "Grants Skill: Assassin's Mark – Mark poveča Immobilisation buildup; ko tarčo immobiliziraš, dobi 10 Critical Weakness."),
                  ("Dark Fortune", "3 Darkness na sekundo; Darkness Remnanti dajo tudi 5 Shadowcloak (vsak stack -1 physical damage od hitov)."),
-                 ("Elusive Shade / Veil of Night", "Grants Skill: Into The Shadows (ob hitu v Stealth, Shade, Blind); v Stealthu Deflectaš vse hite; Deflectani hiti ne prekinejo Stealtha."),
+                 ("Into the Shadows", "Grants Skill: Into The Shadows (ob hitu greš v Stealth, nastane Shade, mobi te težje zaznajo). Izbira: v Stealthu Deflectaš vse hite ali pa Deflectani hiti ne prekinejo Stealtha."),
              ]},
             {"name": "Infiltrator", "new": True, "focus": "Trapi, cooldowni, Detonatorji, Neurotoxin",
              "summary": "Tat in trap specialist: Expert Planning da 30 % hitrejši cooldown in +1 use za non-instant skille, Leave No Trace naredi fire area skille za Detonatorje (20 % več damage). "

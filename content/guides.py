@@ -203,10 +203,10 @@ LEVELING_INTRO = r"""
 | 4 | Eye of Hinekora | ✦ 5 % increased maximum Mana |
 | 4 | Halls of the Dead | ✦ 2 weapon set pointa + izbira atributa ali resa |
 | 4 | Abandoned Prison | ✦ izbira: Life ali Mana Recovery from Flasks |
-| 5–6 | (nova akta) | dopolnimo po izidu 11. 12. |
+| 5 | Dear Veronica (quest) | ✦ Book of Specialisation (v Aktih 1 in 2 je to 2 passive pointa) |
 
 > [!info] Akta 5 in 6
-> Akta 5 (vrnitev v Oriath) in 6 sta nova v 1.0: 24 zon, 18 novih unique bossov in več kot 20 novih Champion Rare encounterjev. Natančne nagrade dodamo, ko bodo podatki po izidu na voljo. Znano je, da Akt 5 začne z questoma *The Siege of Oriath* in *Infiltrating Oriath*.
+> Akta 5 (vrnitev v Oriath, zone levela 54–60) in 6 (sanje in boj proti the Beast, zone levela 61–64) sta nova v 1.0: 18 novih unique bossov in več kot 20 novih Champion Rare encounterjev. Zone in bossi so v seznamu spodaj. Podatki so datamine s poe2db pred izidom, zato nagrade še niso popolne.
 
 ## Liga med kampanjo {#liga}
 
@@ -484,6 +484,6 @@ PATCH_SUMMARY = r"""
 
 # ---------------------------------------------------------------- STANJE PODATKOV (začetna stran)
 STATUS = (
-    "**Stanje 10. 12. 2026:** patch notes so nespremenjene, tiere buildov smo primerjali s tier listami pred izidom ([Buildi → meta](buildi.html#meta)). Passive tree za 1.0, Akta 5–6 in "
-    "Master at Arms še niso objavljeni; dopolnimo jih ob izidu 11. 12."
+    "**Stanje 11. 12. 2026 (pred startom lige ob 20:00):** načrti treeja in opisi ascendancyjev so na **uradnem 1.0 treeju**, dodani so Akta 5–6 in **Master at Arms**. "
+    "Tieri so iz tier list pred izidom ([Buildi → meta](buildi.html#meta)); po izidu jih preverimo s poe.ninja."
 )

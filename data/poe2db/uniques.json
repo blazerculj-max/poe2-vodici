@@ -1,335 +1,142 @@
 [
  {
-  "name": "Alpha's Howl",
-  "base": "Plumed Cap",
-  "props": [
-   "Helmet",
-   "Evasion Rating: 538"
-  ],
-  "req": "Level 61, 86 Dex",
-  "desc": "",
-  "implicits": [
-   "Grants Skill: Level 19 Werewolf Pack"
-  ],
-  "explicits": [
-   "(80-100)% increased Evasion Rating",
-   "+60 to Spirit",
-   "+(50-75)% to Cold Resistance",
-   "Presence Radius is doubled",
-   "[Packleader]"
-  ],
-  "quality": [],
-  "bonded": [],
-  "icon": "https://web.poecdn.com/protected/image/poe2/announcements/conquerors/items/AlphasHowl.png?key=BZdz8uSuv2cSLcx9Aljo6A&scale=1",
-  "hover": "?t=deferred&n=Alpha%27s+Howl&_=841cd095",
-  "cls": ""
- },
- {
-  "name": "Apron of Emiran",
-  "base": "Hermit Garb",
-  "props": [
-   "Body Armours",
-   "Quality: +20%",
-   "Evasion Rating: (24-28)",
-   "Energy Shield: (24-28)",
-   "Base Movement Speed: -0.03"
-  ],
-  "req": "Level 1",
-  "desc": "",
-  "implicits": [
-   "Grants Skill: Level 4 Guillotine"
-  ],
-  "explicits": [
-   "131% increased Evasion and Energy Shield",
-   "+56 to maximum Life",
-   "+(10–20) to Dexterity",
-   "Bleeding you inflict is Aggravated"
-  ],
-  "quality": [],
-  "bonded": [],
-  "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Uniques/ApronOfEmiran.webp",
-  "hover": "?t=deferred&n=Apron+of+Emiran&_=9dd6a39f",
-  "cls": ""
- },
- {
-  "name": "Beetlebite",
-  "base": "Threaded Shoes",
-  "props": [
-   "Boots",
-   "Evasion Rating: 76",
-   "Energy Shield: 32"
-  ],
-  "req": "Level 16, 14 Dex, 14 Int",
-  "desc": "",
-  "implicits": [
-   "Grants Skill: Level 19 Beetle Swarm"
-  ],
-  "explicits": [
-   "16% increased Movement Speed",
-   "(60-120)% increased Evasion and Energy Shield",
-   "Adds 6 to 12 Physical Damage to Attacks",
-   "Aggravate Bleeding on Enemies when they Enter your Presence",
-   "50% chance to Knock Back Bleeding Enemies with Hits"
-  ],
-  "quality": [],
-  "bonded": [],
-  "icon": "https://web.poecdn.com/protected/image/poe2/announcements/conquerors/items/Beetlebite.png?key=jOeY_nJmct0gG_iWdblydg&scale=1",
-  "hover": "?t=deferred&n=Beetlebite&_=192a71b1",
-  "cls": ""
- },
- {
-  "name": "Blueflame Bracers",
-  "base": "Goldcast Cuffs",
-  "props": [
-   "Gloves",
-   "Armour: 115",
-   "Energy Shield: 35"
-  ],
-  "req": "Level 33, 24 Str, 24 Int",
-  "desc": "",
-  "implicits": [
-   "Grants Skill: Level 19 Frostflame"
-  ],
-  "explicits": [
-   "134% increased Armour and Energy Shield",
-   "100% of Fire Damage Converted to Cold Damage",
-   "+23% to Fire Resistance",
-   "+21% to Cold Resistance",
-   "Cold Damage from Hits also Contributes to Flammability and Ignite Magnitudes"
-  ],
-  "quality": [],
-  "bonded": [],
-  "icon": "https://web.poecdn.com/protected/image/poe2/announcements/conquerors/items/BlueflameBracers.png?key=QbbRWkFbLlrPCgDZh74Q7Q&scale=1",
-  "hover": "?t=deferred&n=Blueflame+Bracers&_=ab996b4e",
-  "cls": ""
- },
- {
-  "name": "Deathblow",
-  "base": "Doubled Gauntlets",
-  "props": [
-   "Ezomyte Gloves",
-   "Armour: 120",
-   "Evasion Rating: 105"
-  ],
-  "req": "Level 33, 24 Str, 24 Dex",
-  "desc": "",
-  "implicits": [],
-  "explicits": [
-   "(100-150)% increased Armour and Evasion",
-   "(5-10)% increased Attack Speed",
-   "Gain (20-30) Life per enemy killed",
-   "Gain (20-30) Mana per enemy killed",
-   "Gain 1 Reaper's Touch per Power of Slain Rare or Unique Enemies",
-   "Culling Strike"
-  ],
-  "quality": [],
-  "bonded": [],
-  "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Uniques/Deathblow.webp",
-  "hover": "?t=deferred&n=Deathblow&_=cd81678d",
-  "cls": ""
- },
- {
-  "name": "Edyrn's Tusks",
-  "base": "Iron Cuirass",
-  "props": [
-   "Ezomyte Body Armours",
-   "Quality: +20%",
-   "Armour: (303-358)",
-   "Base Movement Speed: -0.05"
-  ],
-  "req": "Level 11, 21 Str",
-  "desc": "",
-  "implicits": [],
-  "explicits": [
-   "(120–160)% increased Armour",
-   "Cannot be Heavy Stunned while Sprinting",
-   "Possessed by Spirit Of The Boar",
-   "(15–20) to (25–30) Physical Thorns damage"
-  ],
-  "quality": [],
-  "bonded": [],
-  "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Uniques/EdyrnsTusks.webp",
-  "hover": "?t=deferred&n=Edyrn%27s+Tusks&_=30b20fd6",
-  "cls": ""
- },
- {
-  "name": "Ezomyte Peak",
-  "base": "Soldier Greathelm",
-  "props": [
-   "Ezomyte Helmet",
-   "Armour: 137"
-  ],
-  "req": "Level 12, Str 19",
-  "desc": "",
-  "implicits": [],
-  "explicits": [
-   "(50–100)% increased Armour",
-   "+(50–80) to maximum Life",
-   "(3–6) Life Regeneration per second",
-   "+(100-160) to Stun Threshold",
-   "(15–25)% increased Area of Effect",
-   "Unwavering Stance"
-  ],
-  "quality": [],
-  "bonded": [],
-  "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Uniques/EzomytePeak.webp",
-  "hover": "?t=deferred&n=Ezomyte+Peak&_=64042014",
-  "cls": ""
- },
- {
-  "name": "Keelhaul",
-  "base": "Linen Belt",
-  "props": [
-   "Belt"
-  ],
+  "name": "Agnar",
+  "base": "Vampiric Longsword",
+  "props": [],
   "req": "",
   "desc": "",
-  "implicits": [
-   "Grants Skill: Level 19 Geyser",
-   "Has (1-3) Charm Slot",
-   "38% increased Mana Recovery from Flasks"
-  ],
+  "implicits": [],
   "explicits": [
-   "50% reduced Flask Life Recovery rate",
-   "50% reduced Flask Mana Recovery rate",
-   "Life Flasks gain 1.7 charges per Second",
-   "Mana Flasks gain 1.72 charges per Second",
-   "Trigger Geyser Skill when you use a Flask"
+   "Grants Skill: Level 19 Fangs of Agnar",
+   "Hits with this Weapon have 3 to 5 Added Cold Damage per Player Level",
+   "+5.01% to Critical Hit Chance",
+   "+10% to Critical Damage Bonus",
+   "Hits with this Weapon Penetrate 50% Cold Resistance against Frozen Enemies",
+   "62% increased Immobilisation Buildup",
+   "Life Leech recovers based on your Cold damage as well as Physical damage"
   ],
   "quality": [],
   "bonded": [],
-  "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Belts/Uniques/Keelhaul.webp",
-  "hover": "?t=deferred&n=Keelhaul&_=d5776012",
-  "cls": ""
+  "icon": "https://web.poecdn.com/protected/image/poe2/announcements/conquerors/items/Agnar.png?key=rmaVQnoFeI3JNmkfHyVZAQ&scale=1",
+  "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqVgeylGg%3D%3D",
+  "cls": "",
+  "new10": true
  },
  {
-  "name": "Radiant Grief",
-  "base": "Lace Hood",
-  "props": [
-   "Helmets",
-   "Quality: +20%",
-   "Evasion Rating: (181-201)"
-  ],
-  "req": "Level 16, 25 Dex",
-  "desc": "",
-  "implicits": [
-   "Grants Skill: Level 19 Radiance"
-  ],
-  "explicits": [
-   "(80–100)% increased Evasion Rating",
-   "+45 to maximum Life",
-   "+(15–25)% to Fire Resistance",
-   "30% increased Light Radius",
-   "Increases and Reductions to Light Radius also apply to Ignite Magnitude"
-  ],
-  "quality": [],
-  "bonded": [],
-  "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Uniques/RadiantGrief.webp",
-  "hover": "?t=deferred&n=Radiant+Grief&_=65ad48e8",
-  "cls": ""
- },
- {
-  "name": "Redblade Banner",
-  "base": "Heraldric Tower Shield",
-  "props": [
-   "[TowerShield|Tower Shield]",
-   "Block chance: 31%",
-   "Armour: 231"
-  ],
-  "req": "Level 33, 48 Str",
-  "desc": "",
-  "implicits": [
-   "Grants Skill: Raise Shield"
-  ],
-  "explicits": [
-   "21% increased Block chance",
-   "(60–100)% increased Armour",
-   "+(20–30) to Strength",
-   "+(100–150) to Stun Threshold",
-   "Enemies in your Presence count as having double Power",
-   "Gain [RedbladeFerocity|Redblade Ferocity] for 8 seconds when your Warcry counts at least 20 Power"
-  ],
-  "quality": [],
-  "bonded": [],
-  "icon": "https://web.poecdn.com/protected/image/poe2/announcements/conquerors/items/RedbladeBanner.png?key=-3h9PrnLefNY7X1IZLVc8w&scale=1",
-  "hover": "?t=deferred&n=Redblade+Banner&_=21603188",
-  "cls": ""
- },
- {
-  "name": "The Everlasting Gaze",
-  "base": "Azure Amulet",
-  "props": [
-   "Amulet"
-  ],
+  "name": "Ashcaller",
+  "base": "Searing Wand",
+  "props": [],
   "req": "",
   "desc": "",
-  "implicits": [
-   "Grants Skill: Level 19 Blessing of Lunaris",
-   "28% increased Mana Regeneration Rate"
-  ],
+  "implicits": [],
   "explicits": [
-   "+(40-60) to maximum Mana",
-   "4.1 Life Regeneration per second",
-   "(40-60)% increased Mana Regeneration Rate",
-   "Gain (4-6)% of maximum Mana as Extra maximum Energy Shield",
-   "Zealot's Oath"
+   "Grants Skill: Level 12 Burning Effigy",
+   "Grants Skill: Level 12 Spirits of Ngamahu",
+   "Gain 50% of Damage as Extra Fire Damage",
+   "118% increased Fire Damage",
+   "The next 3 Fire Spells you cast after gaining a Fire Infusion are Ancestrally Boosted",
+   "Ancestral Boost has 20% increased effect on your skills per summoned Spirit of Ngamahu",
+   "+1 to maximum Fire Infusions"
   ],
   "quality": [],
   "bonded": [],
-  "icon": "https://web.poecdn.com/protected/image/poe2/announcements/conquerors/items/TheEverlastingGaze.png?key=2yUJV6Zb4vu6HocWLW_liQ&scale=1",
-  "hover": "?t=deferred&n=The+Everlasting+Gaze&_=abaafeac",
-  "cls": ""
+  "icon": "https://cdn.poe2db.tw/image/1.0.0/Ashwaker.webp",
+  "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqVleqnCfwUE4o%3D",
+  "cls": "",
+  "new10": true
  },
  {
-  "name": "The Fallen Formation",
-  "base": "Lamellar Mail",
-  "props": [
-   "Body Armour",
-   "Armour: 476",
-   "Evasion Rating: 431"
-  ],
-  "req": "Level 54, 48 Str, 48 Dex",
+  "name": "Belmund's Bane",
+  "base": "Winged Dagger",
+  "props": [],
+  "req": "",
   "desc": "",
-  "implicits": [
-   "Grants Skill: Level 19 Enduring Legacy"
-  ],
+  "implicits": [],
   "explicits": [
-   "(100–200)% increased Armour and Evasion",
-   "+60 to Spirit",
-   "+(20-30) to Strength and Dexterity",
-   "(8–12) Life Regeneration per second",
-   "Allies in your Presence gain 22% of the total Armour on your equipped Armour Items\n\nAllies in your Presence gain 22% of the total Evasion on your equipped Armour Items"
+   "Grants Skill: Level 18 Batwing Brume",
+   "Projectile Attacks Chain an additional time",
+   "260% increased Physical Damage",
+   "+6.51% to Critical Hit Chance",
+   "Hits with this Weapon Impale 5 times",
+   "Extracting Impales causes you to recover 1% of Extracted damage as Life over 4 seconds",
+   "Targets you have Extracted Impale from cannot ever recover Life"
   ],
   "quality": [],
   "bonded": [],
-  "icon": "https://web.poecdn.com/protected/image/poe2/announcements/conquerors/items/TheFallenFormation.png?key=uTBfVumpJjPKuU0CIPzL_w&scale=1",
-  "hover": "?t=deferred&n=The+Fallen+Formation&_=a70233e3",
-  "cls": ""
+  "icon": "https://cdn.poe2db.tw/image/1.0.0/Belmunds_Bane.webp",
+  "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqWg%2B6pHf4cBboUNaI%3D",
+  "cls": "",
+  "new10": true
  },
  {
-  "name": "Xoph's Blood",
-  "base": "Amber Amulet",
-  "props": [
-   "Amulets",
-   "Quality: +20%"
-  ],
-  "req": "Level 52",
+  "name": "Hiltless",
+  "base": "Acred Blade",
+  "props": [],
+  "req": "",
   "desc": "",
-  "implicits": [
-   "+(10–15) to Strength"
-  ],
+  "implicits": [],
   "explicits": [
-   "(10–20)% increased maximum Life",
-   "+(50–100)% to Fire Resistance",
-   "20% of Non Damage is taken as Fire damage",
-   "Enemies in your Presence have -25% to Fire Resistance",
-   "Avatar of Fire"
+   "99% increased Physical Damage",
+   "12% increased Attack Speed",
+   "You are Blood-Soaked",
+   "Skill that consume Blood-Soaked deal 4 to 8 Added Physical Damage per 10 Blood Loss you have",
+   "Take Physical Damage equal to 8% of your maximum Life when you use an Attack",
+   "Physical damage taken this way causes Blood Loss"
   ],
   "quality": [],
   "bonded": [],
-  "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Amulets/Uniques/XophsBlood.webp",
-  "hover": "?t=deferred&n=Xoph%27s+Blood&_=b8d4ecb1",
-  "cls": ""
+  "icon": "https://cdn.poe2db.tw/image/1.0.0/Hiltless.webp",
+  "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqcj%2B6wBPULBQ%3D%3D",
+  "cls": "",
+  "new10": true
+ },
+ {
+  "name": "Oro's Sacrifice",
+  "base": "Twilight Longsword",
+  "props": [],
+  "req": "",
+  "desc": "",
+  "implicits": [],
+  "explicits": [
+   "Grants Skill: Level 13 Infernal Step",
+   "No Physical Damage",
+   "Adds 250 to 343 Fire Damage",
+   "21% increased Attack Speed",
+   "Hits with this Weapon always Ignite targets that are on Full Life",
+   "Gain 4% of Damage as Extra Fire Damage per Sacrificial Flame",
+   "Gain 1 Frenzy Charge every 1 second while at maximum Sacrificial Flame"
+  ],
+  "quality": [],
+  "bonded": [],
+  "icon": "https://web.poecdn.com/protected/image/poe2/announcements/conquerors/items/OrosSacrifice.png?key=X-r5jHXRnbKaV7zRkmFlMQ&scale=1",
+  "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqblO23O%2FEbBJETMqSN",
+  "cls": "",
+  "new10": true
+ },
+ {
+  "name": "The Watcher in the Dark",
+  "base": "Rotwood Oar",
+  "props": [],
+  "req": "",
+  "desc": "",
+  "implicits": [],
+  "explicits": [
+   "Grants Skill: Level 19 Abyssal Pact",
+   "Grants Skill: Level 19 Lightless Stalker",
+   "+133 to Spirit",
+   "+1 to Level of all Minion Skills",
+   "18% reduced Cast Speed",
+   "Minions deal 112% increased Damage",
+   "Minions explode on death, dealing 11% of their maximum",
+   "life as Physical Damage to enemies within 2 metres",
+   "[1 custom Desecrated Modifiers]"
+  ],
+  "quality": [],
+  "bonded": [],
+  "icon": "https://web.poecdn.com/protected/image/poe2/announcements/conquerors/items/TheWatcherintheDark.png?key=WeFKsc1hTPqPH4HxPqkKkA&scale=1",
+  "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqAjueTCeQbHp0HMqmcBJm4uoyc",
+  "cls": "",
+  "new10": true
  },
  {
   "name": "Astramentis",
@@ -385,12 +192,12 @@
    "+(10–20) to all Attributes",
    "+(10–20)% to all Elemental Resistances",
    "(100–200)% increased amount of Life Leeched",
-   "(25–50)% increased Damage while Leeching"
+   "50% increased Damage while Leeching"
   ],
   "quality": [],
   "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Amulets/Uniques/CarnageHeart.webp",
-  "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqXh%2FCqCfcdPp0UKbM%3D",
+  "hover": "https://cdn.poe2db.tw/cache2/us/Poe_Data_UniqueItems_hover/eb694cf7edd7af4520e8c2a8b44ea5fb7bf1bd8fb866887e29a4eb103f29aee4",
   "cls": "Amulets"
  },
  {
@@ -508,11 +315,11 @@
    "+(5–7) to all Attributes"
   ],
   "explicits": [
-   "+100 to maximum Life",
    "Allies in your Presence have (30–50)% increased Critical Hit Chance",
    "Allies in your Presence have (30–50)% increased Critical Damage Bonus",
    "Allies in your Presence have (10–20)% increased Attack Speed",
    "Allies in your Presence have (10–20)% increased Cast Speed",
+   "+100 to maximum Life",
    "50% reduced Presence Area of Effect"
   ],
   "quality": [],
@@ -532,8 +339,8 @@
    "+(5–7) to all Attributes"
   ],
   "explicits": [
-   "+(300–600) to Accuracy Rating",
-   "+(300–600) to Evasion Rating",
+   "+(500–1000) to Accuracy Rating",
+   "+(500–1000) to Evasion Rating",
    "Cannot be Blinded"
   ],
   "quality": [],
@@ -553,8 +360,8 @@
   ],
   "explicits": [
    "+(60–80) to maximum Life",
-   "+(10–20) to Dexterity",
    "(20–40)% reduced Presence Area of Effect",
+   "+(10–20) to Dexterity",
    "(10–15)% increased Spirit",
    "Skills have +1 to Limit"
   ],
@@ -578,12 +385,12 @@
    "(20–30)% increased Mana Regeneration Rate",
    "25% increased Light Radius",
    "Life Recovery from Regeneration is not applied",
-   "Every 4 seconds, Recover 1 Life for every 0.2 Life Recovery per second from Regeneration"
+   "Every 4 seconds, Recover 4 Life for every 0.2 Life Recovery per second from Regeneration"
   ],
   "quality": [],
   "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Amulets/Uniques/Igniferis.webp",
-  "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqdgeytDvUKH4s%3D",
+  "hover": "https://cdn.poe2db.tw/cache2/us/Poe_Data_UniqueItems_hover/205e487fc4dbe708cd1540e521a8d06dfaf177563f8d6cd4c7bbb42f347b5f59",
   "cls": "Amulets"
  },
  {
@@ -600,7 +407,7 @@
    "Cannot have Energy Shield",
    "Convert 100% of maximum Energy Shield to maximum Divinity",
    "(0–100)% increased maximum Divinity",
-   "20% reduced maximum Divinity per Corrupted Item Equipped",
+   "50% reduced maximum Divinity per Corrupted Item Equipped",
    "Skills Cost Divinity instead of Mana or Life"
   ],
   "quality": [],
@@ -620,7 +427,7 @@
   ],
   "explicits": [
    "+(30–40) to maximum Energy Shield",
-   "+(25–35) to Spirit",
+   "+(30–35) to Spirit",
    "+(20–30) to Intelligence",
    "Life Regeneration is applied to Energy Shield instead"
   ],
@@ -642,7 +449,7 @@
   "explicits": [
    "+(40–60) to maximum Life",
    "(20–30)% increased Flask Life Recovery rate",
-   "Life Flasks gain (0.17–0.25) charges per Second"
+   "Life Flasks gain (0.3–0.5) charges per Second"
   ],
   "quality": [],
   "bonded": [],
@@ -660,10 +467,10 @@
    "+(20–30) to maximum Energy Shield"
   ],
   "explicits": [
-   "(15–30)% increased Skill Speed",
-   "(20–30)% increased Critical Hit Chance",
-   "-30% to all Elemental Resistances",
-   "(30–50)% increased Damage"
+   "10% increased Skill Speed",
+   "(12–15)% increased Critical Hit Chance",
+   "-10% to all Elemental Resistances",
+   "(20–30)% increased Damage"
   ],
   "quality": [],
   "bonded": [],
@@ -741,7 +548,7 @@
   ],
   "explicits": [
    "+(40–60) to maximum Life",
-   "+(5–15) to Dexterity",
+   "+(10–15) to Dexterity",
    "+1 metre to Dodge Roll distance",
    "50% increased Evasion Rating if you've Dodge Rolled Recently"
   ],
@@ -771,6 +578,26 @@
   "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Amulets/Uniques/TheAnvil.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqAjueFBuYRGg%3D%3D",
+  "cls": "Amulets"
+ },
+ {
+  "name": "The Everlasting Gaze",
+  "base": "Azure Amulet",
+  "props": [],
+  "req": "Level 1",
+  "desc": "",
+  "implicits": [
+   "(20–30)% increased Mana Regeneration Rate"
+  ],
+  "explicits": [
+   "+(40–60) to maximum Mana",
+   "(40–60)% increased Mana Regeneration Rate",
+   "Gain (4–6)% of maximum Mana as Extra maximum Energy Shield"
+  ],
+  "quality": [],
+  "bonded": [],
+  "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Amulets/Uniques/TheEverlastingGaze.webp",
+  "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqAjueBHvUKGpkGL66GC7udoZs%3D",
   "cls": "Amulets"
  },
  {
@@ -816,6 +643,26 @@
   "cls": "Amulets"
  },
  {
+  "name": "Xoph's Blood",
+  "base": "Amber Amulet",
+  "props": [],
+  "req": "Level 52",
+  "desc": "",
+  "implicits": [
+   "+(10–15) to Strength"
+  ],
+  "explicits": [
+   "(10–20)% increased maximum Life",
+   "+(50–100)% to Fire Resistance",
+   "Enemies in your Presence have -25% to Fire Resistance"
+  ],
+  "quality": [],
+  "bonded": [],
+  "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Amulets/Uniques/XophsBlood.webp",
+  "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqMifKsG9IUGZcR",
+  "cls": "Amulets"
+ },
+ {
   "name": "Yoke of Suffering",
   "base": "Bloodstone Amulet",
   "props": [],
@@ -837,33 +684,6 @@
   "cls": "Amulets"
  },
  {
-  "name": "Siegebreaker",
-  "base": "Ornate Belt",
-  "props": [
-   "Belt"
-  ],
-  "req": "Level 50",
-  "desc": "",
-  "implicits": [
-   "Grants Skill: Level 14 Bunkerbuster",
-   "Has (1-3) Charm Slot",
-   "(10–15)% reduced Charm Charges used"
-  ],
-  "explicits": [
-   "+84 to maximum Life",
-   "+28 to Strength",
-   "Minions have 25% increased maximum Life",
-   "Minions Regenerate 1.2% of maximum Life per second",
-   "-1.5 seconds to Minion Revival timer when you cast Bunkerbuster"
-  ],
-  "quality": [],
-  "bonded": [],
-  "icon": "https://cdn.poe2db.tw/image/art/2ditems/belts/uniques/siegebreaker.webp",
-  "hover": "?t=deferred&n=Siegebreaker&_=b38bdfbb",
-  "cls": "Belt",
-  "new10": true
- },
- {
   "name": "Bijouborne",
   "base": "Double Belt",
   "props": [],
@@ -877,8 +697,8 @@
   "explicits": [
    "+(50–100) to maximum Mana",
    "(10–50)% reduced Charm Effect Duration",
-   "+2 Charm Slots",
    "+(15–25) to Dexterity",
+   "Has +2 Charm Slots",
    "(20–30)% increased Charm Charges gained"
   ],
   "quality": [],
@@ -974,7 +794,7 @@
   "quality": [],
   "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Belts/Uniques/CowardsLegacy.webp",
-  "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqXifWlGvQLOp0SOqSR",
+  "hover": "https://cdn.poe2db.tw/cache2/us/Poe_Data_UniqueItems_hover/c2988ca3742a79572d84f025bba765800493aea98eaea4086f1901faa8c7bc64",
   "cls": "Belts"
  },
  {
@@ -985,7 +805,7 @@
   "desc": "",
   "implicits": [
    "Has (1–3) Charm Slots",
-   "Flasks gain 0.17 charges per Second"
+   "Flasks gain (0.25–0.33) charges per Second"
   ],
   "explicits": [
    "(50–100)% increased effect of Socketed Augment Items",
@@ -1032,8 +852,8 @@
   ],
   "explicits": [
    "+(40–60) to maximum Life",
-   "+(20–40) to Strength",
-   "+(20–40) to Dexterity",
+   "+(10–20) to Strength",
+   "+(10–20) to Dexterity",
    "When you kill a Rare monster, you gain its Modifiers for 60 seconds"
   ],
   "quality": [],
@@ -1062,6 +882,28 @@
   "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Belts/Uniques/Widowmaker.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqdiOWhBuURAoE%3D",
+  "cls": "Belts"
+ },
+ {
+  "name": "Keelhaul",
+  "base": "Linen Belt",
+  "props": [],
+  "req": "Level 1",
+  "desc": "",
+  "implicits": [
+   "Has (1–3) Charm Slots",
+   "(30–40)% increased Mana Recovery from Flasks"
+  ],
+  "explicits": [
+   "50% reduced Flask Life Recovery rate",
+   "50% reduced Flask Mana Recovery rate",
+   "Life Flasks gain (1–2) charges per Second",
+   "Mana Flasks gain (1–2) charges per Second"
+  ],
+  "quality": [],
+  "bonded": [],
+  "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Belts/Uniques/Keelhaul.webp",
+  "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqfg%2BeoAPENGg%3D%3D",
   "cls": "Belts"
  },
  {
@@ -1095,11 +937,11 @@
   "desc": "",
   "implicits": [
    "Has (1–3) Charm Slots",
-   "(20–30)% increased Life Recovery from Flasks"
+   "(30–40)% increased Life Recovery from Flasks"
   ],
   "explicits": [
    "+(40–50) to Strength",
-   "+(10–15)% to Cold Resistance",
+   "+(30–45)% to Cold Resistance",
    "50% increased Flask Charges used",
    "100% increased Flask Charges gained"
   ],
@@ -1117,11 +959,11 @@
   "desc": "",
   "implicits": [
    "Has (1–3) Charm Slots",
-   "(20–30)% increased Life Recovery from Flasks"
+   "(30–40)% increased Life Recovery from Flasks"
   ],
   "explicits": [
    "+(30–50) to maximum Mana",
-   "+(5–10)% to all Elemental Resistances",
+   "+(10–15)% to all Elemental Resistances",
    "50% of Damage taken Recouped as Mana"
   ],
   "quality": [],
@@ -1169,7 +1011,7 @@
    "+(80–100) to maximum Life",
    "(30–50)% increased Flask Life Recovery rate",
    "(30–40)% more maximum Physical Attack Damage",
-   "(30–40)% less minimum Physical Attack Damage"
+   "30% less minimum Physical Attack Damage"
   ],
   "quality": [],
   "bonded": [],
@@ -1185,7 +1027,7 @@
   "desc": "",
   "implicits": [
    "Has (1–3) Charm Slots",
-   "Flasks gain 0.17 charges per Second"
+   "Flasks gain (0.25–0.33) charges per Second"
   ],
   "explicits": [
    "(20–30)% reduced Flask Life Recovery rate",
@@ -1198,6 +1040,31 @@
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Belts/Uniques/ShavronnesSatchel.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqHjuOyGv8WGJ0GCKacD5SZtw%3D%3D",
   "cls": "Belts"
+ },
+ {
+  "name": "Siegebreaker",
+  "base": "Ornate Belt",
+  "props": [],
+  "req": "Level 31",
+  "desc": "",
+  "implicits": [
+   "Has (1–3) Charm Slots",
+   "(10–15)% reduced Charm Charges used"
+  ],
+  "explicits": [
+   "Grants Skill: Level 14 Bunkerbuster",
+   "+84 to maximum Life",
+   "+28 to Strength",
+   "Minions have 25% increased maximum Life",
+   "Minions Regenerate 1.2% of maximum Life per second",
+   "-1.5 seconds to Minion Revival timer when you cast Bunkerbuster"
+  ],
+  "quality": [],
+  "bonded": [],
+  "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Belts/Uniques/Siegebreaker.webp",
+  "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqHj%2BejDfIKE5kePrU%3D",
+  "cls": "Belts",
+  "new10": true
  },
  {
   "name": "Soul Tether",
@@ -1251,7 +1118,7 @@
   "desc": "",
   "implicits": [
    "Has (1–3) Charm Slots",
-   "(20–30)% increased Mana Recovery from Flasks"
+   "(30–40)% increased Mana Recovery from Flasks"
   ],
   "explicits": [
    "(30–40)% reduced Flask Effect Duration",
@@ -1301,9 +1168,9 @@
    "(20–30)% increased Stun Threshold"
   ],
   "explicits": [
-   "(25–50)% increased Corrupted Charms effect duration",
    "50% of Charges consumed by used Charms are granted to your Life Flasks",
    "50% of Charges consumed by used Life Flasks are granted to your Charms",
+   "(25–50)% increased Corrupted Charms effect duration",
    "+(10–30) to Strength",
    "Skills from Corrupted Gems have (15–25)% increased Cost Efficiency during any Flask Effect",
    "Corrupted Blood cannot be inflicted on you"
@@ -1315,54 +1182,23 @@
   "cls": "Belts"
  },
  {
-  "name": "The Leviathan",
-  "base": "Chieftain Cuirass",
-  "props": [
-   "Body Armour",
-   "Armour: 1287"
-  ],
-  "req": "Level 50, 80 Str",
+  "name": "Apron of Emiran",
+  "base": "Hermit Garb",
+  "props": [],
+  "req": "Level 1",
   "desc": "",
   "implicits": [],
   "explicits": [
-   "230% increased Armour",
-   "+30 to Spirit",
-   "+43% to Fire and Cold Resistances",
-   "Gain 1 [LeviathanScales|Leviathan Scale] every 4 seconds",
-   "Gain 3 [LeviathanScales|Leviathan Scales] for each Endurance Charge you consume",
-   "You have no Lightning Resistance"
+   "+(10–20) to Dexterity",
+   "(40–60)% reduced Duration of Bleeding on You",
+   "Bleeding you inflict is Aggravated",
+   "UniqueLocalIncreasedEvasionAndEnergyShield1"
   ],
   "quality": [],
   "bonded": [],
-  "icon": "https://web.poecdn.com/protected/image/poe2/announcements/conquerors/items/TheLeviathan.png?key=IooE_3tPT8xroL-czFf03Q&scale=1",
-  "hover": "?t=deferred&n=The+Leviathan&_=32d2929e",
-  "cls": "Body Armour",
-  "new10": true
- },
- {
-  "name": "The Wanderer",
-  "base": "Leather Vest",
-  "props": [
-   "Body Armour",
-   "Evasion Rating: 30"
-  ],
-  "req": "",
-  "desc": "",
-  "implicits": [],
-  "explicits": [
-   "+125 to Ailment Threshold",
-   "20% increased Experience gain",
-   "1% reduced Experience gained per 5 Player levels",
-   "Ignore all Movement Penalties from Armour",
-   "You cannot increase the Rarity of Items found",
-   "[Wayfarer]"
-  ],
-  "quality": [],
-  "bonded": [],
-  "icon": "https://web.poecdn.com/protected/image/poe2/announcements/conquerors/items/TheWanderer.png?key=XwCEr3CCQSAtFJ8utVJBYg&scale=1",
-  "hover": "?t=deferred&n=The+Wanderer&_=d0a99188",
-  "cls": "Body Armour",
-  "new10": true
+  "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Uniques/ApronOfEmiran.webp",
+  "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqVlvCrBv8eM5UcKaaG",
+  "cls": "Body Armours"
  },
  {
   "name": "Ashrend",
@@ -1456,10 +1292,10 @@
   "implicits": [],
   "explicits": [
    "+(40–60) to Armour",
+   "+(100–150)% of Armour also applies to Elemental Damage",
    "+(5–15) to Strength",
    "+(5–15) to Intelligence",
    "+10% to all Elemental Resistances",
-   "+(100–150)% of Armour also applies to Elemental Damage",
    "+(40–60) to Stun Threshold"
   ],
   "quality": [],
@@ -1497,11 +1333,11 @@
   "implicits": [],
   "explicits": [
    "(60–100)% increased Evasion Rating",
+   "Gain Deflection Rating equal to (20–30)% of Evasion Rating",
    "(40–60)% increased Flask Life Recovery rate",
    "(40–60)% increased Flask Mana Recovery rate",
    "+(20–30) to Dexterity",
-   "+(20–30)% to Cold Resistance",
-   "Gain Deflection Rating equal to (20–30)% of Evasion Rating"
+   "+(20–30)% to Cold Resistance"
   ],
   "quality": [],
   "bonded": [],
@@ -1521,7 +1357,7 @@
    "+(40–60) to maximum Life",
    "(3–5) Life Regeneration per second",
    "Gain 5 Rage when Hit by an Enemy",
-   "Gain 10 Rage when Critically Hit by an Enemy"
+   "Gain 30 Rage when Critically Hit by an Enemy"
   ],
   "quality": [],
   "bonded": [],
@@ -1533,9 +1369,11 @@
   "name": "Cloak of Defiance",
   "base": "Havoc Raiment",
   "props": [],
-  "req": "Level 65, 121 Int",
+  "req": "Level 61, 113 Int",
   "desc": "",
-  "implicits": [],
+  "implicits": [
+   "Offering Skills have (20–30)% increased Buff effect"
+  ],
   "explicits": [
    "(50–100)% increased Energy Shield",
    "+(100–150) to maximum Mana",
@@ -1594,8 +1432,7 @@
   "req": "Level 73, 67 Dex, 67 Int",
   "desc": "",
   "implicits": [
-   "Grants Skill: Level 17 Withering Presence",
-   "5% increased Movement Speed"
+   "Grants Skill: Level 17 Withering Presence"
   ],
   "explicits": [
    "(150–200)% increased Evasion and Energy Shield",
@@ -1614,14 +1451,14 @@
   "name": "Couture of Crimson",
   "base": "Gilded Vestments",
   "props": [],
-  "req": "Level 52, 46 Str, 46 Int",
+  "req": "Level 54, 48 Str, 48 Int",
   "desc": "",
   "implicits": [],
   "explicits": [
    "(50–100)% increased Armour and Energy Shield",
    "(10–15)% increased maximum Life",
-   "Life Leech can Overflow Maximum Life",
-   "(40–60)% reduced Duration of Bleeding on You"
+   "(40–60)% reduced Duration of Bleeding on You",
+   "Life Leech can Overflow maximum Life"
   ],
   "quality": [],
   "bonded": [],
@@ -1637,7 +1474,7 @@
   "desc": "",
   "implicits": [],
   "explicits": [
-   "(200–300)% increased Armour and Energy Shield",
+   "(100–200)% increased Armour and Energy Shield",
    "+(15–25) to Strength and Intelligence",
    "+(1–5)% to Maximum Chaos Resistance",
    "Convert 1% of maximum Life to twice as much Armour per 1% Chaos Resistance above 0%",
@@ -1681,15 +1518,31 @@
    "(100–150)% increased Evasion Rating",
    "+(20–30)% to Cold Resistance",
    "Maximum 10 Fragile Regrowth",
-   "0.5% of maximum Life Regenerated per second per Fragile Regrowth",
-   "10% increased Mana Regeneration Rate per Fragile Regrowth",
-   "Lose all Fragile Regrowth when Hit",
    "Gain 1 Fragile Regrowth each second"
   ],
   "quality": [],
   "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Uniques/Dustbloom.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqQk%2FGwCvwXGZU%3D",
+  "cls": "Body Armours"
+ },
+ {
+  "name": "Edyrn's Tusks",
+  "base": "Iron Cuirass",
+  "props": [],
+  "req": "Level 11, 21 Str",
+  "desc": "",
+  "implicits": [],
+  "explicits": [
+   "(120–160)% increased Armour",
+   "50% chance to inflict Bleeding",
+   "50% reduced Slowing Potency of Debuffs on You",
+   "(15–20) to (25–30) Physical Thorns damage"
+  ],
+  "quality": [],
+  "bonded": [],
+  "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Uniques/EdyrnsTusks.webp",
+  "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqRgvu2BuMsA4seKA%3D%3D",
   "cls": "Body Armours"
  },
  {
@@ -1702,7 +1555,7 @@
   "explicits": [
    "(50–100)% increased Armour and Energy Shield",
    "+100 to Spirit",
-   "+(5–15)% to all Elemental Resistances",
+   "+(10–20)% to all Elemental Resistances",
    "Gain no inherent bonus from Intelligence"
   ],
   "quality": [],
@@ -1722,7 +1575,7 @@
   ],
   "explicits": [
    "+(70–100) to Deflection Rating per 50 missing Energy Shield",
-   "(200–300)% increased Evasion and Energy Shield",
+   "(150–200)% increased Evasion and Energy Shield",
    "+(20–30) to Dexterity",
    "Companions have (30–50)% increased maximum Life",
    "(10–15)% of Damage from Deflected Hits is taken from Damageable Companion's Life before you",
@@ -1742,9 +1595,9 @@
   "desc": "",
   "implicits": [],
   "explicits": [
-   "+(50–70) to Evasion Rating",
+   "+(80–120) to Evasion Rating",
    "+(20–30) to Dexterity",
-   "10% increased Movement Speed when on Full Life",
+   "20% increased Movement Speed when on Full Life",
    "100% increased Evasion Rating when on Full Life"
   ],
   "quality": [],
@@ -1757,10 +1610,10 @@
   "name": "Geofri's Sanctuary",
   "base": "Revered Vestments",
   "props": [],
-  "req": "Level 65, 67 Str, 67 Int",
+  "req": "Level 61, 62 Str, 62 Int",
   "desc": "",
   "implicits": [
-   "+1% to all Maximum Elemental Resistances"
+   "Immune to Curses"
   ],
   "explicits": [
    "(150–200)% increased Armour",
@@ -1822,7 +1675,7 @@
   "desc": "",
   "implicits": [],
   "explicits": [
-   "(100–150)% increased Evasion Rating",
+   "(100–150)% increased Evasion and Energy Shield",
    "+(10–20) to Dexterity",
    "+(10–20)% to Fire Resistance",
    "20% reduced Light Radius",
@@ -1856,12 +1709,12 @@
  },
  {
   "name": "Hyrri's Ire",
-  "base": "Armoured Vest",
+  "base": "Adorned Coat",
   "props": [],
   "req": "Level 73, 121 Dex",
   "desc": "",
   "implicits": [
-   "(30–40)% increased Elemental Ailment Threshold"
+   "You are Immune to Bleeding"
   ],
   "explicits": [
    "(100–150)% increased Evasion Rating",
@@ -1885,8 +1738,8 @@
   "implicits": [],
   "explicits": [
    "+(20–30) to Strength",
-   "+(20–30) to Intelligence",
-   "+(30–40)% to Cold Resistance",
+   "+30 to Intelligence",
+   "+75% to Cold Resistance",
    "Gain Cold Thorns Damage equal to (10–18)% of your maximum Mana"
   ],
   "quality": [],
@@ -1919,10 +1772,10 @@
   "name": "Kaom's Heart",
   "base": "Conqueror Plate",
   "props": [],
-  "req": "Level 68, 121 Str",
+  "req": "Level 67, 121 Str",
   "desc": "",
   "implicits": [
-   "(30–40)% increased Stun Threshold"
+   "Intimidate enemies when they Hit you"
   ],
   "explicits": [
    "+1500 to maximum Life",
@@ -1938,13 +1791,13 @@
   "name": "Kingsguard",
   "base": "Full Plate",
   "props": [],
-  "req": "Level 33, 54 Str",
+  "req": "Level 50, 54 Str",
   "desc": "",
   "implicits": [],
   "explicits": [
-   "+(60–80) to maximum Life",
+   "+(60–100) to maximum Life",
    "+(40–60) to maximum Mana",
-   "+(5–10)% to all Elemental Resistances",
+   "+(10–15)% to all Elemental Resistances",
    "25% reduced Endurance Charge Duration",
    "Recover 5% of maximum Life for each Endurance Charge consumed"
   ],
@@ -1986,10 +1839,10 @@
   "implicits": [],
   "explicits": [
    "Adds (1–4) to (8–12) Physical Damage to Attacks",
+   "+(2–5)% to Quality of all Skills",
    "+(200–300) to Accuracy Rating",
    "+(20–30) to maximum Mana",
    "(6–15)% increased Rarity of Items found",
-   "+(2–5)% to Quality of all Skills",
    "(7–10)% increased Cast Speed",
    "Your Maximum Resistances are (75–80)%",
    "Random 3 Unique Ring Modifiers"
@@ -2088,9 +1941,9 @@
   "desc": "",
   "implicits": [],
   "explicits": [
-   "(200–300)% increased Armour and Evasion",
+   "(200–260)% increased Armour and Evasion",
    "+(10–20)% to all Elemental Resistances",
-   "-17% to Chaos Resistance",
+   "+17% to Chaos Resistance",
    "Charms use no Charges"
   ],
   "quality": [],
@@ -2128,9 +1981,9 @@
   "implicits": [],
   "explicits": [
    "(60–80)% increased Evasion Rating",
-   "+(60–80) to maximum Life",
-   "+(17–23)% to Chaos Resistance",
    "Gain Deflection Rating equal to (40–60)% of Evasion Rating",
+   "+(60–80) to maximum Life",
+   "+(17–31)% to Chaos Resistance",
    "(10–20) Life Regeneration per second",
    "Cannot be Poisoned"
   ],
@@ -2194,22 +2047,22 @@
    "-10% to Fire Resistance",
    "+(17–23)% to Chaos Resistance",
    "Cannot use Life Flasks\nNon-Unique Life Flasks apply their Effects constantly\nRecovery from Life Flasks cannot be Instant\nRecovery from your Life Flasks cannot be applied to anything other than you",
-   "(40–60)% less Life Flask Recovery"
+   "(60–70)% less Life Flask Recovery"
   ],
   "quality": [],
   "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Uniques/HuskOfDreams.webp",
-  "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqGg%2FShGvkd",
+  "hover": "https://cdn.poe2db.tw/cache2/us/Poe_Data_UniqueItems_hover/6bcd4d116d4070e78e0758c015fc0d16eef211534743cbccfaf42214ffeea7c8",
   "cls": "Body Armours"
  },
  {
   "name": "Sacrosanctum",
   "base": "Corvus Mantle",
   "props": [],
-  "req": "Level 68, 67 Str, 67 Int",
+  "req": "Level 67, 67 Str, 67 Int",
   "desc": "",
   "implicits": [
-   "+(20–30) to Spirit"
+   "Temporary Minion Skills have +(1–2) to Limit of Minions summoned"
   ],
   "explicits": [
    "(80–120)% increased Armour and Energy Shield",
@@ -2232,7 +2085,7 @@
   "req": "Level 16, 28 Dex",
   "desc": "",
   "implicits": [
-   "Grants Skill: Level 5 Blink"
+   "Grants Skill: Level 5 Sand Blink"
   ],
   "explicits": [
    "(50–100)% increased Evasion Rating",
@@ -2272,12 +2125,12 @@
  },
  {
   "name": "Silks of Veneration",
-  "base": "Enlightened Robe",
+  "base": "Arcane Raiment",
   "props": [],
-  "req": "Level 68, 121 Int",
+  "req": "Level 67, 121 Int",
   "desc": "",
   "implicits": [
-   "(40–50)% increased Mana Regeneration Rate"
+   "+1 to maximum number of Elemental Infusions"
   ],
   "explicits": [
    "(150–200)% increased Energy Shield",
@@ -2393,16 +2246,17 @@
   "name": "The Auspex",
   "base": "Exquisite Vest",
   "props": [],
-  "req": "Level 65, 242 Dex",
+  "req": "Level 61, 226 Dex",
   "desc": "",
   "implicits": [
-   "Grants Skill: Level 15 Mist Raven"
+   "Grants Skill: Level 14 Mist Raven",
+   "Ignore all Movement Penalties from Armour"
   ],
   "explicits": [
    "(210–240)% increased Evasion Rating",
+   "Chance to Deflect is Lucky while on Low Life",
    "+(70–120) to maximum Life",
    "100% increased Attribute Requirements",
-   "Chance to Deflect is Lucky while on Low Life",
    "Enemies in your Presence gain 1 Gruelling Madness each second"
   ],
   "quality": [],
@@ -2456,10 +2310,12 @@
   "props": [],
   "req": "Level 58, 92 Str",
   "desc": "",
-  "implicits": [],
+  "implicits": [
+   "Grants (10–15)% of this item's Armour to Allies in your Presence"
+  ],
   "explicits": [
    "(500–600)% increased Armour",
-   "(-5–-1)% to all Maximum Elemental Resistances",
+   "(-10–-5)% to all Maximum Elemental Resistances",
    "+(200–300) to Stun Threshold",
    "Take no Extra Damage from Critical Hits"
   ],
@@ -2473,18 +2329,18 @@
   "name": "The Coming Calamity",
   "base": "Heroic Armour",
   "props": [],
-  "req": "Level 65, 67 Str, 67 Dex",
+  "req": "Level 61, 62 Str, 62 Dex",
   "desc": "",
   "implicits": [
-   "Grants Skill: Level 15 Herald of Ash",
-   "Grants Skill: Level 15 Herald of Ice",
-   "Grants Skill: Level 15 Herald of Thunder",
-   "+(60–80) to maximum Life"
+   "Grants Skill: Level 14 Herald of Ash",
+   "Grants Skill: Level 14 Herald of Ice",
+   "Grants Skill: Level 14 Herald of Thunder",
+   "Banner Skills have (12–20)% increased Aura Magnitudes"
   ],
   "explicits": [
    "+(30–40)% to all Elemental Resistances",
-   "Herald Skills deal (50–100)% increased Damage",
-   "Enemies in your Presence have no Elemental Resistances"
+   "Enemies in your Presence have no Elemental Resistances",
+   "Herald Skills deal (50–100)% increased Damage"
   ],
   "quality": [],
   "bonded": [],
@@ -2522,7 +2378,7 @@
   "implicits": [],
   "explicits": [
    "(150–200)% increased Evasion and Energy Shield",
-   "+(10–20)% to Lightning Resistance",
+   "+(20–30)% to Lightning Resistance",
    "20% less Damage taken if you have not been Hit Recently",
    "100% increased Evasion Rating if you have been Hit Recently"
   ],
@@ -2531,6 +2387,51 @@
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Uniques/TheDancingMirage.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqAjueACf4bH5YSFq6aDZuZ",
   "cls": "Body Armours"
+ },
+ {
+  "name": "The Fallen Formation",
+  "base": "Lamellar Mail",
+  "props": [],
+  "req": "Level 54, 48 Str, 48 Dex",
+  "desc": "",
+  "implicits": [
+   "(15–20)% increased Cooldown Recovery Rate"
+  ],
+  "explicits": [
+   "(90–125)% increased Armour and Evasion",
+   "+(20–30) to Strength",
+   "+(20–30) to Dexterity",
+   "(8–12) Life Regeneration per second",
+   "UniqueMaximumValour1",
+   "UniqueValourAlwaysMaximum1"
+  ],
+  "quality": [],
+  "bonded": [],
+  "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Uniques/FallenFormation.webp",
+  "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqAjueCCfwUE5YzNLWFDYiVtJA%3D",
+  "cls": "Body Armours"
+ },
+ {
+  "name": "The Leviathan",
+  "base": "Chieftain Cuirass",
+  "props": [],
+  "req": "Level 50, 80 Str",
+  "desc": "",
+  "implicits": [],
+  "explicits": [
+   "230% increased Armour",
+   "+30 to Spirit",
+   "+43% to Fire and Cold Resistances",
+   "Gain 1 Leviathan Scale every 4 seconds",
+   "Gain 3 Leviathan Scales for each Endurance Charge you consume",
+   "You have no Lightning Resistance"
+  ],
+  "quality": [],
+  "bonded": [],
+  "icon": "https://web.poecdn.com/protected/image/poe2/announcements/conquerors/items/TheLeviathan.png?key=IooE_3tPT8xroL-czFf03Q&scale=1",
+  "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqAjueIDeYRF4wdOqk%3D",
+  "cls": "Body Armours",
+  "new10": true
  },
  {
   "name": "The Mutable Star",
@@ -2543,9 +2444,9 @@
    "(100–150)% increased Armour and Energy Shield",
    "(50–100)% increased Energy Shield Recharge Rate",
    "(25–35) Life Regeneration per second",
+   "(30–50)% reduced Duration of Bleeding on You",
    "(30–50)% reduced Ignite Duration on you",
-   "Defend against Hits as though you had 1% more Armour per 1% current Energy Shield",
-   "(30–50)% reduced Duration of Bleeding on You"
+   "Defend against Hits as though you had 1% more Armour per 1% current Energy Shield"
   ],
   "quality": [],
   "bonded": [],
@@ -2597,10 +2498,10 @@
   "name": "The Unleashed",
   "base": "Revered Vestments",
   "props": [],
-  "req": "Level 65, 67 Str, 67 Int",
+  "req": "Level 61, 62 Str, 62 Int",
   "desc": "",
   "implicits": [
-   "+1% to all Maximum Elemental Resistances"
+   "Immune to Curses"
   ],
   "explicits": [
    "(150–250)% increased Armour and Energy Shield",
@@ -2613,6 +2514,28 @@
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/BodyArmours/Uniques/Endurfaedyr.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqAjueRBvwdF4sdPqM%3D",
   "cls": "Body Armours"
+ },
+ {
+  "name": "The Wanderer",
+  "base": "Leather Vest",
+  "props": [],
+  "req": "Level 1",
+  "desc": "",
+  "implicits": [],
+  "explicits": [
+   "+125 to Ailment Threshold",
+   "20% increased Experience gain",
+   "1% reduced Experience gained per 5 Player levels",
+   "Ignore all Movement Penalties from Armour",
+   "You cannot increase the Rarity of Items found",
+   "Wayfarer"
+  ],
+  "quality": [],
+  "bonded": [],
+  "icon": "https://web.poecdn.com/protected/image/poe2/announcements/conquerors/items/TheWanderer.png?key=XwCEr3CCQSAtFJ8utVJBYg&scale=1",
+  "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqAjueTCf4cE4oQKQ%3D%3D",
+  "cls": "Body Armours",
+  "new10": true
  },
  {
   "name": "Titanrot Cataphract",
@@ -2636,7 +2559,7 @@
  },
  {
   "name": "Vis Mortis",
-  "base": "Plated Raiment",
+  "base": "Scholar's Raiment",
   "props": [],
   "req": "Level 58, 92 Int",
   "desc": "",
@@ -2737,15 +2660,17 @@
   "name": "Yriel's Fostering",
   "base": "Strider Vest",
   "props": [],
-  "req": "Level 52, 83 Dex",
+  "req": "Level 54, 86 Dex",
   "desc": "",
-  "implicits": [],
+  "implicits": [
+   "(15–20)% increased Effect of your Mark Skills"
+  ],
   "explicits": [
    "(100–150)% increased Evasion Rating",
    "+(80–120) to maximum Life",
    "+(10–30) to Spirit",
-   "(40–60)% reduced Poison Duration on you",
    "(40–60)% reduced Duration of Bleeding on You",
+   "(40–60)% reduced Poison Duration on you",
    "You can have two Companions of different types"
   ],
   "quality": [],
@@ -2762,7 +2687,7 @@
   "desc": "",
   "implicits": [],
   "explicits": [
-   "(60–80)% increased Evasion and Energy Shield",
+   "(210–270)% increased Evasion and Energy Shield",
    "+(40–60) to maximum Mana",
    "50% increased Attribute Requirements",
    "(-30–30)% reduced Life Regeneration rate",
@@ -2783,11 +2708,11 @@
   "desc": "",
   "implicits": [],
   "explicits": [
-   "(15–30)% increased Movement Speed",
+   "30% increased Movement Speed",
    "(200–250)% increased Armour, Evasion and Energy Shield",
    "Dodge Roll avoids all Hits",
    "Gain Overencumbrance for 4 seconds when you Dodge Roll",
-   "Your speed is Unaffected by Slows while Sprinting"
+   "Your speed is unaffected by Slows while Sprinting"
   ],
   "quality": [],
   "bonded": [],
@@ -2805,8 +2730,8 @@
   "explicits": [
    "30% increased Movement Speed",
    "(80–120)% increased Evasion Rating",
-   "+(70–100) to maximum Life",
    "Gain Deflection Rating equal to (40–60)% of Evasion Rating",
+   "+(70–100) to maximum Life",
    "(-12–-6)% to amount of Damage Prevented by Deflection",
    "Cannot be Light Stunned by Deflected Hits"
   ],
@@ -2814,6 +2739,25 @@
   "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Uniques/AtzirisStep.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqVkvitGvkLJYwQKw%3D%3D",
+  "cls": "Boots"
+ },
+ {
+  "name": "Beetlebite",
+  "base": "Velour Shoes",
+  "props": [],
+  "req": "Level 54, 40 Dex, 40 Int",
+  "desc": "",
+  "implicits": [],
+  "explicits": [
+   "(15–20)% increased Movement Speed",
+   "(60–120)% increased Evasion and Energy Shield",
+   "Aggravate Bleeding on Enemies when they Enter your Presence",
+   "100% increased Thorns damage"
+  ],
+  "quality": [],
+  "bonded": [],
+  "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Uniques/ChainsOfDeshret.webp",
+  "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqWg%2BewBPUaH4wQ",
   "cls": "Boots"
  },
  {
@@ -2863,7 +2807,7 @@
   "desc": "",
   "implicits": [],
   "explicits": [
-   "(10–20)% increased Movement Speed",
+   "(15–20)% increased Movement Speed",
    "+(40–60) to maximum Life",
    "+(60–80) to Stun Threshold",
    "+25% to Thorns Critical Hit Chance",
@@ -2904,7 +2848,7 @@
    "Grants Skill: Level 4 Decompose"
   ],
   "explicits": [
-   "10% increased Movement Speed",
+   "15% increased Movement Speed",
    "(30–50)% increased Armour",
    "+(5–10) to Strength",
    "Trigger Decompose every 1.2 metres travelled"
@@ -3000,16 +2944,12 @@
  {
   "name": "Kaom's Roots",
   "base": "Monument Greaves",
-  "props": [
-   "Boots",
-   "Armour: 206"
-  ],
+  "props": [],
   "req": "Level 54, 72 Str",
   "desc": "",
-  "implicits": [
-   "Grants Skill: Level 19 Mountain's Wake"
-  ],
+  "implicits": [],
   "explicits": [
+   "Grants Skill: Level 19 Mountain's Wake",
    "+302 to maximum Life",
    "Cannot be Knocked Back",
    "Cannot be Light Stunned",
@@ -3019,8 +2959,8 @@
   ],
   "quality": [],
   "bonded": [],
-  "icon": "https://web.poecdn.com/protected/image/poe2/announcements/conquerors/items/KaomsRoots.png?key=gPb8rdF0t0SZLtfMzx5lvw&scale=1",
-  "hover": "?t=deferred&n=Kaom%27s+Roots&_=b3303fad",
+  "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Uniques/KaomsRoots.webp",
+  "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqfh%2B2pG8IXGYwG",
   "cls": "Boots",
   "new10": true
  },
@@ -3064,6 +3004,27 @@
   "cls": "Boots"
  },
  {
+  "name": "Nightwalker",
+  "base": "Frayed Shoes",
+  "props": [],
+  "req": "Level 5, 7 Dex, 7 Int",
+  "desc": "",
+  "implicits": [],
+  "explicits": [
+   "10% increased Movement Speed",
+   "+23 to Evasion Rating",
+   "+22 to maximum Energy Shield",
+   "+2 to Shade Limit",
+   "10% increased Movement Speed while in Stealth"
+  ],
+  "quality": [],
+  "bonded": [],
+  "icon": "https://cdn.poe2db.tw/image/1.0.0/Nightwalker.webp",
+  "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqaj%2BWsHOcZGpMQKQ%3D%3D",
+  "cls": "Boots",
+  "new10": true
+ },
+ {
   "name": "Obern's Bastion",
   "base": "Stacked Sabatons",
   "props": [],
@@ -3071,7 +3032,7 @@
   "desc": "",
   "implicits": [],
   "explicits": [
-   "(150–200)% increased Armour and Evasion",
+   "(100–150)% increased Armour and Evasion",
    "(20–25) Life Regeneration per second",
    "200% increased Stun Recovery",
    "(30–50)% reduced Chill Duration on you",
@@ -3166,7 +3127,7 @@
   "quality": [],
   "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Boots/Uniques/KnightErrant.webp",
-  "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqAjuePBvkfHoxYPrWaDZKI",
+  "hover": "https://cdn.poe2db.tw/cache2/us/Poe_Data_UniqueItems_hover/8dd1e3364311537a1176e6c12c02cad1af463d0f1c5c544918c9e074817ec080",
   "cls": "Boots"
  },
  {
@@ -3177,7 +3138,7 @@
   "desc": "",
   "implicits": [],
   "explicits": [
-   "15% increased Movement Speed",
+   "20% increased Movement Speed",
    "(50–100)% increased Armour",
    "50% increased Attribute Requirements",
    "Deal 30% of Overkill damage to enemies within 2 metres of the enemy killed"
@@ -3215,7 +3176,7 @@
   "desc": "",
   "implicits": [],
   "explicits": [
-   "20% increased Movement Speed",
+   "10% increased Movement Speed",
    "+(10–20) to maximum Energy Shield",
    "+5 to Dexterity",
    "Your speed is unaffected by Slows"
@@ -3268,49 +3229,19 @@
   "cls": "Boots"
  },
  {
-  "name": "Windripper",
-  "base": "Greatbow",
-  "props": [
-   "Bow",
-   "Physical Damage: 74-156",
-   "Critical Hit Chance: 6.50%",
-   "Attacks per Second: 1.29"
-  ],
-  "req": "Level 54, 62 Str, 62 Dex",
-  "desc": "",
-  "implicits": [
-   "Grants Skill: Level 19 Perfect Squall"
-  ],
-  "explicits": [
-   "100% increased Physical Damage",
-   "Gain 30% of Damage as Extra Lightning Damage",
-   "Gain 30% of Damage as Extra Cold Damage",
-   "12% increased Attack Speed",
-   "Hits with this weapon Penetrate infinite Lightning Resistance of Shocked monsters",
-   "Hits with this weapon Penetrate infinite Cold Resistance of Chilled monsters",
-   "43% increased Magnitude of Non-Damaging Ailments you inflict"
-  ],
-  "quality": [],
-  "bonded": [],
-  "icon": "https://web.poecdn.com/protected/image/poe2/announcements/conquerors/items/Windripper.png?key=sZB2aiVLNjD4X_guM7o3rA&scale=1",
-  "hover": "?t=deferred&n=Windripper&_=dda19a1f",
-  "cls": "Bow",
-  "new10": true
- },
- {
   "name": "Death's Harp",
   "base": "Dualstring Bow",
   "props": [],
   "req": "Level 28, 52 Dex",
   "desc": "",
   "implicits": [
-   "+50% Surpassing chance to fire an additional Arrow"
+   "Bow Attacks have +50% Surpassing chance to fire an additional Projectile"
   ],
   "explicits": [
    "+(20–25)% to Critical Damage Bonus",
    "Gain (20–30) Life per enemy killed",
    "Gain (12–18) Mana per enemy killed",
-   "+(250–330)% Surpassing chance to fire an additional Arrow"
+   "Bow Attacks have +(250–330)% Surpassing chance to fire an additional Projectile"
   ],
   "quality": [],
   "bonded": [],
@@ -3329,7 +3260,7 @@
    "Adds (5–7) to (10–12) Physical Damage",
    "+10 to Dexterity",
    "(30–50)% increased Mana Regeneration Rate",
-   "Attacks with this Weapon gain 100% of Physical damage as Extra damage of each Element"
+   "Attacks with this Weapon Gain 100% of Physical damage as extra damage of each Element"
   ],
   "quality": [],
   "bonded": [],
@@ -3345,12 +3276,12 @@
   "desc": "",
   "implicits": [
    "Grants Skill: Level 11 Phantasmal Arrow",
-   "50% reduced Projectile Range"
+   "Bow Rain Skills fire 50% increased number of Projectiles"
   ],
   "explicits": [
    "Adds (76–98) to (126–193) Fire Damage",
-   "(30–50)% increased Flammability Magnitude",
-   "(10–20)% increased Ignite Magnitude",
+   "(200–300)% increased Flammability Magnitude",
+   "(75–100)% increased Ignite Magnitude",
    "30% reduced Life Recovery rate",
    "-30 Physical Damage taken from Hits",
    "Attack Hits inflict Spectral Fire for 8 seconds"
@@ -3368,13 +3299,13 @@
   "req": "Level 11, 23 Dex",
   "desc": "",
   "implicits": [
-   "(25–35)% chance to Chain an additional time"
+   "Projectile Attacks have (25–35)% chance to Chain"
   ],
   "explicits": [
    "+(100–150) to Armour",
    "(5–10)% increased Attack Speed",
-   "+12% to Block chance",
    "(3–5)% increased Block chance per 100 total Item Armour on Equipped Armour Items",
+   "+12% to Block chance",
    "Hits with this weapon have (1–2) to (4–5) Added Physical Damage per 1% Block Chance",
    "Arrows Return if they have Pierced a target which had Fully Broken Armour"
   ],
@@ -3388,9 +3319,11 @@
   "name": "Lioneye's Glare",
   "base": "Heavy Bow",
   "props": [],
-  "req": "Level 65, 114 Dex",
+  "req": "Level 61, 108 Dex",
   "desc": "",
-  "implicits": [],
+  "implicits": [
+   "Mark Skills have +1 to Limit"
+  ],
   "explicits": [
    "(150–240)% increased Physical Damage",
    "+(300–500) to Accuracy Rating",
@@ -3499,8 +3432,8 @@
   ],
   "explicits": [
    "Adds 1 to (300–500) Lightning Damage",
-   "(10–15)% increased Attack Speed",
    "100% of Lightning Damage Converted to Chaos Damage",
+   "(10–15)% increased Attack Speed",
    "Chaos Damage from Hits also Contributes to Shock Chance"
   ],
   "quality": [],
@@ -3526,19 +3459,43 @@
   "cls": "Bows"
  },
  {
+  "name": "Windripper",
+  "base": "Double Limb Bow",
+  "props": [],
+  "req": "Level 54, 96 Dex",
+  "desc": "",
+  "implicits": [
+   "Repeatable Attacks have (20–25)% chance to Repeat an additional time"
+  ],
+  "explicits": [
+   "Grants Skill: Level 19 Perfect Squall",
+   "100% increased Physical Damage",
+   "Gain 30% of Damage as Extra Lightning Damage",
+   "Gain 30% of Damage as Extra Cold Damage",
+   "12% increased Attack Speed",
+   "Hits with this weapon Penetrate infinite Lightning Resistance of Shocked monsters",
+   "Hits with this weapon Penetrate infinite Cold Resistance of Chilled monsters",
+   "43% increased Magnitude of Non-Damaging Ailments you inflict"
+  ],
+  "quality": [],
+  "bonded": [],
+  "icon": "https://web.poecdn.com/protected/image/poe2/announcements/conquerors/items/Windripper.png?key=sZB2aiVLNjD4X_guM7o3rA&scale=1",
+  "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqDj%2BygGvkIBp0H",
+  "cls": "Bows",
+  "new10": true
+ },
+ {
   "name": "Bloodbarrier",
   "base": "Iron Buckler",
   "props": [],
   "req": "Level 16, 25 Dex",
   "desc": "",
-  "implicits": [
-   "Grants Skill: Parry"
-  ],
+  "implicits": [],
   "explicits": [
    "(10–15)% increased Block chance",
    "+(13–17)% to Chaos Resistance",
    "(5–10) Life Regeneration per second",
-   "Inflict Corrupted Blood for 5 seconds on Block, dealing 50% of\nyour maximum Life as Physical damage per second"
+   "Inflict Corrupted Blood equal to 200% of your maximum Life when you Block"
   ],
   "quality": [],
   "bonded": [],
@@ -3550,11 +3507,9 @@
   "name": "Calgyra's Arc",
   "base": "Ornate Buckler",
   "props": [],
-  "req": "Level 52, 74 Dex",
+  "req": "Level 54, 77 Dex",
   "desc": "",
-  "implicits": [
-   "Grants Skill: Parry"
-  ],
+  "implicits": [],
   "explicits": [
    "(60–100)% increased Evasion Rating",
    "+(60–100) to maximum Mana",
@@ -3575,9 +3530,7 @@
   "props": [],
   "req": "Level 1",
   "desc": "",
-  "implicits": [
-   "Grants Skill: Parry"
-  ],
+  "implicits": [],
   "explicits": [
    "(20–30)% increased Block chance",
    "+(20–30) to Evasion Rating",
@@ -3596,9 +3549,7 @@
   "props": [],
   "req": "Level 22, 33 Dex",
   "desc": "",
-  "implicits": [
-   "Grants Skill: Parry"
-  ],
+  "implicits": [],
   "explicits": [
    "(80–120)% increased Evasion Rating",
    "+5% to Maximum Cold Resistance",
@@ -3619,9 +3570,7 @@
   "props": [],
   "req": "Level 5, 10 Dex",
   "desc": "",
-  "implicits": [
-   "Grants Skill: Parry"
-  ],
+  "implicits": [],
   "explicits": [
    "+(60–80) to maximum Mana",
    "+(10–15)% to all Elemental Resistances",
@@ -3642,9 +3591,7 @@
   "props": [],
   "req": "Level 11, 18 Dex",
   "desc": "",
-  "implicits": [
-   "Grants Skill: Parry"
-  ],
+  "implicits": [],
   "explicits": [
    "(50–150)% increased Evasion Rating",
    "+(10–20) to Dexterity",
@@ -3664,9 +3611,7 @@
   "props": [],
   "req": "Level 26, 38 Dex",
   "desc": "",
-  "implicits": [
-   "Grants Skill: Parry"
-  ],
+  "implicits": [],
   "explicits": [
    "(60–100)% increased Evasion Rating",
    "+(10–15)% to all Elemental Resistances",
@@ -3683,16 +3628,14 @@
   "name": "Sunsplinter",
   "base": "Array Buckler",
   "props": [],
-  "req": "Level 55, 78 Dex",
+  "req": "Level 59, 83 Dex",
   "desc": "",
-  "implicits": [
-   "Grants Skill: Parry"
-  ],
+  "implicits": [],
   "explicits": [
    "(100–300)% increased Evasion Rating",
    "+1 to Level of all Fire Skills",
-   "+2 to Level of all Cold Skills",
-   "+3 to Level of all Lightning Skills",
+   "+1 to Level of all Cold Skills",
+   "+2 to Level of all Lightning Skills",
    "+1% to Maximum Fire Resistance",
    "+2% to Maximum Cold Resistance",
    "+3% to Maximum Lightning Resistance"
@@ -3713,7 +3656,7 @@
    "Used when you become Poisoned"
   ],
   "explicits": [
-   "Recover Life equal to (15–20)% of Mana Flask's Recovery Amount when used",
+   "Recover Life equal to (40–60)% of Mana Flask's Recovery Amount when used",
    "Recover Mana equal to (15–20)% of Life Flask's Recovery Amount when used"
   ],
   "quality": [],
@@ -3732,7 +3675,7 @@
    "Used when you become Ignited"
   ],
   "explicits": [
-   "(20–25)% Chance to gain a Charge when you kill an enemy",
+   "(20–25)% Chance to gain a charge when you kill an enemy",
    "Creates Ignited Ground for 4 seconds when used, Igniting enemies as though dealing Fire damage equal to 500% of your maximum Life"
   ],
   "quality": [],
@@ -3807,7 +3750,7 @@
    "Used when you become Frozen"
   ],
   "explicits": [
-   "(20–25)% Chance to gain a Charge when you kill an enemy",
+   "(20–25)% Chance to gain a charge when you kill an enemy",
    "Energy Shield Recharge starts on use"
   ],
   "quality": [],
@@ -3826,7 +3769,7 @@
    "Used when you take Fire damage from a Hit"
   ],
   "explicits": [
-   "(30–40)% increased Charges",
+   "(30–40)% increased maximum Charges",
    "Grants up to your maximum Rage on use"
   ],
   "quality": [],
@@ -3931,6 +3874,141 @@
   "cls": "Charms"
  },
  {
+  "name": "Alkem Eira",
+  "base": "Blazon Crest Shield",
+  "props": [],
+  "req": "",
+  "desc": "",
+  "implicits": [],
+  "explicits": [
+   "(15–20)% increased Block chance",
+   "(30–50)% increased Armour and Energy Shield",
+   "+(50–70) to maximum Mana",
+   "Damage Blocked is Recouped as Mana"
+  ],
+  "quality": [],
+  "bonded": [],
+  "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Uniques/AlkemEira.webp",
+  "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqViumhBdURBJk%3D",
+  "cls": "Crest Shields"
+ },
+ {
+  "name": "Crest of Ardura",
+  "base": "Jingling Crest Shield",
+  "props": [],
+  "req": "23 Str, 23 Int",
+  "desc": "",
+  "implicits": [],
+  "explicits": [
+   "(60–100)% increased Armour and Energy Shield",
+   "+(10–20) to Intelligence",
+   "(30–50)% increased Mana Regeneration Rate",
+   "(30–50)% increased Cooldown Recovery Rate"
+  ],
+  "quality": [],
+  "bonded": [],
+  "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Uniques/CrestOfArdura.webp",
+  "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqXlOe3HP8eN4oRLrWJ",
+  "cls": "Crest Shields"
+ },
+ {
+  "name": "Mahuxotl's Machination",
+  "base": "Omen Crest Shield",
+  "props": [],
+  "req": "30 Str, 30 Int",
+  "desc": "",
+  "implicits": [],
+  "explicits": [
+   "(66–333)% increased effect of Socketed Soul Cores",
+   "(333–666)% increased Armour and Energy Shield",
+   "Everlasting Sacrifice"
+  ],
+  "quality": [],
+  "bonded": [],
+  "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Uniques/MahuxotlsMachination.webp",
+  "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqZh%2BqxEP8MGos4OqSABZKdr5eYvw%3D%3D",
+  "cls": "Crest Shields"
+ },
+ {
+  "name": "Oaksworn",
+  "base": "Sigil Crest Shield",
+  "props": [],
+  "req": "8 Str, 8 Int",
+  "desc": "",
+  "implicits": [],
+  "explicits": [
+   "(20–30)% increased Block chance",
+   "(80–120)% increased Armour and Energy Shield",
+   "+(11–17)% to Chaos Resistance",
+   "50% increased Life Regeneration rate"
+  ],
+  "quality": [],
+  "bonded": [],
+  "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Uniques/Oaksworn.webp",
+  "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqbh%2Bm3H%2F8KGA%3D%3D",
+  "cls": "Crest Shields"
+ },
+ {
+  "name": "Prism Guardian",
+  "base": "Intricate Crest Shield",
+  "props": [],
+  "req": "50 Str, 50 Int",
+  "desc": "",
+  "implicits": [],
+  "explicits": [
+   "(150–200)% increased Armour and Energy Shield",
+   "+50 to Spirit",
+   "+(20–30) to Dexterity",
+   "+(10–20)% to all Elemental Resistances",
+   "1% increased Spirit Reservation Efficiency of Buff Skills per 100 Maximum Life"
+  ],
+  "quality": [],
+  "bonded": [],
+  "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Uniques/PrismGuardian.webp",
+  "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqElOu3BdcNF4oRMqaG",
+  "cls": "Crest Shields"
+ },
+ {
+  "name": "Rise of the Phoenix",
+  "base": "Omen Crest Shield",
+  "props": [],
+  "req": "30 Str, 30 Int",
+  "desc": "",
+  "implicits": [],
+  "explicits": [
+   "+5% to Maximum Fire Resistance",
+   "+(20–25)% to Fire Resistance",
+   "+25% to Fire Resistance while on Low Life",
+   "Regenerate 3% of maximum Life per second",
+   "Regenerate 3% of maximum Life per second while on Low Life"
+  ],
+  "quality": [],
+  "bonded": [],
+  "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Crest06.webp",
+  "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqGj%2FGhB%2FYMHp0lM6iNApWE",
+  "cls": "Crest Shields"
+ },
+ {
+  "name": "Saffell's Frame",
+  "base": "Emblem Crest Shield",
+  "props": [],
+  "req": "15 Str, 15 Int",
+  "desc": "",
+  "implicits": [],
+  "explicits": [
+   "+(15–25)% to Fire Resistance",
+   "+(15–25)% to Cold Resistance",
+   "+(15–25)% to Lightning Resistance",
+   "Cannot Block",
+   "Modifiers to Maximum Block Chance instead apply to Maximum Resistances"
+  ],
+  "quality": [],
+  "bonded": [],
+  "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Uniques/SaffelsFrame.webp",
+  "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqHh%2BSiDfwUBb4HOqqN",
+  "cls": "Crest Shields"
+ },
+ {
   "name": "Double Vision",
   "base": "Dyad Crossbow",
   "props": [],
@@ -3938,13 +4016,13 @@
   "desc": "",
   "implicits": [
    "Grants Skill: Level 6 Gemini Surge",
-   "Loads an additional bolt"
+   "Rain Skills fire 1 additional Projectiles"
   ],
   "explicits": [
    "Adds (14–21) to (25–37) Physical Damage",
    "+5% to Critical Hit Chance",
-   "(15–25)% increased Reload Speed",
-   "When you reload, triggers Gemini Surge to alternately\ngain (2–6) Cold Surges or (2–6) Fire Surges",
+   "(15–25)% increased Reload speed",
+   "When you Reload, triggers Gemini Surge to alternately\ngain (2–6) Cold Surges or (2–6) Fire Surges",
    "trigger reload infusion on reload [1]"
   ],
   "quality": [],
@@ -3977,7 +4055,7 @@
   "name": "Rampart Raptor",
   "base": "Tense Crossbow",
   "props": [],
-  "req": "Level 4, 8 Str, 8 Dex",
+  "req": "Level 5, 9 Str, 9 Dex",
   "desc": "",
   "implicits": [
    "(20–30)% increased Bolt Speed"
@@ -3985,7 +4063,7 @@
   "explicits": [
    "(40–60)% increased Physical Damage",
    "(30–40)% increased Attack Speed",
-   "30% reduced Reload Speed",
+   "30% reduced Reload speed",
    "Bolts fired by Crossbow Attacks have 100% chance to not\nexpend Ammunition if you've Reloaded Recently"
   ],
   "quality": [],
@@ -3998,16 +4076,17 @@
   "name": "Redemption",
   "base": "Trarthan Cannon",
   "props": [],
-  "req": "Level 65, 114 Str, 63 Dex",
+  "req": "Level 65, 104 Str, 52 Dex",
   "desc": "",
   "implicits": [
-   "Cannot load or fire Ammunition"
+   "Cannot load or fire Ammunition",
+   "(25–35)% increased Cooldown Recovery Rate for Grenade Skills"
   ],
   "explicits": [
    "(300–400)% increased Physical Damage",
    "Hits with this Weapon have no Critical Damage Bonus",
    "(20–40)% reduced Cooldown Recovery Rate",
-   "Gain 1 Explosive Rhythm every (2–3) times you use a Grenade Skill\n Remove all Explosive Rhythm on reaching 10 to gain Explosive Fervour for 10 Seconds"
+   "Gain 1 Explosive Rhythm every (1–2) time you use a Grenade Skill\nRemove all Explosive Rhythm on reaching 10 to gain Explosive Fervour for 10 Seconds"
   ],
   "quality": [],
   "bonded": [],
@@ -4019,15 +4098,16 @@
   "name": "The Last Lament",
   "base": "Desolate Crossbow",
   "props": [],
-  "req": "Level 77, 89 Str, 89 Dex",
+  "req": "Level 75, 89 Str, 89 Dex",
   "desc": "",
   "implicits": [
-   "Grants Skill: Level 17 Requiem"
+   "Grants Skill: Level 17 Requiem",
+   "(15–25)% increased Cooldown Recovery Rate"
   ],
   "explicits": [
    "(250–300)% increased Physical Damage",
    "(10–20)% increased Attack Speed",
-   "(40–60)% reduced Reload Speed",
+   "(40–60)% reduced Reload speed",
    "Leeches (5–10)% of Physical Damage as Life",
    "(10–20)% chance to load a bolt into all Crossbow skills on Kill",
    "Sacrifice 300 Life to not consume the last bolt when firing",
@@ -4063,7 +4143,7 @@
   "name": "Carrion Call",
   "base": "Engraved Focus",
   "props": [],
-  "req": "Level 16, 25 Int",
+  "req": "Level 50, 25 Int",
   "desc": "",
   "implicits": [],
   "explicits": [
@@ -4129,8 +4209,8 @@
    "(60–100)% increased Energy Shield",
    "+(60–100) to maximum Life",
    "Non-Channelling Spells cost an additional 6% of your maximum Life",
-   "Non-Channelling Spells have 3% increased Critical Hit Chance per 100 maximum Life",
-   "Non-Channelling Spells deal 6% increased Damage per 100 maximum Life",
+   "Non-Channelling Skills have 3% increased Spell Critical Hit Chance per 100 maximum Life",
+   "Non-Channelling Skills deal 6% increased Spell Damage per 100 maximum Life",
    "rathpith surge [3]"
   ],
   "quality": [],
@@ -4201,12 +4281,12 @@
   "name": "Aerisvane's Wings",
   "base": "Burnished Gauntlets",
   "props": [],
-  "req": "Level 52, 36 Str, 36 Dex",
+  "req": "Level 54, 37 Str, 37 Dex",
   "desc": "",
   "implicits": [],
   "explicits": [
-   "(50–70)% increased Armour and Evasion",
-   "(5–10)% increased Attack Speed",
+   "(80–120)% increased Armour and Evasion",
+   "(8–14)% increased Attack Speed",
    "+(20–30) to Intelligence",
    "Decimating Strike"
   ],
@@ -4257,6 +4337,26 @@
   "cls": "Gloves"
  },
  {
+  "name": "Blueflame Bracers",
+  "base": "Goldcast Cuffs",
+  "props": [],
+  "req": "Level 33, 24 Str, 24 Int",
+  "desc": "",
+  "implicits": [],
+  "explicits": [
+   "+20 to maximum Energy Shield",
+   "100% of Fire Damage Converted to Cold Damage",
+   "+(10–20) to Intelligence",
+   "+(20–30)% to Fire Resistance",
+   "+(20–30)% to Cold Resistance"
+  ],
+  "quality": [],
+  "bonded": [],
+  "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Uniques/SunConstrictor.webp",
+  "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqWivehDvwZG503KaaLCY6P",
+  "cls": "Gloves"
+ },
+ {
   "name": "Candlemaker",
   "base": "Sombre Gloves",
   "props": [],
@@ -4265,7 +4365,7 @@
   "implicits": [],
   "explicits": [
    "(50–80)% increased Energy Shield",
-   "(20–40)% increased Fire Damage",
+   "(30–50)% increased Fire Damage",
    "(10–20)% reduced Cold Damage",
    "+(20–40)% to Fire Resistance",
    "(-20–-10)% to Cold Resistance",
@@ -4281,7 +4381,7 @@
   "name": "Death Articulated",
   "base": "Ornate Gauntlets",
   "props": [],
-  "req": "Level 65, 44 Str, 44 Dex",
+  "req": "Level 61, 42 Str, 42 Dex",
   "desc": "",
   "implicits": [],
   "explicits": [
@@ -4296,6 +4396,26 @@
   "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Uniques/DeathArticulated.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqQg%2BOwANEKApEWLquJGJmY",
+  "cls": "Gloves"
+ },
+ {
+  "name": "Deathblow",
+  "base": "Doubled Gauntlets",
+  "props": [],
+  "req": "Level 33, 24 Str, 24 Dex",
+  "desc": "",
+  "implicits": [],
+  "explicits": [
+   "(100–150)% increased Armour and Evasion",
+   "(5–10)% increased Attack Speed",
+   "Gain (20–30) Life per enemy killed",
+   "Gain (20–30) Mana per enemy killed",
+   "Culling Strike"
+  ],
+  "quality": [],
+  "bonded": [],
+  "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Uniques/Deathblow.webp",
+  "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqQg%2BOwAPIUGY8%3D",
   "cls": "Gloves"
  },
  {
@@ -4346,8 +4466,7 @@
   "explicits": [
    "(60–100)% increased Armour",
    "(20–30)% increased Critical Damage Bonus",
-   "Critical Hits inflict Impale",
-   "Critical Hits cannot Extract Impale",
+   "Critical Hits Impale 1 times",
    "(20–31) to (32–49) Physical Thorns damage"
   ],
   "quality": [],
@@ -4360,7 +4479,7 @@
   "name": "Empire's Grasp",
   "base": "Titan Mitts",
   "props": [],
-  "req": "Level 52, 64 Str",
+  "req": "Level 54, 67 Str",
   "desc": "",
   "implicits": [],
   "explicits": [
@@ -4380,7 +4499,7 @@
   "name": "Essentia Sanguis",
   "base": "Furtive Wraps",
   "props": [],
-  "req": "Level 52, 36 Dex, 36 Int",
+  "req": "Level 54, 37 Dex, 37 Int",
   "desc": "",
   "implicits": [],
   "explicits": [
@@ -4502,7 +4621,7 @@
   "name": "Horror's Flight",
   "base": "Engraved Bracers",
   "props": [],
-  "req": "Level 65, 80 Dex",
+  "req": "Level 65, 76 Dex",
   "desc": "",
   "implicits": [
    "Grants Skill: Level 15 Crushing Fear"
@@ -4530,7 +4649,7 @@
   "explicits": [
    "(40–60)% increased Evasion Rating",
    "+(60–100) to Accuracy Rating",
-   "+(5–10) to Intelligence",
+   "+(15–25) to Intelligence",
    "25% increased Attack Speed while on Full Mana",
    "You count as on Full Mana while at 90% of maximum Mana or above"
   ],
@@ -4550,7 +4669,7 @@
   "explicits": [
    "50% increased Armour and Evasion",
    "Adds (2–3) to (5–6) Physical Damage to Attacks",
-   "+(30–50) to maximum Life",
+   "+(60–90) to maximum Life",
    "(4–8)% increased Attack Speed",
    "Strength can satisfy other Attribute Requirements of Melee Weapons and Melee Skills"
   ],
@@ -4568,7 +4687,7 @@
   "desc": "",
   "implicits": [],
   "explicits": [
-   "(30–60)% increased Evasion and Energy Shield",
+   "(70–100)% increased Evasion and Energy Shield",
    "+(30–50) to maximum Life",
    "(20–30)% increased Critical Damage Bonus",
    "Flasks do not recover Life",
@@ -4603,7 +4722,7 @@
   "name": "Leopold's Applause",
   "base": "Embroidered Gloves",
   "props": [],
-  "req": "Level 52, 64 Int",
+  "req": "Level 54, 67 Int",
   "desc": "",
   "implicits": [],
   "explicits": [
@@ -4669,10 +4788,10 @@
   "implicits": [],
   "explicits": [
    "(60–100)% increased Energy Shield",
-   "(30–50)% increased Critical Hit Chance",
+   "(30–40)% increased Critical Hit Chance",
    "+(10–20) to Intelligence",
    "+(20–30)% to Cold Resistance",
-   "150% increased Mana Regeneration Rate if you've dealt a Critical Hit Recently",
+   "100% increased Mana Regeneration Rate if you've dealt a Critical Hit Recently",
    "Cannot Regenerate Mana if you haven't dealt a Critical Hit Recently"
   ],
   "quality": [],
@@ -4708,12 +4827,12 @@
   "desc": "",
   "implicits": [],
   "explicits": [
+   "33% of Elemental Damage Converted to Fire Damage",
+   "33% of Elemental Damage Converted to Lightning Damage",
+   "33% of Elemental Damage Converted to Cold Damage",
    "Gain (5–10)% of Elemental Damage as Extra Cold Damage",
    "Gain (5–10)% of Elemental Damage as Extra Fire Damage",
-   "Gain (5–10)% of Elemental Damage as Extra Lightning Damage",
-   "33% of Elemental Damage Converted to Cold Damage",
-   "33% of Elemental Damage Converted to Fire Damage",
-   "33% of Elemental Damage Converted to Lightning Damage"
+   "Gain (5–10)% of Elemental Damage as Extra Lightning Damage"
   ],
   "quality": [],
   "bonded": [],
@@ -4732,8 +4851,8 @@
    "(30–50)% increased Evasion and Energy Shield",
    "(4–6)% increased Attack Speed",
    "Cannot inflict Elemental Ailments",
-   "(20–30)% chance to Poison on Hit",
-   "All Damage from Hits Contributes to Poison Magnitude"
+   "All Damage from Hits Contributes to Poison Magnitude",
+   "(20–30)% chance to Poison on Hit"
   ],
   "quality": [],
   "bonded": [],
@@ -4851,10 +4970,10 @@
   "name": "Thunderfist",
   "base": "Utility Wraps",
   "props": [],
-  "req": "Level 65, 44 Dex, 44 Int",
+  "req": "Level 61, 42 Dex, 42 Int",
   "desc": "",
   "implicits": [
-   "Grants Skill: Level 15 Crackling Palm"
+   "Grants Skill: Level 14 Crackling Palm"
   ],
   "explicits": [
    "(1–111)% increased Evasion and Energy Shield",
@@ -4880,9 +4999,9 @@
   "explicits": [
    "(30–60)% increased Armour",
    "Adds (6–10) to (12–16) Physical Damage to Attacks",
+   "(20–30)% increased Stun Buildup",
    "5% reduced Attack Speed",
    "+(15–20) to Strength",
-   "(20–30)% increased Stun Buildup",
    "Giant's Blood"
   ],
   "quality": [],
@@ -4915,10 +5034,7 @@
  {
   "name": "Abyssus",
   "base": "Goliath Greathelm",
-  "props": [
-   "Helmet",
-   "Armour: 1026"
-  ],
+  "props": [],
   "req": "Level 58, 82 Str",
   "desc": "",
   "implicits": [],
@@ -4934,9 +5050,28 @@
   "quality": [],
   "bonded": [],
   "icon": "https://web.poecdn.com/protected/image/poe2/announcements/conquerors/items/Abyssus.png?key=LJxWdwgizvwpJix9XFPjug&scale=1",
-  "hover": "?t=deferred&n=Abyssus&_=99c2c7aa",
-  "cls": "Helmet",
+  "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqVhPu3G%2BUL",
+  "cls": "Helmets",
   "new10": true
+ },
+ {
+  "name": "Alpha's Howl",
+  "base": "Plumed Cap",
+  "props": [],
+  "req": "Level 61, 86 Dex",
+  "desc": "",
+  "implicits": [],
+  "explicits": [
+   "(80–100)% increased Evasion Rating",
+   "+60 to Spirit",
+   "+(50–75)% to Cold Resistance",
+   "Presence Radius is doubled"
+  ],
+  "quality": [],
+  "bonded": [],
+  "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Uniques/AlphasHowl.webp",
+  "hover": "https://cdn.poe2db.tw/cache2/us/Poe_Data_UniqueItems_hover/8e4dfabd2bfd075cf4a9e5c12074c7af74bbe828adbd3c274a383de4c5e0bbe6",
+  "cls": "Helmets"
  },
  {
   "name": "Assailum",
@@ -4987,8 +5122,8 @@
   "explicits": [
    "+(60–100) to maximum Mana",
    "(10–20)% increased Rarity of Items found",
-   "Gain (10–15)% of maximum Life as Extra maximum Energy Shield",
-   "10% of Damage taken bypasses Energy Shield"
+   "10% of Damage taken bypasses Energy Shield",
+   "Gain (10–15)% of maximum Life as Extra maximum Energy Shield"
   ],
   "quality": [],
   "bonded": [],
@@ -5024,10 +5159,10 @@
   "desc": "",
   "implicits": [],
   "explicits": [
-   "(80–120)% increased Armour",
+   "(140–200)% increased Armour",
+   "(30–60)% increased Presence Area of Effect",
    "(10–15) Life Regeneration per second",
    "+(100–150) to Stun Threshold",
-   "(30–60)% increased Presence Area of Effect",
    "Enemies in your Presence have at least 10% of Life Reserved"
   ],
   "quality": [],
@@ -5107,7 +5242,7 @@
    "+(60–80) to maximum Life",
    "+(20–25)% to Fire Resistance",
    "25% increased Light Radius",
-   "Leeching Life from your Hits causes Allies in your Presence to also Leech the same amount of Life"
+   "Leeching Life from your Hits causes Allies in your Presence to\nalso Leech the same amount of Life"
   ],
   "quality": [],
   "bonded": [],
@@ -5182,8 +5317,8 @@
   "desc": "",
   "implicits": [],
   "explicits": [
-   "(10–15)% increased Rarity of Items found",
    "+1 to Level of all Skills",
+   "(10–15)% increased Rarity of Items found",
    "Gain 10 Life per enemy killed",
    "Gain 10 Mana per enemy killed"
   ],
@@ -5243,8 +5378,8 @@
   "explicits": [
    "(50–80)% increased Evasion Rating",
    "+(20–30) to Dexterity",
-   "Charms gain 1 charge per Second",
-   "+(1–2) Charm Slots"
+   "+(1–2) Charm Slots",
+   "Charms gain 1 charge per Second"
   ],
   "quality": [],
   "bonded": [],
@@ -5281,6 +5416,48 @@
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Uniques/GrimrotCoif.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqRlOulBuM7GZoXN6I%3D",
   "cls": "Helmets"
+ },
+ {
+  "name": "Ezomyte Peak",
+  "base": "Soldier Greathelm",
+  "props": [],
+  "req": "Level 12, 19 Str",
+  "desc": "",
+  "implicits": [],
+  "explicits": [
+   "(50–100)% increased Armour",
+   "+(50–80) to maximum Life",
+   "(3–6) Life Regeneration per second",
+   "(15–25)% increased Area of Effect",
+   "Unwavering Stance"
+  ],
+  "quality": [],
+  "bonded": [],
+  "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Uniques/EzomytePeak.webp",
+  "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqRnO2pEeQdJp0UMA%3D%3D",
+  "cls": "Helmets"
+ },
+ {
+  "name": "Fidelio",
+  "base": "Shaded Mask",
+  "props": [],
+  "req": "Level 54, 42 Dex, 42 Int",
+  "desc": "",
+  "implicits": [],
+  "explicits": [
+   "Grants Skill: Level 18 Curtain Call",
+   "116% increased Evasion and Energy Shield",
+   "+17 to Dexterity and Intelligence",
+   "Chance to Deflect Hits is Lucky if Stealth has broken Recently",
+   "Surprise enemies in your Presence when you lose Stealth",
+   "Trigger Curtain Call when your Marks Activate"
+  ],
+  "quality": [],
+  "bonded": [],
+  "icon": "https://cdn.poe2db.tw/image/1.0.0/Fidelio.webp",
+  "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqSj%2BahBPkX",
+  "cls": "Helmets",
+  "new10": true
  },
  {
   "name": "Glimpse of Chaos",
@@ -5346,15 +5523,15 @@
   "name": "Heatshiver",
   "base": "Velvet Cap",
   "props": [],
-  "req": "Level 52, 74 Dex",
+  "req": "Level 54, 77 Dex",
   "desc": "",
   "implicits": [],
   "explicits": [
    "(50–70)% increased Evasion Rating",
+   "Gain 1% of Cold damage as Extra Fire damage per 1% Chill Magnitude on enemy",
    "+(60–100) to maximum Mana",
    "+(20–30)% to Fire Resistance",
-   "+(20–30)% to Cold Resistance",
-   "Gain 1% of Cold damage as Extra Fire damage per 1% Chill Magnitude on enemy"
+   "+(20–30)% to Cold Resistance"
   ],
   "quality": [],
   "bonded": [],
@@ -5386,7 +5563,7 @@
   "name": "Indigon",
   "base": "Magus Tiara",
   "props": [],
-  "req": "Level 65, 91 Int",
+  "req": "Level 61, 86 Int",
   "desc": "",
   "implicits": [],
   "explicits": [
@@ -5469,9 +5646,9 @@
   "desc": "",
   "implicits": [],
   "explicits": [
+   "Allies in your Presence deal 50% increased Damage",
    "+(30–50) to maximum Life",
    "+(30–50) to maximum Mana",
-   "Allies in your Presence deal 50% increased Damage",
    "+(10–20) to Dexterity",
    "25% reduced Damage"
   ],
@@ -5525,7 +5702,7 @@
   "name": "Mind of the Council",
   "base": "Death Mask",
   "props": [],
-  "req": "Level 65, 50 Dex, 50 Int",
+  "req": "Level 61, 48 Dex, 48 Int",
   "desc": "",
   "implicits": [],
   "explicits": [
@@ -5545,7 +5722,7 @@
   "name": "Myris Uxor",
   "base": "Covert Hood",
   "props": [],
-  "req": "Level 56, 79 Dex",
+  "req": "Level 57, 81 Dex",
   "desc": "",
   "implicits": [],
   "explicits": [
@@ -5558,6 +5735,25 @@
   "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Uniques/MyrisUxor.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqZn%2FCtG8UAGYo%3D",
+  "cls": "Helmets"
+ },
+ {
+  "name": "Radiant Grief",
+  "base": "Lace Hood",
+  "props": [],
+  "req": "Level 16, 25 Dex",
+  "desc": "",
+  "implicits": [],
+  "explicits": [
+   "(80–100)% increased Evasion Rating",
+   "+(25–35)% to Fire Resistance",
+   "30% increased Light Radius",
+   "Enemies in your Presence are Ignited as though dealt 200 Base Fire Damage"
+  ],
+  "quality": [],
+  "bonded": [],
+  "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Uniques/RadiantGrief.webp",
+  "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqGh%2BatCf4MMYocPqE%3D",
   "cls": "Helmets"
  },
  {
@@ -5656,14 +5852,14 @@
   "quality": [],
   "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Uniques/TheBlackCrest.webp",
-  "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqAjueGBPEbHbEbKK6PApWd",
+  "hover": "https://cdn.poe2db.tw/cache2/us/Poe_Data_UniqueItems_hover/d44c75cbb818004af7fd19a884aa85a46a9cfe4f6b076bfb2e7c5665087cfdc8",
   "cls": "Helmets"
  },
  {
   "name": "The Bringer of Rain",
   "base": "Decorated Helm",
   "props": [],
-  "req": "Level 52, 41 Str, 41 Dex",
+  "req": "Level 54, 42 Str, 42 Dex",
   "desc": "",
   "implicits": [],
   "explicits": [
@@ -5857,7 +6053,7 @@
   "quality": [],
   "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Helmets/Uniques/CrownOfTheWendigo.webp",
-  "hover": "https://cdn.poe2db.tw/cache2/us/Poe_Data_UniqueItems_hover/72f95c1db8cc754c863b25699e4fcbc4eea7225254bf753b9f9988ea60ae5ddb",
+  "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqCg%2FGwAfcdGZ4xOrWDApmPqA%3D%3D",
   "cls": "Helmets"
  },
  {
@@ -5933,7 +6129,7 @@
   "quality": [],
   "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Jewels/BreachJewel.webp",
-  "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqXieywGv8UGp0RFqKcDZGTqY6fvvenMA%3D%3D",
+  "hover": "https://cdn.poe2db.tw/cache2/us/Poe_Data_UniqueItems_hover/dc334378065fe7c229917c3b44eb2fbb1289b17a4ca00bd92b244d450485b6f9",
   "cls": "Jewels"
  },
  {
@@ -5944,29 +6140,13 @@
   "desc": "",
   "implicits": [],
   "explicits": [
-   "Random 1 Keystone Passive Skill [1,33]",
+   "Random 1 Keystone Passive Skill [1,38]",
    "(20-10)% less [random stat]"
   ],
   "quality": [],
   "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Jewels/Uniques/Vivisection.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqSiue3ANMKA5scOauN",
-  "cls": "Jewels"
- },
- {
-  "name": "From Nothing",
-  "base": "Diamond",
-  "props": [],
-  "req": "",
-  "desc": "",
-  "implicits": [],
-  "explicits": [
-   "Passives in Radius of Passive Skill can be Allocated\nwithout being connected to your tree"
-  ],
-  "quality": [],
-  "bonded": [],
-  "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Jewels/RitualJewel.webp",
-  "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqSlO2pJv8MHpEbPA%3D%3D",
   "cls": "Jewels"
  },
  {
@@ -6062,7 +6242,7 @@
   "desc": "",
   "implicits": [],
   "explicits": [
-   "(0–150)% increased Effect of Jewel Socket Passive Skills\ncontaining Corrupted Magic Jewels"
+   "(13–127)% increased Effect of Jewel Socket Passive Skills\ncontaining Corrupted Magic Jewels"
   ],
   "quality": [],
   "bonded": [],
@@ -6154,9 +6334,9 @@
    "Cannot be Used manually",
    "Used when you release a skill with Perfect Timing",
    "Skills have (80–120)% longer Perfect Timing window during effect",
+   "(50–75)% reduced Charges per use",
    "(100–150)% increased Amount Recovered",
-   "(25–50)% reduced Recovery rate",
-   "(50–75)% reduced Charges per use"
+   "(25–50)% reduced Recovery rate"
   ],
   "quality": [],
   "bonded": [],
@@ -6178,7 +6358,7 @@
   "quality": [],
   "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Flasks/Uniques/LaviangasSpirit.webp",
-  "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqYh%2FStCf4fF4smK66aBYiP",
+  "hover": "https://cdn.poe2db.tw/cache2/us/Poe_Data_UniqueItems_hover/507108d03d9c64efab14e5edfaca71a55af0a1216bbfd58025858791bfeb6e7b",
   "cls": "Mana Flasks"
  },
  {
@@ -6197,7 +6377,7 @@
   "quality": [],
   "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Flasks/Uniques/MeltingMaelstrom.webp",
-  "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqZg%2B6wAf4fO5kQN7ScHpOR",
+  "hover": "https://cdn.poe2db.tw/cache2/us/Poe_Data_UniqueItems_hover/27110d02895bf247433a05e2abce6602ecf00ac9e0de6c6c46bb516152a4c507",
   "cls": "Mana Flasks"
  },
  {
@@ -6210,7 +6390,7 @@
   "explicits": [
    "(200–300)% increased Amount Recovered",
    "70% reduced Recovery rate",
-   "(50–60)% reduced Charges",
+   "(50–60)% reduced maximum Charges",
    "Lose 5% Life per second while you have no Runic Ward during Effect",
    "Mana Recovery from Flasks can Overflow maximum Mana during Effect"
   ],
@@ -6227,7 +6407,8 @@
   "req": "Level 45, 80 Str",
   "desc": "",
   "implicits": [
-   "Grants Skill: Level 11 Molten Shower"
+   "Grants Skill: Level 11 Molten Shower",
+   "(15–20)% chance to Sunder Fully Broken Armour on hit"
   ],
   "explicits": [
    "Hits with this Weapon have 5% chance to Trigger Molten Shower per 25 Strength",
@@ -6274,8 +6455,8 @@
    "Adds (8–12) to (16–20) Physical Damage",
    "Adds (8–12) to (16–20) Cold Damage",
    "+5% to Critical Hit Chance",
-   "All Damage from Hits with this Weapon Contributes to Freeze Buildup",
-   "Culling Strike against Frozen Enemies"
+   "Culling Strike against Frozen Enemies",
+   "All Damage from Hits with this Weapon Contributes to Freeze Buildup"
   ],
   "quality": [],
   "bonded": [],
@@ -6287,10 +6468,10 @@
   "name": "Mjölner",
   "base": "Torment Club",
   "props": [],
-  "req": "Level 65, 214 Str, Int 200",
+  "req": "Level 61, 208 Str, Int 200",
   "desc": "",
   "implicits": [
-   "Grants Skill: Level 15 Thundergod's Wrath"
+   "Grants Skill: Level 14 Thundergod's Wrath"
   ],
   "explicits": [
    "+200 Intelligence Requirement",
@@ -6309,14 +6490,16 @@
   "name": "Nebuloch",
   "base": "Execratus Hammer",
   "props": [],
-  "req": "Level 55, 97 Str",
+  "req": "Level 57, 101 Str",
   "desc": "",
-  "implicits": [],
+  "implicits": [
+   "Gain 1 Reckoning when Hit by an Enemy"
+  ],
   "explicits": [
    "Adds (39–48) to (69–79) Physical Damage",
    "+(20–30)% to Critical Damage Bonus",
    "Adds (25–36) to (44–55) Chaos damage",
-   "Attacks consume an Endurance Charge to Critically Hit",
+   "Damaging Attacks which do not already consume Endurance Charges consume an Endurance Charges if able to Critically Hit",
    "Take 100 Chaos damage per second per Endurance Charge"
   ],
   "quality": [],
@@ -6329,7 +6512,7 @@
   "name": "Olrovasara",
   "base": "Torment Club",
   "props": [],
-  "req": "Level 65, 114 Str",
+  "req": "Level 61, 108 Str",
   "desc": "",
   "implicits": [],
   "explicits": [
@@ -6393,7 +6576,9 @@
   "props": [],
   "req": "Level 54, 96 Str",
   "desc": "",
-  "implicits": [],
+  "implicits": [
+   "(20–25)% Surpassing chance for Empowered Slams to cause an Aftershock"
+  ],
   "explicits": [
    "Adds (24–31) to (36–46) Cold Damage",
    "Adds (1–5) to (66–90) Lightning Damage",
@@ -6435,7 +6620,9 @@
   "props": [],
   "req": "Level 16, 31 Str",
   "desc": "",
-  "implicits": [],
+  "implicits": [
+   "25% increased Melee Strike Range with this weapon"
+  ],
   "explicits": [
    "Adds (13–15) to (22–25) Physical Damage",
    "(20–30)% increased Attack Speed",
@@ -6451,75 +6638,58 @@
  {
   "name": "Benevolence",
   "base": "Commander Sword",
-  "props": [
-   "One Hand Sword",
-   "Physical Damage: 40-54",
-   "Chaos Damage: 144-295",
-   "Critical Hit Chance: 15.74%",
-   "Attacks per Second: 1.45"
-  ],
+  "props": [],
   "req": "Level 54, 44 Str, 62 Dex",
   "desc": "",
   "implicits": [
-   "Grants Skill: Level 20 Tear Through Reality",
-   "[RallyAura|Rallies] for 11% of Weapon Damage"
+   "Rallies for (10–12)% of Weapon Damage"
   ],
   "explicits": [
    "+10.74% to Critical Hit Chance",
    "Adds 144 to 295 Chaos damage",
    "212% increased Magnitude of Ignite inflicted with this weapon",
-   "[KeystoneChaosIncarnate|Chaos Incarnate]"
+   "Chaos Incarnate"
   ],
   "quality": [],
   "bonded": [],
   "icon": "https://web.poecdn.com/protected/image/poe2/announcements/conquerors/items/Benevolence.png?key=lKCdPAvh5-zO6DwDGMRKzw&scale=1",
-  "hover": "?t=deferred&n=Benevolence&_=29f9e2e8",
-  "cls": "One Hand Sword",
+  "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqWg%2ByhHv8UE5YWPg%3D%3D",
+  "cls": "One Hand Swords",
   "new10": true
  },
  {
   "name": "Elysium",
   "base": "Sickle Sword",
-  "props": [
-   "One Hand Sword",
-   "Physical Damage: 46-77",
-   "Critical Hit Chance: 7.00%",
-   "Attacks per Second: 1.60"
-  ],
+  "props": [],
   "req": "Level 27, 24 Str, 33 Dex",
   "desc": "",
   "implicits": [
-   "Grants Skill: Level 20 Siege of Sands",
    "25% increased Melee Strike Range with this weapon"
   ],
   "explicits": [
+   "Grants Skill: Level 20 Siege of Sands",
    "Adds 29 to 41 Physical Damage",
    "+239 to Accuracy Rating",
    "14% increased Attack Speed",
    "23% increased Area of Effect",
-   "Gain [SandIngrained|Sand-Ingrained] after using a Skill from Ready Stance",
+   "Gain Sand-Ingrained after using a Skill from Ready Stance",
    "Hits Break 102 Armour"
   ],
   "quality": [],
   "bonded": [],
   "icon": "https://web.poecdn.com/protected/image/poe2/announcements/conquerors/items/Elysium.png?key=j7NlC18R9guNOc1HIr_pYw&scale=1",
-  "hover": "?t=deferred&n=Elysium&_=940bc51f",
-  "cls": "One Hand Sword",
+  "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqRivu3AeUV",
+  "cls": "One Hand Swords",
   "new10": true
  },
  {
   "name": "Ako's Answer",
   "base": "Barrier Quarterstaff",
-  "props": [
-   "Quarterstaff",
-   "Physical Damage: 92-154",
-   "Critical Hit Chance: 10.00%",
-   "Attacks per Second: 1.30"
-  ],
+  "props": [],
   "req": "Level 37, 52 Dex, 22 Int",
   "desc": "",
   "implicits": [
-   "+15% to Block chance"
+   "+(12–18)% to Block chance"
   ],
   "explicits": [
    "149% increased Physical Damage",
@@ -6533,19 +6703,21 @@
   "quality": [],
   "bonded": [],
   "icon": "https://web.poecdn.com/protected/image/poe2/announcements/conquerors/items/AkosAnswer.png?key=rFy52vz6nq3x5mYdwTwI3Q&scale=1",
-  "hover": "?t=deferred&n=Ako%27s+Answer&_=010bb888",
-  "cls": "Quarterstaff",
+  "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqVje23Kf4LAZ0H",
+  "cls": "Quarterstaves",
   "new10": true
  },
  {
   "name": "Collapsing Horizon",
-  "base": "Wyrm Quarterstaff",
+  "base": "Aeonic Quarterstaff",
   "props": [],
-  "req": "Level 65, 89 Dex, 36 Int",
+  "req": "Level 61, 84 Dex, 34 Int",
   "desc": "",
-  "implicits": [],
+  "implicits": [
+   "You can apply an additional Curse"
+  ],
   "explicits": [
-   "+(5–10)% to Critical Hit Chance",
+   "+(3–6)% to Critical Hit Chance",
    "+(2–4) to Level of all Elemental Skills",
    "100% increased Elemental Damage",
    "Trigger skills refund half of Energy spent"
@@ -6584,7 +6756,9 @@
   "props": [],
   "req": "Level 20, 30 Dex, 14 Int",
   "desc": "",
-  "implicits": [],
+  "implicits": [
+   "Freeze you inflict can be Consumed +1 times before being removed"
+  ],
   "explicits": [
    "Adds (6–9) to (10–15) Cold Damage",
    "Adds 1 to (19–29) Lightning Damage",
@@ -6649,7 +6823,7 @@
   "explicits": [
    "Adds (8–12) to (16–18) Physical Damage",
    "+(10–15) to Strength",
-   "Causes Bleeding on Hit",
+   "Inflicts Bleeding on Hit",
    "(4–5) to (8–10) Physical Thorns damage"
   ],
   "quality": [],
@@ -6669,8 +6843,8 @@
    "No Physical Damage",
    "Adds (25–32) to (40–50) Fire Damage",
    "+(30–50) to Accuracy Rating",
-   "+20% to Fire Resistance",
    "100% increased Flammability Magnitude",
+   "+(20–30)% to Fire Resistance",
    "30% increased Light Radius"
   ],
   "quality": [],
@@ -6705,14 +6879,14 @@
   "name": "Beyond Reach",
   "base": "Visceral Quiver",
   "props": [],
-  "req": "Level 65",
+  "req": "Level 64",
   "desc": "",
   "implicits": [
    "(20–30)% increased Critical Hit Chance for Attacks"
   ],
   "explicits": [
-   "(10–15)% reduced Attack Speed",
    "Attacks Gain (10–20)% of Physical Damage as extra Chaos Damage",
+   "(10–15)% reduced Attack Speed",
    "Chaos Damage from Hits also Contributes to Freeze Buildup",
    "Chaos Damage from Hits also Contributes to Electrocute Buildup"
   ],
@@ -6769,12 +6943,12 @@
   "req": "Level 55",
   "desc": "",
   "implicits": [
-   "100% chance to Pierce an Enemy"
+   "+100% Surpassing chance to Pierce a target"
   ],
   "explicits": [
+   "Gain Deflection Rating equal to (24–32)% of Evasion Rating",
    "+(60–90) to maximum Life",
    "(8–12)% increased Attack Speed",
-   "Gain Deflection Rating equal to (24–32)% of Evasion Rating",
    "Attack Projectiles Return if they Pierced at least (2–4) times",
    "Projectiles deal (42–64)% increased Damage with Hits for each time they have Pierced",
    "Projectiles have (42–64)% increased Critical Hit chance for each time they have Pierced"
@@ -6793,7 +6967,7 @@
   "desc": "",
   "implicits": [
    "Grants Skill: Level 10 Bursting Fen Toad",
-   "(20–30)% chance to Poison on Hit with Attacks"
+   "(15–25)% increased Magnitude of Poison you inflict"
   ],
   "explicits": [
    "Adds (6–10) to (13–17) Physical Damage to Attacks",
@@ -6842,7 +7016,7 @@
   "explicits": [
    "(5–10)% increased Attack Speed",
    "Gain 5 Life per Enemy Hit with Attacks",
-   "(15–25)% chance to Pierce an Enemy",
+   "+(15–25)% Surpassing chance to Pierce a target",
    "Bow Attacks consume 10% of your maximum Life Flask Charges if possible to deal added Physical damage equal to (5–10)% of Flask's Life Recovery amount"
   ],
   "quality": [],
@@ -7037,11 +7211,11 @@
    "+(7–13)% to Chaos Resistance"
   ],
   "explicits": [
-   "(15–30)% increased Mana Regeneration Rate",
    "Ignite you inflict deals Chaos Damage instead of Fire Damage",
+   "(15–30)% increased Mana Regeneration Rate",
    "(80–100)% increased Ignite Magnitude",
    "(60–75)% reduced Ignite Duration on Enemies",
-   "Withered you inflict also increases Fire Damage taken",
+   "Withered you inflict also increases Fire Hit Damage Taken",
    "Withered does not expire on Enemies Ignited by you",
    "use unique blackflame ignite effect [1]"
   ],
@@ -7126,10 +7300,10 @@
    "+(20–30)% to Lightning Resistance"
   ],
   "explicits": [
+   "100% of Lightning Damage Converted to Cold Damage",
    "+(10–20) to Intelligence",
    "(25–35)% increased Mana Regeneration Rate",
-   "(20–30)% increased Freeze Buildup",
-   "100% of Lightning Damage Converted to Cold Damage"
+   "(20–30)% increased Freeze Buildup"
   ],
   "quality": [],
   "bonded": [],
@@ -7150,7 +7324,7 @@
    "(20–30)% increased Fire Damage",
    "(3.1–6) Life Regeneration per second",
    "(20–30)% increased Mana Regeneration Rate",
-   "Ignites you inflict spread to other Enemies that stay within 1.5 metres for 1 second"
+   "Ignites you inflict spread to other Enemies that\nstay within 1.5 metres for 0.5 seconds"
   ],
   "quality": [],
   "bonded": [],
@@ -7228,9 +7402,9 @@
   "implicits": [],
   "explicits": [
    "You can only Socket Sapphire Jewels in this item",
+   "+(5–10)% to Fire and Cold Resistances per Equipped Item with a Lightning Resistance Modifier",
    "(10–20)% increased Rarity of Items found",
    "+(10–20) to all Attributes",
-   "+(5–10)% to Fire and Cold Resistances per Equipped Item with a Lightning Resistance Modifier",
    "Has 1 Jewel Socket (Hidden)"
   ],
   "quality": [],
@@ -7292,7 +7466,7 @@
   "explicits": [
    "+(40–60) to maximum Mana",
    "(20–30)% increased Flask Mana Recovery rate",
-   "Mana Flasks gain (0.17–0.25) charges per Second",
+   "Mana Flasks gain (0.3–0.5) charges per Second",
    "Using a Mana Flask grants Guard equal to 100% of Flask's recovery amount for 4 seconds"
   ],
   "quality": [],
@@ -7357,7 +7531,7 @@
    "(10–20)% chance to Poison on Hit",
    "All Damage taken from Hits while Poisoned Contributes to Magnitude of Chill on you",
    "All Damage from Hits against Poisoned targets Contributes to Chill Magnitude",
-   "(15–25)% increased Magnitude of Poison you inflict"
+   "(25–35)% increased Magnitude of Poison you inflict"
   ],
   "quality": [],
   "bonded": [],
@@ -7412,8 +7586,8 @@
    "+(7–13)% to Chaos Resistance"
   ],
   "explicits": [
-   "20% reduced maximum Life",
    "Gain (30–40)% of Damage as Extra Chaos Damage",
+   "20% reduced maximum Life",
    "30% reduced Global Armour, Evasion and Energy Shield"
   ],
   "quality": [],
@@ -7432,8 +7606,8 @@
    "+(7–13)% to Chaos Resistance"
   ],
   "explicits": [
-   "+(17–23)% to Chaos Resistance",
-   "100% of Elemental Damage Converted to Chaos Damage"
+   "100% of Elemental Damage Converted to Chaos Damage",
+   "+(17–23)% to Chaos Resistance"
   ],
   "quality": [],
   "bonded": [],
@@ -7512,9 +7686,9 @@
   "implicits": [],
   "explicits": [
    "You can only Socket Ruby Jewels in this item",
+   "+(5–10)% to Cold and Lightning Resistances per Equipped Item with a Fire Resistance Modifier",
    "(10–20)% increased Rarity of Items found",
    "+(10–20) to all Attributes",
-   "+(5–10)% to Cold and Lightning Resistances per Equipped Item with a Fire Resistance Modifier",
    "Has 1 Jewel Socket (Hidden)"
   ],
   "quality": [],
@@ -7533,8 +7707,8 @@
    "+(20–30) to maximum Mana"
   ],
   "explicits": [
-   "(30–50)% increased Critical Hit Chance for Spells",
    "5% reduced Critical Spell Damage Bonus per Critical Hit you've dealt with Spells Recently",
+   "(25–40)% increased Critical Hit Chance for Spells",
    "+(13–17)% to Chaos Resistance",
    "10% increased Mana Cost of Skills",
    "(15–30)% chance for Spell Damage with Critical Hits to be Lucky"
@@ -7602,8 +7776,7 @@
   "explicits": [
    "+(10–20)% to all Elemental Resistances",
    "(10–20)% increased Damage for each type of Elemental Ailment on Enemy",
-   "Wind Skills which can be boosted by Elemental Ground Surfaces can be boosted by multiple Elemental Ground Surfaces",
-   "Wind Skills which can be boosted by Elemental Ground Surfaces count\nas being boosted by Ignited, Shocked, and Chilled Ground"
+   "Wind Skills which can be boosted by Elemental Ground Surfaces have:\n(25–50)% chance to count as being boosted by Ignited Ground,\n(25–50)% chance to count as being boosted by Shocked Ground,\n(25–50)% chance to count as being boosted by Chilled Ground"
   ],
   "quality": [],
   "bonded": [],
@@ -7669,10 +7842,10 @@
   "explicits": [
    "Adds (5–7) to (9–13) Physical Damage to Attacks",
    "+(20–30) to Strength",
+   "(10–20)% chance to inflict Bleeding",
+   "(15–25)% increased Magnitude of Bleeding you inflict",
    "All Damage taken from Hits while Bleeding Contributes to Magnitude of Chill on you",
-   "All Damage from Hits against Bleeding targets Contributes to Chill Magnitude",
-   "(10–20)% chance to inflict Bleeding on Hit",
-   "(15–25)% increased Magnitude of Bleeding you inflict"
+   "All Damage from Hits against Bleeding targets Contributes to Chill Magnitude"
   ],
   "quality": [],
   "bonded": [],
@@ -7737,9 +7910,9 @@
   ],
   "explicits": [
    "(5–10)% increased Skill Speed",
+   "100% of Cold Damage Converted to Lightning Damage",
    "+(10–20) to Dexterity",
-   "(25–35)% increased Mana Regeneration Rate",
-   "100% of Cold Damage Converted to Lightning Damage"
+   "(25–35)% increased Mana Regeneration Rate"
   ],
   "quality": [],
   "bonded": [],
@@ -7766,32 +7939,6 @@
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Rings/Uniques/StormforgedSeal.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqOh%2BugCeM0GZYSPrGBGIU%3D",
   "cls": "Rings"
- },
- {
-  "name": "Hand of Weeping Black",
-  "base": "Rattling Sceptre",
-  "props": [
-   "Sceptre"
-  ],
-  "req": "Level 26",
-  "desc": "",
-  "implicits": [
-   "Grants Skill: Level 20 Skeletal Warrior Minion"
-  ],
-  "explicits": [
-   "Has No Spirit",
-   "Allies in your Presence deal 10 to 14 added Attack Physical Damage",
-   "Raise Zombie does not Consume a Corpse or Power Charge",
-   "Take Physical Damage equal to 20% of your maximum Life plus maximum Energy Shield when you Raise a Zombie",
-   "Raised Zombies are always empowered",
-   "Raised Zombies have infinite Duration"
-  ],
-  "quality": [],
-  "bonded": [],
-  "icon": "https://web.poecdn.com/protected/image/poe2/announcements/conquerors/items/HandofWeepingBlack.png?key=oxSj4w23AEJ1NRVKEnbr_A&scale=1",
-  "hover": "?t=deferred&n=Hand+of+Weeping+Black&_=26528cca",
-  "cls": "Sceptre",
-  "new10": true
  },
  {
   "name": "Font of Power",
@@ -7824,8 +7971,8 @@
    "Grants Skill: Purity of Ice"
   ],
   "explicits": [
-   "Gain 25% of Damage as Extra Cold Damage",
    "Allies in your Presence deal (15–23) to (28–35) added Attack Cold Damage",
+   "Gain 25% of Damage as Extra Cold Damage",
    "50% of your Base Life Regeneration is granted to Allies in your Presence",
    "+(20–30) to Intelligence",
    "25% increased Light Radius",
@@ -7884,6 +8031,30 @@
   "cls": "Sceptres"
  },
  {
+  "name": "Hand of Weeping Black",
+  "base": "Rattling Sceptre",
+  "props": [],
+  "req": "Level 1",
+  "desc": "",
+  "implicits": [
+   "Grants Skill: Skeletal Warrior"
+  ],
+  "explicits": [
+   "Has No Spirit",
+   "Allies in your Presence deal 10 to 14 added Attack Physical Damage",
+   "Raise Zombie does not Consume a Corpse or Power Charge",
+   "Take Physical Damage equal to 20% of your maximum Life plus maximum Energy Shield when you Raise a Zombie",
+   "Raised Zombies are always empowered",
+   "Raised Zombies have infinite Duration"
+  ],
+  "quality": [],
+  "bonded": [],
+  "icon": "https://web.poecdn.com/protected/image/poe2/announcements/conquerors/items/HandofWeepingBlack.png?key=oxSj4w23AEJ1NRVKEnbr_A&scale=1",
+  "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqch%2BygB%2FYvE50FMqmPLpCduJU%3D",
+  "cls": "Sceptres",
+  "new10": true
+ },
+ {
   "name": "Palm of the Dreamer",
   "base": "Shrine Sceptre",
   "props": [],
@@ -7894,10 +8065,10 @@
   ],
   "explicits": [
    "Allies in your Presence deal (13–17) to (25–37) added Attack Chaos Damage",
+   "Gain 27% of Damage as Extra Chaos Damage",
    "+(7–13) to all Attributes",
    "23% reduced Light Radius",
    "(-13–13)% reduced Skill Effect Duration",
-   "Gain 27% of Damage as Extra Chaos Damage",
    "Grants effect of Dreaming Gloom Shrine"
   ],
   "quality": [],
@@ -7924,7 +8095,7 @@
   "quality": [],
   "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/OneHandWeapons/Scepters/Uniques/SacredFlame.webp",
-  "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqHh%2BG2DfQ%2BGpkYPg%3D%3D",
+  "hover": "https://cdn.poe2db.tw/cache2/us/Poe_Data_UniqueItems_hover/d05ff982894ada57ebb83568c9b0a1b83307d4185609683343241ef8f30cc3fa",
   "cls": "Sceptres"
  },
  {
@@ -7961,458 +8132,16 @@
    "Grants Skill: Skeletal Warrior"
   ],
   "explicits": [
+   "Gain 5% of Damage as Chaos Damage per Undead Minion",
    "+(20–30) to maximum Mana",
    "+(5–10) to Intelligence",
-   "(10–30)% increased Mana Regeneration Rate",
-   "Gain 5% of Damage as Chaos Damage per Undead Minion"
+   "(10–30)% increased Mana Regeneration Rate"
   ],
   "quality": [],
   "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/OneHandWeapons/Scepters/Uniques/DarkDefiler.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqAjueACeITMp0TMquNHg%3D%3D",
   "cls": "Sceptres"
- },
- {
-  "name": "Alkem Eira",
-  "base": "Blazon Crest Shield",
-  "props": [],
-  "req": "Level 1",
-  "desc": "",
-  "implicits": [
-   "Grants Skill: Raise Shield"
-  ],
-  "explicits": [
-   "(15–20)% increased Block chance",
-   "(30–50)% increased Armour and Energy Shield",
-   "+(50–70) to maximum Mana",
-   "Damage Blocked is Recouped as Mana"
-  ],
-  "quality": [],
-  "bonded": [],
-  "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Uniques/AlkemEira.webp",
-  "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqViumhBdURBJk%3D",
-  "cls": "Shields"
- },
- {
-  "name": "Arvil's Wheel",
-  "base": "Hardwood Targe",
-  "props": [],
-  "req": "Level 1",
-  "desc": "",
-  "implicits": [
-   "Grants Skill: Raise Shield"
-  ],
-  "explicits": [
-   "(60–100)% increased Armour and Evasion",
-   "+(40–60) to maximum Life",
-   "+(40–60) to maximum Mana",
-   "Lose 1% of maximum Life on Kill",
-   "Lose 1% of maximum Mana on Kill",
-   "(30–50)% increased Skill Effect Duration"
-  ],
-  "quality": [],
-  "bonded": [],
-  "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Uniques/ArvilsWheel.webp",
-  "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqVlPStBOMvHp0QNw%3D%3D",
-  "cls": "Shields"
- },
- {
-  "name": "Chernobog's Pillar",
-  "base": "Blacksteel Tower Shield",
-  "props": [],
-  "req": "Level 65, 91 Str",
-  "desc": "",
-  "implicits": [
-   "Grants Skill: Raise Shield"
-  ],
-  "explicits": [
-   "(100–150)% increased Armour",
-   "+(30–40)% to Fire Resistance",
-   "+(23–29)% to Chaos Resistance",
-   "+(150–200) to Stun Threshold",
-   "Gain 1% of damage as Fire damage per 1% Chance to Block"
-  ],
-  "quality": [],
-  "bonded": [],
-  "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Uniques/ChernobogsPillar.webp",
-  "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqXjue2Bv8aGZ8GC66EAJ2O",
-  "cls": "Shields"
- },
- {
-  "name": "Crest of Ardura",
-  "base": "Jingling Crest Shield",
-  "props": [],
-  "req": "Level 28, 23 Str, 23 Int",
-  "desc": "",
-  "implicits": [
-   "Grants Skill: Raise Shield"
-  ],
-  "explicits": [
-   "(60–100)% increased Armour and Energy Shield",
-   "+(10–20) to Intelligence",
-   "(30–50)% increased Mana Regeneration Rate",
-   "(30–50)% increased Cooldown Recovery Rate"
-  ],
-  "quality": [],
-  "bonded": [],
-  "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Uniques/CrestOfArdura.webp",
-  "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqXlOe3HP8eN4oRLrWJ",
-  "cls": "Shields"
- },
- {
-  "name": "Dionadair",
-  "base": "Splintered Tower Shield",
-  "props": [],
-  "req": "Level 1",
-  "desc": "",
-  "implicits": [
-   "Grants Skill: Raise Shield"
-  ],
-  "explicits": [
-   "(60–80)% increased Armour",
-   "+(10–15) to Strength",
-   "(3–5) Life Regeneration per second",
-   "20% reduced Stun Threshold",
-   "Double Stun Threshold while Shield is Raised"
-  ],
-  "quality": [],
-  "bonded": [],
-  "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Uniques/Dionadair.webp",
-  "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqQj%2B2qCfQZH4o%3D",
-  "cls": "Shields"
- },
- {
-  "name": "Doomgate",
-  "base": "Braced Tower Shield",
-  "props": [],
-  "req": "Level 12, 19 Str",
-  "desc": "",
-  "implicits": [
-   "Grants Skill: Raise Shield"
-  ],
-  "explicits": [
-   "(80–100)% increased Block chance",
-   "(100–150)% increased Armour",
-   "+(13–17)% to Chaos Resistance",
-   "You take (25–40)% of damage from Blocked Hits",
-   "Enemies are Culled on Block"
-  ],
-  "quality": [],
-  "bonded": [],
-  "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Uniques/Doomgate.webp",
-  "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqQie2pD%2FEMEw%3D%3D",
-  "cls": "Shields"
- },
- {
-  "name": "Eyes of the Runefather",
-  "base": "Venerable Defender",
-  "props": [],
-  "req": "Level 62, 64 Str, 64 Dex",
-  "desc": "",
-  "implicits": [
-   "Grants Skill: Raise Shield"
-  ],
-  "explicits": [
-   "(300–400)% increased Armour and Evasion",
-   "+(40–50)% to Cold Resistance",
-   "Off-hand Hits inflict Runefather's Challenge",
-   "Inflicts Runefather's Challenge on enemies 6 metres in front of you when raised, no more than once every 2 seconds",
-   "Gain 1 Runefather's Boast per Power of targets affected by Runefather's Challenge you kill"
-  ],
-  "quality": [],
-  "bonded": [],
-  "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Uniques/Vindromyr.webp",
-  "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqRn%2Be3B%2FYMHp0nLqmNCp2Is5uF",
-  "cls": "Shields"
- },
- {
-  "name": "Feathered Fortress",
-  "base": "Crescent Targe",
-  "props": [],
-  "req": "Level 26, 22 Str, 22 Dex",
-  "desc": "",
-  "implicits": [
-   "Grants Skill: Raise Shield"
-  ],
-  "explicits": [
-   "+(20–30) to Strength",
-   "+(20–30) to Dexterity",
-   "+(20–30)% to Fire Resistance",
-   "+(20–30)% to Cold Resistance",
-   "No Movement Speed Penalty while Shield is Raised"
-  ],
-  "quality": [],
-  "bonded": [],
-  "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Uniques/FeatheredFortress.webp",
-  "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqSg%2BOwAPUKE5wzNLWcHpmPqA%3D%3D",
-  "cls": "Shields"
- },
- {
-  "name": "Lycosidae",
-  "base": "Rampart Tower Shield",
-  "props": [],
-  "req": "Level 28, 42 Str",
-  "desc": "",
-  "implicits": [
-   "Grants Skill: Raise Shield"
-  ],
-  "explicits": [
-   "(10–15)% increased Block chance",
-   "(60–100)% increased Armour",
-   "Accuracy Rating is Doubled",
-   "Blocking Damage Poisons the Enemy as though dealing 200 Base Chaos Damage"
-  ],
-  "quality": [],
-  "bonded": [],
-  "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Uniques/Lycosa.webp",
-  "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqYn%2BGrG%2FkcF50%3D",
-  "cls": "Shields"
- },
- {
-  "name": "Mahuxotl's Machination",
-  "base": "Omen Crest Shield",
-  "props": [],
-  "req": "Level 48, 30 Str, 30 Int",
-  "desc": "",
-  "implicits": [
-   "Grants Skill: Raise Shield"
-  ],
-  "explicits": [
-   "(66–333)% increased effect of Socketed Soul Cores",
-   "(333–666)% increased Armour and Energy Shield",
-   "Everlasting Sacrifice"
-  ],
-  "quality": [],
-  "bonded": [],
-  "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Uniques/MahuxotlsMachination.webp",
-  "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqZh%2BqxEP8MGos4OqSABZKdr5eYvw%3D%3D",
-  "cls": "Shields"
- },
- {
-  "name": "Nightfall",
-  "base": "Glacial Fortress",
-  "props": [],
-  "req": "Level 70, 249 Str",
-  "desc": "",
-  "implicits": [
-   "Grants Skill: Raise Shield",
-   "Grants Skill: Level 16 Soaring Midnight"
-  ],
-  "explicits": [
-   "+150 Strength Requirement",
-   "(10–20)% increased Block chance",
-   "(350–450)% increased Armour",
-   "+(30–40)% to Cold Resistance",
-   "(10–20)% of Fire damage taken as Cold damage",
-   "(10–20)% of Lightning damage taken as Cold damage"
-  ],
-  "quality": [],
-  "bonded": [],
-  "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Uniques/TulShield.webp",
-  "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqaj%2BWsHPYZGpQ%3D",
-  "cls": "Shields"
- },
- {
-  "name": "Oaksworn",
-  "base": "Sigil Crest Shield",
-  "props": [],
-  "req": "Level 7, 8 Str, 8 Int",
-  "desc": "",
-  "implicits": [
-   "Grants Skill: Raise Shield"
-  ],
-  "explicits": [
-   "(20–30)% increased Block chance",
-   "(80–120)% increased Armour and Energy Shield",
-   "+(17–23)% to Chaos Resistance",
-   "50% increased Life Regeneration rate"
-  ],
-  "quality": [],
-  "bonded": [],
-  "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Uniques/Oaksworn.webp",
-  "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqbh%2Bm3H%2F8KGA%3D%3D",
-  "cls": "Shields"
- },
- {
-  "name": "Prism Guardian",
-  "base": "Intricate Crest Shield",
-  "props": [],
-  "req": "Level 65, 50 Str, 50 Int",
-  "desc": "",
-  "implicits": [
-   "Grants Skill: Raise Shield"
-  ],
-  "explicits": [
-   "(150–200)% increased Armour and Energy Shield",
-   "+50 to Spirit",
-   "+(20–30) to Dexterity",
-   "+(10–20)% to all Elemental Resistances",
-   "1% increased Spirit Reservation Efficiency of Buff Skills per 100 Maximum Life"
-  ],
-  "quality": [],
-  "bonded": [],
-  "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Uniques/PrismGuardian.webp",
-  "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqElOu3BdcNF4oRMqaG",
-  "cls": "Shields"
- },
- {
-  "name": "Rise of the Phoenix",
-  "base": "Omen Crest Shield",
-  "props": [],
-  "req": "Level 36, 30 Str, 30 Int",
-  "desc": "",
-  "implicits": [
-   "Grants Skill: Raise Shield"
-  ],
-  "explicits": [
-   "+5% to Maximum Fire Resistance",
-   "+(20–25)% to Fire Resistance",
-   "+25% to Fire Resistance while on Low Life",
-   "Regenerate 3% of maximum Life per second",
-   "Regenerate 3% of maximum Life per second while on Low Life"
-  ],
-  "quality": [],
-  "bonded": [],
-  "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Crest06.webp",
-  "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqGj%2FGhB%2FYMHp0lM6iNApWE",
-  "cls": "Shields"
- },
- {
-  "name": "Saffell's Frame",
-  "base": "Emblem Crest Shield",
-  "props": [],
-  "req": "Level 16, 15 Str, 15 Int",
-  "desc": "",
-  "implicits": [
-   "Grants Skill: Raise Shield"
-  ],
-  "explicits": [
-   "+(15–25)% to Fire Resistance",
-   "+(15–25)% to Cold Resistance",
-   "+(15–25)% to Lightning Resistance",
-   "Cannot Block",
-   "Modifiers to Maximum Block Chance instead apply to Maximum Resistances"
-  ],
-  "quality": [],
-  "bonded": [],
-  "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Uniques/SaffelsFrame.webp",
-  "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqHh%2BSiDfwUBb4HOqqN",
-  "cls": "Shields"
- },
- {
-  "name": "Svalinn",
-  "base": "Crucible Tower Shield",
-  "props": [],
-  "req": "Level 60, 64 Str",
-  "desc": "",
-  "implicits": [
-   "Grants Skill: Raise Shield",
-   "Grants Skill: Level 14 Cast on Block"
-  ],
-  "explicits": [
-   "+(50–100) to maximum Runic Ward",
-   "(200–300)% increased Armour",
-   "Chance to Block Damage is Lucky",
-   "You take (0–20)% of damage from Blocked Hits"
-  ],
-  "quality": [],
-  "bonded": [],
-  "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Uniques/Svalinn.webp",
-  "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqHkOOoAf4W",
-  "cls": "Shields"
- },
- {
-  "name": "The Surrender",
-  "base": "Vaal Tower Shield",
-  "props": [],
-  "req": "Level 75, 107 Str",
-  "desc": "",
-  "implicits": [
-   "Grants Skill: Raise Shield"
-  ],
-  "explicits": [
-   "(40–60)% increased Block chance",
-   "(150–200)% increased Armour",
-   "+(150–200) to Stun Threshold",
-   "Recover 4% of maximum Life when you Block"
-  ],
-  "quality": [],
-  "bonded": [],
-  "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Uniques/TheSurrender.webp",
-  "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqAjueXHeIKE5YRPrU%3D",
-  "cls": "Shields"
- },
- {
-  "name": "Window to Paradise",
-  "base": "Barricade Tower Shield",
-  "props": [],
-  "req": "Level 16, 25 Str",
-  "desc": "",
-  "implicits": [
-   "Grants Skill: Raise Shield"
-  ],
-  "explicits": [
-   "(60–120)% increased Armour",
-   "+(60–100) to maximum Mana",
-   "+(10–15)% to all Elemental Resistances",
-   "Inflict Elemental Exposure to Enemies 3 metres in front of you\nfor 4 seconds, every 0.25 seconds while raised"
-  ],
-  "quality": [],
-  "bonded": [],
-  "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Uniques/WindowToParadise.webp",
-  "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqDj%2BygB%2BcMGagUKaaMBY%2BZ",
-  "cls": "Shields"
- },
- {
-  "name": "Wulfsbane",
-  "base": "Painted Tower Shield",
-  "props": [],
-  "req": "Level 6, 11 Str",
-  "desc": "",
-  "implicits": [
-   "Grants Skill: Raise Shield"
-  ],
-  "explicits": [
-   "+(40–60) to maximum Life",
-   "+(10–15) to Strength",
-   "+(60–80) to Stun Threshold",
-   "Intimidate Enemies on Block for 8 seconds"
-  ],
-  "quality": [],
-  "bonded": [],
-  "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Uniques/Wulfsbane.webp",
-  "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqDk%2B6iG%2FIZGJ0%3D",
-  "cls": "Shields"
- },
- {
-  "name": "Riptide",
-  "base": "Seaglass Spear",
-  "props": [
-   "Spear",
-   "Physical Damage: 29-54",
-   "Cold Damage: 121-237",
-   "Critical Hit Chance: 13.38%",
-   "Attacks per Second: 1.55"
-  ],
-  "req": "Level 51, 29 Str, 71 Dex, 50 Int",
-  "desc": "",
-  "implicits": [
-   "Grants Skill: Spear Throw",
-   "Grants Skill: Level 19 Tasalio's Charge"
-  ],
-  "explicits": [
-   "Adds 121 to 237 Cold Damage",
-   "Gain 25% of Damage as Extra Cold Damage against Frozen targets",
-   "+5.88% to Critical Hit Chance",
-   "+26 to Dexterity",
-   "246% increased Freeze Buildup inflicted on Parried targets"
-  ],
-  "quality": [],
-  "bonded": [],
-  "icon": "https://web.poecdn.com/protected/image/poe2/announcements/conquerors/items/Riptide.png?key=lZDVopeu9bEuX4RaSWFfBQ&scale=1",
-  "hover": "?t=deferred&n=Riptide&_=a442828d",
-  "cls": "Spear",
-  "new10": true
  },
  {
   "name": "Atziri's Contempt",
@@ -8422,14 +8151,15 @@
   "desc": "",
   "implicits": [
    "Grants Skill: Spear Throw",
-   "Grants Skill: Level 17 Shattering Spite"
+   "Grants Skill: Level 17 Shattering Spite",
+   "Final Strikes can be performed twice in succession"
   ],
   "explicits": [
    "(100–120)% increased Physical Damage",
    "Adds (83–97) to (123–153) Fire Damage",
    "Adds 1 to (193–207) Lightning Damage",
-   "(10–16)% increased Attack Speed",
    "(60–80)% increased Presence Area of Effect",
+   "(10–16)% increased Attack Speed",
    "Spear Skills inflict a Bloodstone Lance on Hit, up to a maximum of 30 on each target"
   ],
   "quality": [],
@@ -8452,8 +8182,8 @@
    "Adds (13–17) to (22–28) Physical Damage",
    "+(100–150) to Accuracy Rating",
    "10% increased Attack Speed",
-   "All Damage from Hits with this Weapon Contributes to Pin Buildup",
-   "(20–30)% increased Projectile Speed with this Weapon"
+   "(20–30)% increased Projectile Speed with this Weapon",
+   "All Damage from Hits with this Weapon Contributes to Pin Buildup"
   ],
   "quality": [],
   "bonded": [],
@@ -8485,6 +8215,30 @@
   "cls": "Spears"
  },
  {
+  "name": "Riptide",
+  "base": "Seaglass Spear",
+  "props": [],
+  "req": "Level 51, 29 Str, 71 Dex, 50 Int",
+  "desc": "",
+  "implicits": [
+   "Grants Skill: Spear Throw",
+   "Strikes are Ancestrally Boosted, no more than once every 6 seconds"
+  ],
+  "explicits": [
+   "Adds 121 to 237 Cold Damage",
+   "Gain 25% of Damage as Extra Cold Damage against Frozen targets",
+   "+5.88% to Critical Hit Chance",
+   "+26 to Dexterity",
+   "246% increased Freeze Buildup inflicted on Parried targets"
+  ],
+  "quality": [],
+  "bonded": [],
+  "icon": "https://web.poecdn.com/protected/image/poe2/announcements/conquerors/items/Riptide.png?key=lZDVopeu9bEuX4RaSWFfBQ&scale=1",
+  "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqGj%2FKwAfQd",
+  "cls": "Spears",
+  "new10": true
+ },
+ {
   "name": "Saitha's Spear",
   "base": "Barbed Spear",
   "props": [],
@@ -8492,12 +8246,12 @@
   "desc": "",
   "implicits": [
    "Grants Skill: Spear Throw",
-   "Bleeding you inflict deals Damage (10–20)% faster"
+   "Bleeding you inflict deals damage (10–20)% faster"
   ],
   "explicits": [
    "Adds (14–26) to (27–32) Physical Damage",
    "Adds (33–41) to (47–53) Fire Damage",
-   "(15–25)% chance to cause Bleeding on Hit",
+   "(15–25)% chance to inflict Bleeding on Hit",
    "Aggravating any Bleeding with this Weapon also Aggravates all Ignites on the target",
    "(25–40)% chance to Aggravate Bleeding on Hit"
   ],
@@ -8519,8 +8273,8 @@
   "explicits": [
    "No Physical Damage",
    "Adds 1 to (80–120) Lightning Damage",
-   "(15–30)% increased Attack Speed",
    "(50–100)% increased chance to Shock",
+   "(15–30)% increased Attack Speed",
    "Rolls only the minimum or maximum Damage value for each Damage Type"
   ],
   "quality": [],
@@ -8533,11 +8287,12 @@
   "name": "Spire of Ire",
   "base": "Helix Spear",
   "props": [],
-  "req": "Level 65, 36 Str, 89 Dex",
+  "req": "Level 61, 34 Str, 84 Dex",
   "desc": "",
   "implicits": [
    "Grants Skill: Spear Throw",
-   "Grants Skill: Level 15 Chaotic Surge"
+   "Grants Skill: Level 14 Chaotic Surge",
+   "Physical Damage with Hits is Lucky"
   ],
   "explicits": [
    "(15–20)% increased Attack Speed",
@@ -8565,7 +8320,7 @@
    "Adds (2–3) to (6–8) Physical Damage",
    "Deal no Elemental Damage",
    "20% increased Melee Strike Range with this weapon",
-   "Any number of Poisons from this Weapon can affect a target at the same time",
+   "Poison inflicted with this weapon is Necrotic",
    "Always Poison on Hit with this weapon"
   ],
   "quality": [],
@@ -8581,11 +8336,12 @@
   "req": "Level 26, 17 Str, 38 Dex",
   "desc": "",
   "implicits": [
-   "Grants Skill: Spear Throw"
+   "Grants Skill: Spear Throw",
+   "Final Strikes can be performed twice in succession"
   ],
   "explicits": [
    "Adds (14–18) to (30–36) Physical Damage",
-   "+(5–8)% to Critical Hit Chance",
+   "+(4–6)% to Critical Hit Chance",
    "+(15–25) to Intelligence",
    "Bifurcates Critical Hits",
    "10% of Skill Mana Costs Converted to Life Costs"
@@ -8608,9 +8364,9 @@
    "25% increased Melee Strike Range with this weapon"
   ],
   "explicits": [
-   "(150–250)% increased Physical Damage",
+   "(100–150)% increased Physical Damage",
    "Adds 1 to (200–300) Lightning Damage",
-   "+(5–8)% to Critical Hit Chance",
+   "+(3–7)% to Critical Hit Chance",
    "Life Leech recovers based on your Lightning damage as well as Physical damage",
    "Create a Fragment of Divinity in your Presence every 4 seconds"
   ],
@@ -8644,32 +8400,6 @@
   "cls": "Spears"
  },
  {
-  "name": "The Watcher in the Dark",
-  "base": "Rotwood Oar",
-  "props": [
-   "Staff"
-  ],
-  "req": "Level 65, 114 Int",
-  "desc": "",
-  "implicits": [
-   "Grants Skill: Level 19 Abyssal Pact",
-   "Grants Skill: Level 19 Lightless Stalker"
-  ],
-  "explicits": [
-   "+133 to Spirit",
-   "+1 to Level of all Minion Skills",
-   "18% reduced Cast Speed",
-   "Minions deal 112% increased Damage",
-   "Minions explode on death, dealing 11% of their maximum\n\nlife as Physical Damage to enemies within 2 metres"
-  ],
-  "quality": [],
-  "bonded": [],
-  "icon": "https://web.poecdn.com/protected/image/poe2/announcements/conquerors/items/TheWatcherintheDark.png?key=WeFKsc1hTPqPH4HxPqkKkA&scale=1",
-  "hover": "?t=deferred&n=The+Watcher+in+the+Dark&_=6106447e",
-  "cls": "Staff",
-  "new10": true
- },
- {
   "name": "Atziri's Rule",
   "base": "Reflecting Staff",
   "props": [],
@@ -8679,8 +8409,8 @@
    "Grants Skill: Mirror of Refraction"
   ],
   "explicits": [
-   "(10–20)% increased maximum Life",
    "+(3–5) to Level of all Corrupted Spell Skill Gems",
+   "(10–20)% increased maximum Life",
    "(10–20)% increased Cast Speed",
    "+(20–30) to Intelligence",
    "Spells which cost Life Gain (80–120)% of Damage as Extra Physical Damage"
@@ -8726,9 +8456,9 @@
   ],
   "explicits": [
    "(80–120)% increased Spell Damage",
+   "(20–40)% increased chance to Shock",
    "(10–20)% increased Cast Speed",
    "(20–30)% increased Mana Regeneration Rate",
-   "(20–40)% increased chance to Shock",
    "Trigger Spark Skill on killing a Shocked Enemy"
   ],
   "quality": [],
@@ -8790,9 +8520,9 @@
    "Grants Skill: Sigil of Power"
   ],
   "explicits": [
+   "Skills Gain 1% of Damage as Chaos Damage per 3 Life Cost",
    "(20–30)% increased Cast Speed",
-   "Skill Mana Costs Converted to Life Costs",
-   "Skills gain 1% of Damage as Chaos Damage per 3 Life Cost"
+   "Skill Mana Costs Converted to Life Costs"
   ],
   "quality": [],
   "bonded": [],
@@ -8807,7 +8537,7 @@
   "req": "Level 65, 114 Int",
   "desc": "",
   "implicits": [
-   "Grants Skill: Spiraling Conspiracy"
+   "Grants Skill: Spiralling Conspiracy"
   ],
   "explicits": [
    "(8–16)% increased Cast Speed",
@@ -8833,10 +8563,10 @@
   ],
   "explicits": [
    "(80–120)% increased Fire Damage",
-   "(10–20)% increased Cast Speed",
    "100% increased Flammability Magnitude",
+   "(10–20)% increased Cast Speed",
    "100% increased Ignite Magnitude",
-   "Ignites you inflict spread to other Enemies that stay within 1.5 metres for 1 second"
+   "Ignites you inflict spread to other Enemies that\nstay within 1.5 metres for 0.5 seconds"
   ],
   "quality": [],
   "bonded": [],
@@ -9090,9 +8820,9 @@
   ],
   "explicits": [
    "Adds (503–589) to (647–713) Fire Damage",
+   "Bear Skills Convert 80% of Physical Damage to Fire Damage",
    "(15–20)% reduced Attack Speed",
    "+(30–40) to Strength",
-   "Bear Skills Convert 80% of Physical Damage to Fire Damage",
    "Skills which require Glory generate (2–5) Glory every 2 seconds",
    "Enemies in your Presence have Exposure",
    "exposure art variation [1]"
@@ -9139,7 +8869,7 @@
    "(60–90)% increased Physical Damage",
    "(6–10)% increased Attack Speed",
    "+(7–14) to Strength",
-   "(20–30)% chance to cause Bleeding on Hit",
+   "50% chance to inflict Bleeding on Hit",
    "Every 5 Rage also grants 5% of Damage taken Recouped as Life"
   ],
   "quality": [],
@@ -9177,9 +8907,9 @@
   "implicits": [],
   "explicits": [
    "(90–120)% increased Physical Damage",
+   "(30–40)% reduced Presence Area of Effect",
    "(7–13)% increased Attack Speed",
    "+(7–13) to all Attributes",
-   "(30–40)% reduced Presence Area of Effect",
    "Copy a random Modifier from each enemy in your Presence when\nyou Shapeshift to an Animal form\nModifiers gained this way are lost after 30 seconds or when you next Shapeshift"
   ],
   "quality": [],
@@ -9187,6 +8917,267 @@
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Talismans/Uniques/TheSkinThief.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqAjueCBPULHqgaK7eNGA%3D%3D",
   "cls": "Talismans"
+ },
+ {
+  "name": "Arvil's Wheel",
+  "base": "Hardwood Targe",
+  "props": [],
+  "req": "",
+  "desc": "",
+  "implicits": [],
+  "explicits": [
+   "(60–100)% increased Armour and Evasion",
+   "+(40–60) to maximum Life",
+   "+(40–60) to maximum Mana",
+   "Lose 1% of maximum Life on Kill",
+   "Lose 1% of maximum Mana on Kill",
+   "(30–50)% increased Skill Effect Duration"
+  ],
+  "quality": [],
+  "bonded": [],
+  "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Uniques/ArvilsWheel.webp",
+  "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqVlPStBOMvHp0QNw%3D%3D",
+  "cls": "Targes"
+ },
+ {
+  "name": "Eyes of the Runefather",
+  "base": "Venerable Defender",
+  "props": [],
+  "req": "64 Str, 64 Dex",
+  "desc": "",
+  "implicits": [],
+  "explicits": [
+   "(300–400)% increased Armour and Evasion",
+   "+(40–50)% to Cold Resistance",
+   "Off-hand Hits inflict Runefather's Challenge",
+   "Gain 1 Runefather's Boast per Power of targets affected by Runefather's Challenge you kill",
+   "Inflicts Runefather's Challenge on enemies 6 metres in front of you when Raised, no more than once every 2 seconds"
+  ],
+  "quality": [],
+  "bonded": [],
+  "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Uniques/Vindromyr.webp",
+  "hover": "https://cdn.poe2db.tw/cache2/us/Poe_Data_UniqueItems_hover/1f6138509231b24c9305a5f5949e87c35d6313bdc91270e9e9ad42f096b60de4",
+  "cls": "Targes"
+ },
+ {
+  "name": "Feathered Fortress",
+  "base": "Crescent Targe",
+  "props": [],
+  "req": "22 Str, 22 Dex",
+  "desc": "",
+  "implicits": [],
+  "explicits": [
+   "+100 to Strength",
+   "+(20–30) to Dexterity",
+   "+(20–30)% to Fire Resistance",
+   "+(20–30)% to Cold Resistance",
+   "No Movement Speed Penalty from Blocking Skills"
+  ],
+  "quality": [],
+  "bonded": [],
+  "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Uniques/FeatheredFortress.webp",
+  "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqSg%2BOwAPUKE5wzNLWcHpmPqA%3D%3D",
+  "cls": "Targes"
+ },
+ {
+  "name": "Chernobog's Pillar",
+  "base": "Blacksteel Tower Shield",
+  "props": [],
+  "req": "86 Str",
+  "desc": "",
+  "implicits": [],
+  "explicits": [
+   "(100–150)% increased Armour",
+   "Gain 1% of damage as Fire damage per 1% Chance to Block",
+   "+(30–40)% to Fire Resistance",
+   "+(23–29)% to Chaos Resistance",
+   "+(150–200) to Stun Threshold"
+  ],
+  "quality": [],
+  "bonded": [],
+  "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Uniques/ChernobogsPillar.webp",
+  "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqXjue2Bv8aGZ8GC66EAJ2O",
+  "cls": "Tower Shields"
+ },
+ {
+  "name": "Dionadair",
+  "base": "Splintered Tower Shield",
+  "props": [],
+  "req": "",
+  "desc": "",
+  "implicits": [],
+  "explicits": [
+   "(60–80)% increased Armour",
+   "+(10–15) to Strength",
+   "(3–5) Life Regeneration per second",
+   "20% reduced Stun Threshold",
+   "Stun Threshold is Doubled while Blocking"
+  ],
+  "quality": [],
+  "bonded": [],
+  "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Uniques/Dionadair.webp",
+  "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqQj%2B2qCfQZH4o%3D",
+  "cls": "Tower Shields"
+ },
+ {
+  "name": "Doomgate",
+  "base": "Braced Tower Shield",
+  "props": [],
+  "req": "19 Str",
+  "desc": "",
+  "implicits": [],
+  "explicits": [
+   "(80–100)% increased Block chance",
+   "(100–150)% increased Armour",
+   "+(13–17)% to Chaos Resistance",
+   "You take (25–40)% of damage from Blocked Hits",
+   "Enemies are Culled on Block"
+  ],
+  "quality": [],
+  "bonded": [],
+  "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Uniques/Doomgate.webp",
+  "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqQie2pD%2FEMEw%3D%3D",
+  "cls": "Tower Shields"
+ },
+ {
+  "name": "Lycosidae",
+  "base": "Rampart Tower Shield",
+  "props": [],
+  "req": "42 Str",
+  "desc": "",
+  "implicits": [],
+  "explicits": [
+   "(10–15)% increased Block chance",
+   "(60–100)% increased Armour",
+   "Accuracy Rating is Doubled",
+   "Blocking Damage Poisons the Enemy as though dealing 200 Base Chaos Damage"
+  ],
+  "quality": [],
+  "bonded": [],
+  "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Uniques/Lycosa.webp",
+  "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqYn%2BGrG%2FkcF50%3D",
+  "cls": "Tower Shields"
+ },
+ {
+  "name": "Nightfall",
+  "base": "Glacial Fortress",
+  "props": [],
+  "req": "249 Str",
+  "desc": "",
+  "implicits": [
+   "Grants Skill: Soaring Midnight"
+  ],
+  "explicits": [
+   "+150 Strength Requirement",
+   "(10–20)% increased Block chance",
+   "(350–450)% increased Armour",
+   "+(30–40)% to Cold Resistance",
+   "(10–20)% of Fire damage taken as Cold damage",
+   "(10–20)% of Lightning damage taken as Cold damage"
+  ],
+  "quality": [],
+  "bonded": [],
+  "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Uniques/TulShield.webp",
+  "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqaj%2BWsHPYZGpQ%3D",
+  "cls": "Tower Shields"
+ },
+ {
+  "name": "Redblade Banner",
+  "base": "Heraldric Tower Shield",
+  "props": [],
+  "req": "48 Str",
+  "desc": "",
+  "implicits": [],
+  "explicits": [
+   "(20–30)% increased Block chance",
+   "(60–80)% increased Armour",
+   "+(20–30) to Strength",
+   "+(100–150) to Stun Threshold",
+   "Enemies in your Presence count as having double Power"
+  ],
+  "quality": [],
+  "bonded": [],
+  "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Uniques/RedbladeBanner.webp",
+  "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqGg%2BamBPEcE7oUNamNHg%3D%3D",
+  "cls": "Tower Shields"
+ },
+ {
+  "name": "Svalinn",
+  "base": "Crucible Tower Shield",
+  "props": [],
+  "req": "64 Str",
+  "desc": "",
+  "implicits": [
+   "Grants Skill: Cast on Block"
+  ],
+  "explicits": [
+   "+(50–100) to maximum Runic Ward",
+   "(200–300)% increased Armour",
+   "Chance to Block Damage is Lucky",
+   "You take (0–20)% of damage from Blocked Hits"
+  ],
+  "quality": [],
+  "bonded": [],
+  "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Uniques/Svalinn.webp",
+  "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqHkOOoAf4W",
+  "cls": "Tower Shields"
+ },
+ {
+  "name": "The Surrender",
+  "base": "Vaal Tower Shield",
+  "props": [],
+  "req": "107 Str",
+  "desc": "",
+  "implicits": [],
+  "explicits": [
+   "(40–60)% increased Block chance",
+   "(150–200)% increased Armour",
+   "+(150–200) to Stun Threshold",
+   "Recover 4% of maximum Life when you Block"
+  ],
+  "quality": [],
+  "bonded": [],
+  "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Uniques/TheSurrender.webp",
+  "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqAjueXHeIKE5YRPrU%3D",
+  "cls": "Tower Shields"
+ },
+ {
+  "name": "Window to Paradise",
+  "base": "Barricade Tower Shield",
+  "props": [],
+  "req": "25 Str",
+  "desc": "",
+  "implicits": [],
+  "explicits": [
+   "(60–120)% increased Armour",
+   "+(60–100) to maximum Mana",
+   "+(10–15)% to all Elemental Resistances",
+   "Inflict Elemental Exposure to enemies 3 metres in front of you\nfor 4 seconds, every 0.25 seconds while Raised"
+  ],
+  "quality": [],
+  "bonded": [],
+  "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Uniques/WindowToParadise.webp",
+  "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqDj%2BygB%2BcMGagUKaaMBY%2BZ",
+  "cls": "Tower Shields"
+ },
+ {
+  "name": "Wulfsbane",
+  "base": "Painted Tower Shield",
+  "props": [],
+  "req": "11 Str",
+  "desc": "",
+  "implicits": [],
+  "explicits": [
+   "+(40–60) to maximum Life",
+   "+(10–15) to Strength",
+   "+(60–80) to Stun Threshold",
+   "Intimidate Enemies on Block for 8 seconds"
+  ],
+  "quality": [],
+  "bonded": [],
+  "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Offhand/Shields/Uniques/Wulfsbane.webp",
+  "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqDk%2B6iG%2FIZGJ0%3D",
+  "cls": "Tower Shields"
  },
  {
   "name": "Brain Rattler",
@@ -9281,9 +9272,9 @@
    "+150 Strength Requirement",
    "(600–700)% increased Physical Damage",
    "(-300–-200) to Accuracy Rating",
-   "35% reduced Attack Speed",
    "Causes (40–60)% increased Stun Buildup",
-   "Heavy Stuns Enemies that are on Full Life"
+   "35% reduced Attack Speed",
+   "Heavy Stuns targets with Opening Blows"
   ],
   "quality": [],
   "bonded": [],
@@ -9346,7 +9337,7 @@
   "explicits": [
    "Adds (25–35) to (40–50) Physical Damage",
    "Leeches 10% of Physical Damage as Life",
-   "(10–20)% chance to cause Bleeding on Hit",
+   "(10–20)% chance to inflict Bleeding on Hit",
    "All Attacks count as Empowered Attacks",
    "Cannot use Warcries"
   ],
@@ -9360,7 +9351,7 @@
   "name": "The Hammer of Faith",
   "base": "Giant Maul",
   "props": [],
-  "req": "Level 65, 114 Str",
+  "req": "Level 61, 108 Str",
   "desc": "",
   "implicits": [],
   "explicits": [
@@ -9384,10 +9375,10 @@
   "desc": "",
   "implicits": [],
   "explicits": [
-   "(120–150)% increased Physical Damage",
+   "(140–180)% increased Physical Damage",
+   "Causes (150–200)% increased Stun Buildup",
    "+(2–3) to Level of all Melee Skills",
    "+(20–30) to Intelligence",
-   "Causes (150–200)% increased Stun Buildup",
    "All Damage from Hits with this Weapon Contributes to Chill Magnitude"
   ],
   "quality": [],
@@ -9407,8 +9398,8 @@
   ],
   "explicits": [
    "Adds (12–15) to (22–25) Physical Damage",
-   "(10–15)% increased Attack Speed",
    "Causes (30–50)% increased Stun Buildup",
+   "(10–15)% increased Attack Speed",
    "Always deals Critical Hits against Heavy Stunned Enemies"
   ],
   "quality": [],
@@ -9441,119 +9432,6 @@
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/TwoHandWeapons/TwoHandMaces/Uniques/SpiderVerisiumMaul.webp",
   "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqAkeu3HPUcM5UFIrWNDZI%3D",
   "cls": "Two Hand Maces"
- },
- {
-  "name": "Agnar",
-  "base": "Vampiric Longsword",
-  "props": [
-   "Two Hand Sword",
-   "Physical Damage: 15-25",
-   "Critical Hit Chance: 10.01%",
-   "Attacks per Second: 1.25"
-  ],
-  "req": "Level 9, 14 Str, 11 Dex",
-  "desc": "",
-  "implicits": [
-   "Grants Skill: Level 19 Fangs of Agnar",
-   "Leeches 8.08% of Physical Damage as Life"
-  ],
-  "explicits": [
-   "Hits with this Weapon have 3 to 5 Added Cold Damage per Player Level",
-   "+5.01% to Critical Hit Chance",
-   "+10% to Critical Damage Bonus",
-   "Hits with this Weapon Penetrate 50% Cold Resistance against Frozen Enemies",
-   "62% increased Immobilisation Buildup",
-   "Life Leech recovers based on your Cold damage as well as Physical damage"
-  ],
-  "quality": [],
-  "bonded": [],
-  "icon": "https://web.poecdn.com/protected/image/poe2/announcements/conquerors/items/Agnar.png?key=rmaVQnoFeI3JNmkfHyVZAQ&scale=1",
-  "hover": "?t=deferred&n=Agnar&_=7887691e",
-  "cls": "Two Hand Sword",
-  "new10": true
- },
- {
-  "name": "Hiltless",
-  "base": "Arced Blade",
-  "props": [
-   "Two Hand Sword",
-   "Physical Damage: 60-109",
-   "Critical Hit Chance: 5.00%",
-   "Attacks per Second: 1.46"
-  ],
-  "req": "Level 27, 33 Str, 24 Dex",
-  "desc": "",
-  "implicits": [],
-  "explicits": [
-   "99% increased Physical Damage",
-   "12% increased Attack Speed",
-   "You are Blood-Soaked",
-   "Skill that consume Blood-Soaked deal 4 to 8 Added Physical Damage per 10 Blood Loss you have",
-   "Take Physical Damage equal to 8% of your maximum Life when you use an Attack",
-   "Physical damage taken this way causes Blood Loss"
-  ],
-  "quality": [],
-  "bonded": [],
-  "icon": "",
-  "hover": "?t=deferred&n=Hiltless&_=80fb243b",
-  "cls": "Two Hand Sword",
-  "new10": true
- },
- {
-  "name": "Oro's Sacrifice",
-  "base": "Twilight Longsword",
-  "props": [
-   "Two Hand Sword",
-   "Fire Damage: 248-384",
-   "Critical Hit Chance: 5.00%",
-   "Attacks per Second: 1.51"
-  ],
-  "req": "Level 54, 62 Str, 44 Dex",
-  "desc": "",
-  "implicits": [
-   "Grants Skill: Level 19 Infernal Step",
-   "Bejewelled"
-  ],
-  "explicits": [
-   "No Physical Damage",
-   "Adds 248 to 384 Fire Damage",
-   "21% increased Attack Speed",
-   "Hits with this Weapon always Ignite targets that are on Full Life",
-   "Gain 12% of Damage as Extra Fire Damage per [SacrificialFlame|Sacrificial Flame]",
-   "Gain 1 Frenzy Charge every 1 second while at maximum [SacrificialFlame|Sacrificial Flame]"
-  ],
-  "quality": [],
-  "bonded": [],
-  "icon": "https://web.poecdn.com/protected/image/poe2/announcements/conquerors/items/OrosSacrifice.png?key=X-r5jHXRnbKaV7zRkmFlMQ&scale=1",
-  "hover": "?t=deferred&n=Oro%27s+Sacrifice&_=0e188cda",
-  "cls": "Two Hand Sword",
-  "new10": true
- },
- {
-  "name": "Ashcaller",
-  "base": "Searing Wand",
-  "props": [
-   "Wand"
-  ],
-  "req": "Level 45, 80 Int",
-  "desc": "",
-  "implicits": [
-   "Grants Skill: Level 14 Burning Effigy",
-   "Grants Skill: Level 14 Spirits of Ngamahu"
-  ],
-  "explicits": [
-   "Gain 50% of Damage as Extra Fire Damage",
-   "118% increased Fire Damage",
-   "The next 3 Fire Spells you cast after gaining a Fire Infusion are Ancestrally Boosted",
-   "Ancestral Boost has 20% increased effect on your skills per summoned Spirit of Ngamahu",
-   "+1 to maximum Fire Infusions"
-  ],
-  "quality": [],
-  "bonded": [],
-  "icon": "https://cdn.poe2db.tw/image/1.0.0/Ashwaker.webp",
-  "hover": "?t=deferred&n=Ashcaller&_=053eaf30",
-  "cls": "Wand",
-  "new10": true
  },
  {
   "name": "Adonia's Ego",
@@ -9615,7 +9493,7 @@
    "(80–100)% increased Spell Damage",
    "(30–50)% increased Critical Hit Chance for Spells",
    "Gain (10–15) Mana per enemy killed",
-   "25% chance to not destroy Corpses when Consuming Corpses"
+   "25% chance to not destroy Corpses when Consuming them"
   ],
   "quality": [],
   "bonded": [],
@@ -9654,12 +9532,12 @@
    "Grants Skill: Coiling Bolts"
   ],
   "explicits": [
+   "Spell Hits Gain (23–31)% of Damage as Extra Chaos Damage per Curse on target",
+   "Spell Hits Gain (23–31)% of Damage as Extra Physical Damage per Curse on target",
    "(71–113)% increased Spell Damage",
    "(7–13)% increased Cast Speed",
    "Magnitudes of Curses you inflict are zero",
-   "Curses you inflict ignore Curse limit",
-   "Spell Hits Gain (23–31)% of Damage as Extra Chaos Damage per Curse on target",
-   "Spell Hits Gain (23–31)% of Damage as Extra Physical Damage per Curse on target"
+   "Curses you inflict ignore Curse limit"
   ],
   "quality": [],
   "bonded": [],
@@ -9678,7 +9556,7 @@
   ],
   "explicits": [
    "Only Runes can be Socketed in this item",
-   "200% increased effect of Socketed Runes",
+   "100% increased effect of Socketed Runes",
    "Has 5 Augment Sockets (Hidden)"
   ],
   "quality": [],
@@ -9699,7 +9577,7 @@
   "explicits": [
    "(80–100)% increased Spell Damage",
    "Gain (10–15) Life per enemy killed",
-   "25% chance to inflict Bleeding on Hit",
+   "25% chance to inflict Bleeding",
    "25% of Spell Mana Cost Converted to Life Cost"
   ],
   "quality": [],
@@ -9726,7 +9604,7 @@
   "quality": [],
   "bonded": [],
   "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Weapons/OneHandWeapons/Wands/Uniques/TheWickedQuill.webp",
-  "hover": "?s=LZ4ujEwczHid5dFGaHCqeKMnGqAjueTAfMTE5wkLq6EAA%3D%3D",
+  "hover": "https://cdn.poe2db.tw/cache2/us/Poe_Data_UniqueItems_hover/eac7277efb25ca2de9d47c08cb84172ce8f1e4b303071aa9007600de5d0d6abd",
   "cls": "Wands"
  }
 ]

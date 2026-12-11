@@ -85,7 +85,7 @@ def load_all():
     currency = load(SITE / "currency.json")
     flat = [tuple(x) for x in load(SITE / "flat_patch.json")]
     patch = load(DATA / "patch" / "patch10.json")
-    nodes = load(DATA / "poe2db" / "ascendancy_nodes.json")
+    nodes = load(SITE / "asc_nodes.json")
     acts = load(DATA / "poe2db" / "acts.json")
     Ctx.gems = gems
     Ctx.uniques = uniques
@@ -143,15 +143,65 @@ def asc_info(asc_name):
 
 
 def node_desc(asc_name, node, nodes_db):
-    """Opis ascendancy node: ročno (classes.py) ali iz poe2db (0.5)."""
+    """Opis ascendancy node: ročno (classes.py) ali iz uradnega treeja."""
     c, a = asc_info(asc_name)
     for n in (a or {}).get("nodes", []) or []:
         if n[0] == node:
             return inline(n[1]), "sl"
     for n in nodes_db:
         if n["asc"] == asc_name and n["name"] == node:
-            return esc(" · ".join(n["lines"][:4])), "en"
+            return asc_lines(n), "en"
     return "", ""
+
+
+def asc_lines(n):
+    out = []
+    ch = [x[8:] for x in n["lines"] if x.startswith("Choice: ")]
+    base = [x for x in n["lines"] if not x.startswith("Choice: ")]
+    if base:
+        out.append(esc(" · ".join(base)))
+    if ch:
+        out.append("<b>Izbira:</b> " + " / ".join(esc(x) for x in ch))
+    return " ".join(out)
+
+
+def asc_steps(b):
+    """Ascendancy po Trialih: vsak korak je seznam nodov (2 pointa na Trial)."""
+    return [list(x) if isinstance(x, (tuple, list)) else [x] for x in b["asc_order"]]
+
+
+def check_asc(b):
+    """Opozori, če vrstni red ni izvedljiv: neznan node, manjkajoč predpogoj ali več kot 2 pointa na Trial."""
+    g = load(SITE / "asc_graph.json")[b["asc"]]
+    by_id = {v: k for k, v in g["names"].items()}
+    have, spent = {g["start"], *g["free"]}, 0
+    for i, step in enumerate(asc_steps(b), 1):
+        for name in step:
+            goal = g["names"].get(name)
+            if not goal:
+                Ctx.warnings.append(f"[{b['slug']}] neznan ascendancy node: {name}")
+                continue
+            # najkrajša pot od že vzetih nodov; prehod čez drug notable je dražji, da ga izbere le, če mora
+            dist, par, todo = {k: 0 for k in have}, {}, set(have)
+            while todo:
+                u = min(todo, key=lambda x: (dist[x], x))
+                todo.discard(u)
+                for v in g["adj"].get(u, []):
+                    w = dist[u] + (1 if v == goal or v not in by_id else 50)
+                    if v not in have and w < dist.get(v, 999):
+                        dist[v], par[v] = w, u
+                        todo.add(v)
+            u, path = goal, []
+            while u in par:
+                path.append(u)
+                u = par[u]
+            miss = [by_id[x] for x in path[1:] if x in by_id]
+            if miss:
+                Ctx.warnings.append(f"[{b['slug']}] {name} rabi prej: {', '.join(miss)}")
+            have |= set(path)
+            spent += len(path)
+        if spent > 2 * i:
+            Ctx.warnings.append(f"[{b['slug']}] do {i}. Triala {spent} pointov (na voljo {2 * i})")
 
 
 # ------------------------------------------------------------------ KOMPONENTE
@@ -208,13 +258,13 @@ def skill_setup(s):
 def page_index(gems, uniques, patch):
     starters = [b for b in BUILDS if "starter" in b["tags"] and b["tier"] == "S"]
     extra = (f'<div class="countdown" data-countdown="{LAUNCH_ISO}" aria-label="Odštevanje do izida 1.0"></div>'
-             f'<p class="small dim">Izid: <b>četrtek, 11. 12. 2026, ob 20:00</b> (CET) · liga Conquerors of Wraeclast</p>')
+             f'<p class="small dim">Izid: <b>petek, 11. 12. 2026, ob 20:00</b> (CET) · liga Conquerors of Wraeclast</p>')
     h = hero("Path of Exile 2 · 1.0 · Conquerors of Wraeclast",
              'Vodiči za <span class="g">PoE2 1.0</span>',
              "Buildi, leveling, crafting, uniqui, gemi in vse spremembe polnega izida, zbrano na enem mestu v slovenščini. "
              "Imena iz igre ostanejo v angleščini.", big=True, extra=extra)
     navs = [
-        ("buildi.html", gem_icon("Boneshatter"), "Buildi", f"{len(BUILDS)} build vodičev za 26 ascendancyjev (Master at Arms po izidu), z oceno in levelingom."),
+        ("buildi.html", gem_icon("Boneshatter"), "Buildi", f"{len(BUILDS)} build vodičev za 26 od 27 ascendancyjev (Master at Arms ima samo opis), z oceno in levelingom."),
         ("razredi.html", CDN + "Currency/Sanctum/BalbalaCoin1.webp", "Classi", "10 classov in 27 ascendancyjev, vključno z novima Duelist in Shadow."),
         ("leveling.html", CDN + "QuestItems/Skillbooks/BileSoakedTome.webp", "Leveling", "Kampanja v 6 aktih: pravila, trajne nagrade, skilli po classih."),
         ("crafting.html", CDN + "Currency/CurrencyAddModToRare.webp", "Crafting", "Currency, essence, omeni, desecration, rune in novi league material."),
@@ -292,7 +342,7 @@ def page_builds():
 
 TRIAL_LV = [25, 45, 60, 75]
 TRIAL_SL = ["1. Trial (~lvl 25)", "2. Trial (~lvl 45)", "3. Trial (~lvl 60)", "4. Trial (~lvl 75)"]
-ASC_EXTRA = {  # 1.0 skilli iz ascendancyja, ki jih poe2db (0.5) še nima
+ASC_EXTRA = {  # skilli iz ascendancyja, ki v opisu noda niso zapisani kot "Grants Skill"
     "Explosive Concoction": "Brew Concoction", "Shattering Concoction": "Brew Concoction",
     "Herald of Chayula": "Herald of the Dreamer", "Keeper of the Flame": "Order of the Keepers",
     "Dreamer's Path": "Order of the Keepers", "Demon Magus": "Vassal of K'Tash", "Covenant of K'Tash": "Infernal Covenant",
@@ -306,8 +356,7 @@ def asc_skill_map(nodes_db):
     m = {}
     for n in nodes_db:
         for l in n["lines"]:
-            mm = re.match(r"Grants Skill:\s*(.+?)(?:\s{2,}|$)", l)
-            if mm:
+            for mm in re.finditer(r"Grants Skill:\s*(.+?)(?:\s{2,}| · |$)", l):
                 m[mm.group(1).strip()] = n["name"]
     m.update(ASC_EXTRA)
     return m
@@ -361,8 +410,8 @@ def gem_unlocks(b, asc_map):
             seen.add(name)
             g = Ctx.gems.get(name, {})
             node = asc_map.get(name)
-            if node and node in b["asc_order"]:
-                k = b["asc_order"].index(node)
+            k = next((j for j, st in enumerate(asc_steps(b)) if node in st), None) if node else None
+            if k is not None:
                 rows.append((TRIAL_LV[min(k, 3)], name, f"Ascendancy: {node} ({TRIAL_SL[min(k, 3)]})", i == 0 and si == 0))
             elif node:
                 rows.append((TRIAL_LV[0], name, f"Ascendancy: {node}", i == 0 and si == 0))
@@ -370,7 +419,7 @@ def gem_unlocks(b, asc_map):
                 kind = "Uncut Support Gem" if g["type"] == "support" else ("Uncut Spirit Gem" if g["type"] == "spirit" else "Uncut Skill Gem")
                 rows.append((g["unlock"], name, f"{kind} tier {g['tier']}", i == 0 and si == 0))
             else:
-                rows.append((None, name, "nov v 1.0, level po izidu", i == 0 and si == 0))
+                rows.append((None, name, "nov v 1.0, level še ni znan", i == 0 and si == 0))
     rows.sort(key=lambda x: (x[0] is None, x[0] or 0, not x[3]))
     return rows
 
@@ -524,7 +573,7 @@ def level_plan(b, unlocks, groups, tnodes):
     edges = [(1, 10)] + [(a, a + 9) for a in range(11, 100, 10)]
     for lo, hi in edges:
         gem_cells = [f'<span class="gl">{R.gem_tag(n)}<i>{lv}</i></span>' for lv, n, how, main in unlocks if lv and lo <= lv <= hi]
-        asc = [f'<b>{esc(node)}</b> <span class="dim small">{TRIAL_SL[k].split(" (")[0]}</span>' for k, node in enumerate(b["asc_order"][:4]) if lo <= TRIAL_LV[k] <= hi]
+        asc = [f'<b>{esc(node)}</b> <span class="dim small">{TRIAL_SL[k].split(" (")[0]}</span>' for k, st in enumerate(asc_steps(b)[:4]) for node in st if lo <= TRIAL_LV[k] <= hi]
         nots = []
         for g_hi, title, ids in groups:
             if g_hi == hi or (hi == 10 and g_hi == 10):
@@ -570,13 +619,9 @@ def page_build(b, flat, nodes_db, asc_map, plans, tnodes, tree_ver):
     m += '<h2 id="drevo">Passive tree</h2>'
     m += md(b["tree"])
     if plan:
-        if tree_ver.startswith("0."):
-            m += (f'<div class="callout warn"><b class="t">Tree {esc(tree_ver)} (predogled)</b><p>Uradni passive tree za 1.0 še ni objavljen; GGG ga objavi tik pred izidom. '
-                  'Načrt je samodejno izračunan iz ključnih besed builda (npr. damage, defence) na trenutnem treeju. Ob izidu se sam preračuna na 1.0. '
-                  'Point n ≈ level n+1; pointi iz questov niso šteti, zato boš malo pred načrtom.</p></div>')
-        else:
-            m += (f'<div class="callout info"><b class="t">Tree {esc(tree_ver)}</b><p>Načrt je samodejno izračunan iz ključnih besed builda na uradnem treeju. '
-                  'Je dobro izhodišče, ne pa edina prava pot. Point n ≈ level n+1; pointi iz questov niso šteti, zato boš malo pred načrtom.</p></div>')
+        note = ("GGG ga je pred izidom objavil z oznako preview, zato ga po izidu še enkrat preverimo. " if "preview" in tree_ver else "")
+        m += (f'<div class="callout info"><b class="t">Uradni tree {esc(tree_ver)}</b><p>{note}Načrt je samodejno izračunan iz ključnih besed builda (damage, defence, weapon). '
+              'Je dobro izhodišče, ne pa edina prava pot. Point n ≈ level n+1; pointi iz questov niso šteti, zato boš malo pred načrtom.</p></div>')
         m += (f'<div class="tree-wrap"><div class="tree-viewer" data-plan="{esc(json_dumps({"start": plan["start"], "order": plan["order"]}))}" data-level="30">'
               '<div class="tree-top"><label class="tree-lv"><span data-level-label>Level 30</span>'
               f'<input type="range" min="1" max="{len(plan["order"]) + 1}" value="30" aria-label="Level chara"></label>'
@@ -593,14 +638,18 @@ def page_build(b, flat, nodes_db, asc_map, plans, tnodes, tree_ver):
     m += f'<p class="muted">{inline(a["summary"])}</p>' if a else ""
     m += '<ol class="steps">'
     lang_en = False
-    for i, n in enumerate(b["asc_order"], 1):
-        d, lang = node_desc(b["asc"], n, nodes_db)
-        lang_en = lang_en or lang == "en"
+    check_asc(b)
+    for i, st in enumerate(asc_steps(b), 1):
         label = TRIAL_SL[i - 1] if i <= 4 else ""
-        m += f'<li><p><b>{esc(n)}</b> <span class="dim small">· {label}</span></p>' + (f'<p class="small muted">{d}</p>' if d else "") + "</li>"
+        m += f'<li><p><b>{" + ".join(esc(n) for n in st)}</b> <span class="dim small">· {label}</span></p>'
+        for n in st:
+            d, lang = node_desc(b["asc"], n, nodes_db)
+            lang_en = lang_en or lang == "en"
+            m += f'<p class="small muted">{(esc(n) + ": ") if len(st) > 1 and d else ""}{d}</p>' if d else ""
+        m += "</li>"
     m += "</ol>"
     if lang_en:
-        m += '<p class="small dim">Opisi nodov v angleščini so iz poe2db (0.5); 1.0 spremembe so spodaj v razdelku 1.0 spremembe.</p>'
+        m += '<p class="small dim">Vsak Trial da 2 pointa. Opisi nodov v angleščini so iz uradnega 1.0 treeja.</p>'
     m += f'<h2 id="oprema">Gear</h2>{md(b["gear"])}'
     m += f'<h2 id="obramba">Defence</h2>{md(b["defense"])}'
     m += ('<h2 id="plusi">Plusi in minusi</h2><div class="pros-cons">'
@@ -646,8 +695,8 @@ def page_classes(flat, nodes_db):
             else:
                 db = [n for n in nodes_db if n["asc"] == a["name"]]
                 if db:
-                    body += ('<details class="act" style="margin:10px 0 0"><summary><b>Nodi</b> <span class="dim small">(poe2db, 0.5; 1.0 spremembe spodaj)</span></summary><div class="ab"><ul>' + "".join(
-                        f'<li><b>{esc(n["name"])}</b>: <span class="muted">{esc(" · ".join(n["lines"][:4]))}</span></li>' for n in db) + "</ul></div></details>")
+                    body += ('<details class="act" style="margin:10px 0 0"><summary><b>Nodi (1.0)</b> <span class="dim small">(uradni tree)</span></summary><div class="ab"><ul>' + "".join(
+                        f'<li><b>{esc(n["name"])}</b>: <span class="muted">{asc_lines(n)}</span></li>' for n in db) + "</ul></div></details>")
             pl = asc_patch(flat, a["name"])
             if pl:
                 body += f'<div class="patchbox" style="margin-top:10px"><b>1.0 spremembe</b>{patch_list(pl, 20)}</div>'
@@ -667,10 +716,12 @@ def guide_page(path, title, eyebrow, title_html, lead, text, desc, after="", bef
 
 
 def page_leveling(acts):
-    after = '<h2 id="akti">Akti 1–4: zone in questi</h2><p class="muted small">Zone z levelom monstrov, bossi in trajnimi nagradami. Podatki iz poe2db (0.5); 1.0 lahko spremeni levele zon.</p>'
-    for act in acts[:4]:
-        areas = act["areas"]
-        after += f'<details class="act"{" open" if act["act"] == 1 else ""}><summary><h3>Akt {act["act"]}</h3><span class="dim small">{len(areas)} območij · lvl {min(a["level"] for a in areas)}–{max(a["level"] for a in areas)}</span></summary><div class="ab">'
+    after = '<h2 id="akti">Akti 1–6: zone in questi</h2><p class="muted small">Zone z levelom monstrov, bossi in trajnimi nagradami. Vir: poe2db. Akta 5 in 6 sta nova; podatki zanju so datamine pred izidom in še niso popolni.</p>'
+    for act in acts[:6]:
+        areas = [a for a in act["areas"] if a["name"] not in ("The Hideaway", "The Ziggurat Refuge")]
+        if act["act"] > 4:  # poe2db še nima pravega vrstnega reda
+            areas = sorted(areas, key=lambda a: a["level"])
+        after += f'<details class="act"{" open" if act["act"] == 1 else ""}><summary><h3>Akt {act["act"]}</h3>{badge("new", "Nov v 1.0") if act["act"] > 4 else ""}<span class="dim small">{len(areas)} območij · lvl {min(a["level"] for a in areas)}–{max(a["level"] for a in areas)}</span></summary><div class="ab">'
         after += '<div class="tbl-wrap"><table><thead><tr><th>Lvl</th><th>Zona</th><th>Bossi in zanimivosti</th><th>Nagrada</th></tr></thead><tbody>'
         seen = set()
         for a in areas:
@@ -687,11 +738,6 @@ def page_leveling(acts):
             after += '<h4>Questi z nagradami</h4><ul class="small">' + "".join(
                 f'<li><b>{esc(q["name"])}</b> <span class="dim">({"neobvezna" if q["type"] == "Optional" else "glavna"})</span>: {esc(q["reward"])}</li>' for q in qs) + "</ul>"
         after += "</div></details>"
-    after += ('<details class="act"><summary><h3>Akt 5</h3>' + badge("new", "Nov v 1.0") + '</summary><div class="ab"><p>Vrnitev v Oriath. Znane questi iz podatkov: '
-              '<b>The Siege of Oriath</b>, <b>Infiltrating Oriath</b>, <b>Pinned Down</b>, <b>Pleasure and Pain</b> ter neobvezni <b>Plumbing the Depths</b> in <b>Trarthan Gladiator</b>. '
-              'Zone in nagrade dodamo po izidu.</p></div></details>'
-              '<details class="act"><summary><h3>Akt 6</h3>' + badge("new", "Nov v 1.0") + '</summary><div class="ab"><p>Zadnji akt zgodbe: konec Twilight Order in Zveri (the Beast). '
-              'Podatki bodo na voljo po izidu 11. 12.</p></div></details>')
     after += md(G.LEVELING_OUTRO, None)
     guide_page("leveling.html", "Leveling", "Kampanja · 6 aktov", 'Leveling <span class="g">vodič</span>',
                "Kako hitro in varno skozi kampanjo: pravila, vse trajne nagrade in začetni skilli za vsak class.",
@@ -703,7 +749,7 @@ CUR_SHOW_ALL = {"currency", "omen", "abyss", "catalyst", "emotion", "vaal", "exp
 
 def page_crafting(currency):
     from build_data import CUR_CATS
-    after = '<h2 id="seznam">Seznam currency in materialov</h2><p class="muted small">Opisi so iz igre (poe2db, 0.5). Klikni kategorijo za seznam.</p>'
+    after = '<h2 id="seznam">Seznam currency in materialov</h2><p class="muted small">Opisi so iz igre (poe2db). Klikni kategorijo za seznam.</p>'
     for key, title, d in CUR_CATS:
         items = currency.get(key, [])
         if not items:

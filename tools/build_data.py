@@ -12,6 +12,8 @@ POE = DATA / "poe2db"
 SITE = DATA / "site"
 SITE.mkdir(parents=True, exist_ok=True)
 
+NEW_ASC = {"Knight", "Master at Arms", "Assassin", "Infiltrator"}
+DESC_FIX = {"Parry": "Ready your Buckler to parry the next Hit you would take, Blocking the Hit and retaliating with a quick sweep that leaves enemies off balance, causing them to take massively increased Attack damage for a short duration. Parrying causes you to accumulate Heavy Stun buildup. You cannot Evade a Hit you could parry, but Evasion instead grants an equal chance to avoid this Heavy Stun buildup."}
 TOOLTIP_JUNK = ("Place into", "Right click", "Shift click", "This is a Support Gem", "skill triggered by support",
                 "Can be socketed", "Community Wiki")
 
@@ -153,6 +155,7 @@ def build_gems(p, flat):
         tdesc, tstats, treq = parse_tooltip(g.get("tooltip"), name)
         if not desc:
             desc = tdesc
+        desc = re.sub(r"^Tier:\s*\d+\s*", "", desc)
         stats = v10.get("stats") or tstats
         req = v10.get("req") or treq
         lv = next((x.split(":", 1)[1].strip() for x in v10.get("props", []) if x.startswith("Level:")), None)
@@ -187,6 +190,26 @@ def build_gems(p, flat):
             "cls": new_skills_cls(p, name), "patch": patch[:6], "href": g.get("href", ""),
             "unlock": unlock_level(typ, tier),
         }
+    # začasni in interni zapisi v poe2db
+    for name in [n for n, g in out.items() if "[DNT" in n or ("[DNT-UNUSED]" in g["desc"] and not g["patch"])]:
+        del out[name]
+    for n, g in out.items():
+        if g["desc"].startswith("[DNT"):  # interna različica skilla, opis ne velja za igralca
+            g["desc"] = DESC_FIX.get(n, "")
+            g["stats"] = [x for x in g["stats"] if "[DNT" not in x]
+    # skilli, ki jih dajo ascendancy nodi (uradni tree)
+    asc_file = SITE / "asc_skills.json"
+    flat_text = [x for _, _, t, kids in flat for x in [t, *[k["t"] if isinstance(k, dict) else str(k) for k in kids or []]]]
+    for name, a in (load(asc_file) if asc_file.exists() else {}).items():
+        g = out.get(name)
+        if g:
+            if not g["desc"] or g["desc"] == "Hidden":
+                g["desc"], g["stats"] = a["desc"], a["stats"]
+            continue
+        out[name] = {"name": name, "type": "spirit" if "Persistent" in a["tags"] else "skill", "tier": None, "color": "white",
+                     "tags": a["tags"], "icon": a["icon"], "desc": a["desc"], "stats": a["stats"], "req": f"Ascendancy: {a['asc']} ({a['node']})",
+                     "status": "new" if name in new_skills or a["asc"] in NEW_ASC or any(f"Grants Skill: {name}." in x for x in flat_text) else None, "renamed_to": renamed.get(name), "renamed_from": renamed_to.get(name),
+                     "cls": new_skills_cls(p, name), "patch": lines_for_name(flat, name)[:4], "href": "", "unlock": None}
     # novi gemi iz patcha, ki jih poe2db še nima
     for name in sorted(new_sup | new_skills):
         if name in out:

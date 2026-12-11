@@ -1,0 +1,2371 @@
+[
+ {
+  "name": "Loyal Hellhound",
+  "asc": "Infernalist",
+  "char": "Witch",
+  "lines": [
+   "Grants Skill: Summon Infernal Hound"
+  ]
+ },
+ {
+  "name": "Loyal Pack",
+  "asc": "Infernalist",
+  "char": "Witch",
+  "lines": [
+   "Summon 2 additional Infernal Hounds"
+  ]
+ },
+ {
+  "name": "Beidat's Gaze",
+  "asc": "Infernalist",
+  "char": "Witch",
+  "lines": [
+   "Reserves 33% of Life",
+   "+1 to Maximum Mana per 6 Maximum Life"
+  ]
+ },
+ {
+  "name": "Beidat's Hand",
+  "asc": "Infernalist",
+  "char": "Witch",
+  "lines": [
+   "Reserves 33% of Life",
+   "+1 to Maximum Energy Shield per 8 Maximum Life"
+  ]
+ },
+ {
+  "name": "Beidat's Will",
+  "asc": "Infernalist",
+  "char": "Witch",
+  "lines": [
+   "Reserves 33% of Life",
+   "+1 to Maximum Spirit per 25 Maximum Life"
+  ]
+ },
+ {
+  "name": "Altered Flesh",
+  "asc": "Infernalist",
+  "char": "Witch",
+  "lines": [
+   "15% of Physical Damage taken as Fire Damage",
+   "20% of Lightning Damage taken as Fire Damage",
+   "20% of Cold Damage taken as Fire Damage"
+  ]
+ },
+ {
+  "name": "Demonic Possession",
+  "asc": "Infernalist",
+  "char": "Witch",
+  "lines": [
+   "Grants Skill: Demon Form"
+  ]
+ },
+ {
+  "name": "Mastered Darkness",
+  "asc": "Infernalist",
+  "char": "Witch",
+  "lines": [
+   "Demonflame has no maximum"
+  ]
+ },
+ {
+  "name": "Vassal of K'Tash",
+  "asc": "Infernalist",
+  "char": "Witch",
+  "lines": [
+   "Grants Skill: Demon Magus"
+  ]
+ },
+ {
+  "name": "Infernal Covenant",
+  "asc": "Infernalist",
+  "char": "Witch",
+  "lines": [
+   "Choice: Grants Skill: Covenant of Beidat",
+   "Choice: Grants Skill: Covenant of Ghorr",
+   "Choice: Grants Skill: Covenant of K'Tash"
+  ]
+ },
+ {
+  "name": "Pyromantic Pact",
+  "asc": "Infernalist",
+  "char": "Witch",
+  "lines": [
+   "Gain 5% of Damage as Extra Fire Damage",
+   "Grants Skill: Pyromantic Pact"
+  ]
+ },
+ {
+  "name": "Sanguine Tides",
+  "asc": "Blood Mage",
+  "char": "Witch",
+  "lines": [
+   "Life Leech effects are not removed when Unreserved Life is Filled",
+   "Grants Skill: Blood Reservoir"
+  ]
+ },
+ {
+  "name": "Sunder the Flesh",
+  "asc": "Blood Mage",
+  "char": "Witch",
+  "lines": [
+   "Base Critical Hit Chance for Spells is 15%"
+  ]
+ },
+ {
+  "name": "Sanguimancy",
+  "asc": "Blood Mage",
+  "char": "Witch",
+  "lines": [
+   "Skills gain a Base Life Cost equal to Base Mana Cost",
+   "Grants Skill: Life Remnants"
+  ]
+ },
+ {
+  "name": "Blood Barbs",
+  "asc": "Blood Mage",
+  "char": "Witch",
+  "lines": [
+   "Grants Skill: Exsanguinate"
+  ]
+ },
+ {
+  "name": "Whispers of the Flesh",
+  "asc": "Blood Mage",
+  "char": "Witch",
+  "lines": [
+   "Targets Cursed by you have 100% reduced Life Regeneration Rate",
+   "Targets Cursed by you have at least 15% of Life Reserved"
+  ]
+ },
+ {
+  "name": "Vitality Siphon",
+  "asc": "Blood Mage",
+  "char": "Witch",
+  "lines": [
+   "20% of Spell Damage Leeched as Life"
+  ]
+ },
+ {
+  "name": "Grasping Wounds",
+  "asc": "Blood Mage",
+  "char": "Witch",
+  "lines": [
+   "25% of Life Loss from Hits is prevented, then that much Life is lost over 4 seconds instead"
+  ]
+ },
+ {
+  "name": "Dominion of Blood",
+  "asc": "Blood Mage",
+  "char": "Witch",
+  "lines": [
+   "Grants Skill: Dominate"
+  ]
+ },
+ {
+  "name": "Crimson Power",
+  "asc": "Blood Mage",
+  "char": "Witch",
+  "lines": [
+   "Gain additional maximum Life equal to 100% of the Item Energy Shield on Equipped Body Armour"
+  ]
+ },
+ {
+  "name": "Eldritch Empowerment",
+  "asc": "Lich",
+  "char": "Witch",
+  "lines": [
+   "Sacrificing Energy Shield does not interrupt Recharge",
+   "Sacrifice 5% of maximum Energy Shield when you Cast a Spell Spells for which this Sacrifice was fully made deal 30% more Damage"
+  ]
+ },
+ {
+  "name": "Crystalline Phylactery",
+  "asc": "Lich",
+  "char": "Witch",
+  "lines": [
+   "Can Socket a non-Unique Basic Jewel into the Phylactery",
+   "100% increased Effect of bonuses gained from Socketed Jewel",
+   "50% more Mana Cost of Skills if you have no Energy Shield"
+  ]
+ },
+ {
+  "name": "Rupture the Soul",
+  "asc": "Lich",
+  "char": "Witch",
+  "lines": [
+   "Cursed Enemies killed by you, or by Allies in your Presence, have a 33% chance to explode, dealing a quarter of their maximum Life as Chaos damage"
+  ]
+ },
+ {
+  "name": "Necromantic Conduit",
+  "asc": "Lich",
+  "char": "Witch",
+  "lines": [
+   "While you are not on Low Mana, you and Allies in your Presence have Unholy Might",
+   "Lose 5% of maximum Mana per Second"
+  ]
+ },
+ {
+  "name": "Blackened Heart",
+  "asc": "Lich",
+  "char": "Witch",
+  "lines": [
+   "4% increased Magnitude of Unholy Might Buffs you grant per 100 maximum Mana"
+  ]
+ },
+ {
+  "name": "Soulless Form",
+  "asc": "Lich",
+  "char": "Witch",
+  "lines": [
+   "10% of Damage taken bypasses Energy Shield",
+   "No inherent Mana Regeneration",
+   "Regenerate Mana equal to 6% of maximum Life per second"
+  ]
+ },
+ {
+  "name": "Eternal Life",
+  "asc": "Lich",
+  "char": "Witch",
+  "lines": [
+   "Your Life cannot change while you have Energy Shield"
+  ]
+ },
+ {
+  "name": "Incessant Cacophony",
+  "asc": "Lich",
+  "char": "Witch",
+  "lines": [
+   "Curses you inflict have infinite Duration",
+   "You can apply an additional Curse"
+  ]
+ },
+ {
+  "name": "Price of Power",
+  "asc": "Lich",
+  "char": "Witch",
+  "lines": [
+   "Spells which do not already consume Power Charges consume a Power Charge if able to deal 40% more Damage"
+  ]
+ },
+ {
+  "name": "Eldritch Empowerment",
+  "asc": "Abyssal Lich",
+  "char": "Witch",
+  "lines": [
+   "Sacrificing Energy Shield does not interrupt Recharge",
+   "Sacrifice 5% of maximum Energy Shield when you Cast a Spell Spells for which this Sacrifice was fully made deal 30% more Damage"
+  ]
+ },
+ {
+  "name": "Crystalline Phylactery",
+  "asc": "Abyssal Lich",
+  "char": "Witch",
+  "lines": [
+   "Can Socket a non-Unique Basic Jewel into the Phylactery",
+   "100% increased Effect of bonuses gained from Socketed Jewel",
+   "50% more Mana Cost of Skills if you have no Energy Shield"
+  ]
+ },
+ {
+  "name": "Rupture the Flesh",
+  "asc": "Abyssal Lich",
+  "char": "Witch",
+  "lines": [
+   "Cursed Enemies Killed by you, or by Allies in your Presence, have a 33% chance to Explode, dealing a quarter of their maximum Life as Physical Damage"
+  ]
+ },
+ {
+  "name": "Umbral Well",
+  "asc": "Abyssal Lich",
+  "char": "Witch",
+  "lines": [
+   "Skeletal Minions you would create instead grant you Umbral Souls for each Minion you would have created"
+  ]
+ },
+ {
+  "name": "Unwilling Offering",
+  "asc": "Abyssal Lich",
+  "char": "Witch",
+  "lines": [
+   "Your Offerings can target Enemies in Culling range",
+   "Your Offerings affect you instead of your Minions",
+   "Offerings created by Culling Enemies have 1% increased Effect per Power of Culled Enemy"
+  ]
+ },
+ {
+  "name": "Soulless Form",
+  "asc": "Abyssal Lich",
+  "char": "Witch",
+  "lines": [
+   "10% of Damage taken bypasses Energy Shield",
+   "No inherent Mana Regeneration",
+   "Regenerate Mana equal to 6% of maximum Life per second"
+  ]
+ },
+ {
+  "name": "Eternal Life",
+  "asc": "Abyssal Lich",
+  "char": "Witch",
+  "lines": [
+   "Your Life cannot change while you have Energy Shield"
+  ]
+ },
+ {
+  "name": "Incessant Cacophony",
+  "asc": "Abyssal Lich",
+  "char": "Witch",
+  "lines": [
+   "Curses you inflict have infinite Duration",
+   "You can apply an additional Curse"
+  ]
+ },
+ {
+  "name": "Steward of Kulemak",
+  "asc": "Abyssal Lich",
+  "char": "Witch",
+  "lines": [
+   "Damaging Spells consume a Power Charge if able to trigger Abyssal Apparition",
+   "Grants Skill: Abyssal Apparition"
+  ]
+ },
+ {
+  "name": "Bullseye",
+  "asc": "Deadeye",
+  "char": "Ranger",
+  "lines": [
+   "Apply 10 Critical Weakness to Enemies when Consuming a Mark on them"
+  ]
+ },
+ {
+  "name": "Endless Munitions",
+  "asc": "Deadeye",
+  "char": "Ranger",
+  "lines": [
+   "Skills fire an additional Projectile"
+  ]
+ },
+ {
+  "name": "Projectile Proximity Specialisation",
+  "asc": "Deadeye",
+  "char": "Ranger",
+  "lines": [
+   "Choice: Projectiles deal 0% more Hit damage to targets in the first 3.5 metres of their movement, scaling up with distance travelled to reach 20% after 7 metres",
+   "Choice: Projectiles deal 20% more Hit damage to targets in the first 3.5 metres of their movement, scaling down with distance travelled to reach 0% after 7 metres"
+  ]
+ },
+ {
+  "name": "Gathering Winds",
+  "asc": "Deadeye",
+  "char": "Ranger",
+  "lines": [
+   "Gain Tailwind on Skill use"
+  ]
+ },
+ {
+  "name": "Called Shots",
+  "asc": "Deadeye",
+  "char": "Ranger",
+  "lines": [
+   "Grants Skill: Called Shots"
+  ]
+ },
+ {
+  "name": "Mirage Deadeye",
+  "asc": "Deadeye",
+  "char": "Ranger",
+  "lines": [
+   "Grants Skill: Mirage Deadeye"
+  ]
+ },
+ {
+  "name": "Thrilling Chase",
+  "asc": "Deadeye",
+  "char": "Ranger",
+  "lines": [
+   "Benefits from consuming Frenzy Charges for your Skills have 50% chance to be doubled"
+  ]
+ },
+ {
+  "name": "Avidity",
+  "asc": "Deadeye",
+  "char": "Ranger",
+  "lines": [
+   "50% chance when you gain a Frenzy Charge to gain an additional Frenzy Charge"
+  ]
+ },
+ {
+  "name": "Running Assault",
+  "asc": "Pathfinder",
+  "char": "Ranger",
+  "lines": [
+   "Cannot be Heavy Stunned while Sprinting",
+   "40% less Movement Speed Penalty from using Skills while moving"
+  ]
+ },
+ {
+  "name": "Relentless Pursuit",
+  "asc": "Pathfinder",
+  "char": "Ranger",
+  "lines": [
+   "Your speed is unaffected by Slows"
+  ]
+ },
+ {
+  "name": "Overwhelming Toxicity",
+  "asc": "Pathfinder",
+  "char": "Ranger",
+  "lines": [
+   "Double the number of your Poisons that targets can be affected by at the same time",
+   "50% less Poison Duration"
+  ]
+ },
+ {
+  "name": "Brew Concoction",
+  "asc": "Pathfinder",
+  "char": "Ranger",
+  "lines": [
+   "Choice: Grants Skill: Explosive Concoction",
+   "Choice: Grants Skill: Shattering Concoction",
+   "Choice: Grants Skill: Fulminating Concoction",
+   "Choice: Grants Skill: Acidic Concoction",
+   "Choice: Grants Skill: Bleeding Concoction"
+  ]
+ },
+ {
+  "name": "Enduring Elixirs",
+  "asc": "Pathfinder",
+  "char": "Ranger",
+  "lines": [
+   "Life Flask Effects are not removed when Unreserved Life is Filled Life Flask Effects do not Queue"
+  ]
+ },
+ {
+  "name": "Path Seeker",
+  "asc": "Pathfinder",
+  "char": "Ranger",
+  "lines": [
+   "Choice: Can Allocate Passive Skills from the Sorceress's starting point",
+   "Choice: Can Allocate Passive Skills from the Warrior's starting point"
+  ]
+ },
+ {
+  "name": "Traveller's Wisdom",
+  "asc": "Pathfinder",
+  "char": "Ranger",
+  "lines": [
+   "Attribute Passive Skills can instead grant 5% increased Damage Attribute Passive Skills can instead grant 5% increased Armour, Evasion and Energy Shield Attribute Passive Skills can instead grant 5% increased Cost Efficiency"
+  ]
+ },
+ {
+  "name": "Sustainable Practices",
+  "asc": "Pathfinder",
+  "char": "Ranger",
+  "lines": [
+   "60% of Evasion Rating also grants Elemental Damage reduction"
+  ]
+ },
+ {
+  "name": "Forged in Pain",
+  "asc": "Master at Arms",
+  "char": "Duelist",
+  "lines": [
+   "Molten Eruptions grant Redblade-Forged on Hit"
+  ]
+ },
+ {
+  "name": "Heat Mirage",
+  "asc": "Master at Arms",
+  "char": "Duelist",
+  "lines": [
+   "Consuming Redblade-Forged causes a Forged Mirage to Echo the Strike"
+  ]
+ },
+ {
+  "name": "From the Ashes",
+  "asc": "Master at Arms",
+  "char": "Duelist",
+  "lines": [
+   "Ignites you inflict spread to other Enemies that stay within 1.5 metres for 0.5 seconds"
+  ]
+ },
+ {
+  "name": "Molten Offering",
+  "asc": "Master at Arms",
+  "char": "Duelist",
+  "lines": [
+   "Gain added Fire Attack damage equal to 30% of thrown weapon's Fire damage"
+  ]
+ },
+ {
+  "name": "Myriad Flurry",
+  "asc": "Master at Arms",
+  "char": "Duelist",
+  "lines": [
+   "Create 3 Tempests with 40% less Durability Tempests no longer copy Projectiles"
+  ]
+ },
+ {
+  "name": "Avalanche",
+  "asc": "Master at Arms",
+  "char": "Duelist",
+  "lines": [
+   "Tempests destroyed by Projectiles Trigger Icy Slam under enemies within their radius"
+  ]
+ },
+ {
+  "name": "One with Winter",
+  "asc": "Master at Arms",
+  "char": "Duelist",
+  "lines": [
+   "Freeze you inflict can be Consumed +1 times before being removed"
+  ]
+ },
+ {
+  "name": "Mountain's Favour",
+  "asc": "Master at Arms",
+  "char": "Duelist",
+  "lines": [
+   "Gain added Cold Attack damage equal to 30% of thrown weapon's Cold damage"
+  ]
+ },
+ {
+  "name": "Warband: Introduction",
+  "asc": "Master at Arms",
+  "char": "Duelist",
+  "lines": [
+   "Select a Warband to reveal new Passive Skills"
+  ]
+ },
+ {
+  "name": "Warband: Training",
+  "asc": "Master at Arms",
+  "char": "Duelist",
+  "lines": [
+   "Select a Warband to reveal new Passive Skills"
+  ]
+ },
+ {
+  "name": "Warband: Fighting",
+  "asc": "Master at Arms",
+  "char": "Duelist",
+  "lines": [
+   "Select a Warband to reveal new Passive Skills"
+  ]
+ },
+ {
+  "name": "Warband: Mastery",
+  "asc": "Master at Arms",
+  "char": "Duelist",
+  "lines": [
+   "Select a Warband to reveal new Passive Skills"
+  ]
+ },
+ {
+  "name": "Deadly Current",
+  "asc": "Master at Arms",
+  "char": "Duelist",
+  "lines": [
+   "Brinerot Arc Chains an additional time",
+   "Conduit of the Stormy Seas creates two Conduits"
+  ]
+ },
+ {
+  "name": "Lightning Strikes",
+  "asc": "Master at Arms",
+  "char": "Duelist",
+  "lines": [
+   "Conduit of the Stormy Seas also Triggers Brinerot Arc when you use a Strike within the its radius"
+  ]
+ },
+ {
+  "name": "The Storm Lord",
+  "asc": "Master at Arms",
+  "char": "Duelist",
+  "lines": [
+   "Lightning damage from Hits does not Contribute to Shock Chance",
+   "Lightning damage from Hits Contributes to Electrocution Buildup",
+   "Targets you Electrocute are Shocked"
+  ]
+ },
+ {
+  "name": "Tsoatha's Blessing",
+  "asc": "Master at Arms",
+  "char": "Duelist",
+  "lines": [
+   "Gain added Lightning Attack damage equal to 30% of thrown weapon's Lightning damage"
+  ]
+ },
+ {
+  "name": "Lessons in War",
+  "asc": "Master at Arms",
+  "char": "Duelist",
+  "lines": [
+   "Select a Skill learned from your time with a Warband Enables a set of passives associated with the selected Skill",
+   "Choice: Grants Skill: Forge of the Molten One",
+   "Choice: Grants Skill: Tempest of the Snowy Peaks",
+   "Choice: Grants Skill: Conduit of the Stormy Seas"
+  ]
+ },
+ {
+  "name": "Karui Artefacts",
+  "asc": "Master at Arms",
+  "char": "Duelist",
+  "lines": [
+   "+200 to maximum Life",
+   "Attacks gain added Physical damage equal to 15% of their Life Cost",
+   "Using a Mana Flask grants Guard equal to 100% of Flask's recovery amount for 4 seconds"
+  ]
+ },
+ {
+  "name": "Vaal Artefacts",
+  "asc": "Master at Arms",
+  "char": "Duelist",
+  "lines": [
+   "10% chance to Aggravate Bleeding on targets you Hit with Attacks",
+   "Martial Weapons have 30% reduced Attribute Requirements",
+   "Life Leech recovers based on your Fire damage as well as Physical damage"
+  ]
+ },
+ {
+  "name": "Maraketh Artefacts",
+  "asc": "Master at Arms",
+  "char": "Duelist",
+  "lines": [
+   "Cold Damage from Hits also Contributes to Flammability and Ignite Magnitudes",
+   "Hits from your Sand Disks inflict 1 Wind Blade",
+   "15% increased Strength"
+  ]
+ },
+ {
+  "name": "Defensive Styles",
+  "asc": "Master at Arms",
+  "char": "Duelist",
+  "lines": [
+   "Choice: Prevent 0.5% of Life Loss from Hits per Rage, up to a maximum of 50%, then lose that much Life over 4 seconds · 30% less effects of Rage",
+   "Choice: Life Leech can Overflow maximum Life · 80% less amount of Life Leeched while on Full Life",
+   "Choice: Deflect Hits you take if you haven't Deflected Recently · Deflecting grants a Frenzy Charge if you haven't Deflected Recently"
+  ]
+ },
+ {
+  "name": "Formative Years",
+  "asc": "Master at Arms",
+  "char": "Duelist",
+  "lines": [
+   "Select a clever trick learned in your youth",
+   "Choice: Grants Skill: Blades of the Blackguard",
+   "Choice: Grants Skill: Blood of the Arena",
+   "Choice: Grants Skill: Sand of the Dunes"
+  ]
+ },
+ {
+  "name": "Traditions of Combat",
+  "asc": "Master at Arms",
+  "char": "Duelist",
+  "lines": [
+   "Choose a culture from which to learn and unlock passive benefits"
+  ]
+ },
+ {
+  "name": "Weapon Mastery: Ruin",
+  "asc": "Master at Arms",
+  "char": "Duelist",
+  "lines": [
+   "Strikes deal Splash Damage",
+   "Generate 1 Glory when you kill an enemy",
+   "Warcries Empower an additional Attack"
+  ]
+ },
+ {
+  "name": "Weapon Mastery: Determination",
+  "asc": "Master at Arms",
+  "char": "Duelist",
+  "lines": [
+   "Intimidate enemies in your Presence on kill",
+   "Parried Debuff lasts for an additional +1 second",
+   "Your Strikes are Vampirically Boosted once every 6 seconds"
+  ]
+ },
+ {
+  "name": "Manifold Master",
+  "asc": "Master at Arms",
+  "char": "Duelist",
+  "lines": [
+   "Gain an additional Weapon Set Select 1 free Weapon Mastery for each Weapon Set",
+   "Martial Weapons have 20% reduced Attribute Requirements",
+   "6 Passive Skill Points become Weapon Set Skill Points"
+  ]
+ },
+ {
+  "name": "Weapon Mastery: Pinpoint",
+  "asc": "Master at Arms",
+  "char": "Duelist",
+  "lines": [
+   "20% more Ignite duration",
+   "20% increased Cooldown Recovery Rate",
+   "20% less Movement Speed Penalty from using Skills while moving"
+  ]
+ },
+ {
+  "name": "Weapon Mastery: Bombardment",
+  "asc": "Master at Arms",
+  "char": "Duelist",
+  "lines": [
+   "Repeatable Attacks have 20% chance to Repeat an additional time",
+   "Projectiles have 50% additional chance to Chain",
+   "Targets can be affected by +1 of your Poisons at the same time"
+  ]
+ },
+ {
+  "name": "Weapon Mastery: Conviction",
+  "asc": "Master at Arms",
+  "char": "Duelist",
+  "lines": [
+   "20% of Blood Loss on enemies Leeched as Life on Killing Blow",
+   "Physical Damage with Hits is Lucky",
+   "Final Strikes can be performed twice in succession"
+  ]
+ },
+ {
+  "name": "Weapon Mastery: Consideration",
+  "asc": "Master at Arms",
+  "char": "Duelist",
+  "lines": [
+   "+15% to Block chance",
+   "10% increased Spirit",
+   "Fissures Branch an additional time"
+  ]
+ },
+ {
+  "name": "Weapon Mastery: Malice",
+  "asc": "Master at Arms",
+  "char": "Duelist",
+  "lines": [
+   "Hits with Empowered Attacks Impale",
+   "Ambushing Hits inflict Corrupted Blood equal to 30% of Damage",
+   "+5 to Maximum Darkness"
+  ]
+ },
+ {
+  "name": "Glorious Entrance",
+  "asc": "Knight",
+  "char": "Duelist",
+  "lines": [
+   "Grants Skill: Liberator's Chariot"
+  ]
+ },
+ {
+  "name": "Lead the Crusade",
+  "asc": "Knight",
+  "char": "Duelist",
+  "lines": [
+   "Skills which require Glory generate 3 Glory every 2 seconds",
+   "Choice: 15% more Damage while a single Rare or Unique enemy is in your Presence · 15% less Damage taken while Surrounded",
+   "Choice: 15% more Damage while Surrounded · 15% less Damage taken while a single Rare or Unique enemy is in your Presence"
+  ]
+ },
+ {
+  "name": "Bannerlord",
+  "asc": "Knight",
+  "char": "Duelist",
+  "lines": [
+   "Choice: Grants Skill: Maraketh Standard",
+   "Choice: Grants Skill: Karui Standard",
+   "Choice: Grants Skill: Vaal Standard",
+   "Choice: Grants Skill: Ezomyte Standard",
+   "Choice: Grants Skill: Kalguuran Standard"
+  ]
+ },
+ {
+  "name": "Honourbound",
+  "asc": "Knight",
+  "char": "Duelist",
+  "lines": [
+   "Gain 4 Valour every 2 seconds while a Rare or Unique monster is in your Presence",
+   "Gain 4 Valour per 10 Glory consumed",
+   "Grants Skill: Honourbound Blade"
+  ]
+ },
+ {
+  "name": "Esteemed Mentor",
+  "asc": "Knight",
+  "char": "Duelist",
+  "lines": [
+   "Grants Skill: Summon Squire"
+  ]
+ },
+ {
+  "name": "Righteous Bastion",
+  "asc": "Knight",
+  "char": "Duelist",
+  "lines": [
+   "Gain Guard for 4 seconds equal to 25% of Damage Blocked"
+  ]
+ },
+ {
+  "name": "Oathsworn",
+  "asc": "Knight",
+  "char": "Duelist",
+  "lines": [
+   "When you become Honourbound, gain a random non-damaging Shrine buff for 20 seconds"
+  ]
+ },
+ {
+  "name": "Soul Collector",
+  "asc": "Assassin",
+  "char": "Shadow",
+  "lines": [
+   "Gain 1 Killstreak per Power of slain enemies"
+  ]
+ },
+ {
+  "name": "Reaper's Touch",
+  "asc": "Assassin",
+  "char": "Shadow",
+  "lines": [
+   "Gain 1 Reaper's Touch per Power of slain Rare or Unique Enemies",
+   "15% more Damage against Rare and Unique enemies"
+  ]
+ },
+ {
+  "name": "Lethal Venom",
+  "asc": "Assassin",
+  "char": "Shadow",
+  "lines": [
+   "Poisons you inflict deal Damage 30% faster",
+   "Cannot inflict non-Necrotic Poison on targets already inflicted with non-Necrotic Poison",
+   "Non-Necrotic Poison you inflict has 50% chance to be re-inflicted as Necrotic Poison after expiring, with an unscalable duration of 16 seconds"
+  ]
+ },
+ {
+  "name": "Prospero's Blade",
+  "asc": "Assassin",
+  "char": "Shadow",
+  "lines": [
+   "Unlocks: Soul Contracts Unique Bosses drop Prospero's Coins when slain You can equip up to 2 Prospero's Coins"
+  ]
+ },
+ {
+  "name": "Marked for Death",
+  "asc": "Assassin",
+  "char": "Shadow",
+  "lines": [
+   "Grants Skill: Assassin's Mark"
+  ]
+ },
+ {
+  "name": "First Blood",
+  "asc": "Assassin",
+  "char": "Shadow",
+  "lines": [
+   "Grants Skill: Bloodstalker"
+  ]
+ },
+ {
+  "name": "Into the Shadows",
+  "asc": "Assassin",
+  "char": "Shadow",
+  "lines": [
+   "Grants Skill: Into The Shadows",
+   "Choice: Deflected Hits do not break Stealth · Grants Skill: Into The Shadows",
+   "Choice: Deflect all Hits while in Stealth · Grants Skill: Into The Shadows"
+  ]
+ },
+ {
+  "name": "Dark Fortune",
+  "asc": "Assassin",
+  "char": "Shadow",
+  "lines": [
+   "Regenerate 3 Darkness per second",
+   "Darkness Remnants you create also grant 5 Shadowcloak"
+  ]
+ },
+ {
+  "name": "The Grand Heist",
+  "asc": "Infiltrator",
+  "char": "Shadow",
+  "lines": [
+   "Choice: Grants Item: Maligaro's Perfection",
+   "Choice: Grants Skill: Izaro's Prototype",
+   "Choice: Grants Skill: Cadigan's Masterwork"
+  ]
+ },
+ {
+  "name": "Perfect Crime",
+  "asc": "Infiltrator",
+  "char": "Shadow",
+  "lines": [
+   "20% of Damage from Hits is taken from your nearest Shade's Life before you",
+   "Grants Skill: Scapegoat"
+  ]
+ },
+ {
+  "name": "Leave No Trace",
+  "asc": "Infiltrator",
+  "char": "Shadow",
+  "lines": [
+   "Non-Persistent Area Fire Skills are Detonators",
+   "Skills detonated by Detonators deal 20% more Damage"
+  ]
+ },
+ {
+  "name": "Stolen Sight",
+  "asc": "Infiltrator",
+  "char": "Shadow",
+  "lines": [
+   "Enemies Blinded by you have 30% reduced Critical Hit Chance",
+   "You have Stolen Sight while a Blinded enemy is in your Presence"
+  ]
+ },
+ {
+  "name": "Target: Maligaro's Workshop",
+  "asc": "Infiltrator",
+  "char": "Shadow",
+  "lines": [
+   "You discovered Maligaro's Workshop and stole the Black Venom, granting:",
+   "• Impales inflicted are Spectral",
+   "• Chaos area damage dealt when Extracting Impales inflicts Neurotoxin"
+  ]
+ },
+ {
+  "name": "Target: The Lord's Labyrinth",
+  "asc": "Infiltrator",
+  "char": "Shadow",
+  "lines": [
+   "You secretly entered the Lord's Labyrinth, taking its defences for your own: • Trigger Dart Traps when one of your Hazards detonate",
+   "Grants Skill: Dart Traps"
+  ]
+ },
+ {
+  "name": "Target: Cadigan's Forge",
+  "asc": "Infiltrator",
+  "char": "Shadow",
+  "lines": [
+   "You infiltrated the forges of Kalguur, and returned with the secrets of Runeforging:",
+   "• +1 to maximum Runic Ward per 5 Armour and Evasion on Equipped Body Armour",
+   "• +2 to maximum Runic Ward per 5 Energy Shield on Equipped Body Armour",
+   "• Chosen Skill has 100% increased Runic Ward Cost Efficiency and no Reservation",
+   "Choice: Grants Skill: Leylines",
+   "Choice: Grants Skill: Remnants of Kalguur",
+   "Choice: Grants Skill: Conductive Runes",
+   "Choice: Grants Skill: Fragments Of The Past"
+  ]
+ },
+ {
+  "name": "Expert Planning",
+  "asc": "Infiltrator",
+  "char": "Shadow",
+  "lines": [
+   "Non-Instant Skills with Cooldowns have +1 Cooldown Use",
+   "30% increased Cooldown Recovery Rate"
+  ]
+ },
+ {
+  "name": "Stone Skin",
+  "asc": "Titan",
+  "char": "Warrior",
+  "lines": [
+   "50% more Armour from Equipped Body Armour"
+  ]
+ },
+ {
+  "name": "Earthbreaker",
+  "asc": "Titan",
+  "char": "Warrior",
+  "lines": [
+   "35% Surpassing chance for Slam Skills you use yourself to cause an Aftershock"
+  ]
+ },
+ {
+  "name": "Ancestral Empowerment",
+  "asc": "Titan",
+  "char": "Warrior",
+  "lines": [
+   "Every second Slam Skill you use yourself is Ancestrally Boosted"
+  ]
+ },
+ {
+  "name": "Mountain Splitter",
+  "asc": "Titan",
+  "char": "Warrior",
+  "lines": [
+   "Every Third Slam skill that doesn't create Fissures which you use yourself causes 3 additional Aftershocks ahead and to each side of the initial area"
+  ]
+ },
+ {
+  "name": "Hulking Form",
+  "asc": "Titan",
+  "char": "Warrior",
+  "lines": [
+   "50% increased effect of Small Passive Skills"
+  ]
+ },
+ {
+  "name": "Colossal Capacity",
+  "asc": "Titan",
+  "char": "Warrior",
+  "lines": [
+   "Carry a Chest which adds 20 Inventory Slots"
+  ]
+ },
+ {
+  "name": "Mysterious Lineage",
+  "asc": "Titan",
+  "char": "Warrior",
+  "lines": [
+   "15% more Maximum Life"
+  ]
+ },
+ {
+  "name": "Crushing Impacts",
+  "asc": "Titan",
+  "char": "Warrior",
+  "lines": [
+   "25% more Damage against Heavy Stunned Enemies",
+   "Your Hits are Crushing Blows"
+  ]
+ },
+ {
+  "name": "Anvil's Weight",
+  "asc": "Warbringer",
+  "char": "Warrior",
+  "lines": [
+   "Break Armour equal to 10% of Hit Damage dealt"
+  ]
+ },
+ {
+  "name": "Imploding Impacts",
+  "asc": "Warbringer",
+  "char": "Warrior",
+  "lines": [
+   "Fully Broken Armour you inflict increases all Damage Taken from Hits instead",
+   "You can Break Enemy Armour to below 0"
+  ]
+ },
+ {
+  "name": "Jade Heritage",
+  "asc": "Warbringer",
+  "char": "Warrior",
+  "lines": [
+   "Gain a stack of Jade every second",
+   "Grants Skill: Encase in Jade"
+  ]
+ },
+ {
+  "name": "Wooden Wall",
+  "asc": "Warbringer",
+  "char": "Warrior",
+  "lines": [
+   "30% of Damage from Hits is taken from your nearest Totem's Life before you"
+  ]
+ },
+ {
+  "name": "Answered Call",
+  "asc": "Warbringer",
+  "char": "Warrior",
+  "lines": [
+   "+1 to maximum number of Summoned Totems",
+   "Trigger Ancestral Spirits when you Summon a Totem",
+   "Grants Skill: Ancestral Spirits"
+  ]
+ },
+ {
+  "name": "Warcaller's Bellow",
+  "asc": "Warbringer",
+  "char": "Warrior",
+  "lines": [
+   "Warcries Explode Corpses dealing 25% of their Life as Physical Damage",
+   "Warcries do not expend their Cooldown when used"
+  ]
+ },
+ {
+  "name": "Renly's Training",
+  "asc": "Warbringer",
+  "char": "Warrior",
+  "lines": [
+   "Gain 35% Base Chance to Block from Equipped Shield instead of the Shield's value"
+  ]
+ },
+ {
+  "name": "Turtle Charm",
+  "asc": "Warbringer",
+  "char": "Warrior",
+  "lines": [
+   "You take 15% of damage from Blocked Hits",
+   "Maximum Block chance is 75%"
+  ]
+ },
+ {
+  "name": "Heat of the Forge",
+  "asc": "Smith of Kitava",
+  "char": "Warrior",
+  "lines": [
+   "Grants Skill: Fire Spell on Hit"
+  ]
+ },
+ {
+  "name": "Coal Stoker",
+  "asc": "Smith of Kitava",
+  "char": "Warrior",
+  "lines": [
+   "Modifiers to Fire Resistance also grant Cold and Lightning Resistance at 50% of their value"
+  ]
+ },
+ {
+  "name": "Against the Anvil",
+  "asc": "Smith of Kitava",
+  "char": "Warrior",
+  "lines": [
+   "Grants Skill: Temper Weapon"
+  ]
+ },
+ {
+  "name": "Living Weapon",
+  "asc": "Smith of Kitava",
+  "char": "Warrior",
+  "lines": [
+   "Grants Skill: Manifest Weapon"
+  ]
+ },
+ {
+  "name": "Dedication to Kitava",
+  "asc": "Smith of Kitava",
+  "char": "Warrior",
+  "lines": [
+   "Body Armour grants +100% of Armour also applies to Chaos Damage"
+  ]
+ },
+ {
+  "name": "Internal Layer",
+  "asc": "Smith of Kitava",
+  "char": "Warrior",
+  "lines": [
+   "Body Armour grants Hits against you have 100% reduced Critical Damage Bonus"
+  ]
+ },
+ {
+  "name": "Tribute to Utula",
+  "asc": "Smith of Kitava",
+  "char": "Warrior",
+  "lines": [
+   "Body Armour grants 30% increased Spirit"
+  ]
+ },
+ {
+  "name": "Forged in Flame",
+  "asc": "Smith of Kitava",
+  "char": "Warrior",
+  "lines": [
+   "Modifiers to Maximum Fire Resistance also grant Maximum Cold and Lightning Resistance"
+  ]
+ },
+ {
+  "name": "Leather Bindings",
+  "asc": "Smith of Kitava",
+  "char": "Warrior",
+  "lines": [
+   "Body Armour grants regenerate 3% of maximum Life per second"
+  ]
+ },
+ {
+  "name": "Molten Symbol",
+  "asc": "Smith of Kitava",
+  "char": "Warrior",
+  "lines": [
+   "Body Armour grants 25% of Physical Damage from Hits taken as Fire Damage"
+  ]
+ },
+ {
+  "name": "Flowing Metal",
+  "asc": "Smith of Kitava",
+  "char": "Warrior",
+  "lines": [
+   "Body Armour grants +50% of Armour also applies to Elemental Damage"
+  ]
+ },
+ {
+  "name": "Smith's Masterwork",
+  "asc": "Smith of Kitava",
+  "char": "Warrior",
+  "lines": [
+   "Can only use a Normal Body Armour",
+   "+200 to Armour for each Connected Notable Passive Skill Allocated"
+  ]
+ },
+ {
+  "name": "Heatproofing",
+  "asc": "Smith of Kitava",
+  "char": "Warrior",
+  "lines": [
+   "Body Armour grants Unaffected by Damaging Ailments"
+  ]
+ },
+ {
+  "name": "Support Straps",
+  "asc": "Smith of Kitava",
+  "char": "Warrior",
+  "lines": [
+   "Body Armour grants 20% increased Strength"
+  ]
+ },
+ {
+  "name": "Kitavan Engraving",
+  "asc": "Smith of Kitava",
+  "char": "Warrior",
+  "lines": [
+   "Body Armour grants 15% increased maximum Life"
+  ]
+ },
+ {
+  "name": "Tantalum Alloy",
+  "asc": "Smith of Kitava",
+  "char": "Warrior",
+  "lines": [
+   "Body Armour grants +75% to Fire Resistance"
+  ]
+ },
+ {
+  "name": "Spiked Plates",
+  "asc": "Smith of Kitava",
+  "char": "Warrior",
+  "lines": [
+   "Body Armour grants 100% increased Thorns damage"
+  ]
+ },
+ {
+  "name": "Kitavan Imprint",
+  "asc": "Smith of Kitava",
+  "char": "Warrior",
+  "lines": [
+   "Body Armour grants 60% increased Glory generation"
+  ]
+ },
+ {
+  "name": "Constant Gale",
+  "asc": "Stormweaver",
+  "char": "Sorceress",
+  "lines": [
+   "You have Arcane Surge"
+  ]
+ },
+ {
+  "name": "Refracted Infusion",
+  "asc": "Stormweaver",
+  "char": "Sorceress",
+  "lines": [
+   "When collecting an Elemental Infusion, gain another different Elemental Infusion"
+  ]
+ },
+ {
+  "name": "Force of Will",
+  "asc": "Stormweaver",
+  "char": "Sorceress",
+  "lines": [
+   "20% of Damage is taken from Mana before Life",
+   "20% increased Effect of Arcane Surge on you per ten percent missing Mana"
+  ]
+ },
+ {
+  "name": "Tempest Caller",
+  "asc": "Stormweaver",
+  "char": "Sorceress",
+  "lines": [
+   "Trigger Elemental Storm on Critical Hit with Spells",
+   "Grants Skill: Elemental Storm"
+  ]
+ },
+ {
+  "name": "Multiplying Squalls",
+  "asc": "Stormweaver",
+  "char": "Sorceress",
+  "lines": [
+   "+2 to Limit for Elemental Skills"
+  ]
+ },
+ {
+  "name": "Strike Twice",
+  "asc": "Stormweaver",
+  "char": "Sorceress",
+  "lines": [
+   "Targets can be affected by two of your Shocks at the same time",
+   "25% less Magnitude of Shock you inflict"
+  ]
+ },
+ {
+  "name": "Shaper of Storms",
+  "asc": "Stormweaver",
+  "char": "Sorceress",
+  "lines": [
+   "All Damage from Hits Contributes to Shock Chance"
+  ]
+ },
+ {
+  "name": "Heavy Snows",
+  "asc": "Stormweaver",
+  "char": "Sorceress",
+  "lines": [
+   "Targets can be affected by two of your Chills at the same time",
+   "Your Chills can Slow targets by up to a maximum of 35%",
+   "25% less Magnitude of Chill you inflict"
+  ]
+ },
+ {
+  "name": "Shaper of Winter",
+  "asc": "Stormweaver",
+  "char": "Sorceress",
+  "lines": [
+   "All Damage from Hits Contributes to Chill Magnitude"
+  ]
+ },
+ {
+  "name": "Storm's Recollection",
+  "asc": "Stormweaver",
+  "char": "Sorceress",
+  "lines": [
+   "Remnants can be collected from 50% further away",
+   "Remnants you create reappear once, 3 seconds after being collected"
+  ]
+ },
+ {
+  "name": "Quicksand Hourglass",
+  "asc": "Chronomancer",
+  "char": "Sorceress",
+  "lines": [
+   "Grants Sands of Time"
+  ]
+ },
+ {
+  "name": "Phased Form",
+  "asc": "Chronomancer",
+  "char": "Sorceress",
+  "lines": [
+   "Take 30% less Damage",
+   "4 seconds after being Damaged by an Enemy Hit, take Damage equal to 30% of that Hit's Damage"
+  ]
+ },
+ {
+  "name": "Footprints in the Sand",
+  "asc": "Chronomancer",
+  "char": "Sorceress",
+  "lines": [
+   "Grants Skill: Temporal Rift"
+  ]
+ },
+ {
+  "name": "Inevitability",
+  "asc": "Chronomancer",
+  "char": "Sorceress",
+  "lines": [
+   "Grants Skill: Inevitable Agony"
+  ]
+ },
+ {
+  "name": "Now and Again",
+  "asc": "Chronomancer",
+  "char": "Sorceress",
+  "lines": [
+   "Cascadable Spells have 20% chance to Echo",
+   "Repeatable Spells have 20% chance to Repeat an additional time"
+  ]
+ },
+ {
+  "name": "Ultimate Command",
+  "asc": "Chronomancer",
+  "char": "Sorceress",
+  "lines": [
+   "Grants Skill: Time Freeze"
+  ]
+ },
+ {
+  "name": "Unbound Encore",
+  "asc": "Chronomancer",
+  "char": "Sorceress",
+  "lines": [
+   "Grants Skill: Time Snap"
+  ]
+ },
+ {
+  "name": "Apex of the Moment",
+  "asc": "Chronomancer",
+  "char": "Sorceress",
+  "lines": [
+   "Enemies in your Presence are Slowed by 20%"
+  ]
+ },
+ {
+  "name": "Sacred Rituals",
+  "asc": "Disciple of Varashta",
+  "char": "Sorceress",
+  "lines": [
+   "60% of your current Energy Shield is added to your Armour for determining your Physical Damage Reduction from Armour"
+  ]
+ },
+ {
+  "name": "Navira's Fracturing",
+  "asc": "Disciple of Varashta",
+  "char": "Sorceress",
+  "lines": [
+   "Grants Skill: Navira's Fracturing"
+  ]
+ },
+ {
+  "name": "Navira's Well",
+  "asc": "Disciple of Varashta",
+  "char": "Sorceress",
+  "lines": [
+   "Grants Skill: Navira's Well"
+  ]
+ },
+ {
+  "name": "Navira's Oasis",
+  "asc": "Disciple of Varashta",
+  "char": "Sorceress",
+  "lines": [
+   "Grants Skill: Navira's Oasis"
+  ]
+ },
+ {
+  "name": "Kelari's Deception",
+  "asc": "Disciple of Varashta",
+  "char": "Sorceress",
+  "lines": [
+   "Grants Skill: Kelari's Deception"
+  ]
+ },
+ {
+  "name": "Kelari's Judgement",
+  "asc": "Disciple of Varashta",
+  "char": "Sorceress",
+  "lines": [
+   "Grants Skill: Kelari's Judgement"
+  ]
+ },
+ {
+  "name": "Kelari's Malediction",
+  "asc": "Disciple of Varashta",
+  "char": "Sorceress",
+  "lines": [
+   "Grants Skill: Kelari's Malediction"
+  ]
+ },
+ {
+  "name": "Ruzhan's Gambit",
+  "asc": "Disciple of Varashta",
+  "char": "Sorceress",
+  "lines": [
+   "Grants Skill: Ruzhan's Gambit"
+  ]
+ },
+ {
+  "name": "Ruzhan's Reckoning",
+  "asc": "Disciple of Varashta",
+  "char": "Sorceress",
+  "lines": [
+   "Grants Skill: Ruzhan's Reckoning"
+  ]
+ },
+ {
+  "name": "Ruzhan's Fury",
+  "asc": "Disciple of Varashta",
+  "char": "Sorceress",
+  "lines": [
+   "Grants Skill: Ruzhan's Fury"
+  ]
+ },
+ {
+  "name": "The Fourth Teaching",
+  "asc": "Disciple of Varashta",
+  "char": "Sorceress",
+  "lines": [
+   "40% more Energy Shield Recharge Rate while on Low Energy Shield",
+   "-1 second to base Energy Shield Recharge delay"
+  ]
+ },
+ {
+  "name": "Varashta's Intuition",
+  "asc": "Disciple of Varashta",
+  "char": "Sorceress",
+  "lines": [
+   "100% of Elemental Damage is taken from Mana before Life"
+  ]
+ },
+ {
+  "name": "Instruments of Power",
+  "asc": "Disciple of Varashta",
+  "char": "Sorceress",
+  "lines": [
+   "You can equip a Focus while wielding a Staff",
+   "50% reduced bonuses gained from Equipped Focus"
+  ]
+ },
+ {
+  "name": "Baryanic Leylines",
+  "asc": "Disciple of Varashta",
+  "char": "Sorceress",
+  "lines": [
+   "Non-Unique Time-Lost Jewels have 40% increased radius"
+  ]
+ },
+ {
+  "name": "Barya of Navira",
+  "asc": "Disciple of Varashta",
+  "char": "Sorceress",
+  "lines": [
+   "Grants Skill: Navira, the Last Mirage"
+  ]
+ },
+ {
+  "name": "Barya of Kelari",
+  "asc": "Disciple of Varashta",
+  "char": "Sorceress",
+  "lines": [
+   "Grants Skill: Kelari, the Tainted Sands"
+  ]
+ },
+ {
+  "name": "Barya of Ruzhan",
+  "asc": "Disciple of Varashta",
+  "char": "Sorceress",
+  "lines": [
+   "Grants Skill: Ruzhan, the Blazing Sword"
+  ]
+ },
+ {
+  "name": "In for the Kill",
+  "asc": "Amazon",
+  "char": "Huntress",
+  "lines": [
+   "20% increased Movement Speed while an enemy with an Open Weakness is in your Presence",
+   "40% increased Skill Speed while an enemy with an Open Weakness is in your Presence"
+  ]
+ },
+ {
+  "name": "Penetrate",
+  "asc": "Amazon",
+  "char": "Huntress",
+  "lines": [
+   "Attacks using your Weapons have Added Physical Damage equal to 25% of the Accuracy Rating on the Weapon"
+  ]
+ },
+ {
+  "name": "Surging Avatar",
+  "asc": "Amazon",
+  "char": "Huntress",
+  "lines": [
+   "When you Consume a Charge, Trigger Elemental Surge to gain 1 Fire Surge",
+   "When you Consume a Charge, Trigger Elemental Surge to gain 1 Cold Surge",
+   "When you Consume a Charge, Trigger Elemental Surge to gain 1 Lightning Surge"
+  ]
+ },
+ {
+  "name": "Predatory Instinct",
+  "asc": "Amazon",
+  "char": "Huntress",
+  "lines": [
+   "Reveal Weaknesses against Rare and Unique enemies",
+   "25% more damage against enemies with an Open Weakness"
+  ]
+ },
+ {
+  "name": "Critical Strike",
+  "asc": "Amazon",
+  "char": "Huntress",
+  "lines": [
+   "Chance to Hit with Attacks can exceed 100% Gain additional Critical Hit Chance equal to 25% of excess chance to Hit with Attacks"
+  ]
+ },
+ {
+  "name": "Elemental Surge",
+  "asc": "Amazon",
+  "char": "Huntress",
+  "lines": [
+   "When you Consume a Charge, Trigger Elemental Surge to gain 1 Fire Surge",
+   "When you Consume a Charge, Trigger Elemental Surge to gain 1 Cold Surge",
+   "When you Consume a Charge, Trigger Elemental Surge to gain 1 Lightning Surge",
+   "Grants Skill: Elemental Surge"
+  ]
+ },
+ {
+  "name": "Mystic Harvest",
+  "asc": "Amazon",
+  "char": "Huntress",
+  "lines": [
+   "Life Leech recovers based on your Elemental damage as well as Physical damage"
+  ]
+ },
+ {
+  "name": "Stalking Panther",
+  "asc": "Amazon",
+  "char": "Huntress",
+  "lines": [
+   "Evasion Rating from Equipped Helmet, Gloves and Boots is doubled",
+   "Evasion Rating from Equipped Body Armour is halved"
+  ]
+ },
+ {
+  "name": "Azmeri Brew",
+  "asc": "Amazon",
+  "char": "Huntress",
+  "lines": [
+   "Life Flasks also recover Mana Mana Flasks also recover Life"
+  ]
+ },
+ {
+  "name": "Vivid Stampede",
+  "asc": "Spirit Walker",
+  "char": "Huntress",
+  "lines": [
+   "Gain a Vivid Wisp for every 10 metres you move, up to a maximum of 3 Expend all Vivid Wisps to trigger Vivid Stampede when you Attack",
+   "Grants Skill: Vivid Stampede"
+  ]
+ },
+ {
+  "name": "The Catha's Guidance",
+  "asc": "Spirit Walker",
+  "char": "Huntress",
+  "lines": [
+   "Gain a Vivid Wisp when Vivid Stampede ends",
+   "Stags deal 20% more damage per leap",
+   "Stags have 20% more Shock Magnitude per leap"
+  ]
+ },
+ {
+  "name": "Wild Protector",
+  "asc": "Spirit Walker",
+  "char": "Huntress",
+  "lines": [
+   "Grants Skill: Wild Protector"
+  ]
+ },
+ {
+  "name": "The Mórrigan's Balance",
+  "asc": "Spirit Walker",
+  "char": "Huntress",
+  "lines": [
+   "Companions gain added Attack damage equal to 60% of your main hand Weapon's damage"
+  ]
+ },
+ {
+  "name": "Primal Bounty",
+  "asc": "Spirit Walker",
+  "char": "Huntress",
+  "lines": [
+   "Gain a Primal Owl Feather every 4 seconds, up to a maximum of 3 Expend an Owl Feather when you Dodge to trigger Primal Bounty",
+   "Grants Skill: Primal Bounty"
+  ]
+ },
+ {
+  "name": "The Mhacha's Gift",
+  "asc": "Spirit Walker",
+  "char": "Huntress",
+  "lines": [
+   "Dodging can expend up to 3 Owl Feathers, granting Primal Bounty 100% more Empowerment effect per additional Feather expended",
+   "Gain Owl Feathers 50% faster"
+  ]
+ },
+ {
+  "name": "The Natural Order",
+  "asc": "Spirit Walker",
+  "char": "Huntress",
+  "lines": [
+   "Tame Beast can capture Unique Beasts Can have up to one Unique Tamed Beast summoned",
+   "Unique Tamed Beasts have 30% increased movement speed",
+   "Unique Tamed Beasts are Possessed by random Azmeri Spirits, changing every 20 seconds"
+  ]
+ },
+ {
+  "name": "Idolatry",
+  "asc": "Spirit Walker",
+  "char": "Huntress",
+  "lines": [
+   "Companions deal 10% increased damage per Idol in your Equipment",
+   "2% increased Reservation Efficiency of Skills per Idol in your Equipment",
+   "-4% to all Elemental Resistances per non-Idol Augment in your Equipment"
+  ]
+ },
+ {
+  "name": "Sacred Unity",
+  "asc": "Spirit Walker",
+  "char": "Huntress",
+  "lines": [
+   "Bear Spirit gains Embrace of the Wild",
+   "Vivid Stags leap towards enemies",
+   "Central Projectile of Owl Feather-Empowered Skills leaves a trail of Soaring Ground"
+  ]
+ },
+ {
+  "name": "Mystic Attunement",
+  "asc": "Ritualist",
+  "char": "Huntress",
+  "lines": [
+   "25% increased bonuses gained from Equipped Rings and Amulets"
+  ]
+ },
+ {
+  "name": "Unfurled Finger",
+  "asc": "Ritualist",
+  "char": "Huntress",
+  "lines": [
+   "+1 Ring Slot"
+  ]
+ },
+ {
+  "name": "Mind Phylacteries",
+  "asc": "Ritualist",
+  "char": "Huntress",
+  "lines": [
+   "Can instead consume 20% of maximum Mana to trigger Charms with insufficient charges"
+  ]
+ },
+ {
+  "name": "Wildwood Persistence",
+  "asc": "Ritualist",
+  "char": "Huntress",
+  "lines": [
+   "Elemental Damage also Contributes to Bleeding Magnitude",
+   "Immune to Corrupted Blood",
+   "10% increased Life Recovery rate per 5% missing Unreserved Life"
+  ]
+ },
+ {
+  "name": "Devotion to the King",
+  "asc": "Ritualist",
+  "char": "Huntress",
+  "lines": [
+   "Grants Skill: Queen's Procession"
+  ]
+ },
+ {
+  "name": "Intricate Sigils",
+  "asc": "Ritualist",
+  "char": "Huntress",
+  "lines": [
+   "+1 Charm Slot",
+   "20% more Charm Charges gained"
+  ]
+ },
+ {
+  "name": "Corrupted Lifeforce",
+  "asc": "Ritualist",
+  "char": "Huntress",
+  "lines": [
+   "15% more Damage against Enemies affected by Blood Boils",
+   "Grants Skill: Blood Boil"
+  ]
+ },
+ {
+  "name": "As the Whispers Demand",
+  "asc": "Ritualist",
+  "char": "Huntress",
+  "lines": [
+   "Grants Skill: Ritual Sacrifice"
+  ]
+ },
+ {
+  "name": "Watch How I Do It",
+  "asc": "Tactician",
+  "char": "Mercenary",
+  "lines": [
+   "Allies in your Presence gain added Attack Damage equal to 25% of your main hand Weapon's damage"
+  ]
+ },
+ {
+  "name": "Whoever Pays Best",
+  "asc": "Tactician",
+  "char": "Mercenary",
+  "lines": [
+   "Banners gain 5 Glory per second",
+   "Skills can store up to double their maximum Glory"
+  ]
+ },
+ {
+  "name": "A Solid Plan",
+  "asc": "Tactician",
+  "char": "Mercenary",
+  "lines": [
+   "Persistent Buffs have 50% less Reservation"
+  ]
+ },
+ {
+  "name": "Right Where We Want Them",
+  "asc": "Tactician",
+  "char": "Mercenary",
+  "lines": [
+   "Projectile Damage builds Pin",
+   "Pinned enemies cannot perform actions"
+  ]
+ },
+ {
+  "name": "Suppressing Fire",
+  "asc": "Tactician",
+  "char": "Mercenary",
+  "lines": [
+   "40% more Immobilisation buildup"
+  ]
+ },
+ {
+  "name": "Stay Light, Use Cover",
+  "asc": "Tactician",
+  "char": "Mercenary",
+  "lines": [
+   "Defend with 200% of Armour",
+   "Enemies have an Accuracy Penalty against you based on Distance",
+   "Maximum Chance to Evade is 50%",
+   "Maximum Physical Damage Reduction is 50%"
+  ]
+ },
+ {
+  "name": "Polish That Gear",
+  "asc": "Tactician",
+  "char": "Mercenary",
+  "lines": [
+   "Gain Deflection Rating equal to 20% of Armour",
+   "Gain 100% of Evasion Rating as extra Ailment Threshold"
+  ]
+ },
+ {
+  "name": "Unleash Hell!",
+  "asc": "Tactician",
+  "char": "Mercenary",
+  "lines": [
+   "Grants Skill: Supporting Fire"
+  ]
+ },
+ {
+  "name": "Cannons, Ready!",
+  "asc": "Tactician",
+  "char": "Mercenary",
+  "lines": [
+   "+1 to maximum number of Summoned Totems",
+   "Skills used by Totems have 30% more Skill Speed",
+   "Totems only use Skills when you fire an Attack Projectile"
+  ]
+ },
+ {
+  "name": "Strategic Embankments",
+  "asc": "Tactician",
+  "char": "Mercenary",
+  "lines": [
+   "Totems you place grant Embankment Auras"
+  ]
+ },
+ {
+  "name": "Weapon Master",
+  "asc": "Witchhunter",
+  "char": "Mercenary",
+  "lines": [
+   "100 Passive Skill Points become Weapon Set Skill Points"
+  ]
+ },
+ {
+  "name": "Judge, Jury, and Executioner",
+  "asc": "Witchhunter",
+  "char": "Mercenary",
+  "lines": [
+   "Decimating Strike"
+  ]
+ },
+ {
+  "name": "Pitiless Killer",
+  "asc": "Witchhunter",
+  "char": "Mercenary",
+  "lines": [
+   "Culling Strike"
+  ]
+ },
+ {
+  "name": "Obsessive Rituals",
+  "asc": "Witchhunter",
+  "char": "Mercenary",
+  "lines": [
+   "50% less Armour and Evasion Rating",
+   "Grants Skill: Sorcery Ward"
+  ]
+ },
+ {
+  "name": "No Mercy",
+  "asc": "Witchhunter",
+  "char": "Mercenary",
+  "lines": [
+   "Deal up to 40% more Damage to Enemies based on their missing Concentration"
+  ]
+ },
+ {
+  "name": "Witchbane",
+  "asc": "Witchhunter",
+  "char": "Mercenary",
+  "lines": [
+   "Enemies have Maximum Concentration equal to 30% of their Maximum Life",
+   "Break enemy Concentration on Hit equal to 100% of Damage Dealt",
+   "Enemies regain 10% of Concentration every second if they haven't lost Concentration in the past 5 seconds"
+  ]
+ },
+ {
+  "name": "Ceremonial Ablution",
+  "asc": "Witchhunter",
+  "char": "Mercenary",
+  "lines": [
+   "Sorcery Ward's Barrier can also take Physical and Chaos Damage from Hits"
+  ]
+ },
+ {
+  "name": "Zealous Inquisition",
+  "asc": "Witchhunter",
+  "char": "Mercenary",
+  "lines": [
+   "10% chance for Enemies you Kill to Explode, dealing 100% of their maximum Life as Physical Damage Chance is doubled against Undead and Demons"
+  ]
+ },
+ {
+  "name": "Implanted Gems",
+  "asc": "Gemling Legionnaire",
+  "char": "Mercenary",
+  "lines": [
+   "Choice: +2 to Level of all Skills with a Strength requirement",
+   "Choice: +2 to Level of all Skills with a Dexterity requirement",
+   "Choice: +2 to Level of all Skills with an Intelligence requirement"
+  ]
+ },
+ {
+  "name": "Advanced Thaumaturgy",
+  "asc": "Gemling Legionnaire",
+  "char": "Mercenary",
+  "lines": [
+   "Gem Quality grants Socketed Skills an additional effect"
+  ]
+ },
+ {
+  "name": "Essence of Virtue",
+  "asc": "Gemling Legionnaire",
+  "char": "Mercenary",
+  "lines": [
+   "Grants Skill: Virtuous Barrier"
+  ]
+ },
+ {
+  "name": "Integrated Efficiency",
+  "asc": "Gemling Legionnaire",
+  "char": "Mercenary",
+  "lines": [
+   "Skills deal 20% increased Damage per Connected Red Support Gem",
+   "Skills have 6% increased Skill Speed per Connected Green Support Gem",
+   "Skills have 20% increased Critical Hit Chance per Connected Blue Support Gem"
+  ]
+ },
+ {
+  "name": "Gem Studded",
+  "asc": "Gemling Legionnaire",
+  "char": "Mercenary",
+  "lines": [
+   "For each colour of Socketed Support Gem that is most numerous, gain: •Red: Hits against you have no Critical Damage Bonus •Blue: Skills have 30% less cost •Green: 40% less Movement Speed Penalty from using Skills while Moving"
+  ]
+ },
+ {
+  "name": "Adaptive Capability",
+  "asc": "Gemling Legionnaire",
+  "char": "Mercenary",
+  "lines": [
+   "Attribute Requirements of Gems can be satisified by your highest Attribute"
+  ]
+ },
+ {
+  "name": "Thaumaturgical Infusion",
+  "asc": "Gemling Legionnaire",
+  "char": "Mercenary",
+  "lines": [
+   "+1% to Maximum Cold Resistance per 3 Blue Support Gems Socketed",
+   "+1% to Maximum Fire Resistance per 3 Red Support Gems Socketed",
+   "+1% to Maximum Lightning Resistance per 3 Green Support Gems Socketed"
+  ]
+ },
+ {
+  "name": "Enhanced Effectiveness",
+  "asc": "Gemling Legionnaire",
+  "char": "Mercenary",
+  "lines": [
+   "20% less Attributes",
+   "Inherent bonuses gained from Attributes are doubled"
+  ]
+ },
+ {
+  "name": "Martial Adept",
+  "asc": "Martial Artist",
+  "char": "Monk",
+  "lines": [
+   "When you gain Combo, gain an additional Combo",
+   "-0.2 seconds to current Energy Shield Recharge delay per Combo expended when using Skills"
+  ]
+ },
+ {
+  "name": "Martial Master",
+  "asc": "Martial Artist",
+  "char": "Monk",
+  "lines": [
+   "Skills can build and retain Combo regardless of Weapon Set",
+   "Gain Combo from all Attack Hits"
+  ]
+ },
+ {
+  "name": "Hollow Focus Technique",
+  "asc": "Martial Artist",
+  "char": "Monk",
+  "lines": [
+   "Grants Skill: Hollow Focus"
+  ]
+ },
+ {
+  "name": "Hollow Resonance Technique",
+  "asc": "Martial Artist",
+  "char": "Monk",
+  "lines": [
+   "Grants Skill: Hollow Resonance"
+  ]
+ },
+ {
+  "name": "Runic Meridians",
+  "asc": "Martial Artist",
+  "char": "Monk",
+  "lines": [
+   "Can tattoo Runes onto your body, gaining additional Rune-only sockets: • 1 Helmet socket • 2 Body Armour sockets • 1 Gloves socket • 1 Boots socket"
+  ]
+ },
+ {
+  "name": "Way of the Mountain",
+  "asc": "Martial Artist",
+  "char": "Monk",
+  "lines": [
+   "100% Surpassing chance per enemy Power to gain Mountain's Teachings on Immobilising an enemy, up to a maximum of 30 Lose a Mountain's Teaching when you are Hit, or when you use or Sustain an Attack that benefits from Mountain's Teachings"
+  ]
+ },
+ {
+  "name": "Hollow Form Technique",
+  "asc": "Martial Artist",
+  "char": "Monk",
+  "lines": [
+   "Grants Skill: Hollow Form"
+  ]
+ },
+ {
+  "name": "Way of the Stonefist",
+  "asc": "Martial Artist",
+  "char": "Monk",
+  "lines": [
+   "Gloves you equip have their Base Type transformed to Fists of Stone while equipped, and their Explicit Modifiers are transformed into more powerful related Modifiers",
+   "Ignore Attribute Requirements to equip Gloves"
+  ]
+ },
+ {
+  "name": "Lead me through Grace...",
+  "asc": "Invoker",
+  "char": "Monk",
+  "lines": [
+   "+1 to Spirit for every 8 Item Energy Shield on Equipped Body Armour",
+   "+1 to Spirit for every 20 Evasion Rating on Equipped Body Armour",
+   "Cannot gain Spirit from Equipment"
+  ]
+ },
+ {
+  "name": "...and Protect me from Harm",
+  "asc": "Invoker",
+  "char": "Monk",
+  "lines": [
+   "Physical Damage Reduction from Armour is based on your combined Armour and Evasion Rating",
+   "25% less Evasion Rating"
+  ]
+ },
+ {
+  "name": "I am the Thunder...",
+  "asc": "Invoker",
+  "char": "Monk",
+  "lines": [
+   "Gain 15% of Damage as Extra Lightning Damage",
+   "25% chance on Shocking Enemies to created Shocked Ground"
+  ]
+ },
+ {
+  "name": "I am the Blizzard...",
+  "asc": "Invoker",
+  "char": "Monk",
+  "lines": [
+   "Gain 15% of Damage as Extra Cold Damage",
+   "On Freezing Enemies create Chilled Ground"
+  ]
+ },
+ {
+  "name": "...and I Shall Rage",
+  "asc": "Invoker",
+  "char": "Monk",
+  "lines": [
+   "Grants Skill: Unbound Avatar"
+  ]
+ },
+ {
+  "name": "Sunder my Enemies...",
+  "asc": "Invoker",
+  "char": "Monk",
+  "lines": [
+   "Critical Hits ignore non-negative Enemy Monster Elemental Resistances"
+  ]
+ },
+ {
+  "name": "...and Scatter Them to the Winds",
+  "asc": "Invoker",
+  "char": "Monk",
+  "lines": [
+   "Trigger Elemental Expression on Melee Critical Hit",
+   "Grants Skill: Elemental Expression"
+  ]
+ },
+ {
+  "name": "Faith is a Choice",
+  "asc": "Invoker",
+  "char": "Monk",
+  "lines": [
+   "Grants Skill: Meditate"
+  ]
+ },
+ {
+  "name": "The Soul Springs Eternal",
+  "asc": "Invoker",
+  "char": "Monk",
+  "lines": [
+   "Meta Skills gain 35% more Energy",
+   "Meta Skills have 50% increased Reservation Efficiency"
+  ]
+ },
+ {
+  "name": "Order of the Keepers",
+  "asc": "Acolyte of Chayula",
+  "char": "Monk",
+  "lines": [
+   "Grants Skill: Keeper of the Flame"
+  ]
+ },
+ {
+  "name": "Archon of Chayula",
+  "asc": "Acolyte of Chayula",
+  "char": "Monk",
+  "lines": [
+   "Grants Skill: Archon of Chayula"
+  ]
+ },
+ {
+  "name": "Threads of Chaos",
+  "asc": "Acolyte of Chayula",
+  "char": "Monk",
+  "lines": [
+   "Choice: Chaos Damage from Hits also Contributes to Flammability and Ignite Magnitudes",
+   "Choice: Chaos Damage from Hits also Contributes to Freeze Buildup",
+   "Choice: Chaos Damage from Hits also Contributes to Shock Chance",
+   "Choice: Grants Unravelling"
+  ]
+ },
+ {
+  "name": "Sap of Nightmares",
+  "asc": "Acolyte of Chayula",
+  "char": "Monk",
+  "lines": [
+   "Leech recovers based on Chaos Damage as well as Physical Damage"
+  ]
+ },
+ {
+  "name": "Chayula's Gift",
+  "asc": "Acolyte of Chayula",
+  "char": "Monk",
+  "lines": [
+   "+10% to Maximum Chaos Resistance",
+   "20% of Physical Damage taken as Chaos Damage",
+   "Chaos Resistance is doubled"
+  ]
+ },
+ {
+  "name": "Waking Dream",
+  "asc": "Acolyte of Chayula",
+  "char": "Monk",
+  "lines": [
+   "Grants Skill: Into the Breach"
+  ]
+ },
+ {
+  "name": "Lucid Dreaming",
+  "asc": "Acolyte of Chayula",
+  "char": "Monk",
+  "lines": [
+   "Remnants you create have 50% increased effect",
+   "Remnants can be collected from 50% further away",
+   "Choice: All Flames of Chayula that you manifest are Purple",
+   "Choice: All Flames of Chayula that you manifest are Blue",
+   "Choice: All Flames of Chayula that you manifest are Red"
+  ]
+ },
+ {
+  "name": "Shared Teachings",
+  "asc": "Acolyte of Chayula",
+  "char": "Monk",
+  "lines": [
+   "You and your Keeper of the Flame Melee Hits grant the other Flame Training",
+   "Grants Skill: Dreamer's Path"
+  ]
+ },
+ {
+  "name": "Grasp of the Void",
+  "asc": "Acolyte of Chayula",
+  "char": "Monk",
+  "lines": [
+   "Grants Skill: Void Illusion"
+  ]
+ },
+ {
+  "name": "Herald of the Dreamer",
+  "asc": "Acolyte of Chayula",
+  "char": "Monk",
+  "lines": [
+   "Grants Skill: Herald of Chayula"
+  ]
+ },
+ {
+  "name": "The Unseen Path",
+  "asc": "Oracle",
+  "char": "Druid",
+  "lines": [
+   "Walk the Paths Not Taken"
+  ]
+ },
+ {
+  "name": "The Lesser Harm",
+  "asc": "Oracle",
+  "char": "Druid",
+  "lines": [
+   "Enemy Critical Hit Chance against you is Unlucky",
+   "Damage of Enemies Hitting you is Unlucky"
+  ]
+ },
+ {
+  "name": "Unnamed Heartwood",
+  "asc": "Oracle",
+  "char": "Druid",
+  "lines": [
+   "+1 to maximum number of Summoned Totems",
+   "Totems die 6 seconds after their Life is reduced to 0",
+   "50% increased Cost Efficiency of Skills used by Totems"
+  ]
+ },
+ {
+  "name": "Harmony Within",
+  "asc": "Oracle",
+  "char": "Druid",
+  "lines": [
+   "Hit damage is taken from Mana before Life if your current Mana is higher than your current Life",
+   "15% less maximum Life",
+   "15% less maximum Mana"
+  ]
+ },
+ {
+  "name": "Entwined Realities",
+  "asc": "Oracle",
+  "char": "Druid",
+  "lines": [
+   "Non-Keystone Passive Skills in Medium Radius of allocated Keystone Passive Skills can be allocated without being connected to your tree"
+  ]
+ },
+ {
+  "name": "Forced Outcome",
+  "asc": "Oracle",
+  "char": "Druid",
+  "lines": [
+   "Inevitable Critical Hits"
+  ]
+ },
+ {
+  "name": "Converging Paths",
+  "asc": "Oracle",
+  "char": "Druid",
+  "lines": [
+   "Grants Skill: Moment of Vulnerability"
+  ]
+ },
+ {
+  "name": "Fateful Vision",
+  "asc": "Oracle",
+  "char": "Druid",
+  "lines": [
+   "Grants Skill: Align Fate"
+  ]
+ },
+ {
+  "name": "Sacred Flow",
+  "asc": "Shaman",
+  "char": "Druid",
+  "lines": [
+   "+40 to Spirit for each of your empty Charm slots"
+  ]
+ },
+ {
+  "name": "Wisdom of the Maji",
+  "asc": "Shaman",
+  "char": "Druid",
+  "lines": [
+   "Gain the benefits of Bonded modifiers on Runes and Idols"
+  ]
+ },
+ {
+  "name": "Reactive Growth",
+  "asc": "Shaman",
+  "char": "Druid",
+  "lines": [
+   "Adapt to the highest Elemental Damage Type of each Hit you take",
+   "10% less Elemental Damage taken",
+   "10% less Damage taken of each Elemental Damage Type per matching Adaptation"
+  ]
+ },
+ {
+  "name": "Furious Wellspring",
+  "asc": "Shaman",
+  "char": "Druid",
+  "lines": [
+   "No Inherent loss of Rage",
+   "Regenerate 6% of your maximum Rage per second",
+   "Increases and Reductions to Mana Regeneration Rate also apply to Rage Regeneration Rate",
+   "Skills have +5 to Rage cost",
+   "+7 to Maximum Rage"
+  ]
+ },
+ {
+  "name": "Druidic Champion",
+  "asc": "Shaman",
+  "char": "Druid",
+  "lines": [
+   "Every 2 Rage also grants 1% more Spell damage"
+  ]
+ },
+ {
+  "name": "Avatar of Evolution",
+  "asc": "Shaman",
+  "char": "Druid",
+  "lines": [
+   "5% of Physical Damage taken as Fire Damage",
+   "5% of Physical Damage taken as Lightning Damage",
+   "5% of Physical Damage taken as Cold Damage",
+   "Adaptations have a duration of 5 seconds",
+   "Double Adaptation Effect"
+  ]
+ },
+ {
+  "name": "Bringer of the Apocalypse",
+  "asc": "Shaman",
+  "char": "Druid",
+  "lines": [
+   "Grants Skill: Apocalypse"
+  ]
+ },
+ {
+  "name": "Turning of the Seasons",
+  "asc": "Shaman",
+  "char": "Druid",
+  "lines": [
+   "Gain 10% of Damage as Extra Damage of a random Element",
+   "Enemies in your Presence have Exposure"
+  ]
+ }
+]

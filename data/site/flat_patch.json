@@ -554,6 +554,12 @@
  [
   "Unique Items",
   "",
+  "New Unique item: Ako's Answer.",
+  []
+ ],
+ [
+  "Unique Items",
+  "",
   "New Unique item: Ancestral Commander.",
   []
  ],
@@ -620,12 +626,6 @@
  [
   "Unique Items",
   "",
-  "New Unique item: Domhan's Despair.",
-  []
- ],
- [
-  "Unique Items",
-  "",
   "New Unique item: Dreadroar.",
   []
  ],
@@ -633,6 +633,12 @@
   "Unique Items",
   "",
   "New Unique item: Duskblight.",
+  []
+ ],
+ [
+  "Unique Items",
+  "",
+  "New Unique item: Echo of Kalandra.",
   []
  ],
  [
@@ -705,12 +711,6 @@
   "Unique Items",
   "",
   "New Unique item: Hinekora's Will.",
-  []
- ],
- [
-  "Unique Items",
-  "",
-  "New Unique item: Iter Exilium.",
   []
  ],
  [
@@ -813,6 +813,12 @@
   "Unique Items",
   "",
   "New Unique item: Siegebreaker.",
+  []
+ ],
+ [
+  "Unique Items",
+  "",
+  "New Unique item: Silver Wolves Heirloom.",
   []
  ],
  [
@@ -1265,6 +1271,15 @@
  [
   "Unique Items",
   "",
+  "Reworked Unique Item: Redblade Banner",
+  [
+   "Now grants Redblade Ferocity when your Warcry counts at least 20 power. Redblade Ferocity is a buff that causes your Shield attacks to always Critically Hit, lasts 8 seconds, and cannot be refreshed while active.",
+   "Now has 20-30% increased block chance (previously 10-15%)."
+  ]
+ ],
+ [
+  "Unique Items",
+  "",
   "Reworked Unique item: Rondel of Fragility.",
   [
    "Now grants 10% increased Skill Speed (previously 15-30%), 12-15% increased Critical Hit Chance (previously 20-30%), 20-30% increased Damage (previously 30-50%), and -10% to all Elemental Resistances (previously -30%).",
@@ -1316,6 +1331,14 @@
   [
    "Has been renamed to Vow of Noama.",
    "Now grants the Dancing Mirages Skill, which lets you retrace your steps teleporting to your past location and gaining 10 Tailwind stacks. Existing Items will not be affected by this change."
+  ]
+ ],
+ [
+  "Unique Items",
+  "",
+  "Reworked Unique Item: The Fallen Formation.",
+  [
+   "Has been completely reworked and re-enabled. Existing items are unaffected."
   ]
  ],
  [
@@ -1560,6 +1583,15 @@
  [
   "Unique Items",
   "",
+  "Rebalanced Unique item: Fairgraves' Curse",
+  [
+   "Now has 200-300% increased Flammability Magnitude (previously 30-50%).",
+   "Now has 75-100% increased Ignite Magnitude (previously 10-20%)."
+  ]
+ ],
+ [
+  "Unique Items",
+  "",
   "Rebalanced Unique item: Foxshade.",
   [
    "Now grants 20% increased Movement Speed when on Full Life (previously 10%), and +80-120 to Evasion Rating (previously +50-70). A Divine Orb can be used on existing items to update them to the new values."
@@ -1746,6 +1778,14 @@
  [
   "Unique Items",
   "",
+  "Rebalanced Unique item: Original Sin.",
+  [
+   "Now has Chaos Resistance of Enemies in your Presence is 0. Existing items are unaffected by this change."
+  ]
+ ],
+ [
+  "Unique Items",
+  "",
   "Rebalanced Unique item: Palm of the Dreamer.",
   [
    "Now has 100% reduced Spirit. Existing items are not affected by this change."
@@ -1837,6 +1877,14 @@
   "Rebalanced Unique item: Seed of Cataclysm.",
   [
    "Now grants 25-40% increased Critical Hit Chance for Spells (previously 30-50%). A Divine Orb can be used to receive the new values on existing items."
+  ]
+ ],
+ [
+  "Unique Items",
+  "",
+  "Rebalanced Unique item: Sunsplinter.",
+  [
+   "Now grants +2/+1/+1 to Fire/Cold/Lightning skills at random (previously +3/+2/+1)."
   ]
  ],
  [
@@ -2115,7 +2163,7 @@
  [
   "Player Changes",
   "",
-  "Extracting Impale from a Poisoned target now causes an explosion, dealing unscalable secondary Physical Damage equal to the Impale's stored damage to the target and all other targets within 1.5 metres.",
+  "Extracting Impale from a Poisoned target now causes an explosion, dealing unscalable secondary Physical Damage equal to 20% of the Impale's stored damage to the target and all other targets within 1.5 metres and inflicting Festering Wounds on all targets hit. Festering Wounds increases the effect of Poison on the target by 2% for 4 seconds, and can stack up to 20 times.",
   []
  ],
  [
@@ -2461,6 +2509,18 @@
  [
   "Ascendancy Changes",
   "Pathfinder",
+  "Acidic Concoction: No longer Consumes poison to create an acidic burst. Instead, hitting a poisoned enemy transforms all poison on it into necrotic poison and refreshes its duration.",
+  []
+ ],
+ [
+  "Ascendancy Changes",
+  "Pathfinder",
+  "Acidic Concoction: Now creates a Gas Cloud if at least one poisoned enemy is hit. The gas cloud deals 20% more damage and has 30% more area of effect per poison removed from the target with the most poisons.",
+  []
+ ],
+ [
+  "Ascendancy Changes",
+  "Pathfinder",
   "Shattering Concoction: Now has 90-281% Added Attack Damage effectiveness (previously 70-185%).",
   []
  ],
@@ -2570,6 +2630,18 @@
   "Ascendancy Changes",
   "Spirit Walker",
   "The Spirit Walker had mixed up two aspects of the Goddess, but the Spirit set her straight. Updated the names on two Spirit Walker Ascendancy Passive Skills to The Catha's Guidance and The Mórrigan's Balance, to reflect this new wisdom.",
+  []
+ ],
+ [
+  "Ascendancy Changes",
+  "Ritualist",
+  "The Wildwood Persistence Ascendancy Passive Skill now additionally grants immunity to Corrupted Blood and Elemental Damage also contributes to Bleeding Magnitude.",
+  []
+ ],
+ [
+  "Ascendancy Changes",
+  "Ritualist",
+  "The Mind Phylacteries Ascendancy Passive Skill now consumes 20% of maximum Mana to trigger Charms with insufficient charges (previously 25%).",
   []
  ],
  [
@@ -2689,6 +2761,12 @@
  ],
  [
   "Ascendancy Changes",
+  "Stormweaver",
+  "The Elemental Storm skill granted by the Tempest Caller Ascendancy Passive Skill now deals 20% more damage at all levels.",
+  []
+ ],
+ [
+  "Ascendancy Changes",
   "Acolyte of Chayula",
   "Added a new Ascendancy Passive Skill, Order of the Keepers. This grants you a Companion, a Keeper of the Flame. The Keeper will use socketed Quarterstaff Attacks.",
   []
@@ -2781,6 +2859,12 @@
   "Ascendancy Changes",
   "Martial Artist",
   "The faster start of Energy Shield Recharge Modifier now grants up to 33% faster start of Energy Shield Recharge (previously 55%).",
+  []
+ ],
+ [
+  "Ascendancy Changes",
+  "Martial Artist",
+  "The Fists of Stone version of Maligaro's Virtuosity now grants Critical Hit Chance for Attacks is 25-30% (previously 25-40%).",
   []
  ],
  [
@@ -2960,7 +3044,7 @@
  [
   "Passive Skill Tree Changes",
   "",
-  "The Dance with Death Keystone Passive Skill has been reworked and moved to the Duelist area of the passive tree, it now grants: \"Hits with Parry Heavily Stun Enemies unless you have Danced with Death\", \"Gain Danced with Death when you Heavily Stun with Parry for 2 seconds per Monster Power\", \"Hits taken while using Parry Heavily Stun you, unless you started using Parry in the past 0.5 seconds\" and \"Using Parry causes 20% Heavy Stun buildup on you\".",
+  "The Dance with Death Keystone Passive Skill has been removed. Existing items with this Keystone stat will have Withering Disintegration instead.",
   []
  ],
  [
@@ -3143,7 +3227,7 @@
  [
   "Skill Changes",
   "",
-  "Added a new Undead type to Minion Skills that are in the Undead monster category. They are currently as follows: Raise Zombie, Soul Crystal, Summon Skeleton Arsonist, Summon Skeleton Brute, Summon Skeleton Cleric, Summon Skeleton Frost Mage, Summon Skeleton Reaver, Summon Skeleton Sniper, Summon Spectre, Summon Skeleton Storm Mage, Summon Skeleton Warrior, and Unearth.",
+  "Added a new Undead type to Minion Skills that are in the Undead monster category. They are currently as follows: Raise Zombie, Raging Spirits, Soul Crystal, Summon Skeleton Arsonist, Summon Skeleton Brute, Summon Skeleton Cleric, Summon Skeleton Frost Mage, Summon Skeleton Reaver, Summon Skeleton Sniper, Summon Spectre, Summon Skeleton Storm Mage, Summon Skeleton Warrior, and Unearth.",
   []
  ],
  [
@@ -3328,6 +3412,28 @@
   "Crossbow Skill Changes",
   "Crossbow Ammo Skills now pay their costs on skill use (previously on reload).",
   []
+ ],
+ [
+  "Skill Changes",
+  "Crossbow Skill Changes",
+  "Their mana costs are now as follows:",
+  [
+   "High Velocity Rounds: 7 Mana at gem level 1, 53 at gem level 20.",
+   "Fragmentation Rounds: 6 Mana at gem level 1, 47 at gem level 20.",
+   "Siege Cascade: 12 Mana at gem level 1, 81 at gem level 20.",
+   "Armour Piercing Rounds: 2 Mana at gem level 1, 17 at gem level 20.",
+   "Explosive Shot: 9 Mana at gem level 1, 64 at gem level 20.",
+   "Incendiary Shot: 5 Mana at gem level 1, 38 at gem level 20.",
+   "Rapid Shot: 1 Mana at gem level 1, 10 at gem level 20.",
+   "Glacial Bolt: 7 Mana at gem level 1, 49 at gem level 20.",
+   "Permafrost Bolts: 6 Mana at gem level 1, 44 at gem level 20.",
+   "Hailstorm Rounds: 24 Mana at gem level 1, 163 at gem level 20.",
+   "Ice Shards: 1 Mana at gem level 1, 9 at gem level 20.",
+   "Plasma Blast: 18 Mana at gem level 1, 122 at gem level 20.",
+   "Shockburst Shards: 6 Mana at gem level 1, 44 at gem level 20.",
+   "Stormblast Bolts: 7 Mana at gem level 1, 53 at gem level 20.",
+   "Galvanic Rounds: 2 Mana at gem level 1, 18 at gem level 20."
+  ]
  ],
  [
   "Skill Changes",
@@ -3686,13 +3792,13 @@
  [
   "Skill Changes",
   "Occult Skill Changes",
-  "Bone Offering: The Explosion now correctly scales with Area modifiers.",
+  "Bone Offering: The Explosion now inflicts 3 Impales and correctly scales with Area modifiers.",
   []
  ],
  [
   "Skill Changes",
   "Occult Skill Changes",
-  "Bone Offering: Shielded Minions absorb the first Hit dealing over 5% of their Maximum Life (previously 25%), with the goal of making it much easier to trigger the effect. Shielded Minions also now take 30% less Damage for 1 second after the shield is lost.",
+  "Bone Offering: Shielded Minions absorb the first Hit dealing over 5% of their Maximum Life (previously 25%), with the goal of making it much easier to trigger the effect. The damage reduction now also lingers for 3 seconds after the shield is lost. Quality now grants +2 seconds to lingering damage reduction at 20% quality (previously 30% less damage taken for 1 second after shield lost).",
   []
  ],
  [
@@ -3716,7 +3822,7 @@
  [
   "Skill Changes",
   "Occult Skill Changes",
-  "Hexblast: No longer requires half of the curse's duration to have expired to target an enemy, but deals 65% less damage and has 50% less Area of Effect in this case.",
+  "Hexblast: No longer requires half of the curse's duration to have expired to target an enemy, but deals 65% less damage and has 50% less Area of Effect in this case. Quality now grants 50% more damage if more than half of the curse's duration has expired at 20% quality (previously 10% more damage per 1 second of remaining duration on removed Curse).",
   []
  ],
  [
@@ -3728,7 +3834,7 @@
  [
   "Skill Changes",
   "Occult Skill Changes",
-  "Ravenous Swarm: Swarms now attack 40% faster, and no longer expire after a Duration.",
+  "Ravenous Swarm: Swarms now attack 40% faster, and no longer expire after a Duration. Swarm attacks now break 3-127 armour at gem levels 4-20, in addition to inflicting poison.",
   []
  ],
  [
@@ -4172,6 +4278,12 @@
  [
   "Skill Changes",
   "Spirit Skill Changes",
+  "Ravenous Swarm: Swarms no longer have a duration. Now simply summons up to (3-5) Swarms at gem levels 4–20.",
+  []
+ ],
+ [
+  "Skill Changes",
+  "Spirit Skill Changes",
   "Trail of Caltrops: Now creates 3 Caltrops when you Dodge or Use a Travel Skill (previously only when you Dodged)",
   []
  ],
@@ -4263,6 +4375,12 @@
   "Support Gem Changes",
   "",
   "New Lineage Support: Silas' Hunger.",
+  []
+ ],
+ [
+  "Support Gem Changes",
+  "",
+  "New Lineage Support: Sin's Lament.",
   []
  ],
  [
@@ -4622,6 +4740,12 @@
  [
   "Support Gem Changes",
   "",
+  "New Support: Sand and Death.",
+  []
+ ],
+ [
+  "Support Gem Changes",
+  "",
   "New Support: Sandstorm.",
   []
  ],
@@ -4814,7 +4938,7 @@
  [
   "Support Gem Changes",
   "",
-  "Armour Explosion: Now deals 75-365% Attack Damage at levels 1-20, copying its parent Gem level (previously 30% of default Attack Damage), and now has an Explosion radius of 1.6 metres (previously 1.4).",
+  "Armour Explosion: Now deals 40-145% Attack Damage at levels 1-20, copying its parent Gem level (previously 30% of default Attack Damage), and now has an Explosion radius of 1.6 metres (previously 1.4).",
   []
  ],
  [
@@ -5780,6 +5904,12 @@
  [
   "Support Gem Changes",
   "",
+  "Rupture: Has been renamed to Compound Fracture.",
+  []
+ ],
+ [
+  "Support Gem Changes",
+  "",
   "Searing Flame I: Now provides Supported Skills deal 10% less Damage with Hits (previously 25%), and 50% more Magnitude of Ignite inflicted with Supported Skills (previously 75% more).",
   []
  ],
@@ -6032,9 +6162,15 @@
    "Staff modifiers can now grant up to +5 levels to specific Spell Gem tags (previously +7), and these modifiers are now prefixes instead of suffixes.",
    "Wand modifiers can now grant up to +3 levels to all Spell Gems (previously +4), and these modifiers are now prefixes instead of suffixes.",
    "Wand modifiers can now grant up to +4 levels to specific Spell Gem tags (previously +5), and these modifiers are now prefixes instead of suffixes.",
+   "Sceptre modifiers that grant Minion Gem levels are now prefixes instead of suffixes.",
    "Focus modifiers can now grant +1 levels to all Spell Gems (previously up to +2), and this modifier is now a prefix instead of a suffix.",
-   "Prefixes on Staves, Wands and Foci that grant increased Spell damage or increased Damage of a specific type have been changed to grant more damage of the appropriate type instead. The values of these modifiers have not been finalised, though they will generally be lower than the modifiers they replaced, particularly at higher tiers.",
-   "Additional Suffix modifiers will be added to Staves, Wands and Foci. The details of these modifiers have not been finalised, please check back soon."
+   "The \"Of Amanamu\" desecrated suffix modifier on Foci (which granted +1-2 to Level of all Minion Skills) has been replaced with an Amanamu's prefix that grants +1 to Level of all Minion Skills.",
+   "Prefixes on Staves, Wands and Foci that grant increased Spell damage or increased Damage of a specific type have been changed to grant more damage of the appropriate type instead.",
+   "Updated the following Prefix Modifiers to caster Weapons:",
+   "Wands:",
+   "Staves:",
+   "Foci:",
+   "Sceptres:"
   ]
  ],
  [
@@ -6095,6 +6231,12 @@
   "Item Changes",
   "",
   "Aldur's Legacy Runes are now Socket-Bound. Because of this change, Legacy Runes can no longer be socketed in the Martial Artist Runic Meridian Tattoos. Martial Artists can enter the /reclaimsocketboundtattooedrunes chat command to reclaim Legacy Runes that have been Tattooed.",
+  []
+ ],
+ [
+  "Item Changes",
+  "",
+  "The Legacy of Lifesprig Rune now grants After spending 200 Mana your next plant skill will be Overgrown (previously +2 to Level of all Spell Skills).",
   []
  ],
  [
@@ -6412,6 +6554,24 @@
  [
   "Item Changes",
   "",
+  "The Implicit Modifier on Crescent Quarterstaff and Lunar Quarterstaff is now Freeze you inflict can be Consumed +1 times before being removed. This does not affect existing items.",
+  []
+ ],
+ [
+  "Item Changes",
+  "",
+  "The Implicit Modifier on Slicing Quarterstaff and Razor Quarterstaff is now Fissures Branch an additional time. This does not affect existing items.",
+  []
+ ],
+ [
+  "Item Changes",
+  "",
+  "The Implicit Modifier on Smooth Quarterstaff and Dreaming Quarterstaff is now 50% increased Broken Stance Magnitude. This does not affect existing items.",
+  []
+ ],
+ [
+  "Item Changes",
+  "",
   "Hefty Quarterstaff and Skullcrusher Quarterstaff now have 1.25 Attacks per second (previously 1.3).",
   []
  ],
@@ -6466,13 +6626,55 @@
  [
   "Item Changes",
   "",
+  "The Implicit Modifier on Artillery Bow and Obliterator Bow is now Bow Rain Skills fire 50% increased number of Projectiles. This does not affect existing items.",
+  []
+ ],
+ [
+  "Item Changes",
+  "",
+  "The Implicit Modifier on Tribal Bow is now Targets can be affected by +1 of your poisons at the same time. This does not affect existing items.",
+  []
+ ],
+ [
+  "Item Changes",
+  "",
+  "The Implicit Modifier on Double Limb Bow is now 20-25% chance for Repeatable Attacks to Repeat. This does not affect existing items.",
+  []
+ ],
+ [
+  "Item Changes",
+  "",
+  "The Implicit Modifier on Heavy Bow is now Mark Skills have +1 to Limit. This does not affect existing items.",
+  []
+ ],
+ [
+  "Item Changes",
+  "",
+  "Tribal Bow now has 1.15 Attacks per second (previously 1.2).",
+  []
+ ],
+ [
+  "Item Changes",
+  "",
+  "Obliterator Bow and Artillery Bow now have 1.15 Attacks per second (previously 1.1).",
+  []
+ ],
+ [
+  "Item Changes",
+  "",
+  "Cultist Bow now has 6.5% base Critical Hit Chance (previously 5%).",
+  []
+ ],
+ [
+  "Item Changes",
+  "",
   "The Implicit Modifier on Dyad Crossbow, Twin Crossbow and Gemini Crossbow is now Rain Skills fire an additional Projectile (previously Loads an additional Bolt). This does not affect existing items.",
   []
  ],
  [
   "Item Changes",
   "",
-  "The Implicit Modifier on Construct Crossbow, Bleak Crossbow and Desolate Crossbow is now Loads an additional Bolt. This does not affect existing items.",
+  "The Implicit Modifier on Construct Crossbow, Bleak Crossbow and Desolate Crossbow is now 15-25% increased Cooldown Recovery Rate. This does not affect existing items.",
   []
  ],
  [
@@ -6484,13 +6686,25 @@
  [
   "Item Changes",
   "",
-  "The Implicit Modifier on Blackfire Crossbow is now 30-40% increased Ignite Magnitude, and the weapon now deals 6-36 Fire Damage. Existing Blackfire Crossbows are not affected by these changes.",
+  "The Implicit Modifier on Varnished Crossbow and Engraved Crossbow is now Loads an additional bolt. This does not affect existing items.",
   []
  ],
  [
   "Item Changes",
   "",
-  "The Trarthan Cannon Crossbow now additionally has the 15-25% increasd Cooldown Recovery Rate for Grenade Skills Implicit Modifier. This does not affect existing items.",
+  "The Implicit Modifier on Alloy Crossbow is now 10-15% reduced Movemement Speed Penalty from using Skills while moving. This does not affect existing items.",
+  []
+ ],
+ [
+  "Item Changes",
+  "",
+  "The Implicit Modifier on Blackfire Crossbow is now 20% more Ignite Duration, and the weapon now deals 6-36 Fire Damage. This does not affect existing items.",
+  []
+ ],
+ [
+  "Item Changes",
+  "",
+  "The Trarthan Cannon Crossbow now additionally has the 25-35% increased Cooldown Recovery Rate for Grenade Skills Implicit Modifier. This does not affect existing items.",
   []
  ],
  [
@@ -6610,12 +6824,6 @@
  [
   "Item Changes",
   "",
-  "Stout Crossbow now has 1.45 Attacks per second (previously 1.55).",
-  []
- ],
- [
-  "Item Changes",
-  "",
   "Sturdy Crossbow now has 1.45 Attacks per second (previously 1.55).",
   []
  ],
@@ -6634,7 +6842,67 @@
  [
   "Item Changes",
   "",
+  "Stout Crossbow can no longer be obtained.",
+  []
+ ],
+ [
+  "Item Changes",
+  "",
+  "The Implicit Modifier on Forked Spear and Pronged Spear is now Final Strikes can be performed twice in succession. This does not affect existing items.",
+  []
+ ],
+ [
+  "Item Changes",
+  "",
+  "The Implicit Modifier on Seaglass Spear and Akoyan Spear is now Strikes are Ancestrally Boosted, no more than once every 6 seconds. This does not affect existing items.",
+  []
+ ],
+ [
+  "Item Changes",
+  "",
+  "The Implicit Modifier on Bladed Spear (Previously Sword Spear) is now 15-20% of Blood Loss on enemies Leeched as Life on Killing Blow. This does not affect existing items.",
+  []
+ ],
+ [
+  "Item Changes",
+  "",
+  "The Implicit Modifier on Striking Spear is now +20 Spirit. This does not affect existing items.",
+  []
+ ],
+ [
+  "Item Changes",
+  "",
+  "The Implicit Modifier on helix Spear is now Physical Damage with Hits is Lucky. This does not affect existing items.",
+  []
+ ],
+ [
+  "Item Changes",
+  "",
+  "Striking Spear now has 1.55 Attacks per second (previously 1.6).",
+  []
+ ],
+ [
+  "Item Changes",
+  "",
+  "Helix Spear now has 1.45 Attacks per second (previously 1.6).",
+  []
+ ],
+ [
+  "Item Changes",
+  "",
+  "Bladed Spear now has 1.5 Attacks per second (previously 1.6).",
+  []
+ ],
+ [
+  "Item Changes",
+  "",
   "The Tense Crossbow base type now has a level requirement of 5 (previously 4).",
+  []
+ ],
+ [
+  "Item Changes",
+  "",
+  "The Flexed Crossbow base type now has a level requirement of 67 (previously 77).",
   []
  ],
  [
@@ -7645,6 +7913,12 @@
  ],
  [
   "Bug Fixes",
+  "Bug Fixes — Character",
+  "Fixed a bug where gaining immunity to some ailments via weapon swapping would not remove existing instances of that ailment from you.",
+  []
+ ],
+ [
+  "Bug Fixes",
   "Bug Fixes — Skill Gems",
   "Fixed a bug that could cause reservation skills to become permanently disabled despite being in a valid state.",
   []
@@ -8209,6 +8483,12 @@
  ],
  [
   "Bug Fixes",
+  "Bug Fixes — Items",
+  "Fixed a bug where modifications to item-granted skills (such as adding additional sockets) were lost if the item was Runeforged.",
+  []
+ ],
+ [
+  "Bug Fixes",
   "Bug Fixes — Campaign",
   "Fixed several cases where the world map connections between areas did not match the layouts of the in-game locations.",
   []
@@ -8559,6 +8839,18 @@
   "Bug Fixes",
   "Bug Fixes — User Interface",
   "Fixed a bug where the 2D icons above maps on the Endgame World Map did not darken when performing a search if they did not match the criteria.",
+  []
+ ],
+ [
+  "Bug Fixes",
+  "Bug Fixes — User Interface",
+  "Fixed a bug where Revealed Weaknesses from effects such as the Amazon's Predatory Instinct Ascendancy Passive Skill could sometimes fail to properly display on monsters with many appendages.",
+  []
+ ],
+ [
+  "Bug Fixes",
+  "Bug Fixes — User Interface",
+  "Fixed a bug where the displayed damage estimates for skills did not take into account non-numerical modifiers to effective critical hit chance (such as lucky, bifurcate, or cannot critically hit).",
   []
  ],
  [
